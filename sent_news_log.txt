@@ -1,21 +1,4 @@
 @@HEARTBEAT|||2026-11-29|||2026-10-21T13:41:10+00:00
-2026-11-15T15:46:14+00:00|||SENT|||f70c198897803b58cc9050641366cd98|||MU|||Judge denies motion to dismiss DRAM price-fixing lawsuit against Micron, Samsung, and SK hynix — says chipmakers acted like ‘hawks flying in formation,’ finds evidence of DRAM collusion plausible after 500% price surge|||法官拒絕駁回針對Micron、Samsung與SK hynix的DRAM價格操縱訴訟，稱晶片廠商行事如「雁群飛行」，認為DRAM價格飆升500%後，串謀證據可信
-2026-11-15T15:46:42+00:00|||PASS|||06ed021d9a762f07c42fc3ec943814ce|||MSFT|||Microsoft outage, flight disruptions expose infrastructure risks (MSFT:NASDAQ)
-2026-11-15T15:46:43+00:00|||PASS|||a9c81be926f9290d632639d10f53a399|||MSFT|||Jensen Huang Exits Nvidia, Musk’s SpaceX Gets a Big Bet and Microsoft’s Outage Spreads: This Week In Tech
-2026-11-15T15:46:46+00:00|||PASS|||77d7db3cbe81c29ee2428f857a90b652|||MSFT|||Microsoft restores service to Outlook and Teams after global outage
-2026-11-15T15:46:52+00:00|||PASS|||cd26d3c3e54e14e724b1ad6bd745aba0|||TSLA|||This Week in TSLA: 24/7 Robotaxis, Cybertruck-Based SUV, $10 Billion Solar Bet and More
-2026-11-15T15:46:54+00:00|||PASS|||be4a3ba14b4c312d933d4e0326677f06|||NVDA|||Commemorative plaque at Denny’s booth where Nvidia was born has been removed — sign removed in wake of Jensen's scandals, marked 'the booth that launched a $1 trillion company'
-2026-11-15T15:46:56+00:00|||PASS|||97399488d1a93bfccab2957e12b71698|||NVDA|||Jensen Huang Exits Nvidia, Musk’s SpaceX Gets a Big Bet and Microsoft’s Outage Spreads: This Week In Tech
-2026-11-15T15:47:00+00:00|||PASS|||c5f0c00155637b61692aa2a9659f7901|||NVDA|||Jensen Huang leaves Nvidia with a $132 billion stake — here's when he can sell and why investors may not know when he does: Chart of the Day
-2026-11-15T15:47:01+00:00|||PASS|||934e9dbcf40d74afaefb8654001e7049|||NVDA|||Nvidia's Jensen Huang Is 'Irreplaceable' And Worth $1 Trillion To The Story, Says Dan Ives Amid Support From Elon Musk, Gavin Baker And Others
-2026-11-15T15:47:10+00:00|||PASS|||3e2fd12d6a42fe849ad1a08cde91131f|||TSM|||TSMC employee data breach linked to cloud provider
-2026-11-15T15:47:17+00:00|||SENT|||794dd903119de85cb676a4eeb38394cf|||SKHY|||Federal Judge Rejects Memory Makers’ Defense To Advance Class-Action Antitrust Lawsuit; Samsung, Micron & SK hynix Must Face The Music Over Artificial DRAM Shortage|||聯邦法官駁回記憶體製造商的抗辯，集體反壟斷訴訟將繼續審理；Samsung、Micron 與 SK hynix 須面對人為 DRAM 短缺指控
-2026-11-15T15:47:23+00:00|||PASS|||431897100365926d6180053960f4344f|||STX|||Form 4 Seagate Technology Holdings plc: Ban Seng Teh (EVP & Chief Commercial Officer) For: 14 September
-2026-11-15T15:47:51+00:00|||SENT|||0197988622fa2210289678965685848f|||LITE|||Lumentum Holdings (LITE) Heads Into An $82.1 Billion All Stock Takeover|||Lumentum Holdings (LITE) 即將迎來一筆 $82.1 billion 全股票收購案
-2026-11-15T15:48:10+00:00|||PASS|||fe1482fd3a745a0f1d8df78e0a4ee781|||HPE|||Two HPE Juniper network routers grounded all the US flights on Friday — FAA’s decades-old copper network buckled under a feature HPE says ‘worked as intended,’ creaking air traffic communication system became overloaded by ‘very high rate’ pinging
-2026-11-15T15:48:50+00:00|||PASS|||ebc521e7298482cabeb8d84fd9c61099|||SPCX|||Jensen Huang Exits Nvidia, Musk’s SpaceX Gets a Big Bet and Microsoft’s Outage Spreads: This Week In Tech
-2026-11-15T15:48:50+00:00|||PASS|||f7067a3ea63fe5d9c4cccb6959e26386|||SPCX|||$17 Billion of SpaceX Stock Left Peter Thiel’s Fund Last Quarter
-2026-11-15T15:49:32+00:00|||PASS|||534ba10210499e0155f4de1a53108092|||COIN|||Coinbase suspends INR withdrawals in India after banking partner outage
 2026-11-15T21:08:47+00:00|||SENT|||7b8b8d9508e5a0f44e2316d12aae1bba|||GOOGL|||OpenAI, Anthropic, Google and Other AI Giants Face Lawsuit Demanding Development Freeze|||OpenAI、Anthropic、Google及其他AI巨頭面臨要求暫停開發的訴訟
 2026-11-15T21:09:05+00:00|||PASS|||6b3a7524fe021c3bd9ac63cc78c11e24|||COHR|||Nvidia, AMD, CoreWeave, Coherent, First Solar, Trade Desk, and More Stocks That Explain Today’s Market
 2026-11-15T21:09:18+00:00|||PASS|||fc1fa8f65e04b24b99fe3e5fe0194f90|||MSFT|||Microsoft says services ‘restored,’ outage over
@@ -1078,3 +1061,13 @@
 2026-11-29T07:50:41+00:00|||PASS|||ed0db539dec78bef1187a92b76d063de|||AMBA|||AMBA Investors Have Opportunity to Join Ambarella, Inc. Fraud Investigation with SBS Law
 2026-11-29T07:50:53+00:00|||PASS|||f4a9063c708d43c327119784d880546d|||SPCX|||The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk.
 2026-11-29T07:51:49+00:00|||SENT|||ad1a6a2ee54cb2b936561a2f730784f7|||LLY|||Eli Lilly spends obesity windfall on $34bn dealmaking spree|||Eli Lilly 將減肥藥暴利砸向 $34bn 併購狂潮
+2026-11-29T17:03:46+00:00|||PASS|||fa78d77a202ee355a3e01097df32036f|||GOOGL|||Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan
+2026-11-29T17:04:13+00:00|||PASS|||42cce116392eea2e6211ce420911683c|||MSFT|||Microsoft: The CapEx Is Turning Into $196 Billion Of Cash From Operations
+2026-11-29T17:04:22+00:00|||SENT|||02131d3e31e2b0d3d7d6f5f848202ede|||AMZN|||US Air Force's Cloud One Platform Hacked - Amazon.com (NASDAQ:AMZN)|||美國空軍 Cloud One 平台遭駭 - Amazon.com (NASDAQ:AMZN)
+2026-11-29T17:04:23+00:00|||PASS|||db769209fd5d89605459618d2286a038|||AMZN|||Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan
+2026-11-29T17:04:26+00:00|||PASS|||3527a148212d579df73095673f731bd0|||META|||Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?
+2026-11-29T17:04:29+00:00|||PASS|||1eb79942b0124fe436f619c9c1d8fba9|||TSLA|||This Week in TSLA: Elon Musk Touts 'Superhuman' Vision, Robot Ambitions, a Potential SpaceX Merger and More
+2026-11-29T17:04:32+00:00|||PASS|||c9ee8903321a6704046ff4f1ad122320|||NVDA|||Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?
+2026-11-29T17:05:34+00:00|||PASS|||56bce54954e3cbb9881e5504bfd80a28|||CRM|||Salesforce Could Swing By $17.3 Billion After Earnings
+2026-11-29T17:05:35+00:00|||PASS|||686ad5a0897a25fadcda703521288485|||CRM|||Salesforce earnings will give a status check on how software stocks are coping with AI turmoil
+2026-11-29T17:06:14+00:00|||PASS|||84c79c37dd5c2a3f41d1049601ca1bca|||SPCX|||This Week in TSLA: Elon Musk Touts 'Superhuman' Vision, Robot Ambitions, a Potential SpaceX Merger and More
