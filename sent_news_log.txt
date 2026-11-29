@@ -1,22 +1,4 @@
-@@HEARTBEAT|||2026-11-28|||2026-10-21T13:41:10+00:00
-2026-11-15T06:55:58+00:00|||PASS|||43aae3e175609d555dec5926e3477e56|||GLW|||Corning Inc. stock underperforms Friday when compared to competitors
-2026-11-15T06:56:02+00:00|||PASS|||e5104f6310f57c219a912a21ff727c67|||GEV|||GE Vernova Inc. stock falls Friday, underperforms market
-2026-11-15T06:56:09+00:00|||PASS|||34d7362a74f016f8de4ca5e19f47d202|||RDW|||What Does Redwire (RDW) Need To Prove After Its CTO Hire And Army Order?
-2026-11-15T06:56:12+00:00|||PASS|||c1fc736d3080c33b4aff3b0603eac633|||MSFT|||Could everything be broken? Grounded jets, Microsoft outage, AI chaos make some wonder
-2026-11-15T06:56:21+00:00|||SENT|||b831b12efbbee227e7e6b614c9865131|||META|||Italy Fines Meta €805 Million Over Android Users’ Photo Privacy Breach - Meta Platforms (NASDAQ:META)|||Meta因Android用戶照片隱私洩漏遭義大利處以€805 Million罰款
-2026-11-15T06:56:26+00:00|||PASS|||d22544dda96a7dfbea9acb949f62c3ae|||AAPL|||Nvidia lost $1.6 trillion after Jensen Huang's exit, but Apple's and Uber's CEO transitions offer a blueprint
-2026-11-15T06:56:28+00:00|||PASS|||c85eeac3676ab1bc79f9396095db42e9|||TSLA|||Elon Musk's Tesla and SpaceX Lost More Than $420 Billion in Combined Market Value in Two Days After Democrats Swept the Midterms, With Investors Fearing New Congressional Probes. Here's Why That Political Risk Matters for Shareholders
-2026-11-15T06:56:34+00:00|||PASS|||6ab47a1219fa154ed94d6f5f921d3361|||TSLA|||Tesla (TSLA) Breaks Ground On $10 Billion Texas Solar Factory As EU Approvals Advance
-2026-11-15T06:56:37+00:00|||PASS|||09f427908941fb5c869531fe6113695d|||NVDA|||“Bank of Nvidia” Has $164.5 Billion Riding on the AI Boom. Here’s How Jensen Huang’s Exit Could Put It at Risk
-2026-11-15T06:56:38+00:00|||PASS|||a2b468baff6093f809dcb559d930ec4c|||NVDA|||Asian governments react to Nvidia CEO Jensen Huang’s exit
-2026-11-15T06:56:41+00:00|||PASS|||244e819afa4fd43a40ca1417abbe5a8c|||MRVL|||Marvell Technology (MRVL): Can Its $20 Billion Revenue Outlook Justify the Valuation?
-2026-11-15T06:57:01+00:00|||PASS|||5b8f1f8963a6409254a2ee93013b1c33|||KLAC|||KLA (KLAC) Generates $1.34 Billion in Cash, What’s Next?
-2026-11-15T06:57:38+00:00|||PASS|||1d3bab457bfa96b5604a3596b7c61819|||CRWV|||CoreWeave Stock Surges as Revenue Soars. Is It Too Late to Buy the Stock?
-2026-11-15T06:58:16+00:00|||PASS|||57de3303361ca9b17e8e239e25512cf3|||SPCX|||Elon Musk's Tesla and SpaceX Lost More Than $420 Billion in Combined Market Value in Two Days After Democrats Swept the Midterms, With Investors Fearing New Congressional Probes. Here's Why That Political Risk Matters for Shareholders
-2026-11-15T06:58:17+00:00|||PASS|||33c4d74d578545dd29587d5d79035f84|||SPCX|||Forget SpaceX: This Potential Blockbuster IPO Has Attracted $26 Billion From AI Giants
-2026-11-15T06:58:20+00:00|||PASS|||1794433fcef173acb34b824d719cc42a|||RKLB|||Cathie Wood and 7 Others Bought Aerospace Stocks. Rocket Lab Is 59% Below Its High. Time to Buy?
-2026-11-15T06:59:01+00:00|||PASS|||95619f799a6b6afadff4c202db175748|||HOOD|||Supreme Court Agrees To Consider Robinhood's Request To Drop IPO Lawsuit
-2026-11-15T06:59:13+00:00|||PASS|||f39b22b744cbb39d20b4c47de14c2ed8|||WM|||Revolutionize Waste Management with This Easy Recycling Hack
+@@HEARTBEAT|||2026-11-29|||2026-10-21T13:41:10+00:00
 2026-11-15T15:46:14+00:00|||SENT|||f70c198897803b58cc9050641366cd98|||MU|||Judge denies motion to dismiss DRAM price-fixing lawsuit against Micron, Samsung, and SK hynix — says chipmakers acted like ‘hawks flying in formation,’ finds evidence of DRAM collusion plausible after 500% price surge|||法官拒絕駁回針對Micron、Samsung與SK hynix的DRAM價格操縱訴訟，稱晶片廠商行事如「雁群飛行」，認為DRAM價格飆升500%後，串謀證據可信
 2026-11-15T15:46:42+00:00|||PASS|||06ed021d9a762f07c42fc3ec943814ce|||MSFT|||Microsoft outage, flight disruptions expose infrastructure risks (MSFT:NASDAQ)
 2026-11-15T15:46:43+00:00|||PASS|||a9c81be926f9290d632639d10f53a399|||MSFT|||Jensen Huang Exits Nvidia, Musk’s SpaceX Gets a Big Bet and Microsoft’s Outage Spreads: This Week In Tech
@@ -1081,3 +1063,18 @@
 2026-11-28T17:05:48+00:00|||PASS|||4fc04d104b83d64ae03e2a13f260ed29|||ZS|||What Does Zscaler (ZS) Joining A $43.9 Billion Deal Mean For Investors?
 2026-11-28T17:06:11+00:00|||PASS|||e362d6acdb086092055ef415179d20b2|||SPCX|||Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn
 2026-11-28T17:06:13+00:00|||PASS|||54d13d0f0e3c8c5d97ad0a435fa24c1a|||SPCX|||Musk Will Give Every U.S. Child a SpaceX Share “Every Year.” That’s About $9 Billion a Year at Today’s Price
+2026-11-29T07:48:16+00:00|||PASS|||89aabe39a3e2dabf21eb5d097c614d5c|||GOOGL|||Black Friday Online Spending Hits $13.1 Billion: How ChatGPT, Google Gemini Are Changing the Way Americans Shop
+2026-11-29T07:48:40+00:00|||PASS|||d709d97f1129fb87d279b44317563994|||HON|||Honeywell International Inc. stock rises Friday, still underperforms market
+2026-11-29T07:48:45+00:00|||PASS|||0aa3b8f67811e616b16b0670936224b9|||META|||Ray-Ban Meta AI glasses drop 25% — Black Friday cuts Quest 3S by 15%
+2026-11-29T07:48:49+00:00|||SENT|||6f6c197225b1d9c279b6c9de2833a2b5|||AAPL|||OpenAI Sues Apple Over Trade Secrets, Employee Poaching and Hardware Competition - Apple (NASDAQ:AAPL)|||OpenAI 控告 Apple 涉及商業機密、挖角員工與硬體競爭 - Apple (NASDAQ:AAPL)
+2026-11-29T07:48:52+00:00|||PASS|||7e58902ac76bc04c9e742945af6d5d5b|||AAPL|||OpenAI accuses Apple of stealing trade secrets as it counter-sues tech giant
+2026-11-29T07:48:58+00:00|||PASS|||ab1d3279e71d22ef0500b0f2a00a25d9|||TSLA|||Elon Musk Faces a Setback as $2.2 Trillion Fund Opposes His Pay Package Ahead of Tesla's AGM
+2026-11-29T07:49:58+00:00|||PASS|||84fc69a095399b4fb8d5140b93217d9b|||ORCL|||The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk.
+2026-11-29T07:50:08+00:00|||PASS|||b703f22ca8225626ee751829b40a40ba|||CRWV|||How NVIDIA’s new export restrictions could impact neoclouds like CoreWeave, Nebius
+2026-11-29T07:50:10+00:00|||PASS|||d3d5c30cf69187206d03134da4a0ca8d|||NBIS|||How NVIDIA’s new export restrictions could impact neoclouds like CoreWeave, Nebius
+2026-11-29T07:50:13+00:00|||PASS|||805c49a301ccc59f9a75091524d09b08|||NOW|||ServiceNow’s Market Cap Just Fell Below $100 Billion
+2026-11-29T07:50:27+00:00|||PASS|||6164ad1c3ac4808128c5d8bce5c9c3cd|||ZS|||Why CrowdStrike’s Zscaler Acquisition Could Pay Off Despite the Risks
+2026-11-29T07:50:30+00:00|||PASS|||d3c19275b8c2e0a2b1430305bbb14dcf|||NET|||SAP Reportedly Plans 10,000 Job Cuts as AI Restructuring Hits Workforce - Cloudflare (NYSE:NET), SAP (NYS
+2026-11-29T07:50:41+00:00|||PASS|||ed0db539dec78bef1187a92b76d063de|||AMBA|||AMBA Investors Have Opportunity to Join Ambarella, Inc. Fraud Investigation with SBS Law
+2026-11-29T07:50:53+00:00|||PASS|||f4a9063c708d43c327119784d880546d|||SPCX|||The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk.
+2026-11-29T07:51:49+00:00|||SENT|||ad1a6a2ee54cb2b936561a2f730784f7|||LLY|||Eli Lilly spends obesity windfall on $34bn dealmaking spree|||Eli Lilly 將減肥藥暴利砸向 $34bn 併購狂潮
