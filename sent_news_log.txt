@@ -1,31 +1,4 @@
-@@HEARTBEAT|||2026-11-29|||2026-10-21T13:41:10+00:00
-2026-11-15T21:08:47+00:00|||SENT|||7b8b8d9508e5a0f44e2316d12aae1bba|||GOOGL|||OpenAI, Anthropic, Google and Other AI Giants Face Lawsuit Demanding Development Freeze|||OpenAI、Anthropic、Google及其他AI巨頭面臨要求暫停開發的訴訟
-2026-11-15T21:09:05+00:00|||PASS|||6b3a7524fe021c3bd9ac63cc78c11e24|||COHR|||Nvidia, AMD, CoreWeave, Coherent, First Solar, Trade Desk, and More Stocks That Explain Today’s Market
-2026-11-15T21:09:18+00:00|||PASS|||fc1fa8f65e04b24b99fe3e5fe0194f90|||MSFT|||Microsoft says services ‘restored,’ outage over
-2026-11-15T21:09:24+00:00|||SENT|||41bf73bb98644a77e789356bb73d88c1|||MSFT|||Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests — email warning system fails, 40 first responders deployed for triage, four taken to hospital|||Microsoft 365 當機導致 15 名飯店住客氯氣中毒——電子郵件警示系統失效，40 名急救人員到場處置，4 人送醫
-2026-11-15T21:09:27+00:00|||PASS|||9feb148d6d2964d0440e486dc3cccfca|||MSFT|||Microsoft Outlook Outage and FAA Groundstop Show Dependence on Fragile Technology
-2026-11-15T21:09:28+00:00|||PASS|||97e0638fc385cf0d8c63a5c59903eb09|||MSFT|||Why the Microsoft Outage Came at the Worst Possible Time for the Stock
-2026-11-15T21:09:33+00:00|||PASS|||da8f56d0b3d43fd18fbfa93954983913|||META|||Italy Orders Meta To Pay $887M For Not Obtaining Specific Consent Over User Photos
-2026-11-15T21:09:41+00:00|||PASS|||bfd6bcd9c97bb80cfc8e353306a5d41b|||NVDA|||Jensen Huang Discusses Comeback as Nvidia CEO With Allies Amid Board Probe and Washington Pushback
-2026-11-15T21:09:43+00:00|||PASS|||821ed88f376164e1205da595bd3309f9|||NVDA|||Nvidia Earnings Without Jensen Huang Could Trigger $341 Billion Stock Swing As Options Traders Brace For Volatility
-2026-11-15T21:09:46+00:00|||PASS|||053e182ec44e2c36a66dceaf0ee90b98|||NVDA|||Robotics engineer leaves Nvidia over lack of transparency around Jensen Huang’s exit, details decision — joins chorus of disgruntled staff as petition to reinstate former CEO passes 150,000 signatures
-2026-11-16T08:19:58+00:00|||SENT|||28091de7611afc6075403092995b5148|||VSH|||India's Kaynes signs chip packaging JV with US-based Vishay as quarterly profit falls 66%|||印度 Kaynes 與美國 Vishay 簽署晶片封裝合資協議，Kaynes 季度獲利下滑 66%
-2026-11-16T08:20:09+00:00|||PASS|||3f0b3c1d4c108baed09a24a1724849ef|||FCEL|||FuelCell Energy director Homer Livingston III acquires $246,955 in stock By Investing.com
-2026-11-16T08:20:13+00:00|||PASS|||00c3cb670793071e86b8844e9dca7403|||CAT|||CAT Investors Have Opportunity to Join Caterpillar Inc. Fraud Investigation with SBS Law
-2026-11-16T08:20:20+00:00|||PASS|||593d34eee0f77f6053091e002145f7ac|||MSFT|||Microsoft outage opens up conversations on balancing resiliency & innovation: Hitachi Vantara
-2026-11-16T08:20:24+00:00|||PASS|||87449c67389e31bc75fb7575a20ace98|||META|||Italy orders Meta to pay $887M over Facebook's photo access practices (META:NASDAQ)
-2026-11-16T08:20:32+00:00|||PASS|||95eb30aad3fdd18a1e280ccd9ba9640f|||NVDA|||Scott Bessent Gives Nvidia 10 Days to Explain China Chip Concerns, Calls for External CEO to Replace Jens
-2026-11-16T08:20:34+00:00|||PASS|||36a0b261c43e523caba8d396e15e7990|||NVDA|||FirstFT: Jensen Huang in talks with allies for Nvidia comeback
-2026-11-16T08:20:41+00:00|||SENT|||d36ad41082a52166beb364bf21e690b7|||NVDA|||Nvidia CEO Jensen Huang Resigns as Stock Tanks. Here Are the Next Steps for Investors.|||Nvidia 執行長 Jensen Huang 辭職、股價大跌：投資人接下來該怎麼做
-2026-11-16T08:20:43+00:00|||PASS|||5bf13a552363e24eff322bf003f9089f|||NVDA|||Megaspeed says Alice Huang left in 2025 as company conducts internal probe over Nvidia fallout
-2026-11-16T08:20:52+00:00|||PASS|||480d1feba31a5db15eaf69367b11babc|||INTC|||Intel Stock Down 3.8% Overnight on Robinhood as Lip-Bu Tan Faces Lawsuit Over PC Slowdown Disclosure
-2026-11-16T08:20:58+00:00|||SENT|||96162a7c7538caf4e35b759f04a1b145|||INTC|||Intel CEO Lip-Bu Tan Named As Defendant In New Class-Action Lawsuit; Shareholders Take Chipmaker To Court Over Concealing A Prolonged PC Sales Slowdown|||Intel 執行長 Lip-Bu Tan 被列為新集體訴訟被告；股東就晶片商隱瞞持續低迷的 PC 銷售狀況提告
-2026-11-16T08:21:10+00:00|||PASS|||99a846a8c5e0288f99f224c13e5945b0|||SKHY|||SK Hynix to spend $1 billion over five years to support chip suppliers
-2026-11-16T08:21:20+00:00|||PASS|||a22b73ee6b6b12d7c8398e3df0a0e9fc|||AMAT|||Applied Materials expands India R&D ambitions, targets 2027 start for US$5 billion project
-2026-11-16T08:21:48+00:00|||SENT|||8ce76dc75a24df0db05edd87b6b0210a|||CSCO|||Cisco Systems Raises Outlook On Soaring Revenue, Profit|||Cisco Systems 因營收與獲利大幅攀升，上調展望
-2026-11-16T08:22:43+00:00|||PASS|||9ed3599ff43e5586585fa5c865277211|||SPCX|||Vulcan rocket fails during launch, dealing major blow to SpaceX competitors
-2026-11-16T08:22:48+00:00|||SENT|||65d14106c9471d237b3fc438a2fc65fc|||SPCX|||SpaceX’s Starship returns from orbit and is captured by launch pad arms in a dramatic first|||SpaceX 的 Starship 首次從軌道返回，並由發射台機械臂捕獲
-2026-11-16T08:23:34+00:00|||PASS|||44ce017ad805fb884503f4a96d879dc5|||HOOD|||Intel Stock Down 3.8% Overnight on Robinhood as Lip-Bu Tan Faces Lawsuit Over PC Slowdown Disclosure
+@@HEARTBEAT|||2026-11-30|||2026-10-21T13:41:10+00:00
 2026-11-16T19:46:10+00:00|||PASS|||4dc0597fd90fa597ac28247aa2b3d828|||CRUS|||Don't Overlook Cirrus Logic (CRUS) International Revenue Trends While Assessing the Stock
 2026-11-16T19:46:39+00:00|||PASS|||c917933b574fb6927d27d67c659f1cf8|||GOOGL|||Seth Klarman's Baupost cuts stake in Alphabet, Union Pacific; adds to CME among Q3 moves
 2026-11-16T19:47:08+00:00|||PASS|||42a0b0569eda0d190eb8fc0bfd1f857f|||MKSI|||MKS president & CEO John Lee sells $2.2 million in stock
@@ -1071,3 +1044,28 @@
 2026-11-29T17:05:34+00:00|||PASS|||56bce54954e3cbb9881e5504bfd80a28|||CRM|||Salesforce Could Swing By $17.3 Billion After Earnings
 2026-11-29T17:05:35+00:00|||PASS|||686ad5a0897a25fadcda703521288485|||CRM|||Salesforce earnings will give a status check on how software stocks are coping with AI turmoil
 2026-11-29T17:06:14+00:00|||PASS|||84c79c37dd5c2a3f41d1049601ca1bca|||SPCX|||This Week in TSLA: Elon Musk Touts 'Superhuman' Vision, Robot Ambitions, a Potential SpaceX Merger and More
+2026-11-30T10:16:39+00:00|||PASS|||fc95a31439f6c855df6d230e2daa0d38|||UUUU|||MP, CRML, UUUU, USAR Stocks Rise Overnight: Retail Bets Thailand's Myanmar Chemical Ban Could Tighten Rare Earth Supply
+2026-11-30T10:17:12+00:00|||SENT|||af979bed4fb6dba43375d1a9007a1876|||MSFT|||Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions|||Microsoft (MSFT) 被捲入美國空軍 Cloud One 資安外洩疑雲
+2026-11-30T10:17:15+00:00|||PASS|||76ba16664d38a8e8492ab723fdf51885|||AMZN|||easyDNS data breach exposes customer personal info, AWS keys
+2026-11-30T10:17:16+00:00|||PASS|||552f77432be056d4137ef272aa403356|||AMZN|||Amazon vs. Walmart: Where Would You Invest $1,000 Today?
+2026-11-30T10:17:22+00:00|||SENT|||dd0672a2fb79439579a7c4fb623eaea2|||TSLA|||SpaceX and Tesla near all-stock merger deal, WSJ reports By Investing.com|||WSJ 報導：SpaceX 與 Tesla 接近達成全股票合併協議
+2026-11-30T10:17:30+00:00|||SENT|||625001ccffc1ef39cbe9fce52fd860cc|||TSLA|||Tesla Shareholders May Need 20% Premium In SpaceX Merger: Report - Tesla (NASDAQ:TSLA)|||報導：Tesla 股東在 SpaceX 合併中可能需要 20% 溢價
+2026-11-30T10:17:34+00:00|||PASS|||74e78c2bf4563f5f027bb6e41bf190ae|||NVDA|||Nvidia: Why Jensen's Return Isn't Even The Best Reason To Buy The Dip (NASDAQ:NVDA)
+2026-11-30T10:17:36+00:00|||PASS|||b11616c97dcc81eaa5c038ae7e782b14|||NVDA|||Gigabyte Says Banned NVIDIA Blackwell Server Found In Shanghai Data Center Was Shipped To A Malaysian Customer In December 2025
+2026-11-30T10:17:43+00:00|||PASS|||dfeef8c0e776233b4d28494046d58f96|||NVDA|||Nvidia supplier Ibiden bets $12.5bn on AI chip substrate capacity
+2026-11-30T10:17:48+00:00|||SENT|||25f59e121cc9c5da2eecc281afbe411a|||NVDA|||Nvidia’s Banned Blackwell AI Chips Reportedly Found at China Data Center Linked to Alice Huang — Gigabyte|||據報 Nvidia 遭禁的 Blackwell AI 晶片現身與 Alice Huang 有關的中國資料中心 — Gigabyte
+2026-11-30T10:17:51+00:00|||PASS|||13d40447f85917ef81d64ccc43725372|||NVDA|||Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China
+2026-11-30T10:17:56+00:00|||PASS|||d5ebadfd58ec781d217d3c811f9f76f0|||NVDA|||Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer
+2026-11-30T10:17:56+00:00|||PASS|||46237b7a823fff2f9a43d9502d217653|||NVDA|||Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead
+2026-11-30T10:18:08+00:00|||SENT|||67e8e25aed7333bc6deef9c08a69d6ad|||ARM|||Arm Is Down 25% in a Month, but Rene Haas Calls $2 Billion in Chip Sales “Now Very Achievable”|||Arm 一個月下跌 25%，但 Rene Haas 稱 $2 Billion 晶片銷售「現在非常可達成」
+2026-11-30T10:18:17+00:00|||PASS|||c71aa65b675cefe4be5ffff750fb8eab|||SKHY|||China's CXMT to showcase next-gen DRAM research alongside SK hynix
+2026-11-30T10:18:20+00:00|||PASS|||db617f382fdf40bc17a1ff769e14adb5|||SNDK|||Sandisk Just Did Its 8-for-1 Stock Split. Now Is the Time to Buy.
+2026-11-30T10:19:02+00:00|||PASS|||a237e8f734f38124d8f71b46b686f873|||HPE|||How New Tariffs Could Hit Arista, HPE, And Super Micro Stock
+2026-11-30T10:19:15+00:00|||PASS|||6ced66ae34888405ac215947e8bb8dcc|||CRM|||Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week
+2026-11-30T10:19:16+00:00|||PASS|||0ec4865ac55cde168893784ecf36c630|||CRM|||Salesforce Could Swing By $17.3 Billion After Earnings - Salesforce (NYSE:CRM), C3.ai (NYSE:AI), Kroger
+2026-11-30T10:19:38+00:00|||PASS|||096bfa8ffc049312841d6f06f97e1069|||AMBA|||Ambarella, Sigma Connectivity Collaborate on Edge AI Product Development
+2026-11-30T10:19:50+00:00|||PASS|||567d7b4ad9b810de5a685aca0c89104f|||SPCX|||Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.
+2026-11-30T10:19:52+00:00|||PASS|||18fea922b31e1a767f4a8abb814fe92d|||SPCX|||Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms
+2026-11-30T10:19:53+00:00|||PASS|||7c5496c720b233655312a2e9895f4be5|||SPCX|||India’s Astrobase raises $75M to build SpaceX-style reusable rockets
+2026-11-30T10:19:54+00:00|||PASS|||cd0e9df6e877430ca6ec5791e118c063|||SPCX|||SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire
+2026-11-30T10:20:03+00:00|||PASS|||111692b65055323dcb77a5e5b7d73852|||USAR|||MP, CRML, UUUU, USAR Stocks Rise Overnight: Retail Bets Thailand's Myanmar Chemical Ban Could Tighten Rare Earth Supply
