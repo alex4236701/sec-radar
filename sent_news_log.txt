@@ -1059,3 +1059,9 @@
 2026-12-01T22:32:45+00:00|||PASS|||66536ff6ff09106aa501e363c38af40f|||LITE|||What Could Lumentum Holdings (LITE) Shareholders Expect From The Acquisition Deal?
 2026-12-01T22:33:04+00:00|||PASS|||b3b4548c3edbc2adaa42f52581339f23|||HPE|||HPE Introduces Mission-critical Systems With Analytics and Enhanced Data Protection
 2026-12-01T22:33:47+00:00|||PASS|||9a74cbecdd8c26a488cf304e8a16bd09|||SPCX|||Tesla stock closes at a 5-month high, fueled by SpaceX merger talk
+2026-12-01T23:31:57+00:00|||PASS|||d0562da6c854d0e908295c16671b8def|||MSFT|||Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says
+2026-12-01T23:32:04+00:00|||PASS|||1293e9ff7eb08ce90edc1d64401b70bb|||TSLA|||SPCX vs. TSLA: What a Potential $3.5 Trillion SpaceX-Tesla Deal Means for Both Stocks
+2026-12-01T23:32:08+00:00|||PASS|||ebf254d4603375f4cc7fab13a9b8db8e|||NVDA|||GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia
+2026-12-01T23:32:09+00:00|||PASS|||e8567a7321d81201ca2927279df0ecbc|||NVDA|||Nvidia’s Next Risk Is a “Second Shock,” Not the SEC Probe. Super Micro Shows Why
+2026-12-01T23:32:11+00:00|||PASS|||0ecce5c82209edb920cf2deb40db54dc|||NVDA|||Senator Says Lutnick Won’t Testify on Nvidia, Export Controls
+2026-12-01T23:34:39+00:00|||PASS|||773502926f65069ff311c1fa24ba1184|||DUK|||Duke Indiana requests $431M rate hike for coal plants, grid upgrades
