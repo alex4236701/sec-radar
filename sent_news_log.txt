@@ -1,90 +1,4 @@
-@@HEARTBEAT|||2026-11-30|||2026-10-21T13:41:10+00:00
-2026-11-16T19:46:10+00:00|||PASS|||4dc0597fd90fa597ac28247aa2b3d828|||CRUS|||Don't Overlook Cirrus Logic (CRUS) International Revenue Trends While Assessing the Stock
-2026-11-16T19:46:39+00:00|||PASS|||c917933b574fb6927d27d67c659f1cf8|||GOOGL|||Seth Klarman's Baupost cuts stake in Alphabet, Union Pacific; adds to CME among Q3 moves
-2026-11-16T19:47:08+00:00|||PASS|||42a0b0569eda0d190eb8fc0bfd1f857f|||MKSI|||MKS president & CEO John Lee sells $2.2 million in stock
-2026-11-16T19:47:39+00:00|||PASS|||b4c649acc5161ff76aaa6c443b82ffbc|||ONDS|||Ondas: The Acquisition Phase Is Complete, Now Organic Growth Must Deliver (Downgrade)
-2026-11-16T19:48:09+00:00|||SENT|||2fddcae247b95b114637dc0a3b5ae76b|||CIEN|||Ciena appoints Greg Friesen as executive vice president and chief product officer|||Ciena 任命 Greg Friesen 為執行副總裁兼首席產品長
-2026-11-16T19:48:23+00:00|||PASS|||4dbb20be5112a796c3c9cc7f697ca8a6|||FCEL|||FuelCell Energy director Homer Livingston III acquires $246,955 in stock
-2026-11-16T19:48:41+00:00|||SENT|||2c2e1b18a3c31a3e3ab8bd2510020201|||ECL|||Ecolab Unveils First-of-Its-Kind Integrated Cooling Platform to Unlock the Next Generation of AI; Heralds New Tech-driven Growth Phase|||Ecolab推出首創整合式冷卻平台，助力新一代AI發展；宣告由科技驅動的新成長階段
-2026-11-16T19:48:47+00:00|||PASS|||7271199fa248e38d0b634501ddab2b7c|||MSFT|||Microsoft 365 outage: what it means for the stock and market positioning
-2026-11-16T19:48:50+00:00|||PASS|||fb2620be704adb6d9c2477c71c01c25b|||MSFT|||Microsoft Bug Undetected Since July Triggered Worldwide Outage
-2026-11-16T19:48:53+00:00|||PASS|||fd66db08ff6c76575df06fda165695aa|||MSFT|||Microsoft fixes Windows activation as admins pick through Exchange outage wreckage
-2026-11-16T19:48:59+00:00|||SENT|||915a2c3aeb7704fc90eeaf75270bee07|||MSFT|||MIT sues Microsoft for patent infringement over data center technology|||MIT 就資料中心技術專利侵權起訴 Microsoft
-2026-11-16T19:49:03+00:00|||PASS|||f0bee046f7117cca0331da2414cc0e20|||MSFT|||Microsoft says months-old bug caused global Microsoft 365 outage
-2026-11-16T19:49:07+00:00|||PASS|||32c76e7022d3e8958fa2f82ca99fad3d|||MSFT|||Microsoft Reveals Root Cause Of Massive Microsoft 365 Outage, As Months-Old Windows Bug Crippled Over 80% Of Servers
-2026-11-16T19:49:09+00:00|||PASS|||88b91bd90fc7fdd6fd3e6b5a34a0ae13|||MSFT|||Microsoft Outlook outage blamed after 15 injured in hotel pool chlorine incident
-2026-11-16T19:49:13+00:00|||PASS|||0cbbe7c6f4b31a4cf820cc2640b4e136|||MSFT|||Microsoft's global outage last week stemmed from bug in July update
-2026-11-16T19:49:18+00:00|||PASS|||4f763bdc5735b228fa3d08d182d66dd9|||AMZN|||Blackstone Digital Infrastructure Trust acquires majority stake in AWS joint venture for $5bn
-2026-11-16T19:49:23+00:00|||SENT|||8d4e5508a4b4e77d786d4bf5e1e76153|||AMZN|||Blackstone Digital Infrastructure Trust to acquire $5 billion data center portfolio from AWS|||Blackstone Digital Infrastructure Trust 將從 AWS 收購價值 $5 billion 的資料中心資產組合
-2026-11-16T19:49:27+00:00|||PASS|||109aa4ae6b17a42fb207ddaf29bdef24|||META|||Meta fined $887 million after Facebook accessed 20 million users’ photos without consent
-2026-11-16T19:49:29+00:00|||PASS|||97ac393cbc6c26a598dce94df7c9ab69|||META|||Meta Fined Nearly $900 Million Over Privacy Violation
-2026-11-16T19:49:59+00:00|||PASS|||3e95a45a1ae36863f74dd8e7f4748ab5|||TSLA|||The Tesla/SpaceX Merger Opportunity (NASDAQ:SPCX)
-2026-11-16T19:50:02+00:00|||PASS|||a79e4adc4c2ebcddbce441fdb649e789|||TSLA|||Elon Musk Wants to Merge Tesla and SpaceX. Their Businesses Already Overlap.
-2026-11-16T19:50:04+00:00|||PASS|||20724baeba14a148f0d86cd0cd947b3f|||TSLA|||Prediction market odds for Tesla-SpaceX merger by April 2027 top 60%
-2026-11-16T19:50:06+00:00|||PASS|||b44c6eb96f09e792da3498c74c3ceda2|||TSLA|||Tesla-SpaceX Merger Is 'Almost Inconceivable' to Avoid, Says Elon Musk Biographer — 'You'll Know More' on Dec. 3
-2026-11-16T19:50:08+00:00|||PASS|||fbbef87bf414e4faeeabdc6778d1c078|||NVDA|||Prediction: Here’s What Nvidia Stock Will Do After Its Projected $108 Billion Quarter Results Are Announced on Nov. 17
-2026-11-16T19:50:10+00:00|||PASS|||f044e6e58d7c3624b12b116bb02491c1|||NVDA|||Nvidia's Q3 results will be no ordinary earnings day. Here's what investors need to see.
-2026-11-16T19:50:17+00:00|||SENT|||3fe55ae3a3cf04b33f0b5b8a7cd9461a|||AMD|||AMD finalizes $8.2 billion World Labs acquisition, adds 'godmother of AI' as EVP and chief scientist|||AMD完成以$8.2 billion收購World Labs，並任命「AI教母」為執行副總裁兼首席科學家
-2026-11-16T19:50:27+00:00|||PASS|||9bdfa7d4de3dfabb2ec9a2bb69478eb3|||INTC|||Intel Investor Sues Over Record Stock Drop, PC Demand Slowdown
-2026-11-16T19:50:31+00:00|||PASS|||57cf4abe64cc2ea2a6a8b656c7d81331|||INTC|||Intel Shares First Benchmarks of Its Next-Gen Crescent Island “D270” GPU, Claiming a 5.9x Throughput Over RTX PRO 6000 As Xe3P Goes Big On FP64
-2026-11-16T19:50:34+00:00|||PASS|||0423bf946e24bf6b340cd1c7e4136ec2|||INTC|||Intel bets on Classiq acquisition to turn Quantum efforts into commercially viable business — deal positions company as leading vendor of qubit chips, acquisition to close by the first half of 2027
-2026-11-16T19:50:35+00:00|||PASS|||c18429f6aed10b9b39b14bce5fd87f5e|||INTC|||George Soros's fund raises stake in Intel, adds IREN, exits Reddit among Q3 moves (INTC:NASDAQ)
-2026-11-16T19:50:37+00:00|||PASS|||b31067b7f46738047a2e791289d68c7d|||INTC|||Intel (INTC) Hit With New Investor Lawsuit Over PC Weakness Disclosures
-2026-11-16T19:50:39+00:00|||PASS|||f41f9df3db1d8415174431fda616a451|||INTC|||AM Need to Know: Huang weighs Nvidia return, Intel faces lawsuit & more
-2026-11-16T19:50:47+00:00|||PASS|||c4564abd2eb4bdc1479a1b06379966e4|||SKHY|||SK Hynix to partner with South Korean gov’t on chip testing facility
-2026-11-16T19:50:57+00:00|||SENT|||ca73bb509d77c70b3b6412a334be10b4|||SKHY|||SK Hynix Bets Over $1 Billion on Domestic Chip Suppliers, Commits to $655 Million Testing Center: SKHY St|||SK Hynix押注超過$1 Billion於國內晶片供應商，承諾投入$655 Million興建測試中心：SKHY St
-2026-11-16T19:52:03+00:00|||SENT|||41056322443dd8d1f5173030675b150a|||ONTO|||Onto Innovation authorizes $400 million buyback program|||Onto Innovation 授權 $400 million 回購計畫
-2026-11-16T19:52:59+00:00|||PASS|||2573be56f9612e19607a7919bdde0995|||CRDO|||Credo Health Acquires Affineon, Launches Pajama.ai to End Doctors' "Pajama Time"
-2026-11-16T19:54:04+00:00|||PASS|||3dc4641fc9ac493c81a9e3f5f4332d52|||CSCO|||Cisco CEO Chuck Robbins on the importance of succession planning: 'You don't know what's going to happen'
-2026-11-16T19:55:06+00:00|||PASS|||6ee19a743f5d666e8dcdefced1d57390|||ADI|||ADIG SHAREHOLDER INVESTIGATION: SueWallSt Notifies Investors of Potential Securities Claims Involving ADI Global Distribution
-2026-11-16T19:55:08+00:00|||PASS|||0d4d3c9084e802dbdb4dab125403a559|||DELL|||Super Micro Falls 5% as Reported DOJ Smuggling Probe Weighs for a Third Session; Dell and Hewlett Packard Enterprise Drop 4%
-2026-11-16T19:55:14+00:00|||SENT|||56b487526a1319c4121def7012633d39|||DELL|||Dell Unveils New Servers Powered by Sixth-Generation AMD EPYC Processors|||Dell 推出搭載第六代 AMD EPYC 處理器的新伺服器
-2026-11-16T19:55:18+00:00|||PASS|||135b0520c493d4ae5effbe2598ea0e8a|||HPE|||HPE-Built “Lux” AI Cluster Debuts at No. 14 on the TOP500
-2026-11-16T19:55:20+00:00|||PASS|||fb21e57d3aff3682132c59418bc6cc95|||HPE|||Super Micro Falls 5% as Reported DOJ Smuggling Probe Weighs for a Third Session; Dell and Hewlett Packard Enterprise Drop 4%
-2026-11-16T19:55:23+00:00|||PASS|||3cedb72ecbb31cdf5d9e4dca051d542f|||ORCL|||Coinbase and Broadridge Publish Proposed Standard for Onchain Shareholder Communications; Broadridge Launches Data Oracle
-2026-11-16T19:56:30+00:00|||SENT|||9f39a78d576cb09fe2a79d5d94490473|||PLTR|||PLTR Raises 2026 Guidance as Q3 AI Demand Drives 96% Revenue Growth|||PLTR 上調 2026 年財測，第三季 AI 需求推動營收成長 96%
-2026-11-16T19:56:52+00:00|||PASS|||2883f965e8d313fb4764f9b181465e11|||CRM|||Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM
-2026-11-16T19:57:06+00:00|||PASS|||daa6c788e328cc6b8b1adef9f0ac475c|||IBM|||IBM, Fermilab, and NVIDIA Announce Plans for New Co-Design Platform to Accelerate the Development of Next-Generation, Modular Quantum Computers – Company Announcement
-2026-11-16T19:57:11+00:00|||PASS|||e68f82caf12a9628837773b000e08c1e|||PANW|||Victoria Greene on this week's earnings: Palo Alto Networks is still a hold
-2026-11-16T19:58:02+00:00|||PASS|||366b50226f6577f7974ed0260596e99a|||KEYS|||Countdown to Keysight (KEYS) Q4 Earnings: A Look at Estimates Beyond Revenue and EPS
-2026-11-16T19:58:39+00:00|||SENT|||a8c5ab1d967af2ddb0aaf93612bc1824|||VELO|||Velo3D Selected for U.S. Defense Award with Potential Value of Up to $10 Million for UAS Warhead and Lethal Payload Systems|||Velo3D 獲選美國國防項目，為無人機 warhead 與 lethal payload 系統提供最高達 $10 Million 的潛在價值
-2026-11-16T19:58:43+00:00|||PASS|||7c22f0821d20a705f9fa6a88cf8c9adb|||SPCX|||SpaceX alum building a $13 billion defense startup warns of Beijing’s hypersonic weapons
-2026-11-16T19:58:44+00:00|||PASS|||cfd6915d35fdd0e5d43f4bc68bf69f21|||SPCX|||The Tesla/SpaceX Merger Opportunity (NASDAQ:SPCX)
-2026-11-16T19:58:48+00:00|||SENT|||3c9eeda4434e090ab6800b4aceacefd9|||SPCX|||Elon Musk Wants to Merge Tesla and SpaceX. Their Businesses Already Overlap.|||Elon Musk 想合併 Tesla 與 SpaceX，兩家公司的業務已有重疊
-2026-11-16T19:58:51+00:00|||PASS|||eb833f55001696869a7c4d6ea699b7d3|||SPCX|||Prediction market odds for Tesla-SpaceX merger by April 2027 top 60%
-2026-11-16T19:58:52+00:00|||PASS|||8a812f7fc7ff8dcd093f66a26dac5f7c|||SPCX|||Amazon’s Starlink rival sees major setback after 40 satellites destroyed in rocket failure — ‘anomaly’ occurred 10 minutes after the Vulcan launch on Sunday
-2026-11-16T19:59:08+00:00|||PASS|||f18b2131350c5e048c6be9991aeb882c|||BE|||Bloom Energy Investigation Initiated: Kahn Swick & Foti, LLC Investigates the Officers and Directors of Bloom Energy Corporation - BE
-2026-11-16T19:59:11+00:00|||PASS|||d42c4f9d66866ce4bacbc5842f65381a|||TE|||TE INVESTOR ALERT: Investigation of T1 Energy Inc. Announced by Holzer & Holzer, LLC
-2026-11-16T19:59:17+00:00|||PASS|||5d242ba098e5d07a07d28de8115d7c74|||CMI|||Cummins India shares decline despite highlighting robust demand outlook across segments
-2026-11-16T19:59:25+00:00|||PASS|||aece6893bab61862b640960f028ba81b|||CEG|||Umbra to Launch Next Phase of Constellation Expansion as Newest Spacecraft Deliver First Imagery
-2026-11-16T20:00:58+00:00|||PASS|||854931f3621afd8f2fb5b10c71d7552c|||COIN|||Coinbase and Broadridge Publish Proposed Standard for Onchain Shareholder Communications; Broadridge Launches Data Oracle
-2026-11-16T20:01:07+00:00|||SENT|||958b1368155630bdf9c6da5891d6d079|||LLY|||Eli Lilly to Buy Calytrix Bio for Up to $1.5 Billion|||Eli Lilly 將以最高 $1.5 billion 收購 Calytrix Bio
-2026-11-16T20:01:44+00:00|||PASS|||330f64446542d22ac6368e8b9597bcf9|||RSG|||Republic Brands Group Acquires Rebecca Minkoff, Unveils Ambitious Global Growth Strategy
-2026-11-16T22:23:30+00:00|||PASS|||3c0085a1b27d7e175377d4412699e12c|||MU|||Dow Jones Futures: AMD, Nvidia, Micron Lead AI Trade Lower With Nvidia Earnings On Deck
-2026-11-16T22:23:57+00:00|||PASS|||1744b4bf31e9f1cf556895118a148430|||OUST|||Nvidia Earnings Are Sideshow as Huang’s Ouster Looms Over Market
-2026-11-16T22:24:27+00:00|||PASS|||7857a01c90de6ee8d92313aa3834ae78|||CIEN|||Ciena (CIEN) Raised Its Forecast After a Record Quarter. What Drove It?
-2026-11-16T22:24:29+00:00|||PASS|||f3294ba25c6162960e7f816f1dde18f1|||GLW|||Corning Inc. stock underperforms Monday when compared to competitors
-2026-11-16T22:24:51+00:00|||PASS|||ec413401e858784803afe3bdf0e54a7e|||MSFT|||Microsoft details how three problems combined for a global outage
-2026-11-16T22:24:53+00:00|||PASS|||841dbcacf2c45a3f93355cbd71614ab5|||MSFT|||Corvex exits Microsoft, raises holdings in Amazon.com, cuts stake in Walt Disney (MSFT:NASDAQ)
-2026-11-16T22:24:56+00:00|||PASS|||80195407b5dc5fd2e945acb96f440f8f|||MSFT|||Microsoft reveals what triggered global outage that left 80% of servers unresponsive
-2026-11-16T22:25:00+00:00|||PASS|||53ec21b8780534368f078f53f2539f7b|||MSFT|||Microsoft says latent July bug triggered global Microsoft 365 outage
-2026-11-16T22:25:03+00:00|||PASS|||4a4ebee879eca14fccc4f008e59d3917|||MSFT|||Microsoft blames monster email outage on software defect introduced in July fix
-2026-11-16T22:25:07+00:00|||PASS|||d60cadbb58f098af255b064d7205cc3e|||MSFT|||Microsoft Rules Out Cyberattack in Outage, Warns of Phishing Campaign
-2026-11-16T22:25:18+00:00|||PASS|||205fb261f2c93abc90daaad5ba8d155f|||AMZN|||Corvex exits Microsoft, raises holdings in Amazon.com, cuts stake in Walt Disney (MSFT:NASDAQ)
-2026-11-16T22:25:27+00:00|||PASS|||bea3f31f9d5bbe34abc9604544f1a1ec|||TSLA|||Tesla Will Invest $3.31 Billion to Expand German Factory for Cybercab Production
-2026-11-16T22:25:28+00:00|||PASS|||289d7a9edb1aa42110214f035a69c8b8|||TSLA|||TSLA, SPCX Diverge Overnight As Retail Traders Split On Merger Winner — Could SpaceX Get Tesla’s S&P 500 Seat?
-2026-11-16T22:25:31+00:00|||PASS|||0828b2cffffc6e3e059313db66615d66|||NVDA|||Nvidia Short Sellers Reap $24 Billion as Stock Extends Slide
-2026-11-16T22:25:33+00:00|||PASS|||e9c030c981af18af84ba116b50460256|||NVDA|||Soros Joins Family Offices Reaping Nvidia Gains Before CEO Exit
-2026-11-16T22:25:36+00:00|||PASS|||5811a34cb962d0e9b7fc9331ded9fe84|||NVDA|||Donald Trump’s Jaw-Dropping Stake in Nvidia Revealed
-2026-11-16T22:25:44+00:00|||PASS|||639da2f3de9b11ac6ddb8941261f1988|||INTC|||3G Capital starts position Nu, adds to Taiwan Semiconductor, cuts stake in Intel among Q3 moves
-2026-11-16T22:25:45+00:00|||PASS|||8ab2cf5905d71f84233b21e8376a12dc|||INTC|||INTW 2X Intel ETF Tumbles 13% as Intel Drops Amid Shareholder Lawsuit and AI Chip Selloff; Taiwan Semiconductor Falls 5%
-2026-11-16T22:25:48+00:00|||PASS|||29a0284948495c3aa23d517022869dbe|||TSM|||3G Capital starts position Nu, adds to Taiwan Semiconductor, cuts stake in Intel among Q3 moves
-2026-11-16T22:25:49+00:00|||PASS|||6cbf21e1baa535dc0965283af3ca0a8b|||TSM|||INTW 2X Intel ETF Tumbles 13% as Intel Drops Amid Shareholder Lawsuit and AI Chip Selloff; Taiwan Semiconductor Falls 5%
-2026-11-16T22:28:10+00:00|||PASS|||a6584bda7700bd41831fc06710e637d2|||LITE|||Lumentum (LITE) Got a Takeover Offer. What Does It Mean for Holders? (
-2026-11-16T22:32:35+00:00|||PASS|||bca9be138d9eb9698062c59bc4a7a07d|||SPCX|||Memphis Is Collecting So Much Revenue From SpaceX’s Colossus 1 Data Center That It Is Now Dishing Out $25,000 To Eligible Residents In The Vicinity
-2026-11-16T22:32:37+00:00|||PASS|||b1a91dd1eade1870ae3f16e5010404e5|||SPCX|||Quebecor Holder Fiera Backs $21.7 Billion Telus Bid as Starlink Threat Looms
-2026-11-16T22:32:38+00:00|||PASS|||27c6cf156cb17b1476155aef599d0c80|||SPCX|||TSLA, SPCX Diverge Overnight As Retail Traders Split On Merger Winner — Could SpaceX Get Tesla’s S&P 500 Seat?
-2026-11-16T22:34:32+00:00|||SENT|||7c0ac677059d799999e798c299dcaa56|||ED|||Con Edison announces 6 million share public offering|||Con Edison宣布公開發行6 million股股票
+@@HEARTBEAT|||2026-12-01|||2026-10-21T13:41:10+00:00
 2026-11-17T04:39:33+00:00|||PASS|||53d9caf59c27e15c66a0ac01a4aa1cc4|||GOOGL|||Apaloosa adds Oracle, exits Advanced Micro, raises stake in NVIDIA, cuts in Alphabet among Q3 moves
 2026-11-17T04:39:39+00:00|||PASS|||dedaea5fafc2dab86afece4ac76c8dfa|||AMKR|||Amkor Technology to Present at Upcoming Conferences
 2026-11-17T04:39:52+00:00|||PASS|||fb75fc4d086be6b895603bb9f0bcbf6c|||ONDS|||Ondas Inc. 2026 Q3 - Results - Earnings Call Presentation (NASDAQ:ONDS) 2026-11-16
@@ -1069,3 +983,57 @@
 2026-11-30T10:19:53+00:00|||PASS|||7c5496c720b233655312a2e9895f4be5|||SPCX|||India’s Astrobase raises $75M to build SpaceX-style reusable rockets
 2026-11-30T10:19:54+00:00|||PASS|||cd0e9df6e877430ca6ec5791e118c063|||SPCX|||SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire
 2026-11-30T10:20:03+00:00|||PASS|||111692b65055323dcb77a5e5b7d73852|||USAR|||MP, CRML, UUUU, USAR Stocks Rise Overnight: Retail Bets Thailand's Myanmar Chemical Ban Could Tighten Rare Earth Supply
+2026-12-01T02:45:12+00:00|||PASS|||0b3be319d61cd5e771450342b64d0248|||MU|||Micron: I Called The Peak At $1,088 - At $647, I'm Upgrading To Buy (NASDAQ:MU)
+2026-12-01T02:45:26+00:00|||PASS|||fa398381d43f46eef49dbd507a3af140|||AVGO|||Broadcom Short Interest Rises Ahead Of Q4 Earnings
+2026-12-01T02:45:29+00:00|||PASS|||80e50a3c3d3fd790c61d0d229200bbba|||AVGO|||Broadcom’s AI Revenue Jumped 221%, but Its Backstop Ceiling Reached $43 Billion
+2026-12-01T02:45:37+00:00|||PASS|||260684b013325d4f8bcd3b0ee6d2212c|||GEV|||What Does GE Vernova (GEV) Mean For Investors After New York's $228 Million Wind Push?
+2026-12-01T02:45:38+00:00|||PASS|||d101c181d6dfd8388933a7efbbb22e95|||GEV|||GE Vernova Inc. stock rises Monday, outperforms market
+2026-12-01T02:45:43+00:00|||PASS|||7bba1bc63748893369d361f4bd582e3b|||HON|||Honeywell Technologies names Waters CEO Udit Batra to board (HON:NASDAQ)
+2026-12-01T02:45:52+00:00|||SENT|||f5d37212faafce93fae10851e57daeb6|||AMZN|||Jeff Bezos Reportedly Sees Amazon’s AI Chips Becoming Its Fourth Pillar. Andy Jassy Says It Has Over $225 Billion In Trainium Commitments, As Controversy Continues To Plague Nvidia|||據報 Jeff Bezos 認為 Amazon 的 AI 晶片將成為第四大支柱；Andy Jassy 表示 Trainium 承諾金額超過 $225 Billion，Nvidia 爭議持續
+2026-12-01T02:45:58+00:00|||PASS|||a9a60001a1bca2888170e4a6e549596c|||META|||Tech giant Meta fends off lawsuit by Canadian authors over the use of books in AI training
+2026-12-01T02:45:58+00:00|||PASS|||f35d66e58cd92ee24362d917e7ca8511|||META|||CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta
+2026-12-01T02:46:01+00:00|||PASS|||a60f9344e7a6d232e8fffa9795397b3e|||META|||Meta to Simplify Illegal-Content Flagging on Facebook, Instagram Following EU Probe
+2026-12-01T02:46:05+00:00|||PASS|||e3f86968e84205505b74af70774d5005|||TSLA|||Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner
+2026-12-01T02:46:06+00:00|||PASS|||b61f1f7b83f4f479d6921052d73a8867|||TSLA|||Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash
+2026-12-01T02:46:06+00:00|||PASS|||fd00605c666eec53394dccfd2d75ab60|||TSLA|||SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30
+2026-12-01T02:46:07+00:00|||PASS|||54aa07af76d56011f135ded5ee8f64a9|||TSLA|||Tesla, SpaceX Shares Rise as Merger Talks of Musk's Companies Gain Momentum
+2026-12-01T02:46:07+00:00|||PASS|||3541092b2c9333f5026d873c02aef27f|||TSLA|||A SpaceX-Tesla merger would finally give Elon Musk the control he seeks
+2026-12-01T02:46:08+00:00|||PASS|||0f5bf9997e673703c48bb762fad04b90|||TSLA|||Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near
+2026-12-01T02:46:10+00:00|||PASS|||f605f53788febca13c6bb90032afb0b5|||TSLA|||Musk Moves to Merge Tesla and SpaceX
+2026-12-01T02:46:11+00:00|||PASS|||39a4c2311671f3c894ead3256920d351|||TSLA|||Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX
+2026-12-01T02:46:18+00:00|||SENT|||7638154bf734fdc1aff2c3a64e38893e|||NVDA|||Nvidia Strengthens Export Controls Before Congressional Grilling|||Nvidia 在國會質詢前強化出口管制
+2026-12-01T02:46:20+00:00|||PASS|||9aa4a7174256828fa21b60f62404693e|||NVDA|||Nvidia Enhances National Security, Export Control Compliance
+2026-12-01T02:46:20+00:00|||PASS|||084db666378e5cd37fddbe96c9afe337|||NVDA|||Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress
+2026-12-01T02:46:21+00:00|||PASS|||94319375fdea55f7b037217bb9ee73e7|||NVDA|||Nvidia Expands National Security, Export Controls Compliance Programs
+2026-12-01T02:46:24+00:00|||PASS|||c9b5ff99a0d2c7f1f110b40e5b3cefad|||MRVL|||Marvell Could Swing $17.5 Billion After Earnings
+2026-12-01T02:46:25+00:00|||PASS|||7e7feec781f03880e35b5c33da0518d0|||MRVL|||MRVL Stock Prep: What to Expect From Marvell’s Q3 Earnings
+2026-12-01T02:46:29+00:00|||PASS|||07732e887e7207a870955cf37accf55e|||INTC|||Lenovo Legion Pre-Built Spotted Pairing A Nova Lake-S CPU With A Z990 Motherboard And RTX 5070 Ti Ahead Of Intel’s Expected Early 2027 Debut
+2026-12-01T02:46:37+00:00|||PASS|||bcd380f1fc9a7d81428407838575c9b1|||SKHY|||What Is SK Hynix (KOSE:A000660) Signaling With Its Bigger Buyback And First US Fab?
+2026-12-01T02:46:45+00:00|||SENT|||5cef88c6326d949bba9380029f9a3e9e|||SKHY|||SK Hynix Doubled Its Daily Buyback to $628 Million. Could It Really Retire Half Its Stock by 2027?|||SK Hynix 將每日庫藏股加倍至 $628 Million，真能在 2027 年前註銷一半股票嗎？
+2026-12-01T02:46:59+00:00|||SENT|||76f31daf6c68957892b4b49aa7022e46|||ASML|||ASML Could Lose 10% of Projected 2028 Revenue Under New U.S. Export Curbs, JPMorgan Warns|||摩根大通警告：在美國新出口管制下，ASML 可能損失 2028 年預期營收的 10%
+2026-12-01T02:47:05+00:00|||SENT|||1c31a65b721a4335704d560897ac03db|||ASML|||Dutch Seek EU Support After US Eyes ASML Export Curbs|||美國考慮對 ASML 實施出口限制，荷蘭尋求歐盟支持
+2026-12-01T02:47:26+00:00|||PASS|||28103566c1680b3d61cd1781c403bcef|||CRDO|||Credo Technology heads into Q2 earnings with strong estimates but valuation concerns (CRDO:NASDAQ)
+2026-12-01T02:47:34+00:00|||PASS|||5300439b93bea422fae59d6695bae064|||CSCO|||Cisco launches Splunk SecOps on AWS with AI agents that work alongside human analysts
+2026-12-01T02:47:37+00:00|||PASS|||50e911696dc9f919704f989639168028|||NOK|||[News] Nokia Places Multiple Repeat Orders for AIXTRON’s InP Epitaxy Systems, with Deliveries Scheduled throughout 2027
+2026-12-01T02:47:45+00:00|||PASS|||2bb2f27d6d4922508c89e53461b80087|||TXN|||Lenovo Legion Pre-Built Spotted Pairing A Nova Lake-S CPU With A Z990 Motherboard And RTX 5070 Ti Ahead Of Intel’s Expected Early 2027 Debut
+2026-12-01T02:47:53+00:00|||PASS|||40ec7056150c7bba6549d447384f2763|||ORCL|||Oracle’s $664 Billion AI Backlog Is Now Double Its Market Cap—Why I’m Buying the 57% Crash at $107
+2026-12-01T02:47:56+00:00|||SENT|||d08bb8fb89d552de979ded18b578fe95|||CRWV|||CoreWeave seeks $4.3 billion loan tied to Meta contract|||CoreWeave 尋求與 Meta 合約掛鉤的 $4.3 billion 貸款
+2026-12-01T02:48:04+00:00|||PASS|||ab32ee69d138e8118aec83f4a6f70d2b|||PLTR|||Palantir’s $300 million Poland deal expands military AI footprint
+2026-12-01T02:48:08+00:00|||PASS|||dad1a384ed098966c4ca485db63894c1|||SNOW|||Snowflake set for strong Q3 results, but high expectations might limit upside: Barclays
+2026-12-01T02:48:09+00:00|||PASS|||d929d4bc5af9af37960c04e5f67a4790|||SNOW|||Snowflake stock gets Buy reiteration from Rosenblatt ahead of Q3 results
+2026-12-01T02:48:17+00:00|||PASS|||4f28fc428ff5cf19c9bb7c3c6175e407|||ZS|||CrowdStrike stock rating reiterated by Freedom Broker on strong Q3 results, Zscaler deal
+2026-12-01T02:48:25+00:00|||SENT|||e4e13614352d27b04256d547674d9292|||ZS|||CrowdStrike CEO Dismisses Dilution, Integration Concerns Over $44 Billion Zscaler Deal, Says It Will Boost Cash Flow: 'Immediately Accretive'|||CrowdStrike 執行長駁斥對 $44 Billion Zscaler 交易的稀釋與整合疑慮，稱將增加現金流：「立即增益」
+2026-12-01T02:48:28+00:00|||PASS|||415f374ef65f701577f2c2a63ada4f53|||OKTA|||Cybersecurity Leader Okta Triggers Buy Signal, But Quarterly Earnings Imminent
+2026-12-01T02:48:38+00:00|||SENT|||35734e1561ccab3bbd350aef8722ea9f|||RBRK|||Rubrik Posts Strong Earnings. Why the Stock Fell Anyway.|||Rubrik 財報表現強勁，股價為何仍下跌
+2026-12-01T02:48:57+00:00|||PASS|||208bf79798cf1ae5af0336170a9e8332|||SPCX|||Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner
+2026-12-01T02:48:58+00:00|||PASS|||e52484d34dfbb67097d075e5d2ced837|||SPCX|||Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash
+2026-12-01T02:49:04+00:00|||SENT|||209f464446ac9fd12231a1f3339f0a91|||SPCX|||SpaceX Taps Bloom Energy for $24 Billion Texas Data Center, Shares Soar - Bloom Energy (NYSE:BE)|||SpaceX 選定 Bloom Energy 建置 $24 Billion 德州資料中心，Bloom Energy 股價飆升
+2026-12-01T02:49:06+00:00|||PASS|||c544e5790c55f99fdceda4ee9b237972|||SPCX|||SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30
+2026-12-01T02:49:08+00:00|||PASS|||f5a2e7aa64d967e2f70f991389b0dfad|||SPCX|||Tesla, SpaceX Shares Rise as Merger Talks of Musk's Companies Gain Momentum
+2026-12-01T02:49:14+00:00|||SENT|||157d5bd7585142e7c4a31dfbd9c96d28|||SPCX|||SpaceX Just Raised Another $32 Billion to Fund Its AI Build-Out, and 1 Number Is Extremely Telling of What Bond Investors Think of the Company|||SpaceX 再籌資 $32 billion 支應 AI 建設，有 1 個數字顯示債券投資人對公司的看法
+2026-12-01T02:49:43+00:00|||SENT|||eb6d5661b40707a3b74705786909dea2|||ROK|||Rockwell Automation to Acquire AGILOX|||Rockwell Automation 將收購 AGILOX
+2026-12-01T02:50:04+00:00|||SENT|||0c7d34a123ad79a1de163f313cbf07f4|||NEE|||Dominion and NextEra make final pitch on merger to Virginia regulators|||Dominion 與 NextEra 向維吉尼亞州監管機構就合併案做最後陳述
+2026-12-01T02:50:23+00:00|||PASS|||0c0d01ca153de372379437f5ba237d88|||GLXY|||Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool
+2026-12-01T02:50:25+00:00|||PASS|||3b45c66bc96b41267e04eb93927ac65d|||GLXY|||Galaxy Digital leads $103M SKY token acquisition to repay pool debt
+2026-12-01T02:50:33+00:00|||SENT|||dc6f3cfda3a52045e75bf24f011b70ee|||GLXY|||Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position|||Sky Frontier Foundation 宣布 Galaxy Digital 領軍的投資人團體已簽約，將取得約 3.2 Billion 枚 SKY 代幣，以便償還最大的 stUSDS 借貸部位
+2026-12-01T02:50:41+00:00|||SENT|||2c90c9bfabc52b0405042ee38887c8a2|||HOOD|||Exclusive | Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs|||獨家｜Robinhood 計劃 1 月推出股票與 ETF 週末交易
