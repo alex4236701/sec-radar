@@ -126,5 +126,133 @@
   "text": "Form 144 內部人預告賣股：CASPER MARC N（高階主管、董事），280 股（佔總股數 0.000%），約 $194,607，依 04/27/2026 採用的 10b5-1 售股計畫",
   "ticker": "TMO",
   "url": "https://www.sec.gov/Archives/edgar/data/97745/000195917326008462/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "MRVL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：KOOPMANS FAMILY TRUST U/A DTD 03/28/2013（高階主管），10,000 股（佔總股數 0.001%），約 $1.50M，依 06/16/2026 採用的 10b5-1 售股計畫",
+  "ticker": "MRVL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000195004726011665/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：WILLIAM D. MOSLEY（董事、高階主管），90,000 股（佔總股數 0.039%），約 $50.72M，依 02/18/2026 採用的 10b5-1 售股計畫",
+  "ticker": "STX",
+  "url": "https://www.sec.gov/Archives/edgar/data/1137789/000195004726011713/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Casa Alameda 2007, LLC（董事），33,000 股（佔總股數 0.019%），約 $7.24M，依 05/22/2026 採用的 10b5-1 售股計畫",
+  "ticker": "ALAB",
+  "url": "https://www.sec.gov/Archives/edgar/data/1736297/000195004726011716/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：EDWARD MONSER（董事），15,287 股（佔總股數 0.004%），約 $2.87M，依 05/22/2026 採用的 10b5-1 售股計畫",
+  "ticker": "VRT",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674101/000195004726011700/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：NITIN AGRAWAL（高階主管），5,221 股（佔總股數 0.001%），約 $250,399，依 11/18/2025 採用的 10b5-1 售股計畫",
+  "ticker": "CRWV",
+  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726011717/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：THE JOHN W BOYNTON IV TR OF 2006（董事），8,306 股（佔總股數 0.003%），約 $791,811，依 03/06/2026 採用的 10b5-1 售股計畫",
+  "ticker": "NBIS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000195004726011688/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：LAUREN STAT（董事），1,389 股（佔總股數 0.000%），約 $233,894，依 02/11/2026 採用的 10b5-1 售股計畫",
+  "ticker": "PLTR",
+  "url": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011699/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：SHYAM SANKAR（高階主管），115,320 股（佔總股數 0.005%），約 $19.42M，依 08/10/2026 採用的 10b5-1 售股計畫",
+  "ticker": "PLTR",
+  "url": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011697/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JOSHUA PAUL（高階主管），900 股（佔總股數 0.000%），約 $363,564，依 09/17/2025 採用的 10b5-1 售股計畫",
+  "ticker": "PANW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1327567/000195004726011711/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JAMES GOETZ（董事），47,500 股（佔總股數 0.006%），約 $18.89M",
+  "ticker": "PANW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1327567/000195004726011675/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ANTHONY M PETRUCCI（高階主管），11,000 股（佔總股數 0.004%），約 $352,000",
+  "ticker": "VIAV",
+  "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726011683/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ADAM SPICE（高階主管），140,157 股（佔總股數 0.022%），約 $7.61M，依 06/03/2026 採用的 10b5-1 售股計畫",
+  "ticker": "RKLB",
+  "url": "https://www.sec.gov/Archives/edgar/data/1819994/000195004726011742/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：CAMELLIA FITZGERALD（高階主管），1,262 股（佔總股數 0.001%），約 $93,161，依 09/01/2026 採用的 10b5-1 售股計畫",
+  "ticker": "VSAT",
+  "url": "https://www.sec.gov/Archives/edgar/data/797721/000195004726011728/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：BENJAMIN EDWARD PALMER（高階主管），2,000 股（佔總股數 0.001%），約 $149,920，依 12/11/2025 採用的 10b5-1 售股計畫",
+  "ticker": "VSAT",
+  "url": "https://www.sec.gov/Archives/edgar/data/797721/000195004726011658/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：INDER SINGH（高階主管），7,086 股（佔總股數 0.002%），約 $186,078，依 09/01/2026 採用的 10b5-1 售股計畫",
+  "ticker": "IONQ",
+  "url": "https://www.sec.gov/Archives/edgar/data/1824920/000195004726011708/xsl144X01/primary_doc.xml"
  }
 ]
