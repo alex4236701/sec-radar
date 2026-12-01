@@ -1,0 +1,77 @@
+name: WSJ Headline Radar
+
+on:
+  schedule:
+    # ===== GitHub 排程一律使用 UTC 時間；台灣時間 = UTC + 8 小時 =====
+    # 每小時第 45 分執行一次，全天候含週末（SEC 是 05 分、新聞雷達是 30 分，互相錯開）
+    # GitHub 排程常會晚 5 到 15 分鐘，屬正常現象
+    - cron: '45 * * * *'
+  workflow_dispatch:
+
+# 同一時間只跑一個，避免 GitHub 排程延遲時兩次執行重疊、互相覆蓋紀錄檔
+concurrency:
+  group: wsj-monitor
+  cancel-in-progress: false
+
+jobs:
+  run-wsj-radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check out repo
+        id: checkout
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Run WSJ Headline Radar
+        env:
+          # 必填：Discord「華爾街日報」頻道的 webhook
+          WSJ_WEBHOOK_URL: ${{ secrets.WSJ_WEBHOOK_URL }}
+          # 以下和新聞雷達共用，不用另外設定
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
+          # 可選：這支預設用最便宜的 claude-haiku-5-5；想換成判斷較好的模型時，新增 WSJ_CLAUDE_MODEL（例如 claude-sonnet-5-5）
+          WSJ_CLAUDE_MODEL: ${{ secrets.WSJ_CLAUDE_MODEL }}
+        run: |
+          python monitor_wsj.py
+
+      # 就算程式中途出錯，也要把已經寫入的紀錄存回 repo，避免下次重複推播
+      - name: Commit and Push WSJ History
+        if: always() && steps.checkout.outcome == 'success'
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          touch sent_wsj_log.txt wsj_state.json
+          git add sent_wsj_log.txt wsj_state.json
+          if git diff --cached --quiet; then
+            echo "無新紀錄需更新。"
+            exit 0
+          fi
+          git commit -m "chore: update WSJ headline history [skip ci]"
+          # 新聞雷達或 SEC 可能剛好同時推送，失敗時拉取最新版本後重試
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs origin main && git push origin main; then
+              echo "推送成功"
+              exit 0
+            fi
+            echo "推送失敗，第 $i 次重試..."
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "推送失敗，本次紀錄未保存"
+          exit 1

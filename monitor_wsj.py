@@ -1,0 +1,652 @@
+# -*- coding: utf-8 -*-
+"""
+華爾街日報頭條雷達（monitor_wsj.py）
+================================================
+每小時掃一次華爾街日報（WSJ）的免費標題，挑出「會影響大盤或整個產業」的大新聞，
+推到 Discord 的「華爾街日報」頻道。
+
+只用免費、公開的資料：
+1. 華爾街日報官方 RSS（標題＋一句摘要，不用帳號）
+2. Google News 上的華爾街日報標題（比官方 RSS 更即時）
+不登入、不抓付費全文。
+
+和新聞雷達（monitor_news.py）分工：
+1. 新聞雷達管「清單裡的個股」，這支管「清單外的大事、大盤、產業」。
+2. 標題提到你清單或持股的公司時，卡片會打星號；
+   但如果新聞雷達已經推過同一件事，這裡就不重推。
+3. AI、公司名稱、去重規則直接沿用 monitor_news.py，兩支程式要放在同一個資料夾。
+
+需要的 GitHub Secrets：
+1. WSJ_WEBHOOK_URL：「華爾街日報」頻道的 Discord webhook（必填）
+2. ANTHROPIC_API_KEY / OPENAI_API_KEY：和新聞雷達共用，不用另外設定
+"""
+import hashlib
+import json
+import os
+import re
+import time
+import urllib.parse
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta
+
+import requests
+
+import monitor_news as mn
+
+TW_TZ = mn.TW_TZ
+UTC_TZ = mn.UTC_TZ
+
+# ==================== 環境變數與檔案 ====================
+WSJ_WEBHOOK_URL = (os.environ.get("WSJ_WEBHOOK_URL") or "").strip()
+LOG_FILE = "sent_wsj_log.txt"       # 每則看過的標題與結果（推了、不推、重複）
+STATE_FILE = "wsj_state.json"       # 等待中的星號新聞、上次警報時間、每日回報日期
+
+# 這支只看標題評重要性，預設用最便宜的 Claude Haiku 5.5（輸入 0.1、輸出 0.5 美元／百萬 token），每月約 0.5 美元
+# 覺得它挑得不準，在 GitHub Secrets 新增 WSJ_CLAUDE_MODEL = claude-sonnet-5-5（判斷較好，費用約 20 倍，每月約 5 到 7 美元）
+# 這個設定只影響這支，不影響新聞雷達；Claude 失敗時一樣自動改用 OpenAI 備援
+mn.CLAUDE_MODEL = (os.environ.get("WSJ_CLAUDE_MODEL") or "").strip() or "claude-haiku-5-5"
+
+# ==================== 可調整參數 ====================
+WINDOW_HOURS = 8                # 只看最近幾小時內發布的標題（每小時跑一次，留緩衝給 GitHub 排程延遲）
+FIRST_RUN_HOURS = 2             # 第一次執行（還沒有紀錄檔）只看最近幾小時，避免一開始洗版
+LOG_KEEP_DAYS = 7               # 紀錄保留天數
+MIN_SCORE = 4                   # AI 重要性 1 到 5 分，幾分以上才推（一般新聞）
+MIN_SCORE_HOLDING = 3           # 標題提到「持股」時，幾分以上就推
+MAX_CARDS_PER_RUN = 6           # 單輪最多推幾張卡；超過的併成一張「其他重要標題」清單
+STAR_WAIT_MINUTES = 75          # 提到清單公司的新聞，先等新聞雷達跑過一輪，再決定要不要推（避免兩邊重複）
+AI_BATCH_SIZE = 25              # 一次送幾則標題給 AI（整批判讀比一則一則便宜很多）
+RECENT_PUSHED_FOR_AI = 30       # 給 AI 對照的「最近 24 小時已推過」標題數，用來判斷是不是同一件事
+HEARTBEAT_HOUR_TW = 6           # 每天台灣時間幾點後的第一次執行，推一則灰色健康回報
+ALERT_GAP_HOURS = 6             # 異常警報最快每幾小時發一次
+SHOW_DIRECTION_DOT = mn.SHOW_DIRECTION_DOT
+COPY_BLOCK_FOR_RESEARCH = mn.COPY_BLOCK_FOR_RESEARCH   # 提到清單公司時附【事件影響】，可貼到研究專案
+
+# 華爾街日報官方免費 RSS（2025 年 1 月後的新網址，結尾不要加 .xml）
+WSJ_FEEDS = {
+    "市場": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+    "商業": "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness",
+    "科技": "https://feeds.content.dowjones.io/public/rss/RSSWSJD",
+    "經濟": "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed",
+    "國際": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+}
+# Google News 每次最多回 100 則，所以按版面分開查（整個 wsj.com 一天就超過 100 則）
+GOOGLE_SECTIONS = {
+    "商業": "wsj.com/business",
+    "金融市場": "wsj.com/finance",
+    "科技": "wsj.com/tech",
+    "經濟": "wsj.com/economy",
+    "政治": "wsj.com/politics",
+    "國際": "wsj.com/world",
+    "健康醫藥": "wsj.com/health",
+}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                    "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"}
+
+# ==================== 不用問 AI 就能丟掉的標題 ====================
+# 評論、每日行情整理、電子報、版面首頁、生活版
+JUNK_TITLE_PATTERNS = [
+    r"^opinion\s*\|",
+    r"\|\s*opinion\b",
+    r"\broundup:\s*market talk\b",
+    r"\|\s*(?:markets\s+[ap]\.m\.|the 10-point|what'?s news|tech news briefing|minute briefing|wsj podcasts?)\b",
+    r"\blatest news and analysis\b",
+    r"^(?:photos?|video|quiz|crossword|puzzle|podcast)\b",
+    r"\b(?:crossword|sudoku|word game)\b",
+    r"\b\d+\s+(?:best|books|movies|shows|gifts)\b",
+    r"\bbest (?:movies|tv shows|books|gifts|restaurants|wines?)\b",
+]
+JUNK_URL_PARTS = ["/opinion/", "/lifestyle/", "/arts-culture/", "/style/", "/sports/",
+                  "/real-estate/", "/personal-finance/", "/buyside/", "/puzzles/", "/livecoverage/"]
+
+
+def is_junk(title, url):
+    t = title.lower()
+    if any(re.search(p, t) for p in JUNK_TITLE_PATTERNS):
+        return True
+    if any(part in (url or "").lower() for part in JUNK_URL_PARTS):
+        return True
+    # 版面首頁（例如「Media」「C-Suite」「Business」）只有一兩個字
+    if len(re.findall(r"[A-Za-z0-9’']+", title)) <= 2:
+        return True
+    return False
+
+
+# ==================== 小工具 ====================
+def clean_title(raw):
+    """拿掉 Google 標題尾巴的「 - WSJ」，彎引號換成直引號"""
+    t = (raw or "").replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
+    t = re.sub(r"\s+-\s+(?:WSJ|The Wall Street Journal|Wall Street Journal)\s*$", "", t.strip())
+    return " ".join(t.split())
+
+
+def fingerprint(title):
+    t = re.sub(r"^exclusive\s*\|\s*", "", title.lower())
+    t = re.sub(r"[^\w\s]", "", t)
+    return hashlib.md5(" ".join(t.split()).encode("utf-8")).hexdigest()
+
+
+def parse_time(raw):
+    return mn.parse_pub_time(raw or "")
+
+
+def tw_time_str(dt):
+    return dt.astimezone(TW_TZ).strftime("%Y-%m-%d %H:%M")
+
+
+def safe_field(text):
+    return str(text or "").replace("|||", " ").replace("\n", " ").strip()
+
+
+# ==================== 抓標題 ====================
+def fetch_xml(url):
+    """回傳 RSS 的 item 清單；失敗回傳 None（和「真的沒有新標題」分開）"""
+    for attempt in range(3):
+        try:
+            res = requests.get(url, headers=UA, timeout=20)
+            if res.status_code == 429 or res.status_code >= 500:
+                time.sleep(6 * (attempt + 1))
+                continue
+            if res.status_code != 200 or not res.content:
+                return None
+            channel = ET.fromstring(res.content).find("channel")
+            if channel is None:
+                return None
+            return channel.findall("item")
+        except Exception:
+            time.sleep(2)
+    return None
+
+
+def collect_items():
+    """
+    從官方 RSS 和 Google News 收集標題，同一則（標題相同）合併成一筆。
+    回傳 (標題 dict, 失敗的來源清單, 來源總數)
+    """
+    items, failed = {}, []
+
+    def add(title, url, pub, summary, section, src):
+        title = clean_title(title)
+        if not title:
+            return
+        fp = fingerprint(title)
+        old = items.get(fp)
+        if old is None:
+            items[fp] = {"fp": fp, "title": title, "url": url, "time": pub, "summary": summary,
+                         "section": section, "src": src,
+                         "exclusive": bool(re.match(r"^exclusive\s*\|", title, re.I))}
+            return
+        # 官方 RSS 有摘要和 wsj.com 原始連結，優先用它的
+        if summary and not old["summary"]:
+            old["summary"] = summary
+        if src == "官方" and old["src"] != "官方":
+            old["url"], old["src"] = url, "官方"
+        if pub < old["time"]:
+            old["time"] = pub
+
+    for section, url in WSJ_FEEDS.items():
+        rows = fetch_xml(url)
+        if rows is None:
+            failed.append(f"官方RSS-{section}")
+            continue
+        for it in rows:
+            desc = re.sub(r"<[^>]+>", " ", it.findtext("description") or "")
+            add(it.findtext("title"), it.findtext("link") or "", parse_time(it.findtext("pubDate")),
+                " ".join(desc.split())[:300], section, "官方")
+        time.sleep(0.5)
+
+    for section, site in GOOGLE_SECTIONS.items():
+        q = urllib.parse.quote(f"site:{site} when:1d")
+        url = f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
+        rows = fetch_xml(url)
+        if rows is None:
+            failed.append(f"Google-{section}")
+            continue
+        for it in rows:
+            src_name = (it.findtext("source") or "").lower()
+            if src_name and "wsj" not in src_name and "wall street journal" not in src_name:
+                continue
+            add(it.findtext("title"), it.findtext("link") or "", parse_time(it.findtext("pubDate")),
+                "", section, "Google")
+        time.sleep(1.0)
+
+    return items, failed, len(WSJ_FEEDS) + len(GOOGLE_SECTIONS)
+
+
+# ==================== 紀錄檔 ====================
+# 一行一筆：時間|||狀態|||指紋|||分數|||代號|||英文標題|||中文標題
+# 狀態：SENT 已推、LIST 併在清單卡推出、PASS 不夠重要、JUNK 程式直接略過、DUP 和已推過的重複、NEWSDUP 新聞雷達已推過
+def load_log():
+    rows = []
+    if not os.path.exists(LOG_FILE):
+        return rows
+    with open(LOG_FILE, "r", encoding="utf-8") as f:
+        for line in f:
+            p = line.rstrip("\n").split("|||")
+            if len(p) < 6:
+                continue
+            try:
+                t = datetime.fromisoformat(p[0])
+            except Exception:
+                continue
+            rows.append({"time": t, "status": p[1], "fp": p[2], "score": p[3], "tickers": p[4],
+                         "title": p[5], "zh": p[6] if len(p) > 6 else ""})
+    return rows
+
+
+def write_log(rows):
+    cutoff = datetime.now(UTC_TZ) - timedelta(days=LOG_KEEP_DAYS)
+    tmp = LOG_FILE + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        for r in rows:
+            if r["time"] < cutoff:
+                continue
+            f.write("|||".join([r["time"].isoformat(timespec="seconds"), r["status"], r["fp"],
+                                str(r.get("score", "")), safe_field(r.get("tickers", "")),
+                                safe_field(r["title"]), safe_field(r.get("zh", ""))]) + "\n")
+    os.replace(tmp, LOG_FILE)
+
+
+def load_state():
+    try:
+        with open(STATE_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, dict):
+                return data
+    except Exception:
+        pass
+    return {}
+
+
+def save_state(state):
+    tmp = STATE_FILE + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, STATE_FILE)
+
+
+# ==================== 清單公司 ====================
+def tracked_tickers():
+    watch = mn.read_code_list("tickers.txt") if os.path.exists("tickers.txt") else []
+    holdings = mn.load_holdings()
+    tickers = holdings + [t for t in watch if t not in mn.HOLDINGS]
+    mn.ALL_TICKERS[:] = tickers
+    mn.load_auto_profiles()
+    return tickers
+
+
+def names_in_title(title, tickers):
+    """
+    標題提到哪些清單公司。只用「不分大小寫」的正式名稱（例如 Nvidia、Micron），
+    不用代號、也不用 Arm／Coherent 這種普通英文字的名稱：
+    華爾街日報標題每個字首都大寫，普通字很容易誤認。這類公司交給 AI 判斷。
+    """
+    found = []
+    for t in tickers:
+        text = title
+        for ex in mn.ENTITY_EXCLUDE_PHRASES.get(t, []):
+            text = re.sub(re.escape(ex), " ", text, flags=re.IGNORECASE)
+        names, _ = mn.get_names(t)
+        if any(len(n) >= 3 and mn.contains_phrase(text, n) for n in names):
+            found.append(t)
+    return found
+
+
+def news_radar_already_sent(ticker, title, news_history):
+    """新聞雷達最近 72 小時已經用這檔推過同一件事（或一模一樣的標題）"""
+    if mn.is_duplicate_news(ticker, title, news_history):
+        return True
+    key = " ".join(re.sub(r"[^\w\s]", "", title.lower()).split())
+    cutoff = datetime.now(UTC_TZ) - timedelta(hours=mn.DEDUP_WINDOW_HOURS)
+    return any(h["status"] == "SENT" and h["time"] >= cutoff and
+               " ".join(re.sub(r"[^\w\s]", "", h["title"].lower()).split()) == key
+               for h in news_history)
+
+
+# ==================== AI 判讀 ====================
+WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一位台灣散戶從華爾街日報標題中挑出真正重要的新聞。
+只根據提供的標題與摘要判斷，絕不編造細節，只輸出 JSON。
+
+【評分標準：對美股投資人的重要性，1 到 5 分】
+5 分：會明顯撼動大盤或整個產業。例如聯準會或主要央行的重大決策或意外訊號、重大關稅／出口管制／制裁、
+      戰爭或地緣衝突重大升級並影響能源或供應鏈、200 億美元以上的超大型併購、大型科技公司的重大事件（執行長去留、
+      重大調查或訴訟、拆分、巨額投資）、華爾街日報獨家揭露的重大事件。
+4 分：對某個產業或大公司有實質影響。例如 10 億美元以上併購、大公司財報或財測大幅超出或低於預期、
+      重要監管或政策動向、重要供應鏈變化（晶片、能源、稀土、AI 基礎建設）、關於上市公司重大動作的獨家消息。
+3 分：有參考價值但影響有限。例如一般公司新聞、例行經濟數據、中小型併購。
+1 到 2 分：不影響股市，或只是整理回顧。例如生活、文化、評論、人物故事、個人理財、房地產八卦、
+      與市場無關的政治社會新聞，以及「美股收高／殖利率上升／油價收平／金價下跌」這類每日行情描述。
+
+【其他規則】
+1. 同一件事如果和「最近已推過」的標題相同（包含標示「新聞雷達已推」的），又沒有重大新進展，dup 填 true。重大新進展（例如從傳聞變成正式宣布、金額或條件改變）填 false。
+2. 標題在講的上市公司，填進 tickers（美股代號，例如 NVDA、TSLA）；只填標題主角，不要填「可能受影響」的公司。不確定代號就不要填。
+3. 只輸出 3 分以上的標題，2 分以下不用輸出（程式會當作不重要）。
+4. direction 是對美股或相關產業的方向：利多、利空、留意（好壞參半或還不確定）。
+5. zh 是自然的繁體中文標題；why 用一句白話繁體中文說明為什麼重要（40 字內）；impact 寫可能受影響的產業或美股代號（30 字內）。
+6. category 只能是：總經、政策、地緣政治、產業、公司、併購、市場。
+
+【輸出格式】
+{"items": [{"id": 編號, "score": 分數, "dup": false, "category": "產業", "direction": "利空",
+            "zh": "中文標題", "why": "為什麼重要", "impact": "受影響產業或代號", "tickers": ["NVDA"]}]}
+沒有 3 分以上的標題時輸出 {"items": []}"""
+
+
+def ai_judge(batch, recent_pushed):
+    """整批送 AI。回傳 {id: 結果}；AI 失敗回傳 None（這批不寫紀錄，下一輪重試）"""
+    lines = []
+    for i, it in enumerate(batch, start=1):
+        line = f"{i}. {it['title']}"
+        if it["summary"]:
+            line += f"\n   摘要：{it['summary'][:200]}"
+        lines.append(line)
+    recent = "\n".join(f"- {t}" for t in recent_pushed) or "（無）"
+    user = (f"【最近 24 小時已推過的標題】\n{recent}\n\n"
+            f"【這次要判讀的華爾街日報標題，共 {len(batch)} 則】\n" + "\n".join(lines))
+    content = mn.ai_chat_json([{"role": "system", "content": WSJ_SYSTEM_PROMPT},
+                               {"role": "user", "content": user}], temperature=0.1)
+    if content is None:
+        return None
+    try:
+        data = json.loads(content)
+    except Exception:
+        m = re.search(r"\{[\s\S]*\}", content or "")
+        try:
+            data = json.loads(m.group(0)) if m else None
+        except Exception:
+            data = None
+    if not isinstance(data, dict) or not isinstance(data.get("items"), list):
+        print(f"   ⚠️ AI 回覆看不懂：{str(content)[:150]}", flush=True)
+        return None
+    out = {}
+    for r in data["items"]:
+        try:
+            idx = int(r.get("id"))
+            score = int(r.get("score"))
+        except Exception:
+            continue
+        if 1 <= idx <= len(batch):
+            r["score"] = max(1, min(5, score))
+            out[idx] = r
+    return out
+
+
+# ==================== Discord ====================
+CATEGORY_ICON = {"總經": "🏦", "政策": "🏛️", "地緣政治": "🌍", "產業": "🏭", "公司": "🏢", "併購": "🤝", "市場": "📈"}
+
+
+def post(payload):
+    if not WSJ_WEBHOOK_URL:
+        print("   ❌ 沒有設定 WSJ_WEBHOOK_URL（GitHub Secret）", flush=True)
+        return False
+    for _ in range(4):
+        try:
+            res = requests.post(WSJ_WEBHOOK_URL, json=payload, timeout=15)
+            if res.status_code == 429:
+                try:
+                    wait = float(res.json().get("retry_after", 2))
+                except Exception:
+                    wait = 2.0
+                time.sleep(min(wait + 0.5, 30))
+                continue
+            if 200 <= res.status_code < 300:
+                return True
+            print(f"   ❌ Discord 發送失敗 HTTP {res.status_code}", flush=True)
+            time.sleep(2)
+        except Exception as e:
+            print(f"   ❌ Discord 連線異常 {e}", flush=True)
+            time.sleep(2)
+    return False
+
+
+def star_text(tickers):
+    hold = [t for t in tickers if t in mn.HOLDINGS]
+    watch = [t for t in tickers if t not in mn.HOLDINGS]
+    parts = []
+    if hold:
+        parts.append("★ 持股 " + "、".join(hold))
+    if watch:
+        parts.append("☆ 清單 " + "、".join(watch))
+    return "｜".join(parts)
+
+
+def build_card(it):
+    r = it["ai"]
+    word = mn.normalize_direction(r.get("direction"), "留意")
+    emoji, color = mn.DIRECTION_STYLE[word]
+    category = r.get("category") or "市場"
+    icon = CATEGORY_ICON.get(category, "📰")
+    zh = (r.get("zh") or "").strip() or it["title"]
+    star = star_text(it["tracked"])
+    head = f"{emoji} {word}｜{icon} {category}" + ("｜🔎 獨家" if it["exclusive"] else "")
+    score = int(r.get("score", 0))
+    fields = [
+        {"name": "💡 為什麼重要", "value": (r.get("why") or "（AI 沒有說明）")[:1000], "inline": False},
+        {"name": "🎯 可能影響", "value": (r.get("impact") or "—")[:1000], "inline": False},
+    ]
+    if star:
+        fields.append({"name": "📌 你的清單", "value": star[:1000], "inline": False})
+    fields += [
+        {"name": "⭐ 重要性", "value": "★" * score + "☆" * (5 - score), "inline": True},
+        {"name": "📅 發布 (台灣)", "value": f"`{tw_time_str(it['time'])}`", "inline": True},
+        {"name": "🗂️ 版面", "value": it["section"], "inline": True},
+    ]
+    desc = it["title"]
+    if it["summary"]:
+        desc += f"\n> {it['summary'][:300]}"
+    embed = {
+        "author": {"name": head[:256]},
+        "title": zh[:256],
+        "url": it["url"],
+        "color": color,
+        "description": desc[:1500],
+        "fields": fields,
+        "footer": {"text": f"WSJ 頭條雷達 • 只有標題與摘要，全文需訂閱 • 推播 {datetime.now(TW_TZ).strftime('%m-%d %H:%M')}"},
+    }
+    if SHOW_DIRECTION_DOT:
+        embed["thumbnail"] = {"url": mn.DOT_BASE + mn.DIRECTION_DOT[word]}
+    payload = {"username": "WSJ Headline Radar", "embeds": [embed]}
+    # 提到清單公司時附【事件影響】，整段複製貼到該股研究專案
+    if COPY_BLOCK_FOR_RESEARCH and it["tracked"]:
+        payload["content"] = mn.research_copy_block([
+            "代號：" + "、".join(t + ("（持股）" if t in mn.HOLDINGS else "") for t in it["tracked"]),
+            f"種類：新聞・華爾街日報{category}",
+            f"方向：{word}（推播初判）",
+            f"時間：{tw_time_str(it['time'])}（台灣）",
+            "來源：The Wall Street Journal",
+            f"標題：{it['title'][:300]}",
+            f"中文：{zh[:200]}" if zh != it["title"] else "",
+        ])
+    return payload
+
+
+def build_list_card(rest):
+    lines = []
+    for it in rest:
+        r = it["ai"]
+        word = mn.normalize_direction(r.get("direction"), "留意")
+        star = " " + star_text(it["tracked"]) if it["tracked"] else ""
+        zh = (r.get("zh") or it["title"])[:120]
+        lines.append(f"{mn.DIRECTION_STYLE[word][0]} [{zh}]({it['url']}){star}")
+    return {"username": "WSJ Headline Radar", "embeds": [{
+        "title": f"📰 其他重要標題（本輪超過 {MAX_CARDS_PER_RUN} 張卡的部分）",
+        "color": 0x34495E,
+        "description": "\n".join(lines)[:3900],
+        "footer": {"text": "WSJ 頭條雷達"},
+    }]}
+
+
+def send_health(state, log_rows, failed, total_sources, alert_reason=""):
+    since = datetime.now(UTC_TZ) - timedelta(hours=24)
+    recent = [r for r in log_rows if r["time"] >= since]
+    count = {s: sum(1 for r in recent if r["status"] == s) for s in
+             ("SENT", "LIST", "PASS", "JUNK", "DUP", "NEWSDUP")}
+    lines = [
+        f"過去 24 小時看過的新標題：{len(recent)} 則",
+        f"推成卡片：{count['SENT']} 則；併在清單卡：{count['LIST']} 則",
+        f"AI 判定不夠重要：{count['PASS']} 則；程式直接略過（評論、生活版、行情整理）：{count['JUNK']} 則",
+        f"和已推過的重複：{count['DUP']} 則；新聞雷達已推過：{count['NEWSDUP']} 則",
+        f"本輪來源：{total_sources - len(failed)}/{total_sources} 個正常" + (f"（失敗：{'、'.join(failed)}）" if failed else ""),
+        f"AI 判讀由誰完成（本輪）：Claude（{mn.CLAUDE_MODEL}）{mn.AI_USAGE['claude']} 次，"
+        f"備援 OpenAI（{mn.OPENAI_MODEL}）{mn.AI_USAGE['openai']} 次",
+    ]
+    if alert_reason:
+        title, color = "🚨 華爾街日報雷達異常", 0xC0392B
+        lines.insert(0, f"原因：{alert_reason}")
+        lines.append(f"這則警報最快每 {ALERT_GAP_HOURS} 小時重發一次。沒判讀到的標題會在恢復後補判（只補最近 {WINDOW_HOURS} 小時）。")
+    else:
+        title, color = "✅ 華爾街日報雷達每日健康回報", 0x7F8C8D
+    return post({"username": "WSJ Headline Radar", "embeds": [{
+        "title": title, "color": color, "description": "\n".join(lines),
+        "footer": {"text": f"WSJ 頭條雷達 • {datetime.now(TW_TZ).strftime('%Y-%m-%d %H:%M')}"}}]})
+
+
+# ==================== 主流程 ====================
+def main():
+    now = datetime.now(UTC_TZ)
+    print("==========================================", flush=True)
+    print(f"🕒 台灣時間 {datetime.now(TW_TZ).strftime('%Y-%m-%d %H:%M:%S')}，華爾街日報頭條雷達開始", flush=True)
+    if not WSJ_WEBHOOK_URL:
+        print("❌ 沒有設定 WSJ_WEBHOOK_URL，請到 GitHub Secrets 新增「華爾街日報」頻道的 webhook", flush=True)
+        return
+
+    tickers = tracked_tickers()
+    log_rows = load_log()
+    first_run = not log_rows
+    seen = {r["fp"] for r in log_rows}
+    state = load_state()
+    pending = state.get("pending", [])        # 提到清單公司、正在等新聞雷達先跑的新聞
+    pending_fps = {p["fp"] for p in pending}
+    news_history, _ = mn.load_history()       # 新聞雷達的推播紀錄（sent_news_log.txt）
+
+    items, failed, total_sources = collect_items()
+    print(f"📥 收到 {len(items)} 則不重複的華爾街日報標題；來源失敗 {len(failed)}/{total_sources}", flush=True)
+
+    window = FIRST_RUN_HOURS if first_run else WINDOW_HOURS
+    cutoff = now - timedelta(hours=window)
+    fresh = [it for it in items.values()
+             if it["fp"] not in seen and it["fp"] not in pending_fps and cutoff <= it["time"] <= now + timedelta(hours=1)]
+    fresh.sort(key=lambda x: x["time"])
+    print(f"🆕 最近 {window} 小時內的新標題：{len(fresh)} 則" + ("（第一次執行，只看最近 2 小時）" if first_run else ""), flush=True)
+
+    def record(it, status, score="", zh=""):
+        log_rows.append({"time": now, "status": status, "fp": it["fp"], "score": score,
+                         "tickers": ",".join(it.get("tracked", [])), "title": it["title"], "zh": zh})
+        seen.add(it["fp"])
+
+    # 1. 程式先丟掉明顯不相關的
+    to_ai = []
+    for it in fresh:
+        if is_junk(it["title"], it["url"]):
+            it["tracked"] = []
+            record(it, "JUNK")
+        else:
+            to_ai.append(it)
+    print(f"🧹 程式直接略過 {len(fresh) - len(to_ai)} 則（評論、生活版、行情整理、版面首頁），送 AI {len(to_ai)} 則", flush=True)
+
+    # 2. AI 整批評分
+    recent_pushed = [r["title"] for r in sorted(log_rows, key=lambda r: r["time"], reverse=True)
+                     if r["status"] in ("SENT", "LIST") and r["time"] >= now - timedelta(hours=24)]
+    candidates, ai_failed = [], False
+    for start in range(0, len(to_ai), AI_BATCH_SIZE):
+        batch = to_ai[start:start + AI_BATCH_SIZE]
+        # 標題提到清單公司時，把新聞雷達最近推過的同公司標題也給 AI 對照，同一件事就不重推
+        radar_titles = []
+        for t in sorted({t for it in batch for t in names_in_title(it["title"], tickers)}):
+            radar_titles += [f"（新聞雷達已推 {t}）{x}" for x in mn.recent_sent_titles(t, news_history)[:4]]
+        result = ai_judge(batch, recent_pushed[:RECENT_PUSHED_FOR_AI] + radar_titles[:20])
+        if result is None:
+            ai_failed = True
+            print(f"   🛑 AI 判讀失敗，這批 {len(batch)} 則下一輪重試", flush=True)
+            break
+        for i, it in enumerate(batch, start=1):
+            r = result.get(i)
+            ai_tickers = [str(x).upper().strip() for x in (r or {}).get("tickers", []) if isinstance(x, str)]
+            ai_tickers = [mn.TICKER_CANONICAL.get(x, x) for x in ai_tickers]
+            it["tracked"] = sorted(set(names_in_title(it["title"], tickers)) |
+                                   {x for x in ai_tickers if x in tickers},
+                                   key=lambda x: (x not in mn.HOLDINGS, x))
+            if not r:
+                record(it, "PASS", "1-2")
+                continue
+            it["ai"] = r
+            score = r["score"]
+            need = MIN_SCORE_HOLDING if any(t in mn.HOLDINGS for t in it["tracked"]) else MIN_SCORE
+            zh = r.get("zh", "")
+            if r.get("dup"):
+                record(it, "DUP", score, zh)
+            elif score < need:
+                record(it, "PASS", score, zh)
+            else:
+                candidates.append(it)
+                recent_pushed.insert(0, it["title"])   # 同一輪後面的批次也能對照
+
+    # 3. 提到清單公司的：先等新聞雷達跑過，再看它有沒有推過
+    ready = []
+    for it in candidates:
+        if it["tracked"]:
+            pending.append({"fp": it["fp"], "title": it["title"], "url": it["url"], "time": it["time"].isoformat(),
+                            "summary": it["summary"], "section": it["section"], "exclusive": it["exclusive"],
+                            "tracked": it["tracked"], "ai": it["ai"]})
+        else:
+            ready.append(it)
+    still_wait = []
+    for p in pending:
+        it = dict(p)
+        it["time"] = datetime.fromisoformat(p["time"])
+        if now - it["time"] < timedelta(minutes=STAR_WAIT_MINUTES):
+            still_wait.append(p)
+            continue
+        dup_with = [t for t in it["tracked"] if news_radar_already_sent(t, it["title"], news_history)]
+        if dup_with:
+            print(f"   ↩️ 新聞雷達已推過（{'、'.join(dup_with)}）：{it['title'][:80]}", flush=True)
+            record(it, "NEWSDUP", it["ai"].get("score", ""), it["ai"].get("zh", ""))
+        else:
+            ready.append(it)
+    print(f"⏳ 提到清單公司、等新聞雷達先跑的：{len(still_wait)} 則", flush=True)
+
+    # 4. 推播：分數高的先推，超過上限的併成一張清單卡
+    ready.sort(key=lambda x: (-int(x["ai"].get("score", 0)), x["time"]))
+    cards, rest = ready[:MAX_CARDS_PER_RUN], ready[MAX_CARDS_PER_RUN:]
+    pushed = 0
+    for it in sorted(cards, key=lambda x: x["time"]):
+        if post(build_card(it)):
+            pushed += 1
+            record(it, "SENT", it["ai"]["score"], it["ai"].get("zh", ""))
+            print(f"   ✅ [{it['ai']['score']} 分] {it['title'][:90]}", flush=True)
+        else:
+            print(f"   ❌ 推播失敗，下一輪重試：{it['title'][:80]}", flush=True)
+        time.sleep(1.2)
+    if rest and post(build_list_card(rest)):
+        for it in rest:
+            record(it, "LIST", it["ai"]["score"], it["ai"].get("zh", ""))
+        print(f"   📋 另 {len(rest)} 則併成清單卡", flush=True)
+
+    # 5. 健康回報與警報
+    alert = ""
+    if len(failed) == total_sources:
+        alert = "所有來源都抓不到（華爾街日報 RSS 和 Google News 都失敗）"
+    elif ai_failed:
+        alert = "AI 判讀失敗：" + (mn.CLAUDE_STATE["fatal"] or mn.CLAUDE_STATE["last_error"] or "Claude 不明") + \
+                "；" + (mn.AI_STATE["fatal"] or mn.AI_STATE["last_error"] or "OpenAI 不明")
+    today_tw = datetime.now(TW_TZ).strftime("%Y-%m-%d")
+    if alert:
+        last = state.get("last_alert", "")
+        try:
+            gap_ok = not last or now - datetime.fromisoformat(last) >= timedelta(hours=ALERT_GAP_HOURS)
+        except Exception:
+            gap_ok = True
+        print(f"🚨 {alert}", flush=True)
+        if gap_ok and send_health(state, log_rows, failed, total_sources, alert):
+            state["last_alert"] = now.isoformat(timespec="seconds")
+    elif state.get("heartbeat") != today_tw and datetime.now(TW_TZ).hour >= HEARTBEAT_HOUR_TW:
+        if send_health(state, log_rows, failed, total_sources):
+            state["heartbeat"] = today_tw
+
+    state["pending"] = still_wait
+    write_log(log_rows)
+    save_state(state)
+    print(f"🏁 本輪推了 {pushed} 張卡" + (f"＋清單卡 {len(rest)} 則" if rest else ""), flush=True)
+    print("==========================================", flush=True)
+
+
+if __name__ == "__main__":
+    main()
