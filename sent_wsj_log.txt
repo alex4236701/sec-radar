@@ -86,3 +86,16 @@
 2026-12-01T21:45:41+00:00|||PASS|||a9047439b1e01f5a9896a3ae38676c48|||3||||||These Technical Measures Warned of Stock Market Whiplash|||這些技術指標早已預警股市劇烈震盪
 2026-12-01T21:45:41+00:00|||DUP|||4224afa7e21ccb81ad852b140f6e9f3a|||4|||OKTA|||Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up|||Okta營收成長、AI產品放量，上調財測
 2026-12-01T21:45:41+00:00|||SENT|||dc542d3199b452c333f724142ce40d5c|||4||||||OpenAI's IPO Countdown Clock Is Ticking|||OpenAI的IPO倒數計時已經啟動
+2026-12-01T22:45:30+00:00|||JUNK|||5e5bb41cb7bdb0fb530d7c207635386e|||||||||Auto & Transport Roundup: Market Talk|||
+2026-12-01T22:45:30+00:00|||JUNK|||a10c66d9b6c3e7498f8ad370b793e464|||||||||Opinion | Trump Makes a Strategic Play for Central Asia|||
+2026-12-01T22:45:30+00:00|||JUNK|||523a41f5620c9237d1038264ce434b64|||||||||Opinion | Iran Beats a Woman for Singing|||
+2026-12-01T22:45:30+00:00|||JUNK|||0ee956744bb56f3aea743b9061c20fb1|||||||||Opinion | The Jensen Huang Panic|||
+2026-12-01T22:45:30+00:00|||JUNK|||b46675f8d74cb7b8eceb38d240df7329|||||||||Opinion | The End of Ford in Germany|||
+2026-12-01T22:45:30+00:00|||JUNK|||15826693f5022e77a5383015bf9db8c4|||||||||Opinion | Trump-Lutnick Enterprises Inc.|||
+2026-12-01T22:45:30+00:00|||JUNK|||907cd671ed74defe5b1b2d9782470519|||||||||Opinion | Santa's Got a Brand New Labubu|||
+2026-12-01T22:45:30+00:00|||PASS|||497e3b11dd093a33e092c0956c67f9e0|||1-2||||||Inside the Secret Ballot: How Divided Senate Democrats Voted|||
+2026-12-01T22:45:30+00:00|||PASS|||eb788dd586f3831d2e725e5431f35aff|||1-2||||||François Pinault Asks $35 Million for Richard Neutra-Designed L.A. Home|||
+2026-12-01T22:45:30+00:00|||PASS|||41ffa9629e86549693f9f99f6d18a527|||3||||||WSJ Dollar Index Rises 0.26% to 99.29|||華爾街日報美元指數升 0.26% 至 99.29，連漲四個交易日
+2026-12-01T22:45:30+00:00|||PASS|||58ad5aba5887e187668b081202148438|||1-2||||||How Energy Drinks Found a $4 Billion Untapped Market in Women|||
+2026-12-01T22:45:30+00:00|||SENT|||e8e15ae19084d11febfebc8a6f963991|||4|||NVDA|||Nvidia Tells Partners to Pause Shipments to Southeast Asia|||輝達要求合作夥伴暫停對東南亞出貨
+2026-12-01T22:45:30+00:00|||SENT|||794d9c5832201b59ee233a666d980d4d|||4||||||Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition|||嬌生因收購 Ollin Biosciences 下調全年財測
