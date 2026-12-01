@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JOHNSON MERCEDES（董事），167 股（佔總股數 0.000%），約 $40,314，依 03/04/2026 採用的 10b5-1 售股計畫",
+  "ticker": "TER",
+  "url": "https://www.sec.gov/Archives/edgar/data/97210/000195917326008415/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-11-30",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Andrew M. Wright（董事），181 股（佔總股數 0.000%），約 $67,404，依 08/26/2026 採用的 10b5-1 售股計畫",
+  "ticker": "TLN",
+  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000195824426000751/xsl144X01/primary_doc.xml"
+ }
+]
