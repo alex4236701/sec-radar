@@ -14,5 +14,117 @@
   "text": "Form 144 內部人預告賣股：Andrew M. Wright（董事），181 股（佔總股數 0.000%），約 $67,404，依 08/26/2026 採用的 10b5-1 售股計畫",
   "ticker": "TLN",
   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000195824426000751/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：FRANK A BALOW III（高階主管），20 股（佔總股數 0.000%），約 $28,000，依 05/22/2026 採用的 10b5-1 售股計畫",
+  "ticker": "MPWR",
+  "url": "https://www.sec.gov/Archives/edgar/data/1280452/000195004726011651/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Puccio Richard C Jr（高階主管），1,500 股（佔總股數 0.000%），約 $537,930，依 05/21/2026 採用的 10b5-1 售股計畫",
+  "ticker": "ADI",
+  "url": "https://www.sec.gov/Archives/edgar/data/6281/000195917326008437/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Kleinerman Christian（高階主管），10,000 股（佔總股數 0.003%），約 $2.95M，依 12/26/2025 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008441/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：DAVID GALLOREESE（高階主管），1,003 股（佔總股數 0.000%），約 $173,245，依 03/06/2026 採用的 10b5-1 售股計畫",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026076427/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ALLOUCHE ARNAUD（高階主管），500 股（佔總股數 0.000%），約 $149,363",
+  "ticker": "KEYS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1601046/000195917326008463/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Li Jeffrey K（高階主管），13,066 股（佔總股數 0.008%），約 $3.91M",
+  "ticker": "KEYS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1601046/000195917326008457/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JUSKIE JO ANN（高階主管），1,686 股（佔總股數 0.001%），約 $500,847",
+  "ticker": "KEYS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1601046/000195917326008445/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：MICHAEL KRELLER（高階主管），7,375 股（佔總股數 0.005%），約 $552,830",
+  "ticker": "VSAT",
+  "url": "https://www.sec.gov/Archives/edgar/data/797721/000195004726011649/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Raabe Kyle Andrew（高階主管），612 股（佔總股數 0.001%），約 $137,321，依 05/05/2026 採用的 10b5-1 售股計畫",
+  "ticker": "GNRC",
+  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000195917326008438/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Jagdfeld Aaron（高階主管、董事），5,000 股（佔總股數 0.008%），約 $1.12M，依 12/04/2025 採用的 10b5-1 售股計畫",
+  "ticker": "GNRC",
+  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000195917326008421/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Lebsack Dale E Jr.（高階主管），2,874 股（佔總股數 0.007%），約 $1.09M",
+  "ticker": "TLN",
+  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000195917326008425/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Fox-Geen Jeremy（高階主管），100,000 股（佔總股數 0.042%），約 $5.00M，依 03/06/2026 採用的 10b5-1 售股計畫",
+  "ticker": "CRCL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1876042/000195917326008434/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Schulz Tamara L（高階主管），5,003 股（佔總股數 0.002%），約 $250,100，依 08/27/2026 採用的 10b5-1 售股計畫",
+  "ticker": "CRCL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1876042/000195917326008417/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-01",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：CASPER MARC N（高階主管、董事），280 股（佔總股數 0.000%），約 $194,607，依 04/27/2026 採用的 10b5-1 售股計畫",
+  "ticker": "TMO",
+  "url": "https://www.sec.gov/Archives/edgar/data/97745/000195917326008462/xsl144X01/primary_doc.xml"
  }
 ]
