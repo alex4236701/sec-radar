@@ -1,52 +1,4 @@
 @@HEARTBEAT|||2026-12-01|||2026-10-21T13:41:10+00:00
-2026-11-17T21:08:05+00:00|||PASS|||7628ebafc203f6fdc6eebcc7ea5c83c2|||GOOGL|||California DMV bans Waymo robotaxis from freeways and Waymo halts them everywhere
-2026-11-17T21:08:10+00:00|||SENT|||8099f90a300469b091ed31bde26d14ac|||GOOGL|||Waymo Suspends Freeway Rides Nationwide. California Says Its Robotaxis Pose An 'Imminent Hazard'.|||Waymo 全美暫停高速公路載客服務；加州稱其自動駕駛計程車構成「迫切危險」
-2026-11-17T21:08:15+00:00|||SENT|||95f673fe6b7eb6d28e15abafca379a19|||GOOGL|||California just banned Waymo from all state freeways|||加州剛禁止 Waymo 使用全州所有高速公路
-2026-11-17T21:08:18+00:00|||PASS|||77f42baa6466a1513a0922b155981c2c|||GOOGL|||Alphabet’s Google acquires AI scheduling startup Howie to bolster agent lineup
-2026-11-17T21:08:21+00:00|||PASS|||601d0cc0c95eef4690ae71f03eb669a1|||GOOGL|||Amazon and Google Could Own $400 Billion of Anthropic Stock
-2026-11-17T21:08:23+00:00|||PASS|||7d977699f964e2f49fd2d3e00968b8d8|||MU|||Micron stock falls about 7% as Nvidia earnings and export curbs hit chips
-2026-11-17T21:08:34+00:00|||SENT|||2bcec88c4b1d19dac8b0035ef4aa84fd|||ONDS|||ONDS Raises 2026 Outlook as Backlog and Defense Demand Accelerate|||ONDS 上調 2026 年展望，積壓訂單與國防需求加速
-2026-11-17T21:08:37+00:00|||PASS|||9776f18cdd5eba8143cf448ebd6d0f6b|||OUST|||Nvidia’s Finance Chief Kress to Lead First Earnings Call Following Huang’s Ouster
-2026-11-17T21:08:40+00:00|||PASS|||56d2b322321254fd74a8f69dcab37fb8|||VSH|||Vishay Intertechnology Extends 259 PHM-SI Series of Snap-in
-2026-11-17T21:08:49+00:00|||PASS|||611697df49a94d16757f66b6fdf1b3b6|||COHR|||Coherent and Lumentum stocks climb as potential U.S. import ban threatens Chinese rivals
-2026-11-17T21:09:02+00:00|||PASS|||3cf7ea50c09631371e5bee98c31be4a1|||MSFT|||Microsoft Ignite 2026: Nadella Says ‘We Have Work To Do’ After Massive Outage
-2026-11-17T21:09:03+00:00|||PASS|||ea4024595b19d899452118a562b325f2|||MSFT|||Inside Microsoft’s giant Outlook outage
-2026-11-17T21:09:06+00:00|||PASS|||195479a216f2ad3ff59dd85fa5d7a8ab|||AMZN|||Alphabet, Amazon, and Nvidia All Have a Stake in Anthropic. Here’s the One I’d Buy If I Could Only Pick 1.
-2026-11-17T21:09:07+00:00|||PASS|||cc5c1a11da38e484220fc67a2f4523de|||AMZN|||Amazon and Google Could Own $400 Billion of Anthropic Stock
-2026-11-17T21:09:11+00:00|||PASS|||96a4f2ada909c3f867c199d150023754|||AMZN|||Amazon to invest $7bn into Indian renewable projects by 2030
-2026-11-17T21:09:17+00:00|||SENT|||9ea8792f56aae94c48f2548cd8098de2|||AMZN|||Amazon to invest $7 billion in renewable energy in India|||Amazon 將在印度投資 $7 billion 發展再生能源
-2026-11-17T21:09:23+00:00|||PASS|||d1f34854444ab3f5a551a8f096f2a22c|||AAPL|||Apple works to restore services after outage caused by internal update
-2026-11-17T21:09:25+00:00|||PASS|||e979ab99993f67d7496b7f3c144c810c|||AAPL|||Apple services, including iCloud, App Store, Apple Music, and more, hit by outage
-2026-11-17T21:09:27+00:00|||PASS|||d9d3544d8e4d35d04bc7f1db290a82c4|||AAPL|||Apple confirms iCloud outage as users report issues with Apple Pay, App Store and other services
-2026-11-17T21:09:29+00:00|||PASS|||ca7a9a07f658fe2786e75bc56980d49b|||TSLA|||Tesla’s (TSLA) Record Q2 Revenue Overshadowed by Heavy R&D Investments
-2026-11-17T21:09:32+00:00|||PASS|||79b6fbe5febf535685d1bb9f67f7ce93|||TSLA|||Elon Musk Plans $10.1 Billion “Project Crystal Sun” Tesla Factory Near Houston. Says the Math on Solar Power Is “Obvious and Trivial”
-2026-11-17T21:09:37+00:00|||SENT|||c8663964c915c49a45b6bae1c678b181|||NVDA|||Exclusive | SEC Is Probing Nvidia Amid Departure of CEO Jensen Huang|||獨家｜Jensen Huang 離職之際，SEC 正調查 Nvidia
-2026-11-17T21:09:41+00:00|||PASS|||a36f61316834b42b0873bf332476d217|||NVDA|||Nvidia shares set for $335 billion swing after earnings, options show
-2026-11-17T21:09:44+00:00|||SENT|||b8e7b8fd67189237f39d691d7afb3778|||NVDA|||Muddy Waters shorts Nvidia, raises questions about possible executive connection|||Muddy Waters 放空 Nvidia，對可能的高層關聯提出疑問
-2026-11-17T21:10:34+00:00|||PASS|||5b80dbf6d236be9a063d014d77bb7593|||LITE|||Coherent and Lumentum stocks climb as potential U.S. import ban threatens Chinese rivals
-2026-11-17T21:10:50+00:00|||PASS|||62fe8f4202c99176394d6b863b57c723|||DELL|||What Needs To Be True To Buy Dell Stock?
-2026-11-17T21:10:51+00:00|||PASS|||eb1e58ea2ffc715fe6dcec2ff8226e57|||DELL|||Michael Dell Gave 25 Million American Kids $6.25 Billion. More Than 90% Still Haven’t Claimed It.
-2026-11-17T21:10:55+00:00|||SENT|||d9e899453c942f3adc9fc783398eccb5|||DELL|||Dell’s $11 Billion Cloud License Award Needs Redo, Court Says|||法院稱 Dell 的 $11 Billion 雲端授權合約授予需要重做
-2026-11-17T21:11:01+00:00|||PASS|||6907f08e897bffe858df66b0583987f0|||ORCL|||Oracle Stock Drops Amid AI, Cybersecurity and Outage Concerns
-2026-11-17T21:11:02+00:00|||PASS|||f17678155dc46d5bbc6f7c62cf76d3d8|||ORCL|||Appaloosa adds Oracle, exits Advanced Micro, raises stake in NVIDIA, cuts in Alphabet among Q3 moves
-2026-11-17T21:11:05+00:00|||PASS|||d9df5441fcd47cc9dc6e7376f6d2606d|||NBIS|||Nebius: A $45 Billion AI Reckoning Is Coming
-2026-11-17T21:11:13+00:00|||SENT|||8eebf1589b876b2f242422aaf437fe1a|||NOW|||ServiceNow Sees AI Usage Surge as It Raises Annual Contract Value Target to $1.7 Billion|||ServiceNow表示AI使用量激增，並將年度合約價值目標提高至$1.7 billion
-2026-11-17T21:11:20+00:00|||PASS|||361bb3b08481e61ac2af1324b0d9446a|||IBM|||How IBM Is Deploying AI for HR and Marketing
-2026-11-17T21:11:24+00:00|||PASS|||ee2b18717601f0d4de27ec61c50140cf|||PANW|||Palo Alto Networks Could Swing $26.2 Billion After Earnings
-2026-11-17T21:11:54+00:00|||SENT|||15bdee5d19d4265626255e7b56c2e11d|||SPCX|||SpaceX is leasing $47 billion of Nvidia chips like a car — and lenders hold the title|||SpaceX像租車一樣租用價值$47 billion的Nvidia晶片，貸款方持有所有權
-2026-11-17T21:12:00+00:00|||SENT|||2c4c777757e432f7994f7514e12c3cf6|||SPCX|||Texas called satellite internet ‘non-reliable.’ Then it gave Starlink $109 million to connect rural homes|||Texas稱衛星網路「不可靠」，之後卻給Starlink $109 million，為鄉村家庭提供連網服務
-2026-11-17T21:12:16+00:00|||SENT|||0dd340bea8ab066831bfd0d075c25921|||PPTA|||Perpetua eyes $55.5 million deal to unlock US tungsten supply|||Perpetua瞄準$55.5 million交易，以開發美國鎢供應
-2026-11-17T21:12:22+00:00|||PASS|||2177ed1cef136062fb350fb307fb089c|||ELMT|||Elmet Group names Jake Homiller president of new trading unit By Investing.com
-2026-11-17T21:12:48+00:00|||PASS|||65fd8a29d06f52c8ae9ac00e3d587833|||IONQ|||IonQ: Quantum Progress Meets Unnecessary Shareholder Dilution (Rating Downgrade)
-2026-11-17T21:12:51+00:00|||PASS|||8b60c8e6f6322ad6e95779324dd1ce25|||CRCL|||Lighter reopens withdrawals after trader's API key leak, returns about $5 million in USDC
-2026-11-17T21:13:00+00:00|||PASS|||0e42931c3f712c872809ad49e2fd384b|||LLY|||Third-Party Vendor Linked to Eli Lilly Is Hit by Data Breach
-2026-11-17T21:13:01+00:00|||PASS|||10ff4f5ccb993cfd27158fae7aa192b4|||LLY|||Eli Lilly Inks Multibillion-Dollar Pact to Develop Precision Cancer Therapies
-2026-11-17T21:13:04+00:00|||SENT|||4ce1f27cc117f9b573eca11300f71438|||LLY|||Eli Lilly Caught in Vendor Hack as Extortion Group Threatens to Leak Data on 1.2 Million Patients|||Eli Lilly 遭遇供應商遭駭事件，勒索團體威脅洩露 1.2 million 名患者資料
-2026-11-17T21:13:11+00:00|||PASS|||99179f7ebf084df9bbcd87a7e7cd9959|||HUM|||Humana Foundation Marks 45 Years With Nearly $14 Million in Grants to Expand Healthy Food Access and Help Seniors Feel More Connected
-2026-11-17T21:13:13+00:00|||PASS|||3b24322ae5fea860a939f2cebb4e0941|||HUM|||Humana launches national provider Gold Card program
-2026-11-17T21:13:17+00:00|||PASS|||0d0458185ac95fda31bfb815055c1159|||OSCR|||Glenn Close Recalls Growing Up In A ‘Restrictive Cult’ During Emotional Honorary Oscar Speech
-2026-11-17T21:13:22+00:00|||SENT|||791e6436138a0ce73d354c4332619d8f|||APP|||AppLovin in talks to acquire ad-tech peer Criteo, Reuters reports|||Reuters 報導，AppLovin 正洽談收購廣告科技同業 Criteo
-2026-11-17T21:13:25+00:00|||PASS|||256abf533d75c1d51ad9fc58a5e79c41|||APP|||Criteo jumps on report of takeover interest from AppLovin, others (CRTO:NASDAQ)
 2026-11-18T02:58:50+00:00|||PASS|||db1cf44127279feb7a7cd030b12507bb|||GOOGL|||Google joins the tech outage trend by announcing it’s not having one
 2026-11-18T02:58:51+00:00|||PASS|||5e13721bf2d5448ee2beeec7c5576025|||GOOGL|||Waymo halts highway operation nationwide after CA DMV pause
 2026-11-18T02:58:53+00:00|||PASS|||fe40966b40799dcb63599eadee92d393|||MU|||Micron Has $14.6 Billion in China-Linked Revenue. Are These New U.S. Chip Export Rules a Threat?
@@ -1082,3 +1034,21 @@
 2026-12-01T20:34:44+00:00|||PASS|||af567fc12578c9be797d6f2f76988b08|||BE|||Bloom Energy’s SpaceX Opportunity Could Exceed $11 Billion in Value
 2026-12-01T20:35:04+00:00|||PASS|||defab47e3e23ad19425718239e42d8e8|||DUK|||Duke Energy Indiana requests $431M rate hike for coal plants, grid upgrades
 2026-12-01T20:35:15+00:00|||PASS|||290ad26c283ac605bd1163e062e7d653|||COIN|||Coinbase upgraded to Buy at Jefferies as it shifts to an 'everything exchange' (COIN:NASDAQ)
+2026-12-01T21:31:20+00:00|||PASS|||5178fc71cec02a6837965bc501e02252|||AVGO|||Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years
+2026-12-01T21:31:21+00:00|||PASS|||8383d5ecc16f7ac5b0a7f8e0d4470e1f|||AVGO|||Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years
+2026-12-01T21:31:56+00:00|||PASS|||ff433d5311eabd11216b1e6e7d4f549a|||TSLA|||Tesla stock closes at 5-month high, fueled by SpaceX merger talk
+2026-12-01T21:31:56+00:00|||PASS|||a6b195db9935f282875c90d3f35265c5|||TSLA|||A $2,000 Bid For a 300,000-Mile Tesla Turned Into a $3,420 Bill
+2026-12-01T21:31:58+00:00|||PASS|||f4a4f38cd823b92bca326c3ace5e08df|||TSLA|||Tesla and SpaceX Are Reportedly Haggling Over the Merger Price
+2026-12-01T21:31:59+00:00|||PASS|||ad9422ce8478430cd335ce80c9a38e61|||TSLA|||A potential SpaceX merger makes Tesla a buy, says CLSA
+2026-12-01T21:32:01+00:00|||PASS|||cbe7e25b24b311c70339b8a1c49a3e73|||TSLA|||The Board Ties Complicating a Potential SpaceX-Tesla Merger
+2026-12-01T21:32:03+00:00|||PASS|||8c98602231b546c109a69b2d0ccdea48|||NVDA|||Did President Trump Just Give Another Reason to Buy Nvidia Stock?
+2026-12-01T21:32:04+00:00|||PASS|||6bb0632203890f6aad1832ff76dd1b86|||NVDA|||Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years
+2026-12-01T21:32:05+00:00|||PASS|||de379d407e553cb7507717a7b133af2e|||NVDA|||Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.
+2026-12-01T21:32:12+00:00|||SENT|||4c67602abfb93e898877014de07464c4|||MRVL|||Marvell slides amid in-line Q3 results, guidance; updates Lumentum deal (MRVL:NASDAQ)|||Marvell 因 Q3 業績與財測符合預期而下滑；更新 Lumentum 交易（MRVL:NASDAQ）
+2026-12-01T21:32:54+00:00|||SENT|||2ed682c2a4450ba3e4813231e40c1d43|||CRDO|||Credo Stock Tanks After Q2 Earnings Print: Details|||Credo 股價在 Q2 財報公布後重挫：細節
+2026-12-01T21:33:25+00:00|||PASS|||db6ca99e1e0ebe370b60061990f082ac|||CRM|||Time to Buy Salesforce or Snowflake Stock Ahead of Q3 Earnings?
+2026-12-01T21:33:27+00:00|||PASS|||4960a3e2974be350f79a5a7910b9224f|||SNOW|||Time to Buy Salesforce or Snowflake Stock Ahead of Q3 Earnings?
+2026-12-01T21:33:38+00:00|||SENT|||b234821433e68ce917d5fbcb4506c80b|||OKTA|||Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up|||Okta 隨營收成長與 AI 產品放量而上調展望
+2026-12-01T21:34:08+00:00|||SENT|||a352a495cbf2b7b0904369d566869fd3|||SPCX|||SpaceX is planning to launch $19 billion of chips into space every year|||SpaceX 計畫每年將價值 $19 billion 的晶片發射上太空
+2026-12-01T21:34:10+00:00|||PASS|||78142699522dcef0606e698a9092517e|||SPCX|||Tesla stock closes at 5-month high, fueled by SpaceX merger talk
+2026-12-01T21:34:10+00:00|||PASS|||0bd6800807e8819f78a4adc2f18f40ff|||SPCX|||Bloom Energy’s SpaceX Opportunity Could Exceed $11 Billion in Value
