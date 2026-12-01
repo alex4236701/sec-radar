@@ -99,3 +99,16 @@
 2026-12-01T22:45:30+00:00|||PASS|||58ad5aba5887e187668b081202148438|||1-2||||||How Energy Drinks Found a $4 Billion Untapped Market in Women|||
 2026-12-01T22:45:30+00:00|||SENT|||e8e15ae19084d11febfebc8a6f963991|||4|||NVDA|||Nvidia Tells Partners to Pause Shipments to Southeast Asia|||輝達要求合作夥伴暫停對東南亞出貨
 2026-12-01T22:45:30+00:00|||SENT|||794d9c5832201b59ee233a666d980d4d|||4||||||Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition|||嬌生因收購 Ollin Biosciences 下調全年財測
+2026-12-01T23:45:31+00:00|||JUNK|||25ade2293a4142ba56b18ad9e119ec8f|||||||||Crude Posts Back-to-Back Gains on Middle East Tension|||
+2026-12-01T23:45:31+00:00|||PASS|||c4d95245a0ff05b9113294487d3c63a6|||1-2||||||Prosus Posts Lower Net Profit on Smaller Gain From Tencent Stock Sales|||
+2026-12-01T23:45:31+00:00|||PASS|||5ddc1acb4955c340d81cfc451584dae2|||1-2||||||Volatility Dents Consumer Mood of Wealthier Americans|||
+2026-12-01T23:45:31+00:00|||DUP|||98d7a50ad2f4aaa1a6af35abf8057bcd|||4|||NVDA|||Jensen Huang Tells Lawmakers His Affair Didn't Compromise National Security|||黃仁勳向議員表示其婚外情未危及國家安全
+2026-12-01T23:45:31+00:00|||PASS|||28fedaa8561a39f31c462c18e3f8aae2|||3||||||House Passes Sweeping Permitting Overhaul in Final Weeks of GOP Control|||眾議院在共和黨掌控最後幾週通過大規模許可制度改革
+2026-12-01T23:45:31+00:00|||DUP|||2ea5764a9e1c4d939d249327fa48f1db|||4||||||Legendary Investor Warren Buffett Dead at 96|||傳奇投資人巴菲特去世，享年96歲
+2026-12-01T23:45:31+00:00|||PASS|||b9182e19a6f20f363dda0ab51bfd10be|||1-2||||||House Passes Bill Promising More Access to Epstein Files|||
+2026-12-01T23:45:31+00:00|||PASS|||1173e115c088b94dc2d47850115c7837|||1-2||||||South Korea's Inflation Eases in November|||
+2026-12-01T23:45:31+00:00|||NEWSDUP|||71c374d2ab920880810c9887c3232fd2|||4|||MRVL|||Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand|||Marvell第三季營收升至31.6億美元，資料中心需求強勁
+2026-12-01T23:45:31+00:00|||SENT|||6b98ef9490cbd8add62828fba82ca558|||4|||NVDA|||Jensen Speaks, Stocks Rise and Bond Yields Jump | Markets P.M. for Dec. 1|||黃仁勳發言後股市上漲、債券殖利率跳升
+2026-12-01T23:45:31+00:00|||SENT|||d63a8e3571008bd1beb054d999774efb|||4|||NVDA|||Nvidia's Rally Ripples Across Markets|||輝達股價走強，帶動各大市場連動上揚
+2026-12-01T23:45:31+00:00|||SENT|||fc2c92a7d845ef4a6464b6509b6605f0|||4||||||OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty|||OPEC及盟國將減產檢討延長至2027年，內部有分歧、戰爭前景不明
+2026-12-01T23:45:31+00:00|||SENT|||42372fd336d1194432be44019583908a|||4||||||Warren Buffett, the 'Oracle of Omaha,' Dies at 96|||股神巴菲特辭世，享年96歲
