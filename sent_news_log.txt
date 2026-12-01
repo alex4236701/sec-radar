@@ -1,41 +1,4 @@
 @@HEARTBEAT|||2026-12-01|||2026-10-21T13:41:10+00:00
-2026-11-17T04:39:33+00:00|||PASS|||53d9caf59c27e15c66a0ac01a4aa1cc4|||GOOGL|||Apaloosa adds Oracle, exits Advanced Micro, raises stake in NVIDIA, cuts in Alphabet among Q3 moves
-2026-11-17T04:39:39+00:00|||PASS|||dedaea5fafc2dab86afece4ac76c8dfa|||AMKR|||Amkor Technology to Present at Upcoming Conferences
-2026-11-17T04:39:52+00:00|||PASS|||fb75fc4d086be6b895603bb9f0bcbf6c|||ONDS|||Ondas Inc. 2026 Q3 - Results - Earnings Call Presentation (NASDAQ:ONDS) 2026-11-16
-2026-11-17T04:39:54+00:00|||PASS|||3f5e1412f4ad0a0d15008371018c78a9|||ONDS|||Ondas Falls 8% Despite $1.1 Billion 2027 Revenue Target as Drone Stocks Extend Losses; Red Cat Drops 5%, Unusual Machines Slides 4%
-2026-11-17T04:40:32+00:00|||PASS|||5ec3ba087b1e313810e190f844f04791|||MSFT|||Could everything be broken? Grounded jets, bank trouble, Microsoft outage, AI chaos make some wonder
-2026-11-17T04:40:47+00:00|||SENT|||e3bb0ae2fcd6cff204eba090b6bdb69f|||META|||Meta faces sanctions bid over withheld evidence in teen mental health cases|||Meta因在青少年心理健康案件中隱瞞證據而面臨制裁請求
-2026-11-17T04:40:50+00:00|||PASS|||87710be66333efac388b59f5a333faa4|||META|||Meta Hit With Sanctions Motion Over Document Privilege Abuses
-2026-11-17T04:40:54+00:00|||PASS|||8f90d1c350dab029a57505ecfacdf426|||TSLA|||Tesla board member Joe Gebbia: Nvidia should “reinstate” Jensen Huang to let investigation play out
-2026-11-17T04:40:57+00:00|||PASS|||80fed8dddee179c8cb0652e85b590549|||NVDA|||‘A complete evaporation of confidence’ – 6 things have to go right for Nvidia post Jensen, starting with $109 billion in revenue
-2026-11-17T04:41:33+00:00|||PASS|||d8168dc616ef15e06c0d464f06c6dda0|||TSM|||Taiwan Semiconductor Booked a Record NT$587 Billion Month. The Stock Has Lost Nearly 10% in Three Days Anyway
-2026-11-17T04:44:02+00:00|||PASS|||8b20cd5f6c2d6c3ac33b13762e12ade6|||CSCO|||FAA Air Traffic Ground Stop Investigation: HPE Juniper Routers, Cisco Routers, And The Aftermath Of A Telecom Network Upgrade
-2026-11-17T04:44:24+00:00|||PASS|||cae441e1bceafb506ed79a46cf30711c|||HPE|||FAA Air Traffic Ground Stop Investigation: HPE Juniper Routers, Cisco Routers, And The Aftermath Of A Telecom Network Upgrade
-2026-11-17T04:44:37+00:00|||PASS|||474dea7c56c05661f359fce2324703b1|||ORCL|||Apaloosa adds Oracle, exits Advanced Micro, raises stake in NVIDIA, cuts in Alphabet among Q3 moves
-2026-11-17T04:44:43+00:00|||SENT|||6c90d2f5c6df19010ed2a8055fda53b5|||CRWV|||CoreWeave responds to its recent stock volatility with strong quarterly results|||CoreWeave以強勁季度業績回應近期股價波動
-2026-11-17T04:45:20+00:00|||SENT|||af5fefee187231cdcb32ec07d0f56315|||CRM|||Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware|||Optimizely 遭駭，CNN、Fox News、BBC 與 Salesforce 網站遭惡意軟體感染
-2026-11-17T04:46:45+00:00|||PASS|||53f982b84c6f799cf9975b80981e59d0|||SPCX|||Disruption from Musk’s Starlink and others behind $31 billion pursuit of Telus, Peladeau says
-2026-11-17T04:48:11+00:00|||PASS|||59a6646693996e83b85d3029fbc62167|||ETN|||Eaton Stock Declines More Than 7% in 6 Months: Time to Buy the Dip?
-2026-11-17T04:48:14+00:00|||PASS|||8fdfa4b3fc177b723c0bdfbbc80384a5|||CMI|||Cummins India shares to hit ₹5,600 or fall to ₹3,320? Analysts split on stock after Q2 results
-2026-11-17T04:49:03+00:00|||PASS|||bf5e31a15db0eb9e4d21ff756c71eeef|||ED|||Con Edison Announces Common Share Offering with a Forward Component
-2026-11-17T04:49:06+00:00|||PASS|||df5c7d8f38f42de8409ad495ee49fdb7|||XEL|||XCel Brands (XELB) Reports Q3 Loss, Misses Revenue Estimates
-2026-11-17T04:49:30+00:00|||SENT|||327ba6b9cbdea6b002cb3b82fffb12b1|||LLY|||Lilly signs cancer research deal with Stipple Bio worth up to $5.9 billion|||Lilly 與 Stipple Bio 簽署癌症研究協議，金額最高達 $5.9 billion
-2026-11-17T04:49:32+00:00|||PASS|||d9e490af27fbbfbb971fb0b2f6cfeba4|||LLY|||Stipple Bio Announces Multi-Target Multi-Modality Oncology Research Collaboration with Lilly
-2026-11-17T09:34:16+00:00|||PASS|||8629e4ff7814c2c922c531ea8afdbb1b|||GOOGL|||Appaloosa adds Oracle, exits Advanced Micro, raises stake in NVIDIA, cuts in Alphabet among Q3 moves
-2026-11-17T09:34:21+00:00|||SENT|||f1b0fdd3e419245b69cd40a96c76a22c|||GOOGL|||Alphabet Stocks Decline 3.1% as $10 Billion Anthropic Buy Lifts Stake Before IPO|||Alphabet 股價下跌 3.1%，因 100 億美元收購 Anthropic 持股、在 IPO 前提高持股比例
-2026-11-17T09:34:42+00:00|||PASS|||e87d0d71d8a7fd827e57b022338b5681|||FCEL|||FuelCell Energy Inc. stock falls Monday, underperforms market
-2026-11-17T09:34:49+00:00|||PASS|||a57b050c874ed01bd58192a9d7d35231|||HON|||Honeywell CEO says AI isn’t about replacing workers but 'We all have to reskill ourselves’
-2026-11-17T09:34:52+00:00|||PASS|||fce2dda108b7172c498565a67e32c284|||MSFT|||Microsoft Outage Disrupts Services Worldwide
-2026-11-17T09:34:59+00:00|||PASS|||3c43c61abd28c9e3ec43bb78a57e616a|||TSLA|||A SpaceX-Tesla Merger Could Hit $3.5 Trillion
-2026-11-17T09:35:01+00:00|||PASS|||711aa6fca30bfc6195c66f21693836ce|||TSLA|||Tesla Stocks Fall 2.8% as SpaceX Merger Talk Turns to Who Buys Whom
-2026-11-17T09:35:05+00:00|||PASS|||f89206402a60b624814f0e5401989e60|||NVDA|||Nvidia to halt chip sales to data centers renting over half to China - report
-2026-11-17T09:35:07+00:00|||PASS|||ab2fd895bc74162491579e303413c396|||NVDA|||Soros Joined Family Offices Selling Nvidia Before CEO Exit
-2026-11-17T09:35:21+00:00|||PASS|||762442787484392da4b74c57171d6df1|||SKHY|||SK Hynix's US revenue tops 60%, exposing Nvidia's growing weight in AI memory sales
-2026-11-17T09:35:26+00:00|||SENT|||8d9d6fba5825edcdd80437450c9b19f4|||SKHY|||SK Hynix Plans $75 Billion in Shareholder Returns After Blockbuster Earnings|||SK Hynix 在業績亮眼後計畫向股東回饋 $75 Billion
-2026-11-17T09:36:29+00:00|||PASS|||7a59d64586d0e79d4ff7c3238b017b0e|||CRM|||Google, Salesforce, Sarvam AI partner with Karnataka to train 63,200 people in AI
-2026-11-17T09:37:01+00:00|||PASS|||66a02244c2cc0ada999349825c778290|||SPCX|||Wells Fargo's bitcoin ETF holdings now rival Tesla and SpaceX's combined $2 billion
-2026-11-17T09:37:02+00:00|||PASS|||59fc613f3a0e88bc78192f39b535f50a|||SPCX|||Tesla Stocks Fall 2.8% as SpaceX Merger Talk Turns to Who Buys Whom
-2026-11-17T09:37:50+00:00|||PASS|||392ee241bcd576f56cf2cd4536caa3bc|||LLY|||Semper Fi & America's Fund Receives $10 Million Grant from Lilly Endowment to Strengthen Long-Term Support for Military Families
 2026-11-17T21:08:05+00:00|||PASS|||7628ebafc203f6fdc6eebcc7ea5c83c2|||GOOGL|||California DMV bans Waymo robotaxis from freeways and Waymo halts them everywhere
 2026-11-17T21:08:10+00:00|||SENT|||8099f90a300469b091ed31bde26d14ac|||GOOGL|||Waymo Suspends Freeway Rides Nationwide. California Says Its Robotaxis Pose An 'Imminent Hazard'.|||Waymo 全美暫停高速公路載客服務；加州稱其自動駕駛計程車構成「迫切危險」
 2026-11-17T21:08:15+00:00|||SENT|||95f673fe6b7eb6d28e15abafca379a19|||GOOGL|||California just banned Waymo from all state freeways|||加州剛禁止 Waymo 使用全州所有高速公路
@@ -1037,3 +1000,61 @@
 2026-12-01T02:50:25+00:00|||PASS|||3b45c66bc96b41267e04eb93927ac65d|||GLXY|||Galaxy Digital leads $103M SKY token acquisition to repay pool debt
 2026-12-01T02:50:33+00:00|||SENT|||dc6f3cfda3a52045e75bf24f011b70ee|||GLXY|||Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position|||Sky Frontier Foundation 宣布 Galaxy Digital 領軍的投資人團體已簽約，將取得約 3.2 Billion 枚 SKY 代幣，以便償還最大的 stUSDS 借貸部位
 2026-12-01T02:50:41+00:00|||SENT|||2c90c9bfabc52b0405042ee38887c8a2|||HOOD|||Exclusive | Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs|||獨家｜Robinhood 計劃 1 月推出股票與 ETF 週末交易
+2026-12-01T17:51:58+00:00|||PASS|||d254b727df9a9337c6a4951868f79954|||VSH|||Vishay launches two thin film chip fuse series for overcurrent protection
+2026-12-01T17:52:14+00:00|||PASS|||95b8f37eee6d5a59d2d494159d527ece|||MSFT|||Nadella Calls Outlook Outage a “Perfect Storm.” Microsoft’s 48% Azure Growth Must Carry January
+2026-12-01T17:52:21+00:00|||SENT|||ed38bdba5fec31b0c9931274a4b93d10|||AMZN|||Amazon Plans to Borrow $13 Billion as AI Spending Rises|||Amazon 計劃在 AI 支出增加之際借款 $13 billion
+2026-12-01T17:52:28+00:00|||SENT|||26e9aeb1ccdf9fbcc8ba1b32060c5017|||AMZN|||Amazon aims to raise $13 billion through convertible bonds sale|||Amazon 擬透過發行可轉換債券籌資 $13 billion
+2026-12-01T17:52:31+00:00|||PASS|||a02e471e0402654da1e2839c82590009|||META|||Exclusive: Meta-backed Scale AI hires former Spotify CFO Paul Vogel
+2026-12-01T17:52:35+00:00|||PASS|||2d8e8d86e5befbbcb98ebf90fdff3c0e|||AAPL|||The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
+2026-12-01T17:52:37+00:00|||PASS|||85cbd7dc3c323802f19a9383ab83f549|||TSLA|||Katie Stockton sees SpaceX merger hopes giving Tesla shares a boost
+2026-12-01T17:52:39+00:00|||PASS|||b96ebc822510820a00baccdc48c8f7af|||TSLA|||Tesla plans acquisition of German machine tool firm as it expands Optimus work
+2026-12-01T17:52:40+00:00|||PASS|||270d65089e85b48b2bb4c231ff222c01|||TSLA|||Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says
+2026-12-01T17:52:42+00:00|||PASS|||b190db5846ec651ad0638874f6a1f58a|||TSLA|||Tesla’s November Sales Soar 479% In France — Denmark, Sweden Show Sharp Growth, But Norway Bucks Trend
+2026-12-01T17:52:42+00:00|||PASS|||127e788286a041270d29be1c783d37ff|||TSLA|||Tesla’s November sales diverge across key European markets (TSLA:NASDAQ)
+2026-12-01T17:52:45+00:00|||PASS|||7ab958292b54aef9bad54373708f8adf|||TSLA|||Tesla November sales surge in France, rise across most of Europe
+2026-12-01T17:52:45+00:00|||PASS|||9d96bfa26aafb806ea9ed4eba445cd86|||TSLA|||Tesla–SpaceX Merger: Track the TSLA/SPCX Ratio on Investing.com Charts By Investing.com
+2026-12-01T17:52:46+00:00|||PASS|||d1a0502742e89bec3b22d541f8e75cb7|||TSLA|||Ross Gerber Sees No Windfall From Tesla-SpaceX Merger, Expects SPCX Shares to Decline: ‘Tesla 420 Is Coming’
+2026-12-01T17:52:48+00:00|||PASS|||928afb364e3aa1dc336dc1d17972b747|||NVDA|||Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst
+2026-12-01T17:52:49+00:00|||PASS|||8f3e6eef4930f74db1c5cd9bd3a216f9|||NVDA|||CFR's Chris McGuire on Nvidia: Everyone can acknowledge that export controls failed
+2026-12-01T17:52:50+00:00|||PASS|||340a712155412b02cc139a0e2f411375|||NVDA|||NVIDIA Says AI Demand Still Outstrips Supply Despite Export Controls
+2026-12-01T17:52:51+00:00|||PASS|||dac48807a83fe634e625ad52c2c3c860|||NVDA|||Nvidia CFO says export curbs, leadership turmoil have not dented growth plans
+2026-12-01T17:53:09+00:00|||SENT|||b9f5d0e27c68dcf4e4f99a17a4461abf|||NVDA|||EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier|||獨家：Megaspeed 紀錄揭露 Nvidia 與阿里巴巴旗下單位、Inspur 關聯供應商的交易達 $13 billion
+2026-12-01T17:53:10+00:00|||PASS|||fa127d0cfb68bc2161920295c19b0089|||NVDA|||The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs
+2026-12-01T17:53:16+00:00|||SENT|||5140aa29c2b0127481826594b8a1de0a|||NVDA|||Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance|||據報川普對美國入股 Nvidia「認真看待」，時值黃仁勳赴國會山莊之前
+2026-12-01T17:53:20+00:00|||PASS|||7b35e349fc2ce53b3bfcd9ed461cd2a8|||MRVL|||Options Action: Marvell options pop into earnings
+2026-12-01T17:53:22+00:00|||PASS|||4dcad48f8e1649d0d3ef29758e00fa0f|||MRVL|||Marvell Stock Climbs Ahead of Q3 Earnings: What You Should Know
+2026-12-01T17:53:22+00:00|||PASS|||5bb971b548ebc3bf316cc04d212d663e|||MRVL|||Top Wall Street Forecasters Revamp Marvell Technology Expectations Ahead Of Q3 Earnings
+2026-12-01T17:53:30+00:00|||PASS|||cbd1280fadc7e1553172f03b45fe3c77|||TSM|||The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
+2026-12-01T17:53:31+00:00|||PASS|||525d51da1f5587bb59a3012687e8b8af|||TSM|||Can TSM's Revenues Withstand Stiff U.S. Export Control Pressures?
+2026-12-01T17:53:37+00:00|||PASS|||86a5d082fe4bffd632e3ba0b766fe77b|||ASX|||Aspeed and ASE sign long-term supply agreement
+2026-12-01T17:53:41+00:00|||PASS|||d81834b67d5b1a4ed8ae47c187c05964|||SNDK|||Sandisk Stock Hasn't Been This Cheap Since April. Is Now the Time to Buy?
+2026-12-01T17:53:47+00:00|||PASS|||8e2c9719f4a0f9b8633abf81c5cba431|||ASML|||ASML reports transactions under its current share buyback program
+2026-12-01T17:53:49+00:00|||PASS|||b7638aa5d225f8c4bb2f10c09f642a15|||AMAT|||Applied Materials: A $64 Billion Capacity Plan At 17x Earnings
+2026-12-01T17:54:03+00:00|||PASS|||dd8f3531239e50c5d4500055dfd27451|||AEHR|||Aehr Test Systems Receives First FOX-XP Production Wafer-Level Burn-In Order from OpenLight Photonics
+2026-12-01T17:54:06+00:00|||PASS|||3246a14c209c298bd27da049462f30ea|||AEIS|||Advanced Energy Industries (AEIS) Raises Guidance but Faces AI Sentiment Headwinds
+2026-12-01T17:54:21+00:00|||PASS|||7a7952d6813d135e227dd3a25a71cd12|||NOK|||Nokia selected by Neysa to scale AI infrastructure in India
+2026-12-01T17:54:22+00:00|||PASS|||951e0aa8039b666c92e67ddfbd661d9d|||NOK|||[News] Nokia Places Repeat Orders for AIXTRON’s InP Epitaxy Systems, with Deliveries Scheduled throughout 2027
+2026-12-01T17:54:37+00:00|||PASS|||8967eae699bb54fbf5286134308fd498|||ORCL|||Oracle Health chairman steps down
+2026-12-01T17:54:40+00:00|||PASS|||9eb2a86b8376f84ebf1bf268797bccd1|||CRWV|||CoreWeave, Nebius risk Nasdaq 100 delisting. Here’s why
+2026-12-01T17:54:44+00:00|||PASS|||e3cc9fb3021fa755416feb4f88e36fbe|||NBIS|||Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel
+2026-12-01T17:54:47+00:00|||PASS|||a2593eca832f5fbb81631c72da0836f4|||NBIS|||CoreWeave, Nebius risk Nasdaq 100 delisting. Here’s why
+2026-12-01T17:54:49+00:00|||PASS|||80f7003223f1135ae1d5f87367dc47d6|||CIFR|||Cipher Digital Soars 11% as Rival Core Scientific Lands $1.125 Billion Loan in “An Increasingly Selective Market”
+2026-12-01T17:54:52+00:00|||PASS|||c1cb5124d27420f3ed5c531edcef3409|||NOW|||Syndio Partners with ServiceNow to Turn Pay Transparency Requests Into a Routine HR ticket
+2026-12-01T17:54:55+00:00|||PASS|||c34cb8d01701efd74f1e98c99e4308e8|||SNOW|||Concurrence Launches Data and AI Platform on Snowflake Marketplace to Turn Healthcare Data into Better Patient Outcomes
+2026-12-01T17:55:05+00:00|||PASS|||15ed84eaa7a69c184bcf60de86303ea4|||ZS|||Zscaler's Pending Acquisition By CrowdStrike Is A Good Opportunity To Sell (NASDAQ:ZS)
+2026-12-01T17:55:05+00:00|||PASS|||360ea9e99be57381a3cabc39898cf28d|||ZS|||CrowdStrike-Zscaler acquisition puts channel consolidation in the spotlight
+2026-12-01T17:55:07+00:00|||PASS|||ab136e12a86dd986a3df35cb3b7a95ce|||OKTA|||Okta Stock Is Up 147% in a Brutal Year for Software. Earnings Must Be Stellar.
+2026-12-01T17:55:13+00:00|||PASS|||e200a173dca50b1590f1290fcf1165a2|||AKAM|||Akamai launches Agent Security to discover, govern and protect enterprise AI agents
+2026-12-01T17:55:16+00:00|||SENT|||8c1fcf170fe04b6aaf91beacc2c26b94|||RBRK|||Rubrik unveils AWS blast radius investigation tool for cloud security By Investing.com|||Rubrik 推出 AWS 爆炸半徑調查工具，強化雲端安全
+2026-12-01T17:55:36+00:00|||PASS|||8acc42217e16b6d3a04d24997d38fe8e|||SPCX|||Katie Stockton sees SpaceX merger hopes giving Tesla shares a boost
+2026-12-01T17:55:42+00:00|||SENT|||a48e1de6d9dcc35a7477c50da75db38b|||SPCX|||Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing|||Nvidia 與 SpaceX 合作開發軌道資料中心運算平台，名為 Space Computing
+2026-12-01T17:55:44+00:00|||PASS|||4c5920a7d204a0b214717aeef331a381|||SPCX|||Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says
+2026-12-01T17:55:45+00:00|||PASS|||5d2bb968bfafc2016c14c61950c59347|||SPCX|||Tesla–SpaceX Merger: Track the TSLA/SPCX Ratio on Investing.com Charts By Investing.com
+2026-12-01T17:55:47+00:00|||PASS|||989023bfeca34afe1dcaea2531861aa2|||SPCX|||A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk’s influence
+2026-12-01T17:55:47+00:00|||PASS|||e9d0ca1d9d4d4b6c6a5284b6a6ecaf0f|||SPCX|||Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX
+2026-12-01T17:55:48+00:00|||PASS|||8e96e565f8314deced88d620efe38e67|||SPCX|||Tesla-SpaceX merger talks: 3 key questions for investors
+2026-12-01T17:56:10+00:00|||SENT|||97fec78dea09e1c28c088435325c6b0d|||BE|||SpaceX plans 4.3GW of Bloom Energy fuel cells for US$24 billion Starbase compute site|||SpaceX 規劃為 US$24 billion 的 Starbase 運算據點採用 4.3GW 的 Bloom Energy 燃料電池
+2026-12-01T17:56:32+00:00|||PASS|||6830e634ebed8817051aab85ec51a3dd|||NEE|||Understanding the NextEra-Dominion merger
+2026-12-01T17:56:44+00:00|||PASS|||693e136b03afa59f678bc5314ff9850a|||LLY|||Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio
+2026-12-01T17:57:01+00:00|||PASS|||3ca0e53b4ae50244ce9bdd2264e06d6a|||OSCR|||Oscar Health at Piper Sandler conference: ACA strategy lifts outlook
+2026-12-01T17:57:09+00:00|||PASS|||3cedf7c2678d8dc4e3a6bb2322a9f8e5|||RSG|||Republic Business Credit Provides $10 Million E-Commerce ABL Facility to Powersports Parts Retailer
