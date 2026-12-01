@@ -74,6 +74,9 @@ WSJ_FEEDS = {
     "科技": "https://feeds.content.dowjones.io/public/rss/RSSWSJD",
     "經濟": "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed",
     "國際": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+    # 2026-12-01 使用者要求加回：房市可能影響建商、銀行；生活版有消費趨勢
+    "房地產": "https://feeds.content.dowjones.io/public/rss/latestnewsrealestate",
+    "生活": "https://feeds.content.dowjones.io/public/rss/RSSLifestyle",
 }
 # Google News 每次最多回 100 則，所以按版面分開查（整個 wsj.com 一天就超過 100 則）
 GOOGLE_SECTIONS = {
@@ -84,12 +87,14 @@ GOOGLE_SECTIONS = {
     "政治": "wsj.com/politics",
     "國際": "wsj.com/world",
     "健康醫藥": "wsj.com/health",
+    "房地產": "wsj.com/real-estate",
+    "生活": "wsj.com/lifestyle",
 }
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"}
 
 # ==================== 不用問 AI 就能丟掉的標題 ====================
-# 評論、每日行情整理、電子報、版面首頁、生活版
+# 評論、每日行情整理、電子報、版面首頁、藝文運動
 JUNK_TITLE_PATTERNS = [
     r"^opinion\s*\|",
     r"\|\s*opinion\b",
@@ -122,8 +127,9 @@ def is_market_move(title):
     return re.search(MARKET_MOVE_RE, t) is not None and re.search(MARKET_MOVE_OVERRIDE, t) is None
 
 
-JUNK_URL_PARTS = ["/opinion/", "/lifestyle/", "/arts-culture/", "/style/", "/sports/",
-                  "/real-estate/", "/personal-finance/", "/buyside/", "/puzzles/", "/livecoverage/"]
+# 房地產（/real-estate/）、生活（/lifestyle/）2026-12-01 使用者要求加回，交給 AI 篩
+JUNK_URL_PARTS = ["/opinion/", "/arts-culture/", "/style/", "/sports/",
+                  "/personal-finance/", "/buyside/", "/puzzles/", "/livecoverage/"]
 
 
 def is_junk(title, url):
@@ -596,7 +602,7 @@ def send_health(state, log_rows, failed, total_sources, alert_reason=""):
     lines = [
         f"過去 24 小時看過的新標題：{len(recent)} 則",
         f"推成卡片：{count['SENT']} 則；併在清單卡：{count['LIST']} 則",
-        f"AI 判定不夠重要：{count['PASS']} 則；程式直接略過（評論、生活版、行情整理）：{count['JUNK']} 則",
+        f"AI 判定不夠重要：{count['PASS']} 則；程式直接略過（評論、藝文運動、行情整理）：{count['JUNK']} 則",
         f"和已推過的重複：{count['DUP']} 則；新聞雷達已推過：{count['NEWSDUP']} 則",
         f"本輪來源：{total_sources - len(failed)}/{total_sources} 個正常" + (f"（失敗：{'、'.join(failed)}）" if failed else ""),
         f"AI 判讀由誰完成（本輪）：Claude（{mn.CLAUDE_MODEL}）{mn.AI_USAGE['claude']} 次，"
@@ -654,7 +660,7 @@ def main():
             record(it, "JUNK")
         else:
             to_ai.append(it)
-    print(f"🧹 程式直接略過 {len(fresh) - len(to_ai)} 則（評論、生活版、每日行情漲跌、版面首頁），送 AI {len(to_ai)} 則", flush=True)
+    print(f"🧹 程式直接略過 {len(fresh) - len(to_ai)} 則（評論、藝文運動、每日行情漲跌、版面首頁），送 AI {len(to_ai)} 則", flush=True)
 
     # 2. AI 整批評分
     recent_pushed = [r["title"] for r in sorted(log_rows, key=lambda r: r["time"], reverse=True)
