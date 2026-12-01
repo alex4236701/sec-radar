@@ -69,3 +69,10 @@
 2026-12-01T20:02:12+00:00|||SENT|||b4ede58df67577daa79b296a49ee6500|||4|||GOOGL,AMD|||Waymo Picks AMD Chips to Power Autonomous Ride-Hailing Fleet|||Waymo 選用 AMD 晶片驅動自動駕駛叫車車隊
 2026-12-01T20:02:12+00:00|||SENT|||8f5fc7bf245a248f92585c462b79097c|||4|||MU|||Micron CEO Still Sees Memory Crunch Lasting Through 2028|||美光執行長：記憶體供給吃緊將持續到 2028 年
 2026-12-01T20:02:12+00:00|||SENT|||c37866d0fb25e8b4025a0f7f195087a6|||4||||||Bets For Faster Fed Rate Hikes Keep Dollar Supported|||市場押注聯準會更快升息，美元獲支撐
+2026-12-01T20:45:30+00:00|||JUNK|||fea0cfc58c7ada2f9d611ad434c906ae|||||||||Markets & Finance|||
+2026-12-01T20:45:30+00:00|||JUNK|||3b7665e3b3b79ef7b994ad9f6c80f175|||||||||It's Prime Time for Charity Scams. Here's How to Spot Them.|||
+2026-12-01T20:45:30+00:00|||JUNK|||de9b967d230397220296d849af5f5466|||||||||Oil Futures Rise as Middle East Tensions Persist|||
+2026-12-01T20:45:30+00:00|||PASS|||8b04c5165a379d46d3a86cdb19b747ef|||1-2||||||Why Karl Marx's Ideas Are Making a Comeback in Europe|||
+2026-12-01T20:45:30+00:00|||PASS|||cf6729038cdbf3a674bda41bf5025f67|||1-2||||||The Countryside Renovation That Brought Her 1930s Estate Back to the 17th Century|||
+2026-12-01T20:45:30+00:00|||PASS|||af735618383671622c56d3541450d545|||1-2||||||U.N. Maritime Group Delays Green Shipping Rules, Again|||
+2026-12-01T20:45:30+00:00|||SENT|||c85e1e96b559afe8eccec80ef3cd40e8|||3|||GOOGL|||Google's AI School Push Runs Into Growing Backlash|||Google 推動 AI 進校園遭反彈，「AI 模式」搜尋面臨新集體訴訟

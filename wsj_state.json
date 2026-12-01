@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-01",
- "pending": [
-  {
-   "fp": "c85e1e96b559afe8eccec80ef3cd40e8",
-   "title": "Google's AI School Push Runs Into Growing Backlash",
-   "url": "https://www.wsj.com/tech/ai/googles-ai-school-push-runs-into-growing-backlash-ab1157f7?mod=rss_Technology",
-   "time": "2026-12-01T19:04:00+00:00",
-   "summary": "A new class-action suit over “AI Mode” search and other tools joins an intensifying outcry from schools, policymakers and employees.",
-   "section": "科技",
-   "exclusive": false,
-   "tracked": [
-    "GOOGL"
-   ],
-   "ai": {
-    "id": 3,
-    "score": 3,
-    "dup": false,
-    "category": "公司",
-    "direction": "利空",
-    "zh": "Google 推動 AI 進校園遭反彈，「AI 模式」搜尋面臨新集體訴訟",
-    "why": "Google 的 AI 產品面臨新的集體訴訟與學校、政策制定者及員工的批評，監管與法律風險上升。",
-    "impact": "Google 母公司 Alphabet、AI 教育相關產業",
-    "tickers": [
-     "GOOGL"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
