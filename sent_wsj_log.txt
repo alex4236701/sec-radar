@@ -76,3 +76,13 @@
 2026-12-01T20:45:30+00:00|||PASS|||cf6729038cdbf3a674bda41bf5025f67|||1-2||||||The Countryside Renovation That Brought Her 1930s Estate Back to the 17th Century|||
 2026-12-01T20:45:30+00:00|||PASS|||af735618383671622c56d3541450d545|||1-2||||||U.N. Maritime Group Delays Green Shipping Rules, Again|||
 2026-12-01T20:45:30+00:00|||SENT|||c85e1e96b559afe8eccec80ef3cd40e8|||3|||GOOGL|||Google's AI School Push Runs Into Growing Backlash|||Google 推動 AI 進校園遭反彈，「AI 模式」搜尋面臨新集體訴訟
+2026-12-01T21:45:41+00:00|||JUNK|||0f220abd13d2bfbfb99711c13f0c2a82|||||||||U.S. Natural Gas Futures Gain on Colder Weather Forecasts|||
+2026-12-01T21:45:41+00:00|||JUNK|||2c2f006e81552dfd5c1d7d3b00ae0ae7|||||||||Oil Futures Gain as Market Adds Back Middle East Risk Premium|||
+2026-12-01T21:45:41+00:00|||JUNK|||6b7eb8348e3e1c25f3bdce635fe5a755|||||||||U.S. Stocks Rise on Continued AI Strength|||
+2026-12-01T21:45:41+00:00|||JUNK|||656afab9d82a7a44515c57c7ea718cbf|||||||||Treasury Yields Rise Ahead of Expected Decline in Jobs|||
+2026-12-01T21:45:41+00:00|||JUNK|||b27f6d11a96d30409e97f511a5efb698|||||||||Jensen Speaks|||
+2026-12-01T21:45:41+00:00|||PASS|||1190b895f0b04d499b0c78f20c59f429|||3||||||Americans Are More Exposed to the Stock Market Than Ever Before|||美國人持有股市的比重創歷史新高
+2026-12-01T21:45:41+00:00|||PASS|||5aa0312a685327aa00025f4739b3629d|||3||||||MTU Aero Engines Sees Revenue Surging by 2030 on Aviation, Defense Demand|||MTU航空發動機預期2030年前營收大幅成長，受航空與國防需求帶動
+2026-12-01T21:45:41+00:00|||PASS|||a9047439b1e01f5a9896a3ae38676c48|||3||||||These Technical Measures Warned of Stock Market Whiplash|||這些技術指標早已預警股市劇烈震盪
+2026-12-01T21:45:41+00:00|||DUP|||4224afa7e21ccb81ad852b140f6e9f3a|||4|||OKTA|||Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up|||Okta營收成長、AI產品放量，上調財測
+2026-12-01T21:45:41+00:00|||SENT|||dc542d3199b452c333f724142ce40d5c|||4||||||OpenAI's IPO Countdown Clock Is Ticking|||OpenAI的IPO倒數計時已經啟動
