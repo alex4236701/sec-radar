@@ -1058,3 +1058,27 @@
 2026-12-01T17:56:44+00:00|||PASS|||693e136b03afa59f678bc5314ff9850a|||LLY|||Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio
 2026-12-01T17:57:01+00:00|||PASS|||3ca0e53b4ae50244ce9bdd2264e06d6a|||OSCR|||Oscar Health at Piper Sandler conference: ACA strategy lifts outlook
 2026-12-01T17:57:09+00:00|||PASS|||3cedf7c2678d8dc4e3a6bb2322a9f8e5|||RSG|||Republic Business Credit Provides $10 Million E-Commerce ABL Facility to Powersports Parts Retailer
+2026-12-01T20:30:59+00:00|||SENT|||21265158d08410dc7b63a3b04c792cbd|||MU|||Micron Technology Sees Tighter Memory Supply Through 2028, Plans Buyback Restart|||Micron Technology 預期記憶體供應到 2028 年都偏緊，並計畫重啟庫藏股買回
+2026-12-01T20:31:26+00:00|||PASS|||772f3f1ae7a44492daa367f88974d341|||OUST|||Ex-NBA Owner Sues Real Estate Partners Over ‘Crown Jewel’ Ouster
+2026-12-01T20:31:29+00:00|||PASS|||bf831a235db516ff014ca54ca23ef179|||VSH|||Vishay Intertechnology Time Lag and Long Time Lag Thin Film Chip Fuses Provide Protection from 0.40 A to 7.00 A
+2026-12-01T20:32:20+00:00|||PASS|||a602c2e57f581850c1dbdd84ffb8e3e8|||MSFT|||Microsoft’s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric
+2026-12-01T20:32:23+00:00|||PASS|||79f4d4a1c85b4141edc642ac86103292|||AMZN|||Perplexity fends off some claims in Amazon lawsuit over AI shopping agents
+2026-12-01T20:32:26+00:00|||PASS|||952164123a9129e675bb0ba20abb6aeb|||AAPL|||Apple Booked a Record $479 Billion Year. Now Memory Chips Threaten Its 48.8% Gross Margin
+2026-12-01T20:32:28+00:00|||PASS|||121ab705c8ec6fd011f4750e99cb2d62|||TSLA|||Tesla Deserves No SpaceX Takeover Premium, Expert Says - Tesla (NASDAQ:TSLA)
+2026-12-01T20:32:31+00:00|||PASS|||c7bb06966ac15c3e0fdd269652513bef|||TSLA|||A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk’s influence
+2026-12-01T20:32:35+00:00|||PASS|||f3318ce2cadc7131a495e3b064e4c900|||TSLA|||Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report
+2026-12-01T20:32:36+00:00|||PASS|||1e0d3ff3c4c11dab7a350ce50062acbb|||TSLA|||Tesla-SpaceX merger talks: 3 key questions for investors
+2026-12-01T20:32:37+00:00|||PASS|||f1e2b927c040ba6ccdde8e3e5a353143|||TSLA|||SpaceX Stock Is Falling and a Merger With Tesla Is on the Horizon. Is Now the Time to Buy?
+2026-12-01T20:32:37+00:00|||PASS|||c7f6fa28cb28d7c2a74d68e377893e5e|||TSLA|||Tesla and SpaceX Stocks Rise on Merger Chatter. Be Careful What You Wish For.
+2026-12-01T20:32:38+00:00|||PASS|||178934722d0e07395ba802ab97d0d469|||TSLA|||The SpaceX-Tesla Merger Could Happen This Year. 4 Questions Investors Need Answered.
+2026-12-01T20:32:39+00:00|||PASS|||75389b02da2a3c5bb5068bc594bf4cf0|||TSLA|||Tesla stock rises, SpaceX shares slip as merger talks advance
+2026-12-01T20:32:42+00:00|||PASS|||d26d3fe30bda083a3c7b3acca78231d8|||AMD|||AMD at UBS tech and ai conference: ai demand lifts outlook By Investing.com
+2026-12-01T20:32:46+00:00|||PASS|||92b01f5976e23ab076895476aad69cb7|||ARM|||JPEG Trading Doubles Down on Crypto, Plans to Deploy $50 Million Through Its Venture Arm in 2027
+2026-12-01T20:32:49+00:00|||PASS|||83513d3c4dddc913464a218c43d3c056|||INTC|||Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4 — chips are 'arriving soon,' expected to be revealed in January
+2026-12-01T20:32:56+00:00|||PASS|||b8c2b26f60f1d158f8d5d29f63e91279|||SKHY|||SK hynix: An $800 Billion AI Reckoning Is Coming (NASDAQ:SKHY)
+2026-12-01T20:33:52+00:00|||PASS|||bbc01d003fa793a52bffb3751e864674|||CRM|||Julia Spina sees an opportunity to play Salesforce into earnings
+2026-12-01T20:33:56+00:00|||PASS|||d234d4b8780a0987cd34b921d9fa7ac3|||IBM|||Former IBM employee drops trade-secret lawsuit against company
+2026-12-01T20:34:28+00:00|||PASS|||708a2a1cfb38acd0ca4050cea1b65ec6|||RKLB|||Rocket Lab’s $3.57 Billion Opportunity Could Make 2027 a Defining Year for Investors
+2026-12-01T20:34:44+00:00|||PASS|||af567fc12578c9be797d6f2f76988b08|||BE|||Bloom Energy’s SpaceX Opportunity Could Exceed $11 Billion in Value
+2026-12-01T20:35:04+00:00|||PASS|||defab47e3e23ad19425718239e42d8e8|||DUK|||Duke Energy Indiana requests $431M rate hike for coal plants, grid upgrades
+2026-12-01T20:35:15+00:00|||PASS|||290ad26c283ac605bd1163e062e7d653|||COIN|||Coinbase upgraded to Buy at Jefferies as it shifts to an 'everything exchange' (COIN:NASDAQ)
