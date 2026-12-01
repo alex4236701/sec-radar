@@ -41,10 +41,16 @@ WSJ_WEBHOOK_URL = (os.environ.get("WSJ_WEBHOOK_URL") or "").strip()
 LOG_FILE = "sent_wsj_log.txt"       # 每則看過的標題與結果（推了、不推、重複）
 STATE_FILE = "wsj_state.json"       # 等待中的星號新聞、上次警報時間、每日回報日期
 
-# 這支只看標題評重要性，預設用最便宜的 Claude Haiku 5.5（輸入 0.1、輸出 0.5 美元／百萬 token），每月約 0.5 美元
-# 覺得它挑得不準，在 GitHub Secrets 新增 WSJ_CLAUDE_MODEL = claude-sonnet-5-5（判斷較好，費用約 20 倍，每月約 5 到 7 美元）
-# 這個設定只影響這支，不影響新聞雷達；Claude 失敗時一樣自動改用 OpenAI 備援
-mn.CLAUDE_MODEL = (os.environ.get("WSJ_CLAUDE_MODEL") or "").strip() or "claude-haiku-5-5"
+# 這支用的 Claude 模型（2026-12-01 使用者指定改用 Sonnet 5.5）：
+#   "claude-sonnet-5-5"  目前使用。判斷力好，輸入 2、輸出 10 美元／百萬 token，每月約 5 到 7 美元
+#   "claude-haiku-5-5"   最便宜，輸入 0.1、輸出 0.5，每月約 0.5 美元，判斷力比 Sonnet 差一些
+# 也可以在 GitHub Secrets 新增 WSJ_CLAUDE_MODEL 來覆蓋，不必改檔案；只影響這支，不影響新聞雷達
+mn.CLAUDE_MODEL = (os.environ.get("WSJ_CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-5"
+
+
+def thinking_off_setting(model):
+    """關掉「思考」的寫法每個模型不同：Sonnet 5.5 用 between_tools，其他用 disabled"""
+    return {"type": "between_tools"} if "sonnet-5-5" in model else {"type": "disabled"}
 
 # ==================== 可調整參數 ====================
 WINDOW_HOURS = 8                # 只看最近幾小時內發布的標題（每小時跑一次，留緩衝給 GitHub 排程延遲）
@@ -361,7 +367,7 @@ def wsj_claude_json(system_text, user_text):
     這支自己的 Claude 呼叫（2026-12-01 加）。
     新聞雷達共用的呼叫沒有關掉「思考」，Haiku 5.5 預設會先思考，把 1024 的回覆額度用光、
     一個字都沒回（第一次上線的「Claude 回覆格式不對」就是這個）。這裡關掉思考、放寬回覆上限、
-    不帶 temperature（Haiku 5.5 不收）。換成不能關思考的模型時，自動改成讓它思考並給更多額度。
+    不帶 temperature（Haiku 5.5、Sonnet 5.5 都不收）。換成不能關思考的模型時，自動改成讓它思考並給更多額度。
     失敗回傳 None，交給 OpenAI 備援。
     """
     st = mn.CLAUDE_STATE
@@ -373,7 +379,7 @@ def wsj_claude_json(system_text, user_text):
     payload = {
         "model": mn.CLAUDE_MODEL,
         "max_tokens": WSJ_CLAUDE_MAX_TOKENS,
-        "thinking": {"type": "disabled"},
+        "thinking": thinking_off_setting(mn.CLAUDE_MODEL),
         "system": [{"type": "text", "text": system_text, "cache_control": {"type": "ephemeral"}}],
         "messages": [{"role": "user", "content": user_text + "\n\n（請只輸出一個 JSON 物件，不要加任何說明文字或程式碼框。）"}],
     }

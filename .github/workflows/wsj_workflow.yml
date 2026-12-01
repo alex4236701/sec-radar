@@ -45,7 +45,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
-          # 可選：這支預設用最便宜的 claude-haiku-5-5；想換成判斷較好的模型時，新增 WSJ_CLAUDE_MODEL（例如 claude-sonnet-5-5）
+          # 可選：這支預設用 claude-sonnet-5-5；想省錢改回最便宜的模型時，新增 WSJ_CLAUDE_MODEL（例如 claude-haiku-5-5）
           WSJ_CLAUDE_MODEL: ${{ secrets.WSJ_CLAUDE_MODEL }}
         run: |
           python monitor_wsj.py
