@@ -95,6 +95,27 @@ JUNK_TITLE_PATTERNS = [
     r"\b\d+\s+(?:best|books|movies|shows|gifts)\b",
     r"\bbest (?:movies|tv shows|books|gifts|restaurants|wines?)\b",
 ]
+# 每日行情描述：「股市／期貨／油價／金價／殖利率／匯率 漲跌」，標題沒有戰爭、制裁、關稅這類真正的原因字眼就略過
+MARKET_MOVE_RE = (
+    r"^(?:u\.s\.\s+|asian\s+|european\s+|global\s+|china\s+|japan(?:ese)?\s+)?"
+    r"(?:stocks?|stock\s+futures|futures|shares|dow|s&p\s*500|nasdaq|markets?|oil(?:\s+futures)?|oil\s+prices|crude|brent|gold(?:\s+futures)?|"
+    r"silver|copper|natural[\s-]gas(?:\s+futures)?|treasury\s+yields?|treasurys?|bond\s+yields?|yields?|gilt\s+yields?|"
+    r"dollar|u\.s\.\s+dollar|euro|yen|sterling|pound|bitcoin|cryptos?|grains?|wheat|corn|soybeans?)\b"
+    r"[^|]{0,40}?\b(?:rise|rises|rose|fall|falls|fell|gain|gains|slip|slips|edge|edges|climb|climbs|drop|drops|"
+    r"settle|settles|extend|extends|hold|holds|pare|pares|mixed|steady|higher|lower|jump|jumps|decline|declines|"
+    r"rally|rallies|retreat|retreats|advance|advances|rebound|rebounds|narrow|narrows|wobble|wobbles)\b"
+)
+MARKET_MOVE_OVERRIDE = (
+    r"\b(?:war|attack|attacks|strike|strikes|sanction|sanctions|tariff|tariffs|ban|bans|embargo|invasion|crash|"
+    r"plunge|plunges|record|emergency|default|shutdown|downgrade|halt|halts|collapse|panic|selloff|sell-off|rout)\b"
+)
+
+
+def is_market_move(title):
+    t = title.lower()
+    return re.search(MARKET_MOVE_RE, t) is not None and re.search(MARKET_MOVE_OVERRIDE, t) is None
+
+
 JUNK_URL_PARTS = ["/opinion/", "/lifestyle/", "/arts-culture/", "/style/", "/sports/",
                   "/real-estate/", "/personal-finance/", "/buyside/", "/puzzles/", "/livecoverage/"]
 
@@ -104,6 +125,8 @@ def is_junk(title, url):
     if any(re.search(p, t) for p in JUNK_TITLE_PATTERNS):
         return True
     if any(part in (url or "").lower() for part in JUNK_URL_PARTS):
+        return True
+    if is_market_move(title):
         return True
     # 版面首頁（例如「Media」「C-Suite」「Business」）只有一兩個字
     if len(re.findall(r"[A-Za-z0-9’']+", title)) <= 2:
@@ -330,6 +353,92 @@ WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一
 沒有 3 分以上的標題時輸出 {"items": []}"""
 
 
+WSJ_CLAUDE_MAX_TOKENS = 4096    # 一批 25 則標題的回覆上限（只輸出 3 分以上的，通常一兩千就夠）
+
+
+def wsj_claude_json(system_text, user_text):
+    """
+    這支自己的 Claude 呼叫（2026-12-01 加）。
+    新聞雷達共用的呼叫沒有關掉「思考」，Haiku 5.5 預設會先思考，把 1024 的回覆額度用光、
+    一個字都沒回（第一次上線的「Claude 回覆格式不對」就是這個）。這裡關掉思考、放寬回覆上限、
+    不帶 temperature（Haiku 5.5 不收）。換成不能關思考的模型時，自動改成讓它思考並給更多額度。
+    失敗回傳 None，交給 OpenAI 備援。
+    """
+    st = mn.CLAUDE_STATE
+    if not mn.ANTHROPIC_API_KEY:
+        st["fatal"] = st["last_error"] = "沒有設定 ANTHROPIC_API_KEY"
+        return None
+    if st["fatal"]:
+        return None
+    payload = {
+        "model": mn.CLAUDE_MODEL,
+        "max_tokens": WSJ_CLAUDE_MAX_TOKENS,
+        "thinking": {"type": "disabled"},
+        "system": [{"type": "text", "text": system_text, "cache_control": {"type": "ephemeral"}}],
+        "messages": [{"role": "user", "content": user_text + "\n\n（請只輸出一個 JSON 物件，不要加任何說明文字或程式碼框。）"}],
+    }
+    headers = {"x-api-key": mn.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01",
+               "content-type": "application/json"}
+    tries = 0
+    while tries < 3:
+        tries += 1
+        try:
+            res = requests.post("https://api.anthropic.com/v1/messages", headers=headers, json=payload, timeout=90)
+            try:
+                data = res.json()
+            except Exception:
+                data = {}
+            if res.status_code != 200 or data.get("type") == "error":
+                err = data.get("error", {}) if isinstance(data, dict) else {}
+                lower = str(err.get("message", "") if isinstance(err, dict) else err).lower()
+                # 這個模型不能關思考：改成讓它思考，回覆上限加大，不算一次失敗
+                if res.status_code == 400 and "thinking" in lower and "thinking" in payload:
+                    payload.pop("thinking")
+                    payload["max_tokens"] = 16000
+                    tries -= 1
+                    print(f"      ℹ️ [Claude {mn.CLAUDE_MODEL} 不能關思考] 改成允許思考後重試", flush=True)
+                    continue
+                reason, fatal = mn.explain_claude_error(res.status_code, data, res.text)
+                st["last_error"] = reason
+                if fatal:
+                    st["fatal"] = reason
+                    print(f"      🛑 [Claude] {reason}", flush=True)
+                    return None
+                print(f"      ⚠️ [Claude] {reason}，稍後重試", flush=True)
+                time.sleep(3 * tries)
+                continue
+            text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text").strip()
+            m = re.search(r"\{[\s\S]*\}", text)
+            if m:
+                return m.group(0)
+            stop = data.get("stop_reason")
+            st["last_error"] = f"Claude 沒有回 JSON（結束原因 {stop}）：{text[:60]}"
+            print(f"      ⚠️ [Claude 沒有回 JSON] 結束原因 {stop}；{text[:100]}", flush=True)
+            if stop == "max_tokens" and payload["max_tokens"] < 16000:
+                payload["max_tokens"] = 16000
+        except Exception as e:
+            st["last_error"] = f"連不上 Claude 或逾時：{str(e)[:100]}"
+            print(f"      ⚠️ [Claude 呼叫異常] {e}", flush=True)
+            time.sleep(2)
+    return None
+
+
+def wsj_ai_json(system_text, user_text):
+    """先用 Claude（關掉思考），失敗再用新聞雷達的 OpenAI 備援"""
+    if mn.ANTHROPIC_API_KEY and not mn.CLAUDE_STATE["fatal"]:
+        content = wsj_claude_json(system_text, user_text)
+        if content is not None:
+            mn.AI_USAGE["claude"] += 1
+            return content
+        if mn.OPENAI_API_KEY:
+            print(f"      ↪️ [改用 OpenAI 備援 {mn.OPENAI_MODEL}]", flush=True)
+    content = mn.openai_chat_json([{"role": "system", "content": system_text},
+                                   {"role": "user", "content": user_text}], temperature=0.1)
+    if content is not None:
+        mn.AI_USAGE["openai"] += 1
+    return content
+
+
 def ai_judge(batch, recent_pushed):
     """整批送 AI。回傳 {id: 結果}；AI 失敗回傳 None（這批不寫紀錄，下一輪重試）"""
     lines = []
@@ -341,8 +450,7 @@ def ai_judge(batch, recent_pushed):
     recent = "\n".join(f"- {t}" for t in recent_pushed) or "（無）"
     user = (f"【最近 24 小時已推過的標題】\n{recent}\n\n"
             f"【這次要判讀的華爾街日報標題，共 {len(batch)} 則】\n" + "\n".join(lines))
-    content = mn.ai_chat_json([{"role": "system", "content": WSJ_SYSTEM_PROMPT},
-                               {"role": "user", "content": user}], temperature=0.1)
+    content = wsj_ai_json(WSJ_SYSTEM_PROMPT, user)
     if content is None:
         return None
     try:
@@ -540,7 +648,7 @@ def main():
             record(it, "JUNK")
         else:
             to_ai.append(it)
-    print(f"🧹 程式直接略過 {len(fresh) - len(to_ai)} 則（評論、生活版、行情整理、版面首頁），送 AI {len(to_ai)} 則", flush=True)
+    print(f"🧹 程式直接略過 {len(fresh) - len(to_ai)} 則（評論、生活版、每日行情漲跌、版面首頁），送 AI {len(to_ai)} 則", flush=True)
 
     # 2. AI 整批評分
     recent_pushed = [r["title"] for r in sorted(log_rows, key=lambda r: r["time"], reverse=True)
