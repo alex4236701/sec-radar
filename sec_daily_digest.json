@@ -54,5 +54,29 @@
   "text": "Form 144 內部人預告賣股：Bushi David Michael（高階主管），1,295 股（佔總股數 0.000%），約 $10,341",
   "ticker": "USAR",
   "url": "https://www.sec.gov/Archives/edgar/data/1970622/000195917326008514/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "CRDO",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "SCHEDULE 13G",
+  "holding": false,
+  "text": "13G 被動型持股超過 5%：JANE STREET GROUP, LLC，持股 5.80%",
+  "ticker": "NBIS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000159588826000174/xslSCHEDULE_13G_X02/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：SUZANNE MCBRIDE（高階主管、董事），5,038 股（佔總股數 0.005%），約 $231,168，依 08/19/2026 採用的 10b5-1 售股計畫",
+  "ticker": "IRDM",
+  "url": "https://www.sec.gov/Archives/edgar/data/1418819/000195004726011767/xsl144X01/primary_doc.xml"
  }
 ]

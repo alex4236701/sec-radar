@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-02
-@@AI|||2026-12-02|||3
+@@AI|||2026-12-02|||7
 0001193125-26-442515|||2026-11-02|||SENT|||GOOGL|||留意｜【公司發債】|||https://www.sec.gov/Archives/edgar/data/1652044/000119312526442515/d125079d424b5.htm
 0001193125-26-442717|||2026-11-02|||SENT|||MRVL|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm
 0001193125-26-442714|||2026-11-02|||SENT|||MRVL|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187d8k.htm
@@ -1634,3 +1634,15 @@
 0001973251-26-000045|||2026-12-02|||DIGEST|||ALAB|||144 Form 144 內部人預告賣股：Dyckerhoff Stefan A（關係人），12,499 股（佔總股數 0.007%），約 $2.56M，依 12/01/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1736297/000197325126000045/xsl144X01/primary_doc.xml
 0001959173-26-008514|||2026-12-02|||DIGEST|||USAR|||144 Form 144 內部人預告賣股：Bushi David Michael（高階主管），1,295 股（佔總股數 0.000%），約 $10,341|||https://www.sec.gov/Archives/edgar/data/1970622/000195917326008514/xsl144X01/primary_doc.xml
 0000753308-26-000090|||2026-12-02|||SKIP|||NEE|||8-K
+0001628280-26-076748|||2026-12-02|||DIGEST|||CRDO|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm
+0001595888-26-000174|||2026-12-02|||DIGEST|||NBIS|||SCHEDULE 13G 13G 被動型持股超過 5%：JANE STREET GROUP, LLC，持股 5.80%|||https://www.sec.gov/Archives/edgar/data/1513845/000159588826000174/xslSCHEDULE_13G_X02/primary_doc.xml
+0001108524-26-000258|||2026-12-02|||SENT|||CRM|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm
+0001628280-26-076732|||2026-12-02|||SENT|||SNOW|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm
+0001640147-26-000046|||2026-12-02|||SENT|||SNOW|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/snow-20261202.htm
+0001193125-26-485185|||2026-12-02|||SENT|||ZETA|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1851003/000119312526485185/zeta-20261202.htm
+0001405026-26-000051|||2026-12-02|||SKIP|||BAND|||4
+0002001011-26-000160|||2026-12-02|||SKIP|||RKLB|||4
+0001950047-26-011767|||2026-12-02|||DIGEST|||IRDM|||144 Form 144 內部人預告賣股：SUZANNE MCBRIDE（高階主管、董事），5,038 股（佔總股數 0.005%），約 $231,168，依 08/19/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1418819/000195004726011767/xsl144X01/primary_doc.xml
+0001628280-26-076746|||2026-12-02|||SKIP|||TLN|||4
+0001628280-26-076744|||2026-12-02|||SKIP|||TLN|||4
+0001724605-26-000009|||2026-12-02|||SKIP|||LLY|||4
