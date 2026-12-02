@@ -1646,3 +1646,24 @@
 0001628280-26-076746|||2026-12-02|||SKIP|||TLN|||4
 0001628280-26-076744|||2026-12-02|||SKIP|||TLN|||4
 0001724605-26-000009|||2026-12-02|||SKIP|||LLY|||4
+0001950047-26-011798|||2026-12-02|||DIGEST|||STX|||144 Form 144 內部人預告賣股：JAMES LEE（高階主管），450 股（佔總股數 0.000%），約 $267,142，依 09/02/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1137789/000195004726011798/xsl144X01/primary_doc.xml
+0002009110-26-000013|||2026-12-02|||SKIP|||ADI|||4
+0001561550-26-000344|||2026-12-02|||DIGEST|||DDOG|||144 Form 144 內部人預告賣股：Sean Michael Walters（高階主管），13,171 股（佔總股數 0.004%），約 $2.20M|||https://www.sec.gov/Archives/edgar/data/1561550/000156155026000344/xsl144X01/primary_doc.xml
+0001561550-26-000343|||2026-12-02|||DIGEST|||DDOG|||144 Form 144 內部人預告賣股：Kerry Acocella（高階主管），7,126 股（佔總股數 0.002%），約 $1.19M|||https://www.sec.gov/Archives/edgar/data/1561550/000156155026000343/xsl144X01/primary_doc.xml
+0001561550-26-000342|||2026-12-02|||DIGEST|||DDOG|||144 Form 144 內部人預告賣股：David Galloreese（高階主管），4,626 股（佔總股數 0.001%），約 $772,542|||https://www.sec.gov/Archives/edgar/data/1561550/000156155026000342/xsl144X01/primary_doc.xml
+0001561550-26-000341|||2026-12-02|||DIGEST|||DDOG|||144 Form 144 內部人預告賣股：Adam Blitzer（高階主管），13,400 股（佔總股數 0.004%），約 $2.24M|||https://www.sec.gov/Archives/edgar/data/1561550/000156155026000341/xsl144X01/primary_doc.xml
+0001561550-26-000340|||2026-12-02|||DIGEST|||DDOG|||144 Form 144 內部人預告賣股：Alexis Le-Quoc（董事、高階主管），21,123 股（佔總股數 0.006%），約 $3.53M|||https://www.sec.gov/Archives/edgar/data/1561550/000156155026000340/xsl144X01/primary_doc.xml
+0001561550-26-000339|||2026-12-02|||DIGEST|||DDOG|||144 Form 144 內部人預告賣股：Yanbing Li（高階主管），10,873 股（佔總股數 0.003%），約 $1.82M|||https://www.sec.gov/Archives/edgar/data/1561550/000156155026000339/xsl144X01/primary_doc.xml
+0001561550-26-000338|||2026-12-02|||DIGEST|||DDOG|||144 Form 144 內部人預告賣股：Olivier Pomel（董事、高階主管），25,548 股（佔總股數 0.008%），約 $4.27M|||https://www.sec.gov/Archives/edgar/data/1561550/000156155026000338/xsl144X01/primary_doc.xml
+0001561550-26-000337|||2026-12-02|||DIGEST|||DDOG|||144 Form 144 內部人預告賣股：David Obstler（高階主管），16,033 股（佔總股數 0.005%），約 $2.68M|||https://www.sec.gov/Archives/edgar/data/1561550/000156155026000337/xsl144X01/primary_doc.xml
+0001493152-26-055018|||2026-12-02|||SKIP|||PANW|||4
+0001219231-26-000010|||2026-12-02|||SKIP|||PANW|||4
+0001713683-26-000257|||2026-12-02|||DIGEST|||ZS|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm
+0001207433-26-000026|||2026-12-02|||SKIP|||RBRK|||4
+0001968582-26-001216|||2026-12-02|||DIGEST|||BAND|||144 Form 144 內部人預告賣股：Kade Ross（高階主管），4,000 股（佔總股數 0.013%），約 $163,520，依 11/24/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1514416/000196858226001216/xsl144X01/primary_doc.xml
+0001950047-26-011811|||2026-12-02|||DIGEST|||IRDM|||144 Form 144 內部人預告賣股：KATHLEEN MORGAN（高階主管），2,752 股（佔總股數 0.003%），約 $125,711，依 08/17/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1418819/000195004726011811/xsl144X01/primary_doc.xml
+0001950047-26-011784|||2026-12-02|||DIGEST|||EVRG|||144 Form 144 內部人預告賣股：JAMES SCAROLA（董事），2,311 股（佔總股數 0.001%），約 $204,358|||https://www.sec.gov/Archives/edgar/data/1711269/000195004726011784/xsl144X01/primary_doc.xml
+0001959173-26-008526|||2026-12-02|||DIGEST|||TMO|||144 Form 144 內部人預告賣股：CASPER MARC N（高階主管、董事），10,000 股（佔總股數 0.003%），約 $7.01M，依 04/27/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/97745/000195917326008526/xsl144X01/primary_doc.xml
+0000064803-26-000145|||2026-12-02|||SKIP|||CVS|||4
+0000064803-26-000143|||2026-12-02|||SKIP|||CVS|||4
+0000064803-26-000141|||2026-12-02|||SKIP|||CVS|||4

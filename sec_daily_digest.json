@@ -78,5 +78,117 @@
   "text": "Form 144 內部人預告賣股：SUZANNE MCBRIDE（高階主管、董事），5,038 股（佔總股數 0.005%），約 $231,168，依 08/19/2026 採用的 10b5-1 售股計畫",
   "ticker": "IRDM",
   "url": "https://www.sec.gov/Archives/edgar/data/1418819/000195004726011767/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JAMES LEE（高階主管），450 股（佔總股數 0.000%），約 $267,142，依 09/02/2026 採用的 10b5-1 售股計畫",
+  "ticker": "STX",
+  "url": "https://www.sec.gov/Archives/edgar/data/1137789/000195004726011798/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Sean Michael Walters（高階主管），13,171 股（佔總股數 0.004%），約 $2.20M",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000344/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Kerry Acocella（高階主管），7,126 股（佔總股數 0.002%），約 $1.19M",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000343/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：David Galloreese（高階主管），4,626 股（佔總股數 0.001%），約 $772,542",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000342/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Adam Blitzer（高階主管），13,400 股（佔總股數 0.004%），約 $2.24M",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000341/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Alexis Le-Quoc（董事、高階主管），21,123 股（佔總股數 0.006%），約 $3.53M",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000340/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Yanbing Li（高階主管），10,873 股（佔總股數 0.003%），約 $1.82M",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000339/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Olivier Pomel（董事、高階主管），25,548 股（佔總股數 0.008%），約 $4.27M",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000338/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：David Obstler（高階主管），16,033 股（佔總股數 0.005%），約 $2.68M",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000337/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "ZS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Kade Ross（高階主管），4,000 股（佔總股數 0.013%），約 $163,520，依 11/24/2025 採用的 10b5-1 售股計畫",
+  "ticker": "BAND",
+  "url": "https://www.sec.gov/Archives/edgar/data/1514416/000196858226001216/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：KATHLEEN MORGAN（高階主管），2,752 股（佔總股數 0.003%），約 $125,711，依 08/17/2026 採用的 10b5-1 售股計畫",
+  "ticker": "IRDM",
+  "url": "https://www.sec.gov/Archives/edgar/data/1418819/000195004726011811/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JAMES SCAROLA（董事），2,311 股（佔總股數 0.001%），約 $204,358",
+  "ticker": "EVRG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1711269/000195004726011784/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：CASPER MARC N（高階主管、董事），10,000 股（佔總股數 0.003%），約 $7.01M，依 04/27/2026 採用的 10b5-1 售股計畫",
+  "ticker": "TMO",
+  "url": "https://www.sec.gov/Archives/edgar/data/97745/000195917326008526/xsl144X01/primary_doc.xml"
  }
 ]
