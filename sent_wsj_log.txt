@@ -152,3 +152,6 @@
 2026-12-02T05:45:34+00:00|||PASS|||c495e93550b05c5d14d9b92b6c65dd53|||1-2||||||Warren Buffett's Advice for Living a Financially Savvy Life|||
 2026-12-02T05:45:34+00:00|||PASS|||2574ef28bdd8f6f79e094c5b19b6f8d8|||3|||NVDA|||Asian Equities Off Their Highs After Nvidia CEO's Testimony|||黃仁勳國會作證後，亞股自高點回落
 2026-12-02T05:45:34+00:00|||SENT|||51bc3e9ea0fc01cfde0be382915ffe9e|||4||||||Russian Experts Are Helping Iran With ICBM Technologies|||俄羅斯專家協助伊朗發展洲際彈道飛彈技術
+2026-12-02T06:45:33+00:00|||PASS|||94a0b3d79847963518f17055430e3ca2|||3||||||Copper Slumps Amid AI Roller Coaster But Physical Supply Remains Tight|||銅價受AI行情大起大落重挫，但實體供給依然吃緊
+2026-12-02T06:45:33+00:00|||PASS|||9d1c2f842c905435576e273ac968057d|||1-2||||||Five Things to Know About Robert Garcia, House Democrats' New Top Cop|||
+2026-12-02T06:45:33+00:00|||SENT|||096fa1b029dd43c749a6b5d9f4bddfb2|||4|||NVDA|||Five Takeaways From Jensen Huang's Marathon Interview With Lawmakers|||黃仁勳接受國會議員馬拉松式質詢的五大重點
