@@ -112,3 +112,9 @@
 2026-12-01T23:45:31+00:00|||SENT|||d63a8e3571008bd1beb054d999774efb|||4|||NVDA|||Nvidia's Rally Ripples Across Markets|||輝達股價走強，帶動各大市場連動上揚
 2026-12-01T23:45:31+00:00|||SENT|||fc2c92a7d845ef4a6464b6509b6605f0|||4||||||OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty|||OPEC及盟國將減產檢討延長至2027年，內部有分歧、戰爭前景不明
 2026-12-01T23:45:31+00:00|||SENT|||42372fd336d1194432be44019583908a|||4||||||Warren Buffett, the 'Oracle of Omaha,' Dies at 96|||股神巴菲特辭世，享年96歲
+2026-12-02T00:45:30+00:00|||DUP|||b33ec3be7effd1cdad611596080440f2|||3|||NVDA|||Nvidia's Relief Rally Stalls|||輝達的解套反彈動能停滯
+2026-12-02T00:45:30+00:00|||DUP|||c235d77b611e7c1dfbae8474cc1b8f0e|||3||||||Oil Futures Pick Up as Middle East Tensions Persist|||中東緊張局勢持續，原油期貨回升
+2026-12-02T00:45:30+00:00|||PASS|||6a1ed755f35b46bf31e8b19b45f07e72|||1-2||||||I Read All 59 of Warren Buffett's Annual Letters. These Are the Best Parts.|||
+2026-12-02T00:45:30+00:00|||PASS|||8fe37588fb7329385c26f3a4e1913bfc|||3||||||The Signature Warren Buffett Bets That Made Him the 'Oracle of Omaha'|||巴菲特代表性投資盤點：從危機出手到選股明星
+2026-12-02T00:45:30+00:00|||PASS|||e25801ffed770fd431d0bcff7a904869|||1-2||||||Singapore Airlines to Invest Up to $940.7M in Struggling Air India|||
+2026-12-02T00:45:30+00:00|||PASS|||66ea86572f45f568655e21a99d0417ca|||3||||||Australia's Zip Plans Nasdaq Listing for U.S. Payments Business|||澳洲 Zip 計劃讓美國支付業務在那斯達克上市
