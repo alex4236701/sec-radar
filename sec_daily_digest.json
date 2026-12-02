@@ -6,5 +6,29 @@
   "text": "10-Q 季報",
   "ticker": "OKTA",
   "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000087/okta-20261031.htm"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Dageville Benoit（董事），50,000 股（佔總股數 0.014%），約 $14.90M，依 04/23/2026 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008487/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Fox-Geen Jeremy（高階主管），8,120 股（佔總股數 0.003%），約 $390,328，依 08/20/2026 採用的 10b5-1 售股計畫",
+  "ticker": "CRCL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1876042/000195917326008490/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Schulz Tamara L（高階主管），2,479 股（佔總股數 0.001%），約 $119,166，依 08/27/2026 採用的 10b5-1 售股計畫",
+  "ticker": "CRCL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1876042/000195917326008481/xsl144X01/primary_doc.xml"
  }
 ]
