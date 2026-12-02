@@ -1057,3 +1057,6 @@
 2026-12-02T09:32:41+00:00|||PASS|||91497a9d9d7fac5967c906746b9de9b8|||HPE|||AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers
 2026-12-02T09:33:23+00:00|||PASS|||6a2047c993c81ee3db70fbd3fa6865b4|||SPCX|||UK to sanction Russia's answer to the Starlink satellite system
 2026-12-02T09:34:06+00:00|||PASS|||c9e208e23455bb6979205d583b9a0df1|||HOOD|||Kommunitas Moves to Robinhood Chain to Power Its Next Generation
+2026-12-02T10:31:26+00:00|||PASS|||59a1b22df2a8f79cc86e38954a12ee5f|||AMZN|||Coupang (CPNG) vs. AMZN and MELI: Is the Market Undervaluing a Scaled E-Commerce Platform After Its Data Breach?
+2026-12-02T10:33:20+00:00|||PASS|||bee6efc489597741ef5a6ac543b3f650|||NBIS|||Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?
+2026-12-02T10:33:25+00:00|||PASS|||ce81fe83f8cd15c7a8021890ed932d83|||CRM|||Salesforce Stock Needs Help. A Strong Earnings Report Would Be a Start.
