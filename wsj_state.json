@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-02",
- "pending": [
-  {
-   "fp": "1924dd740149923a344e01bed2ec62e1",
-   "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
-   "url": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-02T00:04:00+00:00",
-   "summary": "Kimberly Powell hasn’t been active at the company since reports surfaced of her affair with the chip maker’s CEO.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 6,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利空",
-    "zh": "與黃仁勳有婚外情的輝達高層已請假",
-    "why": "輝達高層醜聞延燒，涉及執行長，恐衝擊公司治理與市場信心",
-    "impact": "NVDA",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

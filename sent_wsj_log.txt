@@ -118,3 +118,13 @@
 2026-12-02T00:45:30+00:00|||PASS|||8fe37588fb7329385c26f3a4e1913bfc|||3||||||The Signature Warren Buffett Bets That Made Him the 'Oracle of Omaha'|||巴菲特代表性投資盤點：從危機出手到選股明星
 2026-12-02T00:45:30+00:00|||PASS|||e25801ffed770fd431d0bcff7a904869|||1-2||||||Singapore Airlines to Invest Up to $940.7M in Struggling Air India|||
 2026-12-02T00:45:30+00:00|||PASS|||66ea86572f45f568655e21a99d0417ca|||3||||||Australia's Zip Plans Nasdaq Listing for U.S. Payments Business|||澳洲 Zip 計劃讓美國支付業務在那斯達克上市
+2026-12-02T01:45:30+00:00|||JUNK|||b88dabc68b631bcca2e0d7b22f27bbb9|||||||||Oil Rises Amid Ongoing Middle East Tensions|||
+2026-12-02T01:45:30+00:00|||PASS|||888e270781977e75cae541635864f561|||3||||||House Passes Permitting Overhaul in Final Weeks of GOP Control|||眾議院在共和黨掌控的最後幾週通過許可審查改革法案
+2026-12-02T01:45:30+00:00|||PASS|||8ed41525035c00fa59c42e4d95aaf678|||3||||||Bearish Bets Could Fuel Hang Seng, Kospi Rally|||花旗：看空押注過度擁擠，恐推升恆生與韓國綜合指數軋空行情
+2026-12-02T01:45:30+00:00|||PASS|||56b4795fbead25edecc3f82f7d9fec75|||1-2||||||This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It|||
+2026-12-02T01:45:30+00:00|||PASS|||b9d100fdfabaa8bbdbcc569e9394fcd4|||3||||||China's Economic Activity Remained Subdued in November|||中國 11 月經濟活動依然疲弱
+2026-12-02T01:45:30+00:00|||PASS|||8666526f207a20bbbafdbb6ed14d8c6e|||1-2||||||Why Buffett's Philosophy Is More Relevant Than Ever|||
+2026-12-02T01:45:30+00:00|||PASS|||9b8e3245cc7cee39f72876bc4d61d3ea|||3||||||Japan May Opt to Save Firepower Despite Yen Slide|||日圓貶值，日本可能選擇保留干預火力暫不出手
+2026-12-02T01:45:30+00:00|||PASS|||5a684ce02ad8e8a411281b200cf28a24|||3||||||Yen Weakens Past Another Key Level as Dollar Strength Persists|||美國經濟數據撐美元，日圓再度貶破 160 關卡
+2026-12-02T01:45:30+00:00|||PASS|||2c608cf2c7bfe7aff8afc6332dcd7d95|||3||||||Bank of Canada Gov. Macklem Expects Inflation to Remain Persistent|||加拿大央行總裁預期通膨將持續偏高
+2026-12-02T01:45:30+00:00|||SENT|||1924dd740149923a344e01bed2ec62e1|||4|||NVDA|||Nvidia Executive Who Had Affair With Huang Is On Leave|||與黃仁勳有婚外情的輝達高層已請假
