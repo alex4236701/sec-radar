@@ -1,34 +1,4 @@
 @@HEARTBEAT|||2026-12-02|||2026-10-21T13:41:10+00:00
-2026-11-18T02:58:50+00:00|||PASS|||db1cf44127279feb7a7cd030b12507bb|||GOOGL|||Google joins the tech outage trend by announcing it’s not having one
-2026-11-18T02:58:51+00:00|||PASS|||5e13721bf2d5448ee2beeec7c5576025|||GOOGL|||Waymo halts highway operation nationwide after CA DMV pause
-2026-11-18T02:58:53+00:00|||PASS|||fe40966b40799dcb63599eadee92d393|||MU|||Micron Has $14.6 Billion in China-Linked Revenue. Are These New U.S. Chip Export Rules a Threat?
-2026-11-18T02:58:58+00:00|||PASS|||19ef54547e8446ebe8947258091dbcbc|||TTMI|||TTMI's AI Capacity Expansion Accelerates: Will Revenue Growth Follow?
-2026-11-18T02:59:02+00:00|||PASS|||e1fbd4c8f03727c917f4f31268871ee3|||ONDS|||How Risky Is Ondas Stock After Earnings?
-2026-11-18T02:59:07+00:00|||PASS|||9f597d33c22dd15e1229d524bc06c9c1|||VSH|||Vishay Intertechnology declares $0.10 dividend per share By Investing.com
-2026-11-18T02:59:22+00:00|||PASS|||13729d074f9a0e63aeba7387b01f372b|||ECL|||Ecolab expands restructuring plan, expects $485 million in related costs by 2030
-2026-11-18T02:59:23+00:00|||PASS|||5166620a2a62e1bf7866cdc6fcdc54b8|||ECL|||Ecolab Launches Premier Liquid Cooling Ecosystem to Shape the Industry’s Most Efficient AI Infrastructure
-2026-11-18T02:59:33+00:00|||PASS|||2d8a3c364c01f41eaf74b9cbbe4eae3a|||AAPL|||Apple outage: iCloud, Apple Pay and other services are being restored as the company works to get systems back online
-2026-11-18T02:59:35+00:00|||PASS|||9201cab28aad62e030a1d213880c328b|||AAPL|||Apple outage today: iCloud and App Store down after a week of big outages
-2026-11-18T02:59:41+00:00|||SENT|||3ce045c85f33333ce5a3bee25ece5359|||NVDA|||Nvidia Earnings and Forecasts Beat Expectations|||Nvidia財報與財測優於預期
-2026-11-18T02:59:44+00:00|||PASS|||4e317595a5f77a9cba6a3082ed94465e|||NVDA|||Nvidia posts strong earnings amid Jensen Huang exit, reported SEC probe
-2026-11-18T02:59:45+00:00|||PASS|||805b78dad9942d485fb251be40c800f7|||NVDA|||Instant view: Nvidia earnings beat estimates; attention turns to call
-2026-11-18T02:59:47+00:00|||PASS|||e7825e672afe39b7a51645865131d2a5|||NVDA|||Nvidia interim-CEO Colette Kress speaks on quarterly revenue hitting $116B
-2026-11-18T02:59:48+00:00|||PASS|||b69fe866bf09ea44e1d7a8863470900b|||NVDA|||Former Nvidia CEO Jensen Huang says he’s open to returning in first statement since resignation
-2026-11-18T02:59:48+00:00|||PASS|||bc768167597ab885fe0079dfef45cbac|||NVDA|||Nvidia has lost $2 trillion in value. Here's what options traders expect from earnings
-2026-11-18T03:00:02+00:00|||PASS|||5fddf0fab159f620b4c33fa61c90ce5d|||SKHY|||What Is SK hynix (NasdaqGS:SKHY) Really Aiming For With Its $1 Billion Chip Push?
-2026-11-18T03:00:12+00:00|||PASS|||918b5c4045e413dce902ee4c5516e5d0|||LRCX|||Lam Research Pledges $15M to Expand STEM Education with LEGO
-2026-11-18T03:00:37+00:00|||SENT|||e139f92a785556a7e35f3451abd7ba10|||AAOI|||AAOI Stock Tumbles After-Hours On Fresh $550M At-The-Market Equity Offering|||AAOI推出新一輪$550M市場增發，股價盤後下挫
-2026-11-18T03:00:41+00:00|||PASS|||327b664176ca992fdaa33cde8351a4f6|||CSCO|||Cisco upgraded to Buy at HSBC as firm sees 'attractive valuation' (CSCO:NASDAQ)
-2026-11-18T03:01:00+00:00|||SENT|||9abdd1387ac6e2017fc7ade9cf28505f|||HPE|||FAA Stops Installation of HPE Juniper Routers In Wake Of Ground Stop Investigation|||FAA因地面停飛調查，停止安裝 HPE Juniper 路由器
-2026-11-18T03:01:30+00:00|||PASS|||cc977aa6b583392f7907440986b55d9c|||CRM|||Salesforce starts fresh round of job cuts, Business Insider reports
-2026-11-18T03:01:38+00:00|||PASS|||2cf4b5023c7f48a616be7fc77d25cb2b|||PANW|||AI helped hackers in most cyber events of last 10 days, says Palo Alto Networks CEO
-2026-11-18T03:01:39+00:00|||PASS|||91c97eb853aa2b0df74566dfabdd366a|||PANW|||Palo Alto Networks faces a 10% options swing at tonight's earnings
-2026-11-18T03:02:10+00:00|||PASS|||c9958fa8c9887b343b9487b1410da484|||AMBA|||Ambarella: Takeover Chatter Hasn’t Been Priced In (Rating Upgrade) (NASDAQ:AMBA)
-2026-11-18T03:02:26+00:00|||SENT|||70927afb5c421594a493825fc2670327|||SPCX|||SpaceX (SPCX) Merger Talks Advance As $74 Billion AI Campus Plan Takes Shape|||SpaceX 合併談判取得進展，$74 Billion AI 園區計畫逐步成形
-2026-11-18T03:02:28+00:00|||PASS|||7d5be3fcc2e680ae112dedeb94070455|||SPCX|||SpaceX Stock Adds $54 Billion Amid Viral AI in Space Discussions
-2026-11-18T03:02:42+00:00|||PASS|||463cafc0ff22a371d396bad50dadcb84|||PPTA|||Perpetua eyes $83 million aerospace backing for tungsten
-2026-11-18T03:03:22+00:00|||PASS|||57375c16b502f5e7f00f162a7fb49e4b|||COIN|||Coinbase AI defense blocks $4.7 million from being sent to deepfake Elon Musk scam
-2026-11-18T03:03:40+00:00|||PASS|||32d8db3b611ff0ce5251757613fe8e24|||CVS|||The man who sold Aetna to CVS for almost $70 billion says the deal was cover for problems ‘they never really fixed’—just as CVS breaks itself in two
 2026-11-18T08:54:05+00:00|||PASS|||d079e06fe932b823075e0a48f93ea9a8|||WULF|||Bernstein sees upside for bitcoin miners Riot and TeraWulf, citing discounts to implied AI data center values
 2026-11-18T08:54:12+00:00|||PASS|||0f3bd2c00abc51afedacfef786157072|||GOOGL|||Google finds self-running AI hacking tool with Russian comments in its files
 2026-11-18T08:54:13+00:00|||PASS|||a74e7be040b3a0fe443ab5e0898d8ef3|||GOOGL|||Alphabet’s Waymo Pulls Robotaxis Off Freeways After California Ban
@@ -1074,3 +1044,12 @@
 2026-12-02T01:31:42+00:00|||PASS|||447fac690fc7d3d51f26b086ec8cd036|||AMZN|||Amazon's Job Cuts Continue. Fresh Layoffs Hit Kindle, Books And Other Business Units as its Stock Rise.
 2026-12-02T01:33:26+00:00|||PASS|||418902f58c13f4086f12fe42836f1d89|||RBRK|||Rubrik, Inc. Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Rubrik, Inc. (RBRK)
 2026-12-02T02:31:40+00:00|||SENT|||b94c7b04bf471906a498a798a0587c80|||NVDA|||DOJ Sent Subpoenas to Nvidia for Help in Chip Smuggling Probes|||DOJ 向 Nvidia 發出傳票，要求協助晶片走私調查
+2026-12-02T03:31:03+00:00|||PASS|||3ef457e6c7b6ec6fad68a101245b7238|||AVGO|||Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?
+2026-12-02T03:31:08+00:00|||PASS|||9b9d30e9b54f198d162643dc378a0f44|||FCEL|||FuelCell Energy Inc. stock rises Tuesday, outperforms market
+2026-12-02T03:31:09+00:00|||PASS|||f55442670272d61da229e16f7ae0bb1d|||FCEL|||FuelCell Energy Inc. stock rises Monday, outperforms market
+2026-12-02T03:31:35+00:00|||PASS|||51ed7e52d1c89042e5fcb4040f5b2b52|||NVDA|||GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia, China chip exports
+2026-12-02T03:31:44+00:00|||PASS|||13f841074ec13646cc0067b6513f7efc|||TSM|||How TSMC, Wistron and Foxconn anchor Nvidia's US$500 billion 'Made in America' bet
+2026-12-02T03:33:31+00:00|||PASS|||654bd82c070696341cd78d893d6476f4|||SPCX|||Nvidia Partners With SpaceX To Launch Datacenters Into Space
+2026-12-02T03:33:31+00:00|||PASS|||d683db2ad541984b5284c7886204d112|||SPCX|||Nvidia unveils supercomputer designed with SpaceX for orbital data centers
+2026-12-02T03:33:33+00:00|||PASS|||dc075314055cba96f217f53d57b96b29|||SPCX|||Nvidia reveals AI servers designed for SpaceX satellites that will launch next year
+2026-12-02T03:33:35+00:00|||PASS|||adf5b5d35d3db729f61a4724010693dc|||SPCX|||Nvidia develops GPU system for space that will launch next year with SpaceX
