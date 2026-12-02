@@ -1099,3 +1099,11 @@
 2026-12-02T15:33:57+00:00|||PASS|||371ad613aaf1b4e4c82d2db6259e351e|||ZS|||CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal
 2026-12-02T15:34:22+00:00|||PASS|||62f2858fc3731dab997042e19b5367ab|||SPCX|||Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote
 2026-12-02T15:34:24+00:00|||PASS|||3845ed30df8db5e4993717326b182039|||SPCX|||Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans
+2026-12-02T16:30:50+00:00|||SENT|||a44c48535664404896dd62671ebb1aba|||GOOGL|||Google to invest $17 billion in new data center campus in Georgia|||Google 將投資 $17 billion 於喬治亞州新資料中心園區
+2026-12-02T16:32:11+00:00|||PASS|||c42e9a81de67649c4c1aa00d28f33ebb|||MSFT|||Microsoft’s November Outage Carries a $500 Million Price Tag
+2026-12-02T16:32:15+00:00|||PASS|||a479f6b6e4d4ffc87685f2b1f5de8960|||META|||Instagram bans ‘unlabeled realistic AI content’ from recommendations
+2026-12-02T16:32:23+00:00|||PASS|||21bd989a8404d94361da4d7e1d8a2a13|||MRVL|||Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL)
+2026-12-02T16:32:28+00:00|||PASS|||faa1c3c1a14c5f296b3f8fed278b432d|||INTC|||Elon Musk’s Terafab Weighs A Stunning $40 Billion ASML Order — With Intel On Standby
+2026-12-02T16:32:47+00:00|||SENT|||ef1184b1369f1dc20cb56e31e3ddedfa|||ASML|||Elon Musk’s Terafab Weighs A Stunning $40 Billion ASML Order — With Intel On Standby|||Elon Musk 的 Terafab 考慮向 ASML 下達驚人的 $40 Billion 訂單，Intel 為備選
+2026-12-02T16:32:50+00:00|||PASS|||83faf2a6330274b2d66a669336a220cc|||ASML|||Dutch Premier Calls Proposed US Export Curbs on ASML ‘Extremely Unwise’
+2026-12-02T16:33:14+00:00|||PASS|||b8e2a730ebea65112d4e2158c729eabb|||LITE|||Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL)
