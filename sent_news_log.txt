@@ -1057,3 +1057,7 @@
 2026-12-02T05:31:20+00:00|||SENT|||2c130eddf00636fb49a7dcea5acdb056|||AMZN|||Amazon prices $13B convertible notes offering (AMZN:NASDAQ)|||Amazon 為 $13B 可轉換債券發行定價 (AMZN:NASDAQ)
 2026-12-02T05:31:25+00:00|||PASS|||d71808ac1b30295d09935c97a71562d1|||TSLA|||Tesla SpaceX Merger: Gary Black Says There’s Only One Deal That Makes Mathematical Sense
 2026-12-02T05:33:30+00:00|||PASS|||337f8ea5bc63784975f7509d39aa4993|||SPCX|||Tesla SpaceX Merger: Gary Black Says There’s Only One Deal That Makes Mathematical Sense
+2026-12-02T06:30:54+00:00|||SENT|||7c957de1a148a87a9b5076191bec53d9|||MU|||Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback|||Nvidia 表示 Micron 將在美國記憶體製造投入逾 $250 Billion，與其庫藏股計畫形成競爭
+2026-12-02T06:31:37+00:00|||PASS|||5f26303a03d343bb1f3de318ae7305bc|||MSFT|||Microsoft Has A $184 Billion Problem Few Are Talking About (NASDAQ:MSFT)
+2026-12-02T06:33:09+00:00|||SENT|||6b13eb40d99e1d32a1da8cb16e978c2c|||TXN|||Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal|||Texas Instruments (TXN) 承諾投入 $60 Billion 於美國晶片，並達成一筆 $7.5 Billion 交易
+2026-12-02T06:33:39+00:00|||PASS|||03cefd27125977dadd36094e771c647f|||RBRK|||Assured Data Protection Taps Eight Security Engines To Shorten Cyberattack Recovery For Rubrik Customers
