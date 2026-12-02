@@ -1070,3 +1070,6 @@
 2026-12-02T00:31:55+00:00|||PASS|||590ff449fe75e191c2278799158fba98|||SNDK|||Sandisk Is Down Over 70% From Its High After Its 8-for-1 Stock Split. Now Is the Perfect Time to Buy the Stock.
 2026-12-02T00:33:40+00:00|||PASS|||41ea651e910f3953e967aeab90754ee5|||SPCX|||The Board Ties Complicating a Potential SpaceX-Tesla Merger
 2026-12-02T00:33:43+00:00|||PASS|||b1cdcae0eed9c300c80cca653f5e27b4|||SPCX|||Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans
+2026-12-02T01:31:23+00:00|||SENT|||dcb1a454b8aa44753a93c9395df70601|||GEV|||GE Vernova’s $9 Billion Grid Deal Could Close in 2027. Its Delivery Schedule Matters Now|||GE Vernova 的 $9 Billion 電網交易可能於 2027 年完成，交付時程現在是關鍵
+2026-12-02T01:31:42+00:00|||PASS|||447fac690fc7d3d51f26b086ec8cd036|||AMZN|||Amazon's Job Cuts Continue. Fresh Layoffs Hit Kindle, Books And Other Business Units as its Stock Rise.
+2026-12-02T01:33:26+00:00|||PASS|||418902f58c13f4086f12fe42836f1d89|||RBRK|||Rubrik, Inc. Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Rubrik, Inc. (RBRK)
