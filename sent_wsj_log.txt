@@ -155,3 +155,10 @@
 2026-12-02T06:45:33+00:00|||PASS|||94a0b3d79847963518f17055430e3ca2|||3||||||Copper Slumps Amid AI Roller Coaster But Physical Supply Remains Tight|||銅價受AI行情大起大落重挫，但實體供給依然吃緊
 2026-12-02T06:45:33+00:00|||PASS|||9d1c2f842c905435576e273ac968057d|||1-2||||||Five Things to Know About Robert Garcia, House Democrats' New Top Cop|||
 2026-12-02T06:45:33+00:00|||SENT|||096fa1b029dd43c749a6b5d9f4bddfb2|||4|||NVDA|||Five Takeaways From Jensen Huang's Marathon Interview With Lawmakers|||黃仁勳接受國會議員馬拉松式質詢的五大重點
+2026-12-02T07:45:33+00:00|||JUNK|||e4366c50af60a0bd0035b5d3a4615a11|||||||||U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook|||
+2026-12-02T07:45:33+00:00|||PASS|||2516c0e71d272f9767a3f037321d2601|||3||||||Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland|||科萊恩同意以47億美元收購紐約上市的亞什蘭
+2026-12-02T07:45:33+00:00|||PASS|||5ea5a299641010b8de6d442e227fb9df|||1-2||||||Ten-Year Treasurys Key Portfolio Diversifiers at Yields Around 5%|||
+2026-12-02T07:45:33+00:00|||PASS|||ebd2f58b510ce2ee4959b17c1527db21|||1-2||||||Zara Owner Inditex's Sales Growth Slows Before Key Festive Shopping Season|||
+2026-12-02T07:45:33+00:00|||DUP|||607dd46f59df65f50793cc4b34dff2a3|||4||||||Oil Prices Rise as Attacks on Shipping Renew Supply Concerns|||荷莫茲海峽航運再遭攻擊，油價上漲
+2026-12-02T07:45:33+00:00|||PASS|||0b0c656139d60a20a2b72bc557a9fedc|||1-2||||||Dollar Strength Expected to Peak in First Quarter 2027|||
+2026-12-02T07:45:33+00:00|||SENT|||b485477ce274fcef13606d908435e940|||4||||||Gold Fields Raises Cash Component in Bid for Northern Star Resources|||Gold Fields提高現金比重，競標收購Northern Star Resources
