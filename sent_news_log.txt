@@ -1060,3 +1060,8 @@
 2026-12-02T10:31:26+00:00|||PASS|||59a1b22df2a8f79cc86e38954a12ee5f|||AMZN|||Coupang (CPNG) vs. AMZN and MELI: Is the Market Undervaluing a Scaled E-Commerce Platform After Its Data Breach?
 2026-12-02T10:33:20+00:00|||PASS|||bee6efc489597741ef5a6ac543b3f650|||NBIS|||Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?
 2026-12-02T10:33:25+00:00|||PASS|||ce81fe83f8cd15c7a8021890ed932d83|||CRM|||Salesforce Stock Needs Help. A Strong Earnings Report Would Be a Start.
+2026-12-02T11:00:28+00:00|||PASS|||ae65af29f7eaf1f179e7dd8bac722a58|||GOOGL|||Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning
+2026-12-02T11:01:32+00:00|||PASS|||9e0a8dde20eb02adcaaa5c5f68db2bf2|||META|||Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning
+2026-12-02T11:01:36+00:00|||PASS|||a639b5ef5f631ebe058fdf17816631ae|||NVDA|||Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning
+2026-12-02T11:03:01+00:00|||PASS|||6ffc99d27abf256f2d3e7215769eef4c|||ORCL|||Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning
+2026-12-02T11:03:41+00:00|||PASS|||b4bcb63db40310a4dc04baf159333303|||SPCX|||UK to sanction 'Russia's answer' to Starlink satellite system
