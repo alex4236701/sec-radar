@@ -1053,3 +1053,16 @@
 2026-12-02T18:34:00+00:00|||PASS|||f5925c448431d0ec68a57f292c644299|||SPCX|||A Tesla/SpaceX Merger Would Create The Dominant Force In AI Physical Infrastructure (SPCX)
 2026-12-02T18:34:02+00:00|||PASS|||6da1f53e9dabe4360b427d1e887a9c80|||SPCX|||Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced
 2026-12-02T18:34:28+00:00|||PASS|||4648087ea0735ae4b240c4ede40d5aef|||WCN|||Waste Connections acquires South Dakota MRF operator
+2026-12-02T20:30:47+00:00|||PASS|||c475b6f9596d9d7020333056f984e539|||GOOGL|||Groq names ex-Google Cloud executive Sachin Gupta CEO
+2026-12-02T20:31:57+00:00|||PASS|||233cedb24172300ecb69ea000c282dc8|||AMZN|||Amazon's Twitch CEO plans to leave livestreaming site after nearly four years
+2026-12-02T20:31:57+00:00|||PASS|||06c8cfb2da7a9fc2798b80c9c363cbad|||AMZN|||Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway
+2026-12-02T20:31:58+00:00|||PASS|||59502261d82790a9d895508afbafd33d|||AMZN|||Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
+2026-12-02T20:32:02+00:00|||PASS|||d184c6796092f88394b7a1a4c1cc5d5a|||TSLA|||Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping
+2026-12-02T20:32:03+00:00|||PASS|||09414209f45297e756a6734b523e1837|||TSLA|||A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way
+2026-12-02T20:32:14+00:00|||PASS|||365acdc511fe45e05d18415c4e01461c|||NVDA|||Nvidia’s Jensen Huang faces a widening probe as livid lawmakers demand answers
+2026-12-02T20:32:18+00:00|||PASS|||dcd21c9d685062f0d19cd131e0e47bdc|||MRVL|||How Marvell’s Merger Plan Is Rattling AI Chip and Networking Stocks
+2026-12-02T20:32:29+00:00|||PASS|||e95c8f85cff06fa5ae660541c288ac1c|||SNDK|||Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness”
+2026-12-02T20:33:21+00:00|||PASS|||a16a90d38eedf4f4f2a0baaac2f3ea0c|||PLTR|||Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS
+2026-12-02T20:33:24+00:00|||PASS|||c78178027c065275759d8e6ca0dbb8e9|||CRM|||Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch
+2026-12-02T20:33:57+00:00|||PASS|||216c8534b332ab8eeb4cc9b68b0aed4d|||SPCX|||Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping
+2026-12-02T20:33:57+00:00|||PASS|||3abe17d2c667f8a2b1b56ed90b5c3e24|||SPCX|||A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way
