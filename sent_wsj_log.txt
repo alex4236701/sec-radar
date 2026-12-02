@@ -172,3 +172,17 @@
 2026-12-02T09:45:32+00:00|||PASS|||17eaf22a01eac6e7eacbd027fb160913|||3||||||Volvo Car Sales Drop as Weakness in China, U.S. Persists|||沃爾沃汽車銷量下滑，中國與美國需求持續疲弱
 2026-12-02T09:45:32+00:00|||PASS|||ffd8f8f58635b812c86e731006df60b5|||1-2||||||European Gas Falls on Stronger LNG Supplies|||
 2026-12-02T09:45:32+00:00|||PASS|||d40f4991d2bf324dd67afa50845748b4|||1-2||||||European Chip Stocks Mixed After Jensen Huang's Capitol Hill Appearance|||
+2026-12-02T10:45:31+00:00|||JUNK|||d6f0bed203102abf61d3f38234c6ed93|||||||||Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects|||
+2026-12-02T10:45:31+00:00|||JUNK|||47a8df2c88b2771799c645cbf7b41d50|||||||||Copper Rises as Risk Appetite Improves After November Declines|||
+2026-12-02T10:45:31+00:00|||JUNK|||624d45798e078028005d3341051377b7|||||||||Euro Could Fall Further Due to Absence of Positive Catalyst|||
+2026-12-02T10:45:31+00:00|||JUNK|||4971a3bca37932662f3388eae9902b28|||||||||Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony|||
+2026-12-02T10:45:31+00:00|||JUNK|||038cc29d9808509a8f137c555433b38e|||||||||U.S. Stocks Mixed as Huang Relief Rally Fades|||
+2026-12-02T10:45:31+00:00|||JUNK|||f62e651d6465baa8b4c7ac24774114ca|||||||||Dollar Jumps to Multimonth High|||
+2026-12-02T10:45:31+00:00|||PASS|||38f9fba00ca9dc7400d4e96d284ca8fc|||3||||||Italian Regulator Approves Intesa's Takeover of Monte dei Paschi With Conditions|||義大利監管機關有條件批准 Intesa 收購 Monte dei Paschi
+2026-12-02T10:45:31+00:00|||DUP|||54bb91f9fe08ff7162e9e9ee2d51f038|||4||||||Oil Rises on Middle East Attacks; Surplus Expectations May Limit Gains|||中東攻擊推升油價，布蘭特原油站上每桶 95 美元
+2026-12-02T10:45:31+00:00|||PASS|||df1b44a693aacaabdc54ac2ee59576f8|||1-2||||||Berkeley Shares Hit 10-Year Low After Warning on Tough Market Conditions|||
+2026-12-02T10:45:31+00:00|||PASS|||13c69a608b283d050bad1b1f4bea4947|||3||||||Eurozone Unemployment Rises Unexpectedly|||歐元區 10 月失業率意外上升
+2026-12-02T10:45:31+00:00|||PASS|||451e76e29e43430c6d02619b8cdff0aa|||1-2||||||Bipartisan Energy Bill Has Many Winners|||
+2026-12-02T10:45:31+00:00|||PASS|||81ed6946b2cb2f54335ad86825c121bc|||1-2||||||How Warren Buffett's Annual Meeting Turned Into the Woodstock of Capitalism|||
+2026-12-02T10:45:31+00:00|||PASS|||12d35ff5188cfbcfce9ffa24b9f85b9c|||1-2||||||Target Studied What Shoppers Want From Its Stores. The Answer: More Legos.|||
+2026-12-02T10:45:31+00:00|||PASS|||11d6013fbbfa8414d0415d985d8fedcd|||1-2||||||How to Pay for College: Sell Ad Space on the Walls of Your Family's Home|||
