@@ -148,3 +148,7 @@
 2026-12-02T04:45:32+00:00|||PASS|||09b018356734cc7548fffbcc813cd80e|||1-2||||||The AI Boom Looks Alive and Well in Asia|||
 2026-12-02T04:45:32+00:00|||SENT|||d2294f5e39099058a27a62225ff3f75c|||4||||||Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets|||日圓貶破160，干預與升息預期升溫
 2026-12-02T04:45:32+00:00|||SENT|||24fc6a5610c2cbe5e86e813f44f947f9|||4||||||Yen Crumbles Past 160, Putting Markets on Intervention Watch|||日圓崩貶破160，市場提防干預
+2026-12-02T05:45:34+00:00|||JUNK|||13867bf57e28ab250e248a20a796310e|||||||||Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip|||
+2026-12-02T05:45:34+00:00|||PASS|||c495e93550b05c5d14d9b92b6c65dd53|||1-2||||||Warren Buffett's Advice for Living a Financially Savvy Life|||
+2026-12-02T05:45:34+00:00|||PASS|||2574ef28bdd8f6f79e094c5b19b6f8d8|||3|||NVDA|||Asian Equities Off Their Highs After Nvidia CEO's Testimony|||黃仁勳國會作證後，亞股自高點回落
+2026-12-02T05:45:34+00:00|||SENT|||51bc3e9ea0fc01cfde0be382915ffe9e|||4||||||Russian Experts Are Helping Iran With ICBM Technologies|||俄羅斯專家協助伊朗發展洲際彈道飛彈技術

@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-02",
- "pending": []
+ "pending": [
+  {
+   "fp": "096fa1b029dd43c749a6b5d9f4bddfb2",
+   "title": "Five Takeaways From Jensen Huang's Marathon Interview With Lawmakers",
+   "url": "https://www.wsj.com/politics/policy/five-takeaways-from-jensen-huangs-marathon-interview-with-lawmakers-b315b4b4?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-02T05:11:00+00:00",
+   "summary": "Nvidia’s chief executive was largely evasive and repeated “I don’t know,” but his responses showed a close relationship with the White House.",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "黃仁勳接受國會議員馬拉松式質詢的五大重點",
+    "why": "黃仁勳多次回應「不知道」，加深外界對輝達監管與出口管制風險的疑慮",
+    "impact": "NVDA、AI 晶片供應鏈",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }
