@@ -1089,3 +1089,13 @@
 2026-12-02T14:31:19+00:00|||PASS|||99f9d67dca55eb9e908b2119278b200a|||AMZN|||Cerebras: Amazon Just Fired A $100 Billion Warning Shot (NASDAQ:CBRS)
 2026-12-02T14:31:24+00:00|||PASS|||e8216f7e394edb25cfbfb35122ac6153|||TSLA|||Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms
 2026-12-02T14:33:50+00:00|||PASS|||f503e5810858b19366ad796a1ba38731|||SPCX|||Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms
+2026-12-02T15:30:53+00:00|||PASS|||78e2eef19932dbc1945f129b92ac80f1|||GOOGL|||Democrats call for probe into Google AI amid plans to remove search for schools | Morning in America
+2026-12-02T15:31:44+00:00|||PASS|||dad328dcbbe8168845b5e72fac9869c7|||ECL|||Ecolab co-coo Darrell Brown sells $5.36 million in stock
+2026-12-02T15:32:29+00:00|||PASS|||c2ccfbfb68e98d4b62e4885b981e5ab8|||TSLA|||Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote
+2026-12-02T15:32:31+00:00|||PASS|||1f35962013f5d70855cd1a3e55e1ed0b|||NVDA|||Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T15:32:33+00:00|||PASS|||1b3dcb80b44ec2f90d6ed798d4f17caf|||NVDA|||Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal
+2026-12-02T15:33:12+00:00|||PASS|||46b96232b665950f73166b94c7d080b4|||CRDO|||Credo Technology tumbles after offering up Q2 results, outlook (CRDO:NASDAQ)
+2026-12-02T15:33:34+00:00|||PASS|||5c46c8e981e5c86305e02d1d66deedb8|||HPE|||HPE Unveils New Partner Incentives, Bonuses At HPE Discover Barcelona
+2026-12-02T15:33:57+00:00|||PASS|||371ad613aaf1b4e4c82d2db6259e351e|||ZS|||CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal
+2026-12-02T15:34:22+00:00|||PASS|||62f2858fc3731dab997042e19b5367ab|||SPCX|||Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote
+2026-12-02T15:34:24+00:00|||PASS|||3845ed30df8db5e4993717326b182039|||SPCX|||Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans
