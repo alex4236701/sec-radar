@@ -1064,3 +1064,7 @@
 2026-12-02T07:30:56+00:00|||SENT|||2bf4a9839bd98e058c820d5586c46ed1|||GOOGL|||Alphabet's $121 Billion Deal With Anthropic Is Not What It Appears To Be|||Alphabet 與 Anthropic 的 $121 Billion 交易並非表面所見
 2026-12-02T07:32:36+00:00|||PASS|||bec1c2fd82d2d4c4dfc2980b247f8663|||TSLA|||Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.
 2026-12-02T07:34:16+00:00|||PASS|||298886f8607a1a930b86622c9d9b9fff|||SPCX|||Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.
+2026-12-02T08:30:51+00:00|||PASS|||4d741a34104b89942d45772bff00a25c|||GOOGL|||Google faces lawsuit from parents over AI in schools
+2026-12-02T08:31:57+00:00|||PASS|||da0ecb63c9fb54ad5c3318f4b4aeff78|||ARM|||Arm Holdings (ARM) Takes A Stake In AI CPU Startup
+2026-12-02T08:32:56+00:00|||PASS|||8bdf8d0dcf61f5f1abd4625337dade6b|||HPE|||Hewlett Packard Enterprise: Looks Cheap Until You Read The $30 Billion Footnote (NYSE:HPE)
+2026-12-02T08:34:26+00:00|||PASS|||93575d8603dc83376d05f79dd0188121|||ABBV|||AbbVie Stock Hits a New All-Time High. Here's Why It's Not Too Late to Buy
