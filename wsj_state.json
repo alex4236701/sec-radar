@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-02",
- "pending": []
+ "pending": [
+  {
+   "fp": "c242d44e6994d371d2a663e3ef0f9119",
+   "title": "Salesforce Lifts Guidance, Logs Higher Revenue as AI Product Adoption Accelerates",
+   "url": "https://www.wsj.com/business/earnings/salesforce-lifts-guidance-logs-higher-revenue-as-ai-product-adoption-accelerates-2e18d379?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-02T21:11:00+00:00",
+   "summary": "The enterprise software company said it now expects full-year revenue of $46.25 billion to $46.4 billion, lifting the lower end by $150 million from its previous guidance.",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "CRM"
+   ],
+   "ai": {
+    "id": 2,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利多",
+    "zh": "Salesforce上調財測，AI產品採用加速帶動營收成長",
+    "why": "財測上調並指AI產品採用加速，有助緩解市場對軟體股AI成長的疑慮。",
+    "impact": "企業軟體股；CRM、NOW、SNOW",
+    "tickers": [
+     "CRM"
+    ]
+   }
+  }
+ ]
 }
