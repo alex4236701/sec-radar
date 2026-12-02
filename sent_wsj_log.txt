@@ -128,3 +128,10 @@
 2026-12-02T01:45:30+00:00|||PASS|||5a684ce02ad8e8a411281b200cf28a24|||3||||||Yen Weakens Past Another Key Level as Dollar Strength Persists|||美國經濟數據撐美元，日圓再度貶破 160 關卡
 2026-12-02T01:45:30+00:00|||PASS|||2c608cf2c7bfe7aff8afc6332dcd7d95|||3||||||Bank of Canada Gov. Macklem Expects Inflation to Remain Persistent|||加拿大央行總裁預期通膨將持續偏高
 2026-12-02T01:45:30+00:00|||SENT|||1924dd740149923a344e01bed2ec62e1|||4|||NVDA|||Nvidia Executive Who Had Affair With Huang Is On Leave|||與黃仁勳有婚外情的輝達高層已請假
+2026-12-02T02:45:28+00:00|||JUNK|||0c24616afe02f22f1761eb2ec7503dec|||||||||Gold Falls as Market Conditions Challenge its Recovery|||
+2026-12-02T02:45:28+00:00|||PASS|||5bb6d3d6becca64c82057ef7617a5c75|||1-2||||||Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes|||
+2026-12-02T02:45:28+00:00|||DUP|||26f7942ace00d57ee1ba96d4e50993ea|||3||||||The Singular Life of Warren Buffett, Told Through the WSJ Archives|||從華爾街日報檔案回顧巴菲特的傳奇一生
+2026-12-02T02:45:28+00:00|||PASS|||3bca837aec2e1b4a6330cf7cbdd4f66e|||3||||||Canada Nonfarm Payrolls Climb in September After Two Months of Declines|||加拿大9月非農就業人數在連兩個月下滑後回升
+2026-12-02T02:45:28+00:00|||PASS|||f37326668dc580a7021ae07b0aca8d10|||3||||||Asian Equities Climb as AI Optimism Persists|||AI樂觀情緒延續，亞洲股市走揚
+2026-12-02T02:45:28+00:00|||PASS|||b1fc9cbc2c4d4f00c4f3568639613e32|||1-2||||||Australia's Economic Growth More Sluggish Than Expected|||
+2026-12-02T02:45:28+00:00|||SENT|||bc9b5c10129e9248e7381bff48ee4697|||4||||||Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz|||伊朗石油正從美國封鎖的荷莫茲海峽中滲出
