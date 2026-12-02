@@ -21,7 +21,7 @@ SEC 紀錄只有種類和連結，所以這支會到 SEC 網站讀推過卡片�
 1. SEC_REPORT_WEBHOOK_URL：SEC 日報頻道的 Discord webhook
 2. NEWS_REPORT_WEBHOOK_URL：新聞日報頻道的 Discord webhook
 3. ANTHROPIC_API_KEY、OPENAI_API_KEY、SEC_USER_AGENT：和其他雷達共用，不用另外設定
-4. 可選 REPORT_CLAUDE_MODEL：預設 claude-haiku-5-5（最便宜），想要文筆和判斷更好改 claude-sonnet-5-5
+4. 可選 REPORT_CLAUDE_MODEL：預設 claude-sonnet-5-5；想省錢改 claude-haiku-5-5（但會寫得比較簡略）
 5. 可選 REPORT_WEB_SEARCHES：兩份報告各自最多上網搜尋幾次（預設 SEC 3 次、新聞 5 次）；設 0 = 都不上網
 """
 import json
@@ -42,11 +42,12 @@ UTC_TZ = mn.UTC_TZ
 SEC_REPORT_WEBHOOK_URL = (os.environ.get("SEC_REPORT_WEBHOOK_URL") or "").strip()
 NEWS_REPORT_WEBHOOK_URL = (os.environ.get("NEWS_REPORT_WEBHOOK_URL") or "").strip()
 SEC_USER_AGENT = (os.environ.get("SEC_USER_AGENT") or "").strip()
-REPORT_MODEL = (os.environ.get("REPORT_CLAUDE_MODEL") or "").strip() or "claude-haiku-5-5"
+# 2026-12-03 使用者嫌 Haiku 寫得太簡陋，改用 Sonnet 5.5；想省錢可在 Secrets 設 REPORT_CLAUDE_MODEL = claude-haiku-5-5
+REPORT_MODEL = (os.environ.get("REPORT_CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-5"
 # 手動執行時可指定「往回看幾小時」（測試用）；空白 = 從上次日報之後開始
 LOOKBACK_HOURS = (os.environ.get("REPORT_LOOKBACK_HOURS") or "").strip()
 FORCE = (os.environ.get("REPORT_FORCE") or "").strip().lower() in {"1", "true", "yes", "y"}
-SEC_WEB_SEARCHES, NEWS_WEB_SEARCHES = 3, 5     # 預設每份報告最多上網搜尋幾次
+SEC_WEB_SEARCHES, NEWS_WEB_SEARCHES = 4, 6     # 預設每份報告最多上網搜尋幾次（2026-12-03 使用者嫌太簡陋，從 3、5 提高）
 _ws = (os.environ.get("REPORT_WEB_SEARCHES") or "").strip()
 if _ws.isdigit():
     SEC_WEB_SEARCHES = NEWS_WEB_SEARCHES = int(_ws)
@@ -64,15 +65,15 @@ MAX_LOOKBACK_HOURS = 72       # 很久沒跑時，最多往回看幾小時（例
 MIN_GAP_HOURS = 3             # 距離上次日報不到幾小時就不再送（避免 cron-job.org 重複觸發送兩份）
 REPORTED_KEEP_DAYS = 5        # 「已寫進日報」的紀錄保留天數
 SEC_FETCH_MAX = 15            # 最多讀幾份 SEC 原文
-SEC_EXCERPT_CHARS = 2500      # 每份原文給 AI 看的字數
+SEC_EXCERPT_CHARS = 4000      # 每份原文給 AI 看的字數
 MAX_WSJ_ITEMS = 15            # 華爾街日報最多給 AI 幾則（依分數高低）
 DISCORD_CHUNK = 1900          # Discord 一則訊息上限 2000 字，留一點緩衝
 CLAUDE_MAX_TOKENS = 16000     # 報告最長的回覆額度
 
 # 費用參考（美元／百萬 token，輸入／輸出；上網搜尋每次另收 0.01 美元，搜到的內容也算輸入）：
-#   claude-haiku-5-5   0.1 / 0.5   不上網每份約 0.005 美元；搜 3～5 次約 0.04～0.06 美元
-#   claude-sonnet-5-5  2 / 10      不上網每份約 0.1 美元；搜 3～5 次約 0.2～0.25 美元
-#   一週 10 次（早晚各 5 次）× 兩份：Haiku 約每月 4 美元（不上網約 0.4 美元）
+#   claude-haiku-5-5   0.1 / 0.5   一份約 0.04～0.06 美元（2026-12-02 實測 SEC 日報：輸入 5.9 萬、輸出 3.5 千 token、搜 3 次）
+#   claude-sonnet-5-5  2 / 10      一份約 0.2～0.3 美元
+#   一週 10 次（早晚各 5 次）× 兩份：Sonnet 約每月 20 美元，Haiku 約每月 5 美元；REPORT_WEB_SEARCHES=0 可再省搜尋費
 
 
 def thinking_off_setting(model):
@@ -275,7 +276,8 @@ def window_start(kstate, now):
 
 def collect(kind, kstate, start, holdings):
     """kind = sec 或 news；同時也抓另一邊同時段的資料，給 AI 當背景參考（不列入報告）"""
-    reported = kstate.get("reported", {})
+    # 手動指定「往回看幾小時」是測試用：已經寫過的項目也重寫一次，方便比較
+    reported = {} if LOOKBACK_HOURS else kstate.get("reported", {})
     start_date = start.strftime("%Y-%m-%d")
     sec_all = [r for r in load_sec_rows() if r["date"] >= start_date]
     news_all = [r for r in load_news_rows() if r["time"] >= start]
@@ -353,6 +355,8 @@ COMMON_RULES = """你是投資人的雷達日報編輯。使用者沒有程式�
 3. 外國公司、基金、券商、機構不要只丟名字，要用幾個字說明它是誰、做什麼。
 4. 公司名稱寫「代號（中文名稱）」，沒有通用中文名就寫英文簡稱。
 5. 不寫超過 100 字的段落，用短句、條列、換行。粗體少用。
+5-1. 但內容要完整、有料：每則都要交代「誰、做了什麼、多少錢或多少股、什麼時候、為什麼重要」，資料裡有的數字一定要寫出來。
+     整份報告可以很長，Discord 會自動分段，不要為了精簡而省略細節或把好幾件事擠成一行。
 6. 不要放網址，連結會另外附在檔案裡。
 7. 方向判讀要保守：說明偏利多／利空／中性的原因；不知道就寫「影響待觀察」。
 8. 「背景參考」區的內容不要另外列成項目。
@@ -360,6 +364,12 @@ COMMON_RULES = """你是投資人的雷達日報編輯。使用者沒有程式�
 
 SEC_PROMPT = COMMON_RULES + """9. SEC 項目有原文節錄時，從節錄裡抓具體數字（金額、股數、價格、日期、人名職稱）；寫「未能讀取原文」的，只說是什麼種類的申報。
 10. Form 144 是內部人「預告」要賣股，不是已經賣了；Form 4 才是已經成交的買賣。
+11. Form 144 原文欄位說明：nameOfPerson... 是賣方、relationshipToIssuer 是職稱、noOfUnitsSold 是預計賣出股數、
+    aggregateMarketValue 是市值（美元）、noOfUnitsOutstanding 是公司總股數、approxSaleDate 是預計賣出日、
+    brokerName 是經手券商、natureOfAcquisitionTransaction 是這些股票怎麼來的（例如員工認股、限制型股票）。
+    有總股數時，算出「約佔總股數百分之幾」。
+12. Form 4 原文欄位：transactionCode P 是公開市場買進、S 是賣出、A 是公司給予、M 是履約；transactionShares 是股數、
+    transactionPricePerShare 是價格、sharesOwnedFollowingTransaction 是交易後持股。請算出總金額，並寫交易後持股。
 
 【固定版面】（照這個格式輸出 Markdown，標題用 ##，各大段之間單獨一行寫 ---）
 
@@ -371,18 +381,18 @@ SEC_PROMPT = COMMON_RULES + """9. SEC 項目有原文節錄時，從節錄裡抓
 持股相關申報全部列出；沒有就寫「本時段持股沒有 SEC 申報」。
 持股有 10-Q／10-K／20-F 等定期財報時，附一句提醒，例如「已發布最新 10-Q 季報，可準備季度追蹤」。
 每則格式：
-**代號（中文名稱，★ 持股）｜事件標題**
+**代號（中文名稱，★ 持股）｜精準事件標題**（新聞／SEC 申報）
 > 一句話副標（最核心的數字或影響）
-- 發生什麼事：1～2 句
-- 關鍵細節：1～3 個短條列（沒有細節就省略這行）
-- 影響判讀：1 句
+- 發生什麼事：2～3 句白話交代來龍去脈
+- 關鍵細節：2～4 個短條列，寫具體數字（金額、股數、價格、佔比、日期、人名職稱、交易對象）
+- 影響判讀：1～2 句，說明偏利多／利空／中性和原因，必要時寫接下來要觀察什麼
 ---
 ## 👀 三、觀察名單重大申報
 非持股的申報全部列出（合併同一件事）。
 每則格式：
-**代號（中文名稱）｜事件標題**
-> 一句話副標
-- 重點：1～2 句
+**代號（中文名稱）｜精準事件標題**（新聞／SEC 申報）
+> 一句話副標（點出最核心的數字）
+- 重點拆解：2～3 句，包含核心數字、背景和可能影響
 ---
 最後一行用「-# 」開頭寫：已自動略過的非持股例行申報數（數字以我給的統計為準）。"""
 
@@ -397,21 +407,35 @@ NEWS_PROMPT = COMMON_RULES + """9. 新聞和華爾街日報只有標題；沒搜
 ## ★ 二、你的持股新聞（優先檢視）
 持股相關新聞全部列出；沒有就寫「本時段持股沒有重大新聞」。
 每則格式：
-**代號（中文名稱，★ 持股）｜事件標題**
+**代號（中文名稱，★ 持股）｜精準事件標題**（新聞／SEC 申報）
 > 一句話副標（最核心的數字或影響）
-- 發生什麼事：1～2 句
-- 關鍵細節：1～3 個短條列（沒有細節就省略這行）
-- 影響判讀：1 句
+- 發生什麼事：2～3 句白話交代來龍去脈
+- 關鍵細節：2～4 個短條列，寫具體數字（金額、股數、價格、佔比、日期、人名職稱、交易對象）
+- 影響判讀：1～2 句，說明偏利多／利空／中性和原因，必要時寫接下來要觀察什麼
 ---
 ## 👀 三、觀察名單新聞
 非持股的實質新聞全部列出（合併同一件事），純觀點評論文章可略過。
 每則格式：
-**代號（中文名稱）｜事件標題**
-> 一句話副標
-- 重點：1～2 句
+**代號（中文名稱）｜精準事件標題**（新聞／SEC 申報）
+> 一句話副標（點出最核心的數字）
+- 重點拆解：2～3 句，包含核心數字、背景和可能影響
 ---
 ## 🌐 四、華爾街日報大盤與產業
-挑最重要的 3～6 則，每則一行標題加一行「影響：哪些產業或持股可能受影響」。沒有就寫「本時段無」。"""
+挑最重要的 3～6 則，每則：**中文標題**，下一行「- 重點：」1～2 句說明發生什麼事，再一行「- 影響：」哪些產業或持股可能受影響。沒有就寫「本時段無」。"""
+
+STYLE_EXAMPLE = """
+
+【寫法範例】（只示範詳細程度和語氣，裡面的公司和數字是虛構的，絕對不可以抄到報告裡）
+**XXXX（範例公司，★ 持股）｜執行長公開市場買進近百萬美元**（SEC 申報）
+> 執行長以均價約 9.9 美元買進 10 萬股，總金額約 99 萬美元。
+- 發生什麼事：執行長兼董事王大明在公開市場自掏腰包買進自家股票，申報文件顯示是一般市場交易，不是公司給的股票。
+- 關鍵細節：
+  - 買進 100,000 股，均價 9.92 美元，總計約 99.2 萬美元。
+  - 交易後個人直接持股增至 265,491 股。
+- 影響判讀：偏利多。高層大額自掏腰包買股，通常代表內部人認為股價有吸引力；但金額相對公司市值不大，要看後續是否有其他高層跟進。"""
+
+SEC_PROMPT += STYLE_EXAMPLE
+NEWS_PROMPT += STYLE_EXAMPLE
 
 SEARCH_RULES = """
 
@@ -451,7 +475,7 @@ def claude_report(user_text, system_prompt, searches):
     while tries < 3:
         tries += 1
         try:
-            res = requests.post("https://api.anthropic.com/v1/messages", headers=headers, json=payload, timeout=300)
+            res = requests.post("https://api.anthropic.com/v1/messages", headers=headers, json=payload, timeout=600)
             try:
                 data = res.json()
             except Exception:
