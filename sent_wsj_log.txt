@@ -260,3 +260,10 @@
 2026-12-02T18:45:34+00:00|||PASS|||f3baeb84597dc0f68a115f1b338b1efc|||1-2||||||U.K.-Based Crypto Market Maker Wins New York License in 24/7 Trading Push|||
 2026-12-02T18:45:34+00:00|||PASS|||d9b883cf94ae4d67101d6c072e055629|||3||||||Kalshi Ordered to Pause Offering Sports Betting to New York State Users Under 21|||Kalshi被勒令暫停向紐約州21歲以下用戶提供體育博彩
 2026-12-02T18:45:34+00:00|||PASS|||b484f3cc9c2a1e62272562ac7b06f186|||1-2||||||How Russia Is Trying to Split Kyiv by Targeting Its Bridges|||
+2026-12-02T19:45:36+00:00|||JUNK|||97f8b86cd8b15404520602e03ab6b5ac|||||||||Gold Futures Settle Higher Looking for a Floor|||
+2026-12-02T19:45:36+00:00|||JUNK|||50e6c471b11e505b97a9c2fc18165955|||||||||Opinion | Schumer's Hollow Victory|||
+2026-12-02T19:45:36+00:00|||PASS|||9a889ac6a57a1fe14e9abd873b8c6926|||1-2||||||'Warren Will Call You': How Our WSJ Reporters Got to Know Buffett Over Decades|||
+2026-12-02T19:45:36+00:00|||PASS|||f79323e8580805433f0d3cd61136c54c|||1-2||||||Congress Passes Bill Promising More Access to Epstein Files|||
+2026-12-02T19:45:36+00:00|||PASS|||0fc1d4cbecedef8114fd61dfd9ef1148|||3||||||Regal Entertainment Inks New Supply Pact With Coke in Another Blow to Pepsi|||Regal影城與可口可樂簽新供應協議，再度衝擊百事
+2026-12-02T19:45:36+00:00|||PASS|||0ccd39cb8b3f8b5c920b5bd11a99d954|||1-2||||||Hedge Funder's Aspen Mansion Lists for Almost Double What He Paid in 2022|||
+2026-12-02T19:45:36+00:00|||DUP|||9e36d2c42f48846adc86d915d6b5d07d|||3|||NVDA|||Tech Stocks Pare Losses After Huang's Surprise Appearance|||黃仁勳驚喜現身華盛頓GTC大會，科技股跌幅收斂

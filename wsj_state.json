@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-02",
- "pending": []
+ "pending": [
+  {
+   "fp": "9a823ef25754c99b5397fdb98edf7a75",
+   "title": "Plan for Lutnick to Give Closed-Door Nvidia Briefing Angers Some Lawmakers",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXVOangwNFV5eExtZmRLRVVQNXkzUVg4TXR0SUVhUVdqbW9QX1dqOFlFb28zZlhvc1AtQkFGLTdLLUxfTG5wTXdGbkdvbUtaZlhYTDF6YTAzQTFKOVJQLUh1NUhQcnYxZ3ZFbXUzTVJsajFVSV9uNEpPTXk0Qkw4MXJQQ1BEQTBJY2M3ZEJacnFlamY1RE9vcGlGb05VdGxjWnhocW5jOVN4VXpxZjJHUUNvRFNENEE1bnhj?oc=5",
+   "time": "2026-12-02T18:53:00+00:00",
+   "summary": "",
+   "section": "政治",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "政策",
+    "direction": "留意",
+    "zh": "盧特尼克將舉行輝達閉門簡報，部分議員不滿",
+    "why": "輝達晶片外流調查持續延燒，閉門簡報引發國會反彈，監管壓力可能升高。",
+    "impact": "輝達NVDA、AI晶片與半導體供應鏈",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }
