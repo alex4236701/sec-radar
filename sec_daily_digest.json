@@ -38,5 +38,21 @@
   "text": "Form 144 內部人預告賣股：Pfann Oliver（高階主管），1,000 股（佔總股數 0.000%），約 $522,960",
   "ticker": "LIN",
   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000195917326008496/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Dyckerhoff Stefan A（關係人），12,499 股（佔總股數 0.007%），約 $2.56M，依 12/01/2025 採用的 10b5-1 售股計畫",
+  "ticker": "ALAB",
+  "url": "https://www.sec.gov/Archives/edgar/data/1736297/000197325126000045/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Bushi David Michael（高階主管），1,295 股（佔總股數 0.000%），約 $10,341",
+  "ticker": "USAR",
+  "url": "https://www.sec.gov/Archives/edgar/data/1970622/000195917326008514/xsl144X01/primary_doc.xml"
  }
 ]
