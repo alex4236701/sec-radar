@@ -135,3 +135,10 @@
 2026-12-02T02:45:28+00:00|||PASS|||f37326668dc580a7021ae07b0aca8d10|||3||||||Asian Equities Climb as AI Optimism Persists|||AI樂觀情緒延續，亞洲股市走揚
 2026-12-02T02:45:28+00:00|||PASS|||b1fc9cbc2c4d4f00c4f3568639613e32|||1-2||||||Australia's Economic Growth More Sluggish Than Expected|||
 2026-12-02T02:45:28+00:00|||SENT|||bc9b5c10129e9248e7381bff48ee4697|||4||||||Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz|||伊朗石油正從美國封鎖的荷莫茲海峽中滲出
+2026-12-02T03:45:30+00:00|||JUNK|||afebcf73c9131efab36df20f6d740b16|||||||||Gilt Yields Rise as Inflation Concerns Linger|||
+2026-12-02T03:45:30+00:00|||PASS|||27a69108b47b3753755b2198e8f4a588|||1-2||||||Remy Cointreau Shares Jump as Turnaround Efforts Progress|||
+2026-12-02T03:45:30+00:00|||PASS|||e9f04911b394ca2ef278de4c37472b1c|||1-2||||||How to Fix the Problems Plaguing Patient Portals|||
+2026-12-02T03:45:30+00:00|||PASS|||1720c55d0254e7208cb9862fccc29f06|||1-2||||||JGB Yields Rise Across Curve as Chip Stocks Jump|||
+2026-12-02T03:45:30+00:00|||PASS|||a5bfa544d2accc9a7ed1b048e5486a7d|||3||||||NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks|||紐約證交所與那斯達克競逐新戰場：代幣化股票
+2026-12-02T03:45:30+00:00|||PASS|||c0358323947261d942328270aeca9679|||1-2||||||The Political Odd Couple Poised to Govern Spain|||
+2026-12-02T03:45:30+00:00|||PASS|||aca8414f4be3ca3821e7c696cf433fd8|||3|||NVDA,TSLA|||Trump Says He Protects 'Brilliant' CEOs Like Elon Musk and Jensen Huang|||川普稱會保護馬斯克、黃仁勳等「傑出」執行長
