@@ -1,27 +1,4 @@
 @@HEARTBEAT|||2026-12-02|||2026-10-21T13:41:10+00:00
-2026-11-18T20:44:33+00:00|||PASS|||b35f37c9478d6117d19771be8c9e8133|||WULF|||TeraWulf Rises 6%, Cipher Digital Gains 5% After NVIDIA’s Record Quarter; IREN Climbs 4%
-2026-11-18T20:44:44+00:00|||PASS|||acd83db5a865673f4f1e4af2e18132c8|||GOOGL|||Waymo pulled from Arizona highways after California ban
-2026-11-18T20:44:45+00:00|||PASS|||5d023ea73023925d10a859b4eb1ea21f|||GOOGL|||California temporarily bans Waymo driverless cars from freeways
-2026-11-18T20:44:53+00:00|||PASS|||e2f4d98c819b9f7cf3f39c9c64bf17aa|||AMKR|||Amkor Technology Announces Increases in Quarterly Dividend
-2026-11-18T20:45:21+00:00|||PASS|||5a2296d0a05cbabe0c101e6b5d29eb21|||AMZN|||Amazon’s $17B bet on Ohio data center hub at risk by voters, FT says
-2026-11-18T20:45:28+00:00|||PASS|||6de93cbefbca13f38ed3e92d0ab4edb1|||NVDA|||What Nvidia’s Interim CEO, Colette Kress, Said to Employees After Jensen Huang’s Resignation
-2026-11-18T20:45:29+00:00|||PASS|||4c418000c1e8b51712c71b08bc9a0b50|||NVDA|||Nvidia interim CEO Kress tells employees ‘let’s move forward’ at first all-hands meeting since Jensen Huang exit
-2026-11-18T20:45:31+00:00|||PASS|||5cd5740633c3c1c4b0bd5dbaa7481016|||NVDA|||Nvidia promises employee pay raises, equity before December to quell unrest in wake of Jensen Huang scandal — at first all-hands meeting since CEO’s departure, staff offered perks, told ‘we’re going to be fine'
-2026-11-18T20:45:35+00:00|||PASS|||56ff7dd456d0aff63f05a9c35453d3a9|||NVDA|||The Bank of Nvidia's tab jumped to nearly $670 billion — and its customers are taking longer to pay: Chart of the Day
-2026-11-18T20:45:37+00:00|||PASS|||8e77e73819bfe5bae1059cfa5c68b27c|||NVDA|||Cantor Fitzgerald's Nvidia business interests targeted in Democrats' Lutnick probe
-2026-11-18T20:45:41+00:00|||PASS|||4c30ec64c94bab61c2016098dc9c03f7|||MRVL|||Lumentum Is Down 33% in a Month as Marvell’s Slide Shrinks Its Buyout Value. Can LITE Stock Get Back to Bernstein’s $700 Target?
-2026-11-18T20:45:46+00:00|||PASS|||9f492c116be0f5df5aafe6961e7eef4c|||ARM|||Nvidia reportedly approaches Arm CEO Rene Haas for top job after Jensen Huang exit
-2026-11-18T20:45:51+00:00|||PASS|||c448f065af8a4512b370a3cc2ac947c2|||INTC|||Microsoft Becomes The First Announced Intel EMIB Customer For Its Azure Custom Silicon, Also Locks In Multi-Year Xeon Capacity That Includes Next-Gen Diamond Rapids
-2026-11-18T20:46:06+00:00|||SENT|||d79ac0dc9c0d99dc69c934078bf60615|||STX|||Seagate’s $175 Million Investor Deal Over Huawei Gets Court Nod|||Seagate 涉 Huawei 的 $175 Million 投資人協議獲法院批准
-2026-11-18T20:46:41+00:00|||PASS|||37c0773618432fb36e7bb711c69a26db|||LITE|||Lumentum Is Down 33% in a Month as Marvell’s Slide Shrinks Its Buyout Value. Can LITE Stock Get Back to Bernstein’s $700 Target?
-2026-11-18T20:46:58+00:00|||PASS|||ba0b80450611566336f8224c90d4d9b8|||DELL|||The first Nvidia RTX Spark mini PCs launch today from Asus, Dell, and MSI
-2026-11-18T20:47:04+00:00|||PASS|||89b1e2ac9cfa1e186a31ed98704d55d5|||CRWV|||CoreWeave and Neoclouds Slide Post-Nvidia Earnings As AI Fears Remain
-2026-11-18T20:47:05+00:00|||PASS|||14c1257f54ff556b240aefdcd69d955e|||CRWV|||Nvidia sinks after earnings, dragging down neoclouds CoreWeave, Iren
-2026-11-18T20:47:29+00:00|||SENT|||4e0116fdb455533cbe98cd419f7d2083|||RBRK|||Rubrik Launches Configuration Resilience for Microsoft 365|||Rubrik 為 Microsoft 365 推出 Configuration Resilience
-2026-11-18T20:47:52+00:00|||PASS|||9a4df6303665508c39a84e183d05c43e|||SPCX|||Warner Music Mogul Len Blavatnik Builds $5 Billion SpaceX Stake
-2026-11-18T20:48:01+00:00|||PASS|||bd7f5a95deee10f13b89daf7aa9a982a|||USAR|||USA Rare Earth: Look At The Dilution Before Buying The Drop (NASDAQ:USAR)
-2026-11-18T20:48:15+00:00|||PASS|||5ed21438123210f1050cfbee9f7342b8|||GNRC|||Generac Jolted After Nvidia Earnings. Why It’s a Top S&P 500 Stock Today.
-2026-11-18T20:48:45+00:00|||SENT|||f8e51c6225c5b4799365a7e87cd30662|||LLY|||Health Canada approves Lilly's Mounjaro® (tirzepatide) to reduce cardiovascular risk in adults with type 2 diabetes|||Health Canada 批准 Lilly 的 Mounjaro®（tirzepatide）用於降低第二型糖尿病成人心血管風險
 2026-11-19T02:40:47+00:00|||PASS|||3ede09d7f983aa7503722d871dcb7038|||GOOGL|||Judge signs off on sale of Spirit Airlines’ data to Google
 2026-11-19T02:40:53+00:00|||SENT|||296501b6e9a4c80f4c45dbdb5fd4562b|||MU|||Micron Technology (MU) Keeps DRAM Price Fixing Lawsuit Alive After Judge Rejection|||Micron Technology (MU) 在法官駁回後，DRAM 價格操縱訴訟仍持續進行
 2026-11-19T02:41:31+00:00|||PASS|||776651b6559ac41cde46bfdf055f25f5|||MSFT|||Video: Watch: Microsoft’s C.E.O. Satya Nadella Addresses Global Outlook Outage
@@ -1066,3 +1043,18 @@
 2026-12-02T20:33:24+00:00|||PASS|||c78178027c065275759d8e6ca0dbb8e9|||CRM|||Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch
 2026-12-02T20:33:57+00:00|||PASS|||216c8534b332ab8eeb4cc9b68b0aed4d|||SPCX|||Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping
 2026-12-02T20:33:57+00:00|||PASS|||3abe17d2c667f8a2b1b56ed90b5c3e24|||SPCX|||A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way
+2026-12-02T21:32:16+00:00|||PASS|||564db992e2a878147c9a06ae9dad1056|||MSFT|||Snowflake expands Microsoft Azure deal, names new CFO
+2026-12-02T21:32:17+00:00|||PASS|||47c001dbedfcf8735d303d646e96fcab|||AMZN|||Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree
+2026-12-02T21:32:19+00:00|||PASS|||19b3e3a503dc849f8929333ae4a70f87|||META|||Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
+2026-12-02T21:32:22+00:00|||PASS|||6617b7a4d6bc5906c65d3f86bca2095a|||TSLA|||Watch Investors Watch For Tesla, SpaceX Merger
+2026-12-02T21:32:30+00:00|||SENT|||35834444dd90dda491b640891e4a3dc3|||NVDA|||Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies|||Blanche 表示 Nvidia 未因非法晶片銷售遭調查，同時 Nvidia 法務長出面作證
+2026-12-02T21:32:35+00:00|||PASS|||79e85a73ab8ffe922d0ad82ba1628e33|||MRVL|||Marvell at UBS tech conference: merger case for AI connectivity
+2026-12-02T21:33:46+00:00|||SENT|||761c8abbef4aff1b24bc1e715e042c57|||CRM|||Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth|||Salesforce 股價下挫，財報加深華爾街對 AI 成長的擔憂
+2026-12-02T21:33:54+00:00|||SENT|||5babb5cdafa28fb9a7e979ef918e0116|||SNOW|||Snowflake expands Microsoft Azure deal, names new CFO|||Snowflake 擴大與 Microsoft Azure 的合作協議，並任命新財務長
+2026-12-02T21:34:00+00:00|||SENT|||12f1b6cf1fcd47ce3fcd7c138db0a8c4|||SNOW|||Snowflake Gains on Outlook for Sales, Greater AI Product Use|||Snowflake 因銷售展望與 AI 產品使用增加而上漲
+2026-12-02T21:34:07+00:00|||SENT|||8231f6c02d780629ee20381e1f17781c|||ZETA|||Zeta Global to acquire Tealium for up to $725M in cash and stock|||Zeta Global 將以最高 $725M 現金加股票收購 Tealium
+2026-12-02T21:34:10+00:00|||PASS|||dfb29d3a096a79e73b055660d958a737|||ZETA|||Zeta Global to Acquire Tealium, Strengthening Its Intelligent AI Infrastructure and Advancing Enterprise Data Sovereignty for the Agentic Era
+2026-12-02T21:34:39+00:00|||PASS|||82c5f29021bb06f6c8bd3322072c8807|||SPCX|||Watch Investors Watch For Tesla, SpaceX Merger
+2026-12-02T21:35:00+00:00|||PASS|||0fcef988ad3456b99bd4a524c35d20a0|||CMI|||Graph technology helps Cummins navigate tariffs and supply chain challenge
+2026-12-02T21:35:25+00:00|||PASS|||99a39695bed47798d1a7a183439efcfd|||HOOD|||Reality Overtakes Robinhood, Becoming a Top-5 Tokenization Issuer with $200M in AUM
+2026-12-02T21:35:34+00:00|||PASS|||9db1a1a9b6968665d105780a6c6597e3|||HUM|||Humana could raise 2028 outlook as earnings track ahead of targets, says BofA
