@@ -142,3 +142,9 @@
 2026-12-02T03:45:30+00:00|||PASS|||a5bfa544d2accc9a7ed1b048e5486a7d|||3||||||NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks|||紐約證交所與那斯達克競逐新戰場：代幣化股票
 2026-12-02T03:45:30+00:00|||PASS|||c0358323947261d942328270aeca9679|||1-2||||||The Political Odd Couple Poised to Govern Spain|||
 2026-12-02T03:45:30+00:00|||PASS|||aca8414f4be3ca3821e7c696cf433fd8|||3|||NVDA,TSLA|||Trump Says He Protects 'Brilliant' CEOs Like Elon Musk and Jensen Huang|||川普稱會保護馬斯克、黃仁勳等「傑出」執行長
+2026-12-02T04:45:32+00:00|||PASS|||0d639ff96ca472972c44c17b90ce85a7|||1-2||||||South African Reserve Bank Maintains Main Repo Rate at 7.25%|||
+2026-12-02T04:45:32+00:00|||PASS|||17181db2f95c86adb108a56c7f017143|||3||||||Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India|||新加坡航空與塔塔將投資逾30億美元於陷困的印度航空
+2026-12-02T04:45:32+00:00|||PASS|||26e187f34de2a497d9c375f8bcb458ae|||3||||||Gold Expected to Average $4,600 in 2027, UBS Says|||瑞銀預期2027年金價平均4600美元
+2026-12-02T04:45:32+00:00|||PASS|||09b018356734cc7548fffbcc813cd80e|||1-2||||||The AI Boom Looks Alive and Well in Asia|||
+2026-12-02T04:45:32+00:00|||SENT|||d2294f5e39099058a27a62225ff3f75c|||4||||||Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets|||日圓貶破160，干預與升息預期升溫
+2026-12-02T04:45:32+00:00|||SENT|||24fc6a5610c2cbe5e86e813f44f947f9|||4||||||Yen Crumbles Past 160, Putting Markets on Intervention Watch|||日圓崩貶破160，市場提防干預
