@@ -30,5 +30,13 @@
   "text": "Form 144 內部人預告賣股：Schulz Tamara L（高階主管），2,479 股（佔總股數 0.001%），約 $119,166，依 08/27/2026 採用的 10b5-1 售股計畫",
   "ticker": "CRCL",
   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000195917326008481/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-02",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Pfann Oliver（高階主管），1,000 股（佔總股數 0.000%），約 $522,960",
+  "ticker": "LIN",
+  "url": "https://www.sec.gov/Archives/edgar/data/1707925/000195917326008496/xsl144X01/primary_doc.xml"
  }
 ]

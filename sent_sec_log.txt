@@ -1625,3 +1625,5 @@
 0001959173-26-008487|||2026-12-02|||DIGEST|||SNOW|||144 Form 144 內部人預告賣股：Dageville Benoit（董事），50,000 股（佔總股數 0.014%），約 $14.90M，依 04/23/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1640147/000195917326008487/xsl144X01/primary_doc.xml
 0001959173-26-008490|||2026-12-02|||DIGEST|||CRCL|||144 Form 144 內部人預告賣股：Fox-Geen Jeremy（高階主管），8,120 股（佔總股數 0.003%），約 $390,328，依 08/20/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1876042/000195917326008490/xsl144X01/primary_doc.xml
 0001959173-26-008481|||2026-12-02|||DIGEST|||CRCL|||144 Form 144 內部人預告賣股：Schulz Tamara L（高階主管），2,479 股（佔總股數 0.001%），約 $119,166，依 08/27/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1876042/000195917326008481/xsl144X01/primary_doc.xml
+0000904454-26-000646|||2026-12-02|||SKIP|||TER|||4
+0001959173-26-008496|||2026-12-02|||DIGEST|||LIN|||144 Form 144 內部人預告賣股：Pfann Oliver（高階主管），1,000 股（佔總股數 0.000%），約 $522,960|||https://www.sec.gov/Archives/edgar/data/1707925/000195917326008496/xsl144X01/primary_doc.xml
