@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "date": "2026-12-02",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "OKTA",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000087/okta-20261031.htm"
+ }
+]
