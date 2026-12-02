@@ -1,0 +1,96 @@
+name: Radar Daily Report
+
+on:
+  # 由 cron-job.org 觸發（GitHub 自己的排程常被丟掉，所以這裡不設 schedule）
+  # 建議：台灣時間 08:30 早盤日報、21:00 晚盤日報
+  workflow_dispatch:
+    inputs:
+      lookback_hours:
+        description: '測試用：往回看幾小時（空白 = 從上次日報之後開始）'
+        required: false
+        default: ''
+      force:
+        description: '測試用：填 yes 代表就算剛送過也再送一次'
+        required: false
+        default: ''
+      only:
+        description: '測試用：只跑一份，填 sec 或 news（空白 = 兩份都跑）'
+        required: false
+        default: ''
+
+# 同一時間只跑一個，避免重複觸發時送出兩份
+concurrency:
+  group: daily-report
+  cancel-in-progress: false
+
+jobs:
+  run-daily-report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check out repo
+        id: checkout
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Run Radar Daily Report
+        env:
+          # 必填：兩個日報頻道的 Discord webhook
+          SEC_REPORT_WEBHOOK_URL: ${{ secrets.SEC_REPORT_WEBHOOK_URL }}
+          NEWS_REPORT_WEBHOOK_URL: ${{ secrets.NEWS_REPORT_WEBHOOK_URL }}
+          # 以下和其他雷達共用，不用另外設定
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          # 可選：預設 claude-haiku-5-5（最便宜）；想要寫得更好，新增 REPORT_CLAUDE_MODEL = claude-sonnet-5-5
+          REPORT_CLAUDE_MODEL: ${{ secrets.REPORT_CLAUDE_MODEL }}
+          # 可選：每份報告最多上網搜尋幾次（預設 SEC 3 次、新聞 5 次）；新增 REPORT_WEB_SEARCHES = 0 就完全不上網（最省）
+          REPORT_WEB_SEARCHES: ${{ secrets.REPORT_WEB_SEARCHES }}
+          REPORT_LOOKBACK_HOURS: ${{ github.event.inputs.lookback_hours }}
+          REPORT_FORCE: ${{ github.event.inputs.force }}
+          REPORT_ONLY: ${{ github.event.inputs.only }}
+        run: |
+          python monitor_daily_report.py
+
+      - name: Commit and Push Report State
+        if: always() && steps.checkout.outcome == 'success'
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          if [ ! -f daily_report_state.json ]; then
+            echo "沒有狀態檔需要更新。"
+            exit 0
+          fi
+          git add daily_report_state.json
+          if git diff --cached --quiet; then
+            echo "無新紀錄需更新。"
+            exit 0
+          fi
+          git commit -m "chore: update daily report state [skip ci]"
+          # 其他雷達可能剛好同時推送，失敗時拉取最新版本後重試
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs origin main && git push origin main; then
+              echo "推送成功"
+              exit 0
+            fi
+            echo "推送失敗，第 $i 次重試..."
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "推送失敗，本次紀錄未保存"
+          exit 1
