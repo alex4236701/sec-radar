@@ -1065,3 +1065,8 @@
 2026-12-01T23:32:09+00:00|||PASS|||e8567a7321d81201ca2927279df0ecbc|||NVDA|||Nvidia’s Next Risk Is a “Second Shock,” Not the SEC Probe. Super Micro Shows Why
 2026-12-01T23:32:11+00:00|||PASS|||0ecce5c82209edb920cf2deb40db54dc|||NVDA|||Senator Says Lutnick Won’t Testify on Nvidia, Export Controls
 2026-12-01T23:34:39+00:00|||PASS|||773502926f65069ff311c1fa24ba1184|||DUK|||Duke Indiana requests $431M rate hike for coal plants, grid upgrades
+2026-12-02T00:31:28+00:00|||SENT|||a4e976ffe3b273f0f3113be24f348a6a|||NVDA|||Nvidia CFO: Export Controls Won’t Affect Revenue Growth Projection|||Nvidia 財務長：出口管制不會影響營收成長預測
+2026-12-02T00:31:39+00:00|||SENT|||6be542e71d61f1fb9b5b1a1791f587e0|||NVDA|||Rubio Says Possible Nvidia Chips Diversion Should Be Probed|||Rubio 表示 Nvidia 晶片可能遭轉運一事應被調查
+2026-12-02T00:31:55+00:00|||PASS|||590ff449fe75e191c2278799158fba98|||SNDK|||Sandisk Is Down Over 70% From Its High After Its 8-for-1 Stock Split. Now Is the Perfect Time to Buy the Stock.
+2026-12-02T00:33:40+00:00|||PASS|||41ea651e910f3953e967aeab90754ee5|||SPCX|||The Board Ties Complicating a Potential SpaceX-Tesla Merger
+2026-12-02T00:33:43+00:00|||PASS|||b1cdcae0eed9c300c80cca653f5e27b4|||SPCX|||Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans
