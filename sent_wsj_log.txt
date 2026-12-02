@@ -196,3 +196,9 @@
 2026-12-02T11:45:35+00:00|||PASS|||53f631a235a3ab4d5ba4be2e9c13221f|||3||||||Safran in Talks to Buy Night-Vision System Maker Theon|||賽峰洽談收購夜視裝置製造商Theon
 2026-12-02T11:45:35+00:00|||PASS|||51aa10cc8ab3d3ac2b55a5f78003c2ed|||3||||||U.S. Businesses Warned About Heightened Risks of China Investments|||美國警告企業赴中國投資風險升高
 2026-12-02T11:45:35+00:00|||SENT|||e4bedd02428f3efd06881f7d3b53789a|||4|||NVDA|||Nasdaq Futures Weaken as Investors Parse Nvidia CEO's Testimony|||黃仁勳證詞削弱 AI 交易回升力道，那斯達克期貨轉弱
+2026-12-02T11:58:51+00:00|||JUNK|||61729da2407dd188dc8da486419e8525|||||||||Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook|||
+2026-12-02T11:58:51+00:00|||PASS|||af7a35d2e4d14482d89ea118c1cef099|||3||||||Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion|||獨家：奈及利亞IPO募資20億美元後，丹格特煉油廠將考慮國際上市
+2026-12-02T11:58:51+00:00|||PASS|||50a4ccfe5a4c72d6e3947b5b4b361478|||3||||||Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision|||加拿大豐業銀行季度獲利成長，信貸損失準備金減少
+2026-12-02T11:58:51+00:00|||PASS|||a8c4c89e63ed785af7bc363478c645db|||1-2||||||Plan to Curb Emissions From Shipping Is Delayed, Again|||
+2026-12-02T11:58:51+00:00|||PASS|||5f1256f68ba8f21aaa8c00d074c486cf|||1-2||||||How the Buffett Rule Tested Washington, America and the Billionaire|||
+2026-12-02T11:58:51+00:00|||PASS|||ef879fdcb2caccf3a04c9ef401ff1068|||3||||||Halliburton Names Shannon Slocum to Succeed Jeff Miller as President, CEO|||哈里伯頓宣布由史洛肯接任總裁暨執行長，取代米勒
