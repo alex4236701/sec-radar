@@ -1086,3 +1086,6 @@
 2026-12-02T13:33:27+00:00|||PASS|||95a8c232ae4fe817af1d3539c8a67620|||CRM|||How to Earn $500 a Month From Salesforce Stock Ahead of Q3 Earnings
 2026-12-02T13:33:58+00:00|||SENT|||08e148d018db093753ac4f3eca6fae1f|||CGNX|||Cognex completes RealSense acquisition to expand robotic vision By Investing.com|||Cognex 完成收購 RealSense，擴展機器人視覺布局
 2026-12-02T13:34:36+00:00|||SENT|||b8557bf95fd1314bfa2a4a5125639502|||VST|||Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center|||Vistra、Diamondback 成立合資公司，為 AI 資料中心在德州興建 $2.3 billion 電力專案
+2026-12-02T14:31:19+00:00|||PASS|||99f9d67dca55eb9e908b2119278b200a|||AMZN|||Cerebras: Amazon Just Fired A $100 Billion Warning Shot (NASDAQ:CBRS)
+2026-12-02T14:31:24+00:00|||PASS|||e8216f7e394edb25cfbfb35122ac6153|||TSLA|||Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms
+2026-12-02T14:33:50+00:00|||PASS|||f503e5810858b19366ad796a1ba38731|||SPCX|||Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms
