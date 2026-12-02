@@ -279,3 +279,13 @@
 2026-12-02T21:45:30+00:00|||PASS|||6d1355cddc2ec483362ee8f29dfbcbb1|||1-2||||||Democrats Are Embracing Economic Populism. How Far Will They Push?|||
 2026-12-02T21:45:30+00:00|||DUP|||7be0a204a6ee9b8fa372d8234b1f9c53|||3|||SNOW|||Snowflake Raises Full-Year View as AI Demand Boosts Revenue|||Snowflake上調全年展望，AI需求推升營收
 2026-12-02T21:45:30+00:00|||SENT|||1548379be2f8e96dd5215c68b9ae6467|||4|||AMAT|||Applied Materials Sales, Profit Climb on Semiconductor Demand|||應用材料銷售與獲利成長，半導體需求強勁
+2026-12-02T22:45:30+00:00|||JUNK|||8dbb0179c5e608fe89c214000530f649|||||||||Opinion | Warren Buffet Made an Investor of Me|||
+2026-12-02T22:45:30+00:00|||JUNK|||df89539ab23c0668a2b6d341cb266472|||||||||Opinion | Party Schisms, Left and Right|||
+2026-12-02T22:45:30+00:00|||PASS|||8d9fe3a3c0e14e6dd7089100d045b304|||1-2||||||'Melania' Director Taps Trump Ties for New Series|||
+2026-12-02T22:45:30+00:00|||DUP|||f003c5046e2e75e3672bb2137d9202f8|||3|||CRM|||Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results|||Salesforce股價下滑，強勢美元將拖累業績
+2026-12-02T22:45:30+00:00|||PASS|||63a43e0f1c7993caacba2a785e67bca0|||1-2||||||Highway Closures and Virtual School: Trump's G-20 Summit to Lock Down South Florida|||
+2026-12-02T22:45:30+00:00|||PASS|||732dd11fdf50cfe7f3ce40f735906fa2|||1-2||||||Flock Safety Lays Off 28% of Its Staff|||
+2026-12-02T22:45:30+00:00|||PASS|||7e376aace3914a332105e436b80d884e|||1-2||||||Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future|||
+2026-12-02T22:45:30+00:00|||PASS|||934697e99e6d0ac3d3c349f8574fa1e9|||1-2||||||Tampa Bay Buccaneers Co-Owner Pays $68 Million for Palm Beach Home|||
+2026-12-02T22:45:30+00:00|||DUP|||d5bdac1c2b5e84bc0a183d35998cda1f|||3|||NVDA|||Lutnick's Nvidia Briefing Plan Draws Fire|||盧特尼克的輝達閉門簡報計畫遭批評
+2026-12-02T22:45:30+00:00|||NEWSDUP|||c242d44e6994d371d2a663e3ef0f9119|||4|||CRM|||Salesforce Lifts Guidance, Logs Higher Revenue as AI Product Adoption Accelerates|||Salesforce上調財測，AI產品採用加速帶動營收成長
