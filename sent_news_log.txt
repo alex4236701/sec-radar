@@ -1066,3 +1066,10 @@
 2026-12-02T11:03:01+00:00|||PASS|||6ffc99d27abf256f2d3e7215769eef4c|||ORCL|||Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning
 2026-12-02T11:03:41+00:00|||PASS|||b4bcb63db40310a4dc04baf159333303|||SPCX|||UK to sanction 'Russia's answer' to Starlink satellite system
 2026-12-02T11:32:09+00:00|||PASS|||a55c1acc1d3f283441731b32c2af6e70|||INTC|||Intel 471 Names Michael DeBolt as Chief Executive Officer
+2026-12-02T12:31:05+00:00|||SENT|||a4603a5d782637b55a59a229646a0f6f|||UMAC|||Unusual Machines CEO buys nearly $1 million in company shares|||Unusual Machines 執行長買進近 $1 million 公司股票
+2026-12-02T12:32:04+00:00|||PASS|||7339805eb709491b03e3e185a6d8854d|||META|||If You Invest $1,000 in Meta Today, Here’s What It Could Be Worth by 2029
+2026-12-02T12:32:16+00:00|||PASS|||839aa634002dc40526f7da9032a92726|||TSLA|||Musk’s SpaceX-Tesla Merger Fails the Acid Test
+2026-12-02T12:32:16+00:00|||PASS|||a01930b80a2902b92a53b9e342cd6a4f|||TSLA|||How Much Could SpaceX Pay for Tesla Stock in a Merger?
+2026-12-02T12:32:20+00:00|||PASS|||1085e0262bea20229547876b64cdb86a|||NVDA|||White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena
+2026-12-02T12:33:59+00:00|||PASS|||438d3161f83d3acb45b3816674fa1763|||SPCX|||Musk’s SpaceX-Tesla Merger Fails the Acid Test
+2026-12-02T12:34:00+00:00|||PASS|||d12699d6260ff8797fb81b209fbf9231|||SPCX|||How Much Could SpaceX Pay for Tesla Stock in a Merger?
