@@ -215,3 +215,10 @@
 2026-12-02T13:45:32+00:00|||PASS|||ee30712abe594481cb0ef84dcbfa9947|||3||||||Macy's Lifts Outlook Again Ahead of Holiday Season|||梅西百貨再度上修財測，迎接年終購物旺季
 2026-12-02T13:45:32+00:00|||PASS|||79eeb781cd04753350b13961b59ecb45|||1-2||||||The Accidental Blockbuster That Upended Watchmaking's Boldest Brand|||
 2026-12-02T13:45:32+00:00|||PASS|||fa006e92749aa430832321751bc3fe0b|||3|||CSCO|||Cisco, OpenAI Launch Project to Safeguard Agentic AI|||思科與 OpenAI 啟動計畫，保護代理式 AI 安全
+2026-12-02T14:45:33+00:00|||JUNK|||55deba71cd783de98062bee8e294cece|||||||||Oil Futures Extend Gains on Middle East Tensions|||
+2026-12-02T14:45:33+00:00|||PASS|||d5e42cc0e25d3c90d92ad5fd4c4ed1ed|||3||||||Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped|||Anthropic研究指出抗量子加密標準的強韌度不如預期
+2026-12-02T14:45:33+00:00|||PASS|||52afe598bebed8904cfb771c0967dd54|||3||||||ADP Says Private-Sector Hiring Climbed Again in November|||ADP：11月民間就業增加7.6萬人，高於預期
+2026-12-02T14:45:33+00:00|||PASS|||abc27913cd15c9d4a11bf3c1053ed5ba|||1-2||||||​​Practical Gifts From a Tech Columnist's List|||
+2026-12-02T14:45:33+00:00|||PASS|||d792c7e4048ce5e607615b33ca649b43|||3||||||Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning|||福特因一氧化碳中毒致2死，召回逾70萬輛車
+2026-12-02T14:45:33+00:00|||PASS|||24aead0f6abff739588daeb78491e9ef|||1-2||||||Judge Allows Former Executive's Lawsuit Against WPP to Proceed|||
+2026-12-02T14:45:33+00:00|||PASS|||da37ef80839f1c8b4c180fe2cf433cbc|||3|||AMZN|||Amazon Embraces Open Model Boom|||亞馬遜擁抱開放模型熱潮
