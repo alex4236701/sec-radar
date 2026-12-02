@@ -1073,3 +1073,4 @@
 2026-12-02T01:31:23+00:00|||SENT|||dcb1a454b8aa44753a93c9395df70601|||GEV|||GE Vernova’s $9 Billion Grid Deal Could Close in 2027. Its Delivery Schedule Matters Now|||GE Vernova 的 $9 Billion 電網交易可能於 2027 年完成，交付時程現在是關鍵
 2026-12-02T01:31:42+00:00|||PASS|||447fac690fc7d3d51f26b086ec8cd036|||AMZN|||Amazon's Job Cuts Continue. Fresh Layoffs Hit Kindle, Books And Other Business Units as its Stock Rise.
 2026-12-02T01:33:26+00:00|||PASS|||418902f58c13f4086f12fe42836f1d89|||RBRK|||Rubrik, Inc. Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Rubrik, Inc. (RBRK)
+2026-12-02T02:31:40+00:00|||SENT|||b94c7b04bf471906a498a798a0587c80|||NVDA|||DOJ Sent Subpoenas to Nvidia for Help in Chip Smuggling Probes|||DOJ 向 Nvidia 發出傳票，要求協助晶片走私調查
