@@ -5,7 +5,7 @@
 每天早晚各一次，把雷達「上次日報之後推過的東西」整理成兩份白話報告：
 1. SEC 雷達日報 → Discord「每日早晚sec雷達整理報告」頻道
 2. 新聞雷達日報（含華爾街日報大盤與產業）→ Discord「每日早晚新聞雷達整理報告」頻道
-台灣時間 15:00 前叫「早盤」，之後叫「晚盤」。
+台灣時間 6～12 點叫「早盤」，18～24 點叫「晚盤」，其他時間（半夜手動跑）標成「幾點幾分 補送」。
 
 資料來源（都是三支雷達本來就會存回 GitHub 的紀錄檔，雷達本身不用改）：
 1. sent_sec_log.txt：SEC 推過的卡片（SENT）和併入每日通知的例行申報（DIGEST）
@@ -533,7 +533,13 @@ def final_text(blocks):
     for i, b in enumerate(blocks):
         if b.get("type") in {"server_tool_use", "web_search_tool_result"}:
             last_tool = i
-    return "".join(b.get("text", "") for b in blocks[last_tool + 1:] if b.get("type") == "text").strip()
+    text = "".join(b.get("text", "") for b in blocks[last_tool + 1:] if b.get("type") == "text").strip()
+    # AI 偶爾會在報告前面先講一句自己的備註（例如英文的 Note: ...），從「30 秒總覽」那一行開始才是報告
+    pos = text.find("30 秒總覽")
+    if pos > 0:
+        line_start = text.rfind("\n", 0, pos) + 1
+        text = text[line_start:].strip()
+    return text
 
 
 def openai_report(user_text, system_prompt):
@@ -668,8 +674,17 @@ KINDS = {
 def run_one(kind, state, holdings, now):
     cfg = KINDS[kind]
     now_tw = now.astimezone(TW_TZ)
-    slot = "早盤" if now_tw.hour < 15 else "晚盤"
-    title = f"{cfg['icon']} {now_tw.strftime('%y/%m/%d')} {slot}{' ' if cfg['name'][0].isascii() else ''}{cfg['name']}"
+    # 早上 6～12 點叫早盤、晚上 18～24 點叫晚盤；其他時間（例如半夜手動跑）標成「幾點幾分 補送」
+    if 6 <= now_tw.hour < 12:
+        slot = "早盤"
+    elif now_tw.hour >= 18:
+        slot = "晚盤"
+    else:
+        slot = ""
+    if slot:
+        title = f"{cfg['icon']} {now_tw.strftime('%y/%m/%d')} {slot}{' ' if cfg['name'][0].isascii() else ''}{cfg['name']}"
+    else:
+        title = f"{cfg['icon']} {now_tw.strftime('%y/%m/%d')} {cfg['name']}（{now_tw.strftime('%H:%M')} 補送）"
     print(f"\n===== {title} =====", flush=True)
     if not cfg["webhook"]:
         print(f"❌ 沒有設定 {cfg['secret']}（GitHub Secret），這份不送", flush=True)
