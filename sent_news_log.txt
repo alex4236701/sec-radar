@@ -1107,3 +1107,4 @@
 2026-12-02T16:32:47+00:00|||SENT|||ef1184b1369f1dc20cb56e31e3ddedfa|||ASML|||Elon Musk’s Terafab Weighs A Stunning $40 Billion ASML Order — With Intel On Standby|||Elon Musk 的 Terafab 考慮向 ASML 下達驚人的 $40 Billion 訂單，Intel 為備選
 2026-12-02T16:32:50+00:00|||PASS|||83faf2a6330274b2d66a669336a220cc|||ASML|||Dutch Premier Calls Proposed US Export Curbs on ASML ‘Extremely Unwise’
 2026-12-02T16:33:14+00:00|||PASS|||b8e2a730ebea65112d4e2158c729eabb|||LITE|||Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL)
+2026-12-02T17:33:14+00:00|||PASS|||004080e7024a3e364ab52d64dfeb2c9b|||SNOW|||Snowflake Stock Is Primed for a Breakout After Earnings, Analysts Say
