@@ -1073,3 +1073,16 @@
 2026-12-02T12:32:20+00:00|||PASS|||1085e0262bea20229547876b64cdb86a|||NVDA|||White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena
 2026-12-02T12:33:59+00:00|||PASS|||438d3161f83d3acb45b3816674fa1763|||SPCX|||Musk’s SpaceX-Tesla Merger Fails the Acid Test
 2026-12-02T12:34:00+00:00|||PASS|||d12699d6260ff8797fb81b209fbf9231|||SPCX|||How Much Could SpaceX Pay for Tesla Stock in a Merger?
+2026-12-02T13:31:10+00:00|||PASS|||ddeeb19d7284d2a1b718bee875810fbc|||ECL|||Ecolab Earns CDP Double ‘A’ Rating for Water and Climate Leadership
+2026-12-02T13:31:15+00:00|||PASS|||1c7c3042a52374606ef51d11418e5e6c|||MSFT|||Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
+2026-12-02T13:31:24+00:00|||SENT|||bd5bc9030ec77269840a054a946e4386|||AAPL|||Apple lawsuit claims OpenAI stole 481 trade secrets to power its hardware push: 'This is the tip of the iceberg'|||Apple 訴訟指控 OpenAI 竊取 481 項商業機密以推動其硬體布局：『這只是冰山一角』
+2026-12-02T13:31:29+00:00|||PASS|||7dd60e873ff2164f31adc84347962770|||NVDA|||Trump Floats a Government Stake in Nvidia. What It Could Mean for Your Shares.
+2026-12-02T13:31:32+00:00|||PASS|||d5ffbcd2e4d6666fcdcbdf70139204c1|||MRVL|||Marvell Shares Fall 7% as Lumentum Acquisition Concerns Overshadow Record Revenue and Improved Outlook
+2026-12-02T13:31:54+00:00|||PASS|||330b64d3cd86c4474e760eb2264bb839|||INTC|||Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
+2026-12-02T13:32:39+00:00|||PASS|||c73710547b0423032027e896835e8c72|||ACLS|||Axcelis to Showcase Next Generation Ion Implant Solutions at SEMICON Japan 2026
+2026-12-02T13:32:56+00:00|||PASS|||47d7bfd90ccdb3bbf323f38e86048649|||LITE|||Marvell Shares Fall 7% as Lumentum Acquisition Concerns Overshadow Record Revenue and Improved Outlook
+2026-12-02T13:33:12+00:00|||PASS|||c4b4779a4e5de9a514d84b6730e255b1|||DELL|||Higher Prices to Propel Campus Switch Market to Record Revenue in 2027, According to Dell'Oro Group
+2026-12-02T13:33:14+00:00|||SENT|||ce8d0a13c149a163e3d07c255216a422|||DELL|||Dell Lifts Outlook as Revenue Doubles on Server Demand|||Dell 上調財測，伺服器需求帶動營收翻倍
+2026-12-02T13:33:27+00:00|||PASS|||95a8c232ae4fe817af1d3539c8a67620|||CRM|||How to Earn $500 a Month From Salesforce Stock Ahead of Q3 Earnings
+2026-12-02T13:33:58+00:00|||SENT|||08e148d018db093753ac4f3eca6fae1f|||CGNX|||Cognex completes RealSense acquisition to expand robotic vision By Investing.com|||Cognex 完成收購 RealSense，擴展機器人視覺布局
+2026-12-02T13:34:36+00:00|||SENT|||b8557bf95fd1314bfa2a4a5125639502|||VST|||Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center|||Vistra、Diamondback 成立合資公司，為 AI 資料中心在德州興建 $2.3 billion 電力專案
