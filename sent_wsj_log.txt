@@ -166,3 +166,9 @@
 2026-12-02T08:45:31+00:00|||PASS|||0f627de71889cc7faa8ae5b5584da113|||3||||||Kering Aims to Double Jewelry Revenue by 2030|||開雲集團目標2030年珠寶營收翻倍
 2026-12-02T08:45:31+00:00|||PASS|||28c0248e32680fbcb7ddf5d14b4209ae|||1-2||||||Swiss Inflation Inches Lower Ahead of SNB Meeting|||
 2026-12-02T08:45:31+00:00|||DUP|||5411b9d551b66a38f734ea99d8236c01|||3||||||Japanese Yen's Slide Raises Intervention Risk|||日圓貶勢加劇，干預風險升高
+2026-12-02T09:45:32+00:00|||JUNK|||49b481ab7285ff23c68fa0119694c202|||||||||Gold Rises But Rate-Hike Expectations Continue to Weigh|||
+2026-12-02T09:45:32+00:00|||PASS|||a976ff6c3051cd6d03aa823de5674079|||1-2||||||North Korea's Kim Jong Un Welcomes New Envoys 'Friendly Toward Us'|||
+2026-12-02T09:45:32+00:00|||PASS|||f670c9fedebb09b1cf6260f2c86d1874|||1-2||||||French, Belgian Bonds Outperform Amid Light Selloff in Eurozone Bonds|||
+2026-12-02T09:45:32+00:00|||PASS|||17eaf22a01eac6e7eacbd027fb160913|||3||||||Volvo Car Sales Drop as Weakness in China, U.S. Persists|||沃爾沃汽車銷量下滑，中國與美國需求持續疲弱
+2026-12-02T09:45:32+00:00|||PASS|||ffd8f8f58635b812c86e731006df60b5|||1-2||||||European Gas Falls on Stronger LNG Supplies|||
+2026-12-02T09:45:32+00:00|||PASS|||d40f4991d2bf324dd67afa50845748b4|||1-2||||||European Chip Stocks Mixed After Jensen Huang's Capitol Hill Appearance|||
