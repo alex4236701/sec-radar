@@ -267,3 +267,7 @@
 2026-12-02T19:45:36+00:00|||PASS|||0fc1d4cbecedef8114fd61dfd9ef1148|||3||||||Regal Entertainment Inks New Supply Pact With Coke in Another Blow to Pepsi|||Regal影城與可口可樂簽新供應協議，再度衝擊百事
 2026-12-02T19:45:36+00:00|||PASS|||0ccd39cb8b3f8b5c920b5bd11a99d954|||1-2||||||Hedge Funder's Aspen Mansion Lists for Almost Double What He Paid in 2022|||
 2026-12-02T19:45:36+00:00|||DUP|||9e36d2c42f48846adc86d915d6b5d07d|||3|||NVDA|||Tech Stocks Pare Losses After Huang's Surprise Appearance|||黃仁勳驚喜現身華盛頓GTC大會，科技股跌幅收斂
+2026-12-02T20:45:33+00:00|||JUNK|||41d2a9c018dd23de5e9ac20bd95aebc8|||||||||U.S. Natural Gas Futures Gain Ahead of Storage Data|||
+2026-12-02T20:45:33+00:00|||PASS|||e9030e8ac4f2e3f576244b4ee1b262e7|||3||||||How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever|||巴菲特與蒙格如何打造史上最強商業搭檔
+2026-12-02T20:45:33+00:00|||PASS|||cfcf37e86a7a5b08c894b167b00d77d5|||1-2||||||What's It Like to Live Under a Volcano? This Family Decided to Find Out|||
+2026-12-02T20:45:33+00:00|||SENT|||9a823ef25754c99b5397fdb98edf7a75|||4|||NVDA|||Plan for Lutnick to Give Closed-Door Nvidia Briefing Angers Some Lawmakers|||盧特尼克將舉行輝達閉門簡報，部分議員不滿
