@@ -186,3 +186,13 @@
 2026-12-02T10:45:31+00:00|||PASS|||81ed6946b2cb2f54335ad86825c121bc|||1-2||||||How Warren Buffett's Annual Meeting Turned Into the Woodstock of Capitalism|||
 2026-12-02T10:45:31+00:00|||PASS|||12d35ff5188cfbcfce9ffa24b9f85b9c|||1-2||||||Target Studied What Shoppers Want From Its Stores. The Answer: More Legos.|||
 2026-12-02T10:45:31+00:00|||PASS|||11d6013fbbfa8414d0415d985d8fedcd|||1-2||||||How to Pay for College: Sell Ad Space on the Walls of Your Family's Home|||
+2026-12-02T11:45:35+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
+2026-12-02T11:45:35+00:00|||PASS|||83c9b4a7bafb650530fa95ab9aa9abb2|||1-2||||||One of Warren Buffett's Lasting Lessons|||
+2026-12-02T11:45:35+00:00|||PASS|||1aacfd8a68f74a43732bcdaf5017d585|||1-2||||||How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter|||
+2026-12-02T11:45:35+00:00|||PASS|||fd8ef2101feb3d757fbe5f89eb2c019e|||3||||||Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain|||歐元區失業率意外升至6.6%，經濟壓力浮現
+2026-12-02T11:45:35+00:00|||PASS|||70a3dfaef17ee838499ac5f61ad73907|||1-2||||||Gucci-Parent Kering Aims to Double Jewelry Revenue by 2030|||
+2026-12-02T11:45:35+00:00|||PASS|||fd0f7bcc562610db6f2a1f5e38fa7480|||3||||||S&P Revises Outlook on France's Credit Rating to Negative From Stable|||標普將法國信用評等展望由穩定下調為負面
+2026-12-02T11:45:35+00:00|||PASS|||fa09347a0e2d51b5d45c628c1d245081|||1-2||||||Warren Buffett's Words of Investing Wisdom|||
+2026-12-02T11:45:35+00:00|||PASS|||53f631a235a3ab4d5ba4be2e9c13221f|||3||||||Safran in Talks to Buy Night-Vision System Maker Theon|||賽峰洽談收購夜視裝置製造商Theon
+2026-12-02T11:45:35+00:00|||PASS|||51aa10cc8ab3d3ac2b55a5f78003c2ed|||3||||||U.S. Businesses Warned About Heightened Risks of China Investments|||美國警告企業赴中國投資風險升高
+2026-12-02T11:45:35+00:00|||SENT|||e4bedd02428f3efd06881f7d3b53789a|||4|||NVDA|||Nasdaq Futures Weaken as Investors Parse Nvidia CEO's Testimony|||黃仁勳證詞削弱 AI 交易回升力道，那斯達克期貨轉弱
