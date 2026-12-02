@@ -162,3 +162,7 @@
 2026-12-02T07:45:33+00:00|||DUP|||607dd46f59df65f50793cc4b34dff2a3|||4||||||Oil Prices Rise as Attacks on Shipping Renew Supply Concerns|||荷莫茲海峽航運再遭攻擊，油價上漲
 2026-12-02T07:45:33+00:00|||PASS|||0b0c656139d60a20a2b72bc557a9fedc|||1-2||||||Dollar Strength Expected to Peak in First Quarter 2027|||
 2026-12-02T07:45:33+00:00|||SENT|||b485477ce274fcef13606d908435e940|||4||||||Gold Fields Raises Cash Component in Bid for Northern Star Resources|||Gold Fields提高現金比重，競標收購Northern Star Resources
+2026-12-02T08:45:31+00:00|||JUNK|||45ff0e19f3008055be70adb3ae1b80ba|||||||||European Stock Indexes Edge Higher at Open|||
+2026-12-02T08:45:31+00:00|||PASS|||0f627de71889cc7faa8ae5b5584da113|||3||||||Kering Aims to Double Jewelry Revenue by 2030|||開雲集團目標2030年珠寶營收翻倍
+2026-12-02T08:45:31+00:00|||PASS|||28c0248e32680fbcb7ddf5d14b4209ae|||1-2||||||Swiss Inflation Inches Lower Ahead of SNB Meeting|||
+2026-12-02T08:45:31+00:00|||DUP|||5411b9d551b66a38f734ea99d8236c01|||3||||||Japanese Yen's Slide Raises Intervention Risk|||日圓貶勢加劇，干預風險升高
