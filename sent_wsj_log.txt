@@ -202,3 +202,9 @@
 2026-12-02T11:58:51+00:00|||PASS|||a8c4c89e63ed785af7bc363478c645db|||1-2||||||Plan to Curb Emissions From Shipping Is Delayed, Again|||
 2026-12-02T11:58:51+00:00|||PASS|||5f1256f68ba8f21aaa8c00d074c486cf|||1-2||||||How the Buffett Rule Tested Washington, America and the Billionaire|||
 2026-12-02T11:58:51+00:00|||PASS|||ef879fdcb2caccf3a04c9ef401ff1068|||3||||||Halliburton Names Shannon Slocum to Succeed Jeff Miller as President, CEO|||哈里伯頓宣布由史洛肯接任總裁暨執行長，取代米勒
+2026-12-02T12:45:40+00:00|||PASS|||0cb9724b30e235f14e60699de7603302|||1-2||||||Insurer ASR Nederland Sees AI Helping to Shrink Its Workforce by 15% Over Three Years|||
+2026-12-02T12:45:40+00:00|||PASS|||c1a2eb30f037ba351035b7797dff02f7|||3||||||Macy's Again Lifts Outlook as Same-Store Sales Rise Ahead of Holiday Season|||梅西百貨再度上調財測，同店銷售成長，迎接年終購物旺季
+2026-12-02T12:45:40+00:00|||PASS|||d9ae2db200b24353ae6dbea317e93aea|||1-2|||NVDA|||Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete|||
+2026-12-02T12:45:40+00:00|||PASS|||13683d8dde09bac1f614d2688ef2eaa9|||3||||||Bank of Montreal Boosts Dividend After Rise in Quarterly Profit|||蒙特婁銀行季度獲利成長，一年內第二度調高股息
+2026-12-02T12:45:40+00:00|||PASS|||e3e45292bd19e80578f2455ce264798b|||1-2|||GOOGL|||The Morning Risk Report: Google's AI School Push Runs Into Growing Backlash|||
+2026-12-02T12:45:40+00:00|||PASS|||3bbd2e2e98a9e0a166c06554da2bfd51|||1-2||||||Dubai's Benchmark Stock Index Erases Wartime Losses as Banks, Property Shares Rise|||
