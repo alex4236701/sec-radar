@@ -1053,3 +1053,7 @@
 2026-12-02T03:33:31+00:00|||PASS|||d683db2ad541984b5284c7886204d112|||SPCX|||Nvidia unveils supercomputer designed with SpaceX for orbital data centers
 2026-12-02T03:33:33+00:00|||PASS|||dc075314055cba96f217f53d57b96b29|||SPCX|||Nvidia reveals AI servers designed for SpaceX satellites that will launch next year
 2026-12-02T03:33:35+00:00|||PASS|||adf5b5d35d3db729f61a4724010693dc|||SPCX|||Nvidia develops GPU system for space that will launch next year with SpaceX
+2026-12-02T05:31:13+00:00|||PASS|||d79413c6300e98694910759542db031d|||MSFT|||Microsoft Outlook outage seen costing up to $500M (MSFT:NASDAQ)
+2026-12-02T05:31:20+00:00|||SENT|||2c130eddf00636fb49a7dcea5acdb056|||AMZN|||Amazon prices $13B convertible notes offering (AMZN:NASDAQ)|||Amazon 為 $13B 可轉換債券發行定價 (AMZN:NASDAQ)
+2026-12-02T05:31:25+00:00|||PASS|||d71808ac1b30295d09935c97a71562d1|||TSLA|||Tesla SpaceX Merger: Gary Black Says There’s Only One Deal That Makes Mathematical Sense
+2026-12-02T05:33:30+00:00|||PASS|||337f8ea5bc63784975f7509d39aa4993|||SPCX|||Tesla SpaceX Merger: Gary Black Says There’s Only One Deal That Makes Mathematical Sense
