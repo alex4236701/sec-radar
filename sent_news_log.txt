@@ -1058,3 +1058,14 @@
 2026-12-02T21:35:00+00:00|||PASS|||0fcef988ad3456b99bd4a524c35d20a0|||CMI|||Graph technology helps Cummins navigate tariffs and supply chain challenge
 2026-12-02T21:35:25+00:00|||PASS|||99a39695bed47798d1a7a183439efcfd|||HOOD|||Reality Overtakes Robinhood, Becoming a Top-5 Tokenization Issuer with $200M in AUM
 2026-12-02T21:35:34+00:00|||PASS|||9db1a1a9b6968665d105780a6c6597e3|||HUM|||Humana could raise 2028 outlook as earnings track ahead of targets, says BofA
+2026-12-02T23:07:42+00:00|||PASS|||33b1de3689f95708129704d61b76cc31|||AMZN|||Amazon Leo invests $2 billion in Washington satellite facilities, adding 1,400 jobs
+2026-12-02T23:07:49+00:00|||PASS|||dd43486a32907a0bb44f48af1c20ef0f|||NVDA|||Nvidia’s Huang Feted at GTC While Top Company Lawyer Gets Probed
+2026-12-02T23:07:55+00:00|||SENT|||e285a1eb1b490529b1bafde1a10b0cf4|||NVDA|||Nvidia’s Revenue Disclosures Probed by Key Senate Democrats|||Nvidia 的營收揭露遭參議院關鍵民主黨議員調查
+2026-12-02T23:07:57+00:00|||PASS|||62f4d70efcdb07ea380f0c19980578ba|||NVDA|||Nvidia’s Teter Pressed Over Compliance With Chip-Export Controls
+2026-12-02T23:08:10+00:00|||PASS|||a02a65fb4ff76dbe8ded7ef57d1edc36|||SKHY|||NASDAQ: SKHY Investigation Reminder: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
+2026-12-02T23:08:44+00:00|||PASS|||8e6d3f89d590d70fa29be5cd0f822bb6|||CSCO|||Transportation Secretary Sean Duffy’s Hardest-Hitting Comments On FAA Network Shutdown: L3Harris, HPE Juniper, Cisco
+2026-12-02T23:09:00+00:00|||PASS|||dc63d21295d852900fbde2517300c817|||HPE|||Transportation Secretary Sean Duffy’s Hardest-Hitting Comments On FAA Network Shutdown: L3Harris, HPE Juniper, Cisco
+2026-12-02T23:09:19+00:00|||PASS|||299a96bc738c3aa5eb5eb31d180c5c99|||SNOW|||Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise
+2026-12-02T23:09:32+00:00|||PASS|||1bdb08eaa0ac72b4f7b19c3531758820|||NET|||Cloudflare (NET) Acquires Secret Management Tool For AI Coding Agents
+2026-12-02T23:10:53+00:00|||SENT|||7d55ab1d338eeead79df0d7fe637a490|||UNH|||Patria expands in Colombia and Chile with $1 billion UnitedHealth deal - Bloomberg|||Patria 透過與 UnitedHealth 的 $1 billion 交易擴張哥倫比亞與智利業務 - Bloomberg
+2026-12-02T23:10:56+00:00|||PASS|||7b64fb2bb524722ee872b9556253833d|||UNH|||Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal
