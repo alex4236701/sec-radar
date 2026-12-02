@@ -1,20 +1,4 @@
 @@HEARTBEAT|||2026-12-02|||2026-10-21T13:41:10+00:00
-2026-11-18T08:54:05+00:00|||PASS|||d079e06fe932b823075e0a48f93ea9a8|||WULF|||Bernstein sees upside for bitcoin miners Riot and TeraWulf, citing discounts to implied AI data center values
-2026-11-18T08:54:12+00:00|||PASS|||0f3bd2c00abc51afedacfef786157072|||GOOGL|||Google finds self-running AI hacking tool with Russian comments in its files
-2026-11-18T08:54:13+00:00|||PASS|||a74e7be040b3a0fe443ab5e0898d8ef3|||GOOGL|||Alphabet’s Waymo Pulls Robotaxis Off Freeways After California Ban
-2026-11-18T08:54:15+00:00|||PASS|||fc31900702a3989422f8f7bc6c4266f9|||GOOGL|||California bans Waymo freeway operations after safety incidents
-2026-11-18T08:54:16+00:00|||PASS|||1ae399821a7dd9e40f0f1e4e3818826a|||GOOGL|||Waymo suspends all driverless taxi rides on freeways after ban in California
-2026-11-18T08:54:19+00:00|||PASS|||dc1f210b9c9f0d7504bba62f6370abe9|||GOOGL|||US bankruptcy judge approves Spirit Airlines data sale to Google
-2026-11-18T08:54:23+00:00|||PASS|||76a8ed2e1ee9f33c95fca6df8266c011|||MU|||Micron Stock Is Down 41%, but the $35 Billion Buyback Could Change the Game. Here's How.
-2026-11-18T08:54:38+00:00|||PASS|||5b33b00802934f6fa97f1082d4695c3d|||AVGO|||Broadcom Is “the Best Play” on Nvidia’s CEO Exit, One Investor Argues. The Reason Is China
-2026-11-18T08:54:56+00:00|||PASS|||7d6fa62d14befa574788f591dd49c066|||TSLA|||“Of Course,” Musk Says When Told Tesla’s $1.6 Trillion Already Prices In Moderate Cybercab Success.
-2026-11-18T08:54:59+00:00|||PASS|||4dd5f33f9770084a6b14e88debd743ba|||NVDA|||Catch up: Nvidia’s post-Huang earnings beat expectations; Putin, Trump and Xi to meet in China
-2026-11-18T08:55:02+00:00|||PASS|||ff138914d27717684afeb3fd4400b585|||NVDA|||Nvidia Introduced Alibaba to Alice Huang for Workaround on U.S. Export Controls
-2026-11-18T08:55:04+00:00|||PASS|||25432eb88c400e4cc3fc03a4d90628cf|||NVDA|||World in Brief: Nvidia’s post-Huang earnings beat expectations; more tech disruptions
-2026-11-18T08:56:10+00:00|||PASS|||c8e07aaac7c789110aade58c0d6a0903|||CRM|||CRM Stock Faces Worst Week Since April: Fresh Layoffs Reportedly Surface Across Salesforce Teams
-2026-11-18T08:56:23+00:00|||PASS|||335737987bbd7c922423195266fec5e5|||IBM|||How IBM Is Deploying AI for HR and Marketing | WSJLI
-2026-11-18T08:57:09+00:00|||PASS|||58bd42e6627d7e4a93e486bf8a7dcd7e|||MP|||How Investors May Respond To MP Materials Stock Q3 Earnings Beat
-2026-11-18T08:58:00+00:00|||SENT|||dfd851531535092562217a894aca2700|||COIN|||Ark Invest buys crypto stocks as it sells $85 million in Nvidia, Coinbase brings onchain loans to New York, and more|||Ark Invest 買入加密貨幣股票、賣出 $85 million Nvidia 持股，Coinbase 將鏈上貸款帶入紐約等
 2026-11-18T18:18:25+00:00|||PASS|||ba282cf619238e486050eaade1950030|||WULF|||TeraWulf Stock Climbs After Nvidia’s Better-Than-Expected Q3 Results
 2026-11-18T18:18:32+00:00|||PASS|||de59849a90e17b0b07e24101b7b007da|||GOOGL|||FBI and Google warn AI hacking tools like Artex now break into networks in hours
 2026-11-18T18:18:34+00:00|||PASS|||2287f028ecd7a4dd97761b78ea456363|||GOOGL|||Waymo pulls robotaxis off highways after California ban, with tech seen as 'far from perfect'
@@ -1068,3 +1052,8 @@
 2026-12-02T08:31:57+00:00|||PASS|||da0ecb63c9fb54ad5c3318f4b4aeff78|||ARM|||Arm Holdings (ARM) Takes A Stake In AI CPU Startup
 2026-12-02T08:32:56+00:00|||PASS|||8bdf8d0dcf61f5f1abd4625337dade6b|||HPE|||Hewlett Packard Enterprise: Looks Cheap Until You Read The $30 Billion Footnote (NYSE:HPE)
 2026-12-02T08:34:26+00:00|||PASS|||93575d8603dc83376d05f79dd0188121|||ABBV|||AbbVie Stock Hits a New All-Time High. Here's Why It's Not Too Late to Buy
+2026-12-02T09:31:36+00:00|||PASS|||6bf842da9ae5532a76190476e515e4ad|||ECL|||Ecolab co-coo Darrell Brown sells $5.36 million in stock By Investing.com
+2026-12-02T09:32:40+00:00|||PASS|||beb16074c217ff927c9abba257ce8344|||HPE|||HPE Strengthens Sovereign Cloud Control From Deployment to Recovery
+2026-12-02T09:32:41+00:00|||PASS|||91497a9d9d7fac5967c906746b9de9b8|||HPE|||AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers
+2026-12-02T09:33:23+00:00|||PASS|||6a2047c993c81ee3db70fbd3fa6865b4|||SPCX|||UK to sanction Russia's answer to the Starlink satellite system
+2026-12-02T09:34:06+00:00|||PASS|||c9e208e23455bb6979205d583b9a0df1|||HOOD|||Kommunitas Moves to Robinhood Chain to Power Its Next Generation
