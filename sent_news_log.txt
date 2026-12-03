@@ -1066,3 +1066,9 @@
 2026-12-03T14:35:21+00:00|||PASS|||ef62eb38194176959efd2f18778fa916|||VST|||Vistra and Constellation Energy Soar 11% in a Week as AI Power Stocks Roar Back. Time to Buy?
 2026-12-03T14:35:38+00:00|||PASS|||c831c15ffeb550261bce615a3843d846|||DHR|||Stephen Mandel’s Lone Pine Opened a 4.9 Million Share Danaher Position Worth About $1.1 Billion
 2026-12-03T14:35:52+00:00|||PASS|||824efaf90410fa1b108f515797762b1e|||ELV|||Brightline Wins Anthem Award for Social Impact for Statewide Youth Mental Health Collaboration
+2026-12-03T15:10:36+00:00|||SENT|||085b62c9d41da1f23653066b951181ce|||GEV|||GE Vernova sees backlog topping $250 billion in 2027, CEO says|||GE Vernova 執行長表示，預計 2027 年在手訂單將突破 $250 billion
+2026-12-03T15:10:50+00:00|||PASS|||228eaf22d1ca534bb34813f14091774e|||TSLA|||Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?
+2026-12-03T15:12:27+00:00|||PASS|||922c68a59f213f69b9f6f86a5daf1896|||OKTA|||Exclusive: Yardstik launches Embedded background checks for platforms, names former Okta exec CTO
+2026-12-03T15:12:44+00:00|||PASS|||c6a21d178d017be071f524103c187a8b|||AVAV|||AeroVironment (AVAV) Q2 Earnings on the Horizon: Analysts' Insights on Key Performance Measures
+2026-12-03T15:12:50+00:00|||PASS|||90d9813111086d4d679bad5437561c75|||SPCX|||Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?
+2026-12-03T15:13:48+00:00|||PASS|||a9f6510c12a4fde6caffd6076bdc7b4c|||LLY|||FDA Signs Off On Novo's New Pill, But Lilly's Lead Is Ironclad
