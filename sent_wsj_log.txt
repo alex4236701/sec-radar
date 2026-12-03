@@ -365,3 +365,14 @@
 2026-12-03T11:45:31+00:00|||PASS|||27addf1eb7457ce79a935d10ca0dcc6d|||3||||||Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built|||好時以28億美元收購蛋白棒品牌Built
 2026-12-03T11:45:31+00:00|||PASS|||e06b83d8824efe292e255669bd174afd|||1-2||||||A Budget Crisis Looms. Babies to the Rescue?|||
 2026-12-03T11:45:31+00:00|||SENT|||7c44fdbfa5e3132f6dc09368615bf56c|||4||||||U.S. Employer Layoff Plans Surged in November, Challenger Says|||挑戰者報告：11月美國雇主裁員計畫激增至75,321人，創2022年以來同月新高
+2026-12-03T12:45:32+00:00|||JUNK|||11dba6362c45af403e8d979da0fb5b8d|||||||||Dollar Likely Nearing Peak But Further Gains Possible|||
+2026-12-03T12:45:32+00:00|||JUNK|||fd7a4f68ce399f88d69213255c2cfa90|||||||||These Apps Feed the Hunger for Human Connection Through Dining, Not Dating|||
+2026-12-03T12:45:32+00:00|||JUNK|||501a539af814c1489a532c44421da1d5|||||||||Dollar General Sales Rise as Company Lays Out 2027 Growth Plan|||
+2026-12-03T12:45:32+00:00|||PASS|||bd2176b2dc0960d37b6a5b4f7189e116|||3||||||Hormel Revenue Declines on Lower Commodity Meat Sales|||荷美爾因大宗肉品銷售下滑，營收衰退
+2026-12-03T12:45:32+00:00|||PASS|||9fa401c5b2cf76e241710e42eb5330a8|||1-2||||||How an Independent Book Publisher Uses Romantasy to Take On the Industry Heavyweights|||
+2026-12-03T12:45:32+00:00|||PASS|||f7d87d9beba31cd6f59490710530a8cb|||1-2||||||The Unexpected Afterlife of EV Batteries|||
+2026-12-03T12:45:32+00:00|||PASS|||8a1e4f609c01d40db214db611530a68e|||1-2||||||How Pascal Desroches Helped Reshape AT&T and Regain Its Credibility on Wall Street|||
+2026-12-03T12:45:32+00:00|||PASS|||ad125421dd134651ca2434385a1d8203|||3||||||Kroger Trims Sales Expectations on Sluggish Third-Quarter Growth|||克羅格因第三季成長疲弱，下調全年銷售預期
+2026-12-03T12:45:32+00:00|||PASS|||0db462fa429027a22bbe284c5d65ef76|||3||||||Victoria's Secret to Sunset 'Adore Me' Brand, Lifts Outlook as Loss Narrows|||維多利亞的秘密再度上調全年展望、虧損收窄，將結束Adore Me品牌
+2026-12-03T12:45:32+00:00|||DUP|||11723e1fce7ed765447bfb7261f82b80|||3|||NVDA|||The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings|||晨間風險報告：國會想藉黃仁勳聽證會主導輝達敘事
+2026-12-03T12:45:32+00:00|||SENT|||7df64bc6ba746c7f6897022272669b62|||4||||||Exxon Dials Up Diesel Production|||艾克森美孚提高柴油產量；伊朗在荷莫茲海峽擴大攻擊拖船
