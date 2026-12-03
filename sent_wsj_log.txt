@@ -407,3 +407,13 @@
 2026-12-03T15:45:40+00:00|||PASS|||c7a566104e4f1043b6e4ead9bf127894|||3||||||Precious Metals Pick Up Off of Recent Lows|||貴金屬自近期低點反彈
 2026-12-03T15:45:40+00:00|||PASS|||f205991b4315f19456c390e4422fa143|||3||||||U.S. Services-Sector Activity Expands Again in November|||美國11月服務業活動再度擴張
 2026-12-03T15:45:40+00:00|||PASS|||2106b759a046d4aab49d51124d0976fe|||3||||||Hormel Struggles to Capitalize on Protein Craze|||荷美爾Q4轉盈但難乘蛋白質熱潮
+2026-12-03T16:45:34+00:00|||JUNK|||5698d3b568051f02d5ec2c3e757bbfc6|||||||||Stock Market Today: Bitcoin Slides on Worries AI Could Crack Crypto|||
+2026-12-03T16:45:34+00:00|||JUNK|||23fa3b1690509ac97e90d25efa064d9e|||||||||Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage | The 10-Point for Dec. 3|||
+2026-12-03T16:45:34+00:00|||JUNK|||f938b24ba18ae794a4280c8a1dc17812|||||||||Entrepreneurship|||
+2026-12-03T16:45:34+00:00|||JUNK|||b45dfe2adf9005b1dd63ac7a872afe3f|||||||||Opinion | Use AI to Fix Vulnerabilities|||
+2026-12-03T16:45:34+00:00|||JUNK|||316e4ee8c1eb1f0834b3ef8794ae4af4|||||||||Opinion | Marco Rubio's Indispensable Role in Foreign Policy|||
+2026-12-03T16:45:34+00:00|||PASS|||0973dd3f7379d665b56edfff07d61b82|||3||||||Oil Mixed Amid Middle East Attacks, U.S. Inventory Build|||中東遇襲加上美國庫存增加，油價漲跌互見
+2026-12-03T16:45:34+00:00|||PASS|||2c62d6d69f4cc26c86eab04609d481d1|||1-2||||||Canada Services PMI Weakens to 47.7 in November, a Sixth Month Running in Contraction|||
+2026-12-03T16:45:34+00:00|||PASS|||a6b95c26901559ae2e78114ce4868fe5|||1-2||||||What CEOs Can Learn From Aaron Rodgers's Messy Steelers Exit|||
+2026-12-03T16:45:34+00:00|||PASS|||9b517a3f2f981324b302fd489994207d|||1-2||||||Natural Gas Storage Thins by 24 Bcf|||
+2026-12-03T16:45:34+00:00|||SENT|||3ada65230bc6fa72f3a6bc2060c042ef|||4||||||Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook|||美國財長貝森特與日本財長片山討論日圓前景
