@@ -344,3 +344,13 @@
 2026-12-03T09:45:36+00:00|||PASS|||2979c14c88fb4ae710f591f29492644b|||1-2||||||WSJ Dollar Index Rises 2.01% This Month to 99.03|||
 2026-12-03T09:45:36+00:00|||PASS|||a662c01d1acb229fde987a49960e317d|||3||||||Dollar Hits 21-Month High But Could Struggle to Sustain Rally|||美元指數升至 21 個月高點，但漲勢恐難持續
 2026-12-03T09:45:36+00:00|||SENT|||2b809d79ab4d005f3e7ab126d988c34a|||4||||||Bitcoin Sinks Below $56,000 as Cryptography Fears Grow|||密碼學疑慮升溫，比特幣跌破 5.6 萬美元
+2026-12-03T10:45:31+00:00|||JUNK|||70a57294701dae1f1b1f8e3ae4e3a24c|||||||||Telecom Industry - Latest News and Analysis|||
+2026-12-03T10:45:31+00:00|||JUNK|||4819651eb09ef81ae3433dda864dd8ad|||||||||Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades|||
+2026-12-03T10:45:31+00:00|||JUNK|||eac4d7006cf86eb75e28743771a677fd|||||||||Stock Futures Mixed as Investors Await Huang Testimony|||
+2026-12-03T10:45:31+00:00|||JUNK|||41b20de67b1de72565ec576f86135f39|||||||||Stock Market Today: Stock Futures Edge Lower as AI Rally Pauses|||
+2026-12-03T10:45:31+00:00|||PASS|||82e1b3d3e8ee4135df73d45a9d363569|||1-2||||||Eurozone Bond Yields Fall, 10-Year French-German Spread Briefly Hits Two-Month Low|||
+2026-12-03T10:45:31+00:00|||DUP|||97fb68764166f619d11a8bc4774c86e8|||3||||||Bitcoin Sinks to Two-Year Low as Cryptography Fears Grow|||比特幣跌至兩年低點，加密技術安全疑慮升溫
+2026-12-03T10:45:31+00:00|||DUP|||9fc2213dcbbbdfe3ce23b12daf5177ca|||3||||||Investor Caution, U.S. Rate-Rise Bets Drag Bitcoin Lower|||投資人保守加上美國升息預期，比特幣續創兩年新低
+2026-12-03T10:45:31+00:00|||PASS|||36c5a42d76650feb5b61e30e6f7ffc40|||3||||||Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.|||全民健保尚遠，但醫療保險業眼前面臨更急迫的壓力
+2026-12-03T10:45:31+00:00|||PASS|||b6cd5c1dc37e2bb086c0c9fe485869d2|||1-2||||||The CFO Who Restored AT&T's Credibility on Wall Street|||
+2026-12-03T10:45:31+00:00|||PASS|||e0eb61780cdb5fbe26d691d035d5f75b|||1-2||||||Meet the 'Super Boomers' Who Are Chasing Extreme Pursuits In Retirement|||
