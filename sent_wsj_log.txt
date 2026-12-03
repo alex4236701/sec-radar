@@ -333,3 +333,8 @@
 2026-12-03T07:45:30+00:00|||PASS|||77e34b034fbe95af328bf0fbe91dce8e|||3||||||Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced|||晶片商意法半導體將收購光子學公司PICadvanced
 2026-12-03T07:45:30+00:00|||SENT|||070f063d78a021447868ef2ee0adc1d9|||4||||||Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon|||賽峰同意以40億美元收購夜視鏡製造商Theon
 2026-12-03T07:45:30+00:00|||SENT|||39b0b1beaa2d39003da10c695398bce0|||4||||||Dollar Hovers Near 21-Month High on Rate-Hike Prospects|||聯準會升息預期升溫，美元逼近21個月高點
+2026-12-03T08:45:30+00:00|||JUNK|||9a86dd7c61610f3b1e88c61481e54549|||||||||Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears|||
+2026-12-03T08:45:30+00:00|||JUNK|||33aba2f3282580e015c2d1a7812bb79c|||||||||European Stock Indexes All Higher as AI Stocks Rally|||
+2026-12-03T08:45:30+00:00|||PASS|||65ddae08b37519c2bed2a17cd3c301d4|||1-2||||||Treasury Yields Little Changed Ahead of Friday's Employment Report|||
+2026-12-03T08:45:30+00:00|||PASS|||5e3a077fb8e9432657643ee00f999f5e|||1-2||||||Euro Barely Reacts to Reduced French Fiscal Concerns|||
+2026-12-03T08:45:30+00:00|||SENT|||72fa71534dd205858ce05930043ef253|||4||||||Novo Nordisk Gets U.S. Approval For Higher Dose Ozempic Pill to Treat Diabetes|||諾和諾德高劑量口服Ozempic獲美國核准，用於治療糖尿病
