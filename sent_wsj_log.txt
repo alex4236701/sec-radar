@@ -315,3 +315,9 @@
 2026-12-03T02:45:30+00:00|||PASS|||6d26aca497c950bb80309924be4431fa|||1-2||||||America's economic pie keeps growing. But workers are getting the slimmest slice of it in their paychecks in nearly a century.|||
 2026-12-03T02:45:30+00:00|||PASS|||94ca23ba234d01efe676d9ed58b36acc|||1-2||||||Long-Term JGB Yields Rise as AI Stocks Gain|||
 2026-12-03T02:45:30+00:00|||SENT|||7146e95513ec90d86045ff1ad602c44c|||4||||||Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop|||川普政府對全國地面停飛事件背後的承包商加大施壓
+2026-12-03T03:45:28+00:00|||DUP|||6344488658879b69d36fe1eefb3988ff|||4|||NVDA|||Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing|||聽證會前一天，黃仁勳突然現身輝達大會；法務長向眾議員的說法與黃仁勳不同，引發誠信質疑
+2026-12-03T03:45:28+00:00|||PASS|||bb9b5c86c9809dfdeff66e0c4f9d99da|||3|||NVDA|||Rubio Sounded Alarms on Nvidia, but Trump and Huang Persisted|||盧比歐曾對輝達示警，但川普與黃仁勳仍堅持原路線
+2026-12-03T03:45:28+00:00|||PASS|||7b935cb9453910be666beeadd9dab37e|||1-2||||||European Leaders See New Dangers in U.S.-Owned Social-Media Companies|||
+2026-12-03T03:45:28+00:00|||PASS|||b847358110be03be0fe58b923a942521|||1-2||||||Vance Embraces Economic Populism as Solution to GOP's Political Woes|||
+2026-12-03T03:45:28+00:00|||DUP|||839aa098afa71527d843326904ee0504|||4|||NVDA|||Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill|||輝達證詞交鋒第二天：議員稱法務長說法與黃仁勳互相矛盾
+2026-12-03T03:45:28+00:00|||SENT|||f66330b25b6ab4ba7af8fff01ec6975f|||4||||||NSA Urges Immediate Cryptographic Upgrade, Citing AI and Quantum Advances|||國安局籲立即升級加密技術，指AI與量子運算進展帶來威脅
