@@ -450,3 +450,13 @@
 2026-12-03T21:45:29+00:00|||DUP|||26b096c691d8c7ab7a5ab938f128e083|||4|||NVDA|||Jensen Huang Faces Tough Questions|||黃仁勳面臨尖銳質詢
 2026-12-03T21:45:29+00:00|||SENT|||298e0a087c16c7d43bb978420c6d5966|||5|||NVDA|||The Six Key Takeaways From Jensen Huang's Capitol Hill Grilling|||黃仁勳國會山莊聽證六大重點：三小時作證難說服參議員輝達重視國安
 2026-12-03T21:45:29+00:00|||SENT|||6a12e86d1cb0e3099cab9f651f355b25|||4||||||Ulta Beauty Lifts Full-Year Outlook on Strong Demand|||Ulta Beauty 因需求強勁上調全年財測
+2026-12-03T22:45:33+00:00|||JUNK|||7fa80106fc028176edaad7ff56a417a8|||||||||Opinion | A Cousin's Gift Saves My Brother's Life|||
+2026-12-03T22:45:33+00:00|||JUNK|||3975c48d7b2716291c894f94c98f34b5|||||||||Opinion | Antisemitism Moves to Thailand|||
+2026-12-03T22:45:33+00:00|||JUNK|||734bb01bb89323e8bacceebc9b33cf4d|||||||||Opinion | Europe's Right-Wing Wave Finally Washes Over Spain|||
+2026-12-03T22:45:33+00:00|||PASS|||b968215602d71bce451c779e550ceff9|||1-2||||||Treasury Yields Stable Ahead of Payrolls|||
+2026-12-03T22:45:33+00:00|||PASS|||c0cf4dad2c7d6666224e08b659710796|||1-2||||||See the Overhaul Coming to Your Kid's Lunch Tray Under Trump's New Plan|||
+2026-12-03T22:45:33+00:00|||PASS|||c94a2652291f842bd6066ca20cd50684|||3||||||AI Is Threatening to Swallow the Crypto Trade|||AI 威脅正在吞噬加密貨幣交易
+2026-12-03T22:45:33+00:00|||PASS|||0defcab33d2dcd63fcbb1cd8894a51a7|||1-2||||||Far Behind in the Space Race, Europe Just Boosted Its Rocket Production|||
+2026-12-03T22:45:33+00:00|||PASS|||f920143c1164844944bb5b763489965b|||3||||||Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal|||Smith & Wesson 因訂單大增與收購 Savage Arms 上調全年銷售預期
+2026-12-03T22:45:33+00:00|||DUP|||e3b9e92fcddc91d9747d5a340c9a5aa1|||4|||NVDA|||Nvidia's Huang Grilled Over Affair and Leadership in Bruising Senate Hearing|||輝達黃仁勳在參議院聽證會上就婚外情與領導問題遭嚴詞質詢
+2026-12-03T22:45:33+00:00|||PASS|||e76bdc8ba207e37c7c183f983ab66a5d|||1-2||||||Ulta Beauty Inks Partnership Deal with NFL|||
