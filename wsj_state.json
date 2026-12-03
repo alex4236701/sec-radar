@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-03",
- "pending": [
-  {
-   "fp": "93c1942280662e16ef0b2acb196322bc",
-   "title": "Lutnick Signals He Is Ready to Testify Publicly About Nvidia After Backlash",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXVOangwNFV5eExtZmRLRVVQNXkzUVg4TXR0SUVhUVdqbW9QX1dqOFlFb28zZlhvc1AtQkFGLTdLLUxfTG5wTXdGbkdvbUtaZlhYTDF6YTAzQTFKOVJQLUh1NUhQcnYxZ3ZFbXUzTVJsajFVSV9uNEpPTXk0Qkw4MXJQQ1BEQTBJY2M3ZEJacnFlamY1RE9vcGlGb05VdGxjWnhocW5jOVN4VXpxZjJHUUNvRFNENEE1bnhj?oc=5",
-   "time": "2026-12-02T23:21:00+00:00",
-   "summary": "",
-   "section": "政治",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 4,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "留意",
-    "zh": "盧特尼克在輿論反彈後表示願意公開就輝達議題作證",
-    "why": "原定閉門簡報引發議員不滿，改為公開作證，輝達出口管制與調查走向仍有變數。",
-    "impact": "輝達、AI 晶片與半導體族群",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

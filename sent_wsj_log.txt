@@ -294,3 +294,9 @@
 2026-12-02T23:45:41+00:00|||PASS|||bb0c8ff77645a417da659d69770daba4|||1-2||||||Companies With Wide Moats Are the Holy Grail of Investing|||
 2026-12-02T23:45:41+00:00|||PASS|||21924fb4042f44ba67a76e2cce4d0abd|||3||||||American Eagle Shares Fall After Third-Quarter Results Miss Expectations|||American Eagle 第三季財報不如預期，股價下跌
 2026-12-02T23:45:41+00:00|||PASS|||b60db08799862805800312488e6b55be|||3||||||Cleveland-Cliffs CEO Goncalves to Be Succeeded by Son, Become Executive Chairman|||Cleveland-Cliffs 執行長 Goncalves 將由兒子接任，轉任執行董事長
+2026-12-03T00:45:41+00:00|||JUNK|||62933a2951ef01f4eafd9bdf4d3cd2f0|||||||||Media|||
+2026-12-03T00:45:41+00:00|||JUNK|||078c3b555f543dd628cced997076ba65|||||||||Opinion | Warren Buffett Made an Investor of Me|||
+2026-12-03T00:45:41+00:00|||PASS|||2614ee42d938a291e1d5099e30f91ecf|||1-2||||||Silicon Valley Suburb Bows to California's Housing Push|||
+2026-12-03T00:45:41+00:00|||PASS|||e431bd1a72c8ec9f4707716c5cc48421|||1-2||||||The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley|||
+2026-12-03T00:45:41+00:00|||PASS|||1fab09f2ad4506b9e521fbc098c0a0da|||1-2||||||Nikkei Rises 0.3%, Led by AI-Related Stocks|||
+2026-12-03T00:45:41+00:00|||SENT|||93c1942280662e16ef0b2acb196322bc|||4|||NVDA|||Lutnick Signals He Is Ready to Testify Publicly About Nvidia After Backlash|||盧特尼克在輿論反彈後表示願意公開就輝達議題作證
