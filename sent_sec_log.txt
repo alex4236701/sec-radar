@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-03
-@@AI|||2026-12-03|||0
+@@AI|||2026-12-03|||1
 0001950047-26-010582|||2026-11-03|||SENT|||HON|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/773840/000195004726010582/xsl144X01/primary_doc.xml
 0001950047-26-010553|||2026-11-03|||SENT|||HON|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/773840/000195004726010553/xsl144X01/primary_doc.xml
 0001921094-26-001133|||2026-11-03|||DIGEST|||META|||144 Form 144 內部人預告賣股：Olivan Javier（高階主管），1,575 股，約 $967,286|||https://www.sec.gov/Archives/edgar/data/1326801/000192109426001133/xsl144X01/primary_doc.xml
@@ -1683,3 +1683,17 @@
 0001959173-26-008543|||2026-12-03|||DIGEST|||MOH|||144 Form 144 內部人預告賣股：ROMNEY RONNA（董事），234 股（佔總股數 0.000%），約 $47,707|||https://www.sec.gov/Archives/edgar/data/1179929/000195917326008543/xsl144X01/primary_doc.xml
 0001032553-26-000052|||2026-12-03|||SKIP|||CIEN|||4
 0001959173-26-008553|||2026-12-03|||DIGEST|||LIN|||144 Form 144 內部人預告賣股：Patwari Binod（Former Officer），600 股（佔總股數 0.000%），約 $316,752|||https://www.sec.gov/Archives/edgar/data/1707925/000195917326008553/xsl144X01/primary_doc.xml
+0000024741-26-000283|||2026-12-03|||SKIP|||GLW|||4
+0001950047-26-011823|||2026-12-03|||DIGEST|||FROG|||144 Form 144 內部人預告賣股：EDUARD GRABSCHEID（高階主管），8,252 股（佔總股數 0.007%），約 $995,902，依 03/06/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1800667/000195004726011823/xsl144X01/primary_doc.xml
+0001950047-26-011826|||2026-12-03|||DIGEST|||VIAV|||144 Form 144 內部人預告賣股：KEITH LEE BARNES（董事），14,369 股（佔總股數 0.006%），約 $484,707|||https://www.sec.gov/Archives/edgar/data/912093/000195004726011826/xsl144X01/primary_doc.xml
+0001418819-26-000055|||2026-12-03|||SKIP|||IRDM|||8-K
+0001225208-26-009363|||2026-12-03|||SKIP|||APD|||4
+0001225208-26-009362|||2026-12-03|||SKIP|||APD|||4
+0001225208-26-009360|||2026-12-03|||SKIP|||APD|||4
+0001225208-26-009359|||2026-12-03|||SKIP|||APD|||4
+0001225208-26-009358|||2026-12-03|||SKIP|||APD|||4
+0001225208-26-009357|||2026-12-03|||SKIP|||APD|||4
+0001959173-26-008568|||2026-12-03|||DIGEST|||TLN|||144 Form 144 內部人預告賣股：Plagens Anthony J（高階主管），1,563 股（佔總股數 0.004%），約 $621,439|||https://www.sec.gov/Archives/edgar/data/1622536/000195917326008568/xsl144X01/primary_doc.xml
+0002053086-26-000007|||2026-12-03|||SKIP|||GLXY|||4
+0002154593-26-000007|||2026-12-03|||SKIP|||GLXY|||4
+0001950047-26-011824|||2026-12-03|||DIGEST|||MOH|||144 Form 144 內部人預告賣股：Maurice Hebert（高階主管），600 股（佔總股數 0.001%），約 $125,100|||https://www.sec.gov/Archives/edgar/data/1179929/000195004726011824/xsl144X01/primary_doc.xml

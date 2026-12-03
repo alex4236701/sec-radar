@@ -38,5 +38,37 @@
   "text": "Form 144 內部人預告賣股：Patwari Binod（Former Officer），600 股（佔總股數 0.000%），約 $316,752",
   "ticker": "LIN",
   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000195917326008553/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：EDUARD GRABSCHEID（高階主管），8,252 股（佔總股數 0.007%），約 $995,902，依 03/06/2026 採用的 10b5-1 售股計畫",
+  "ticker": "FROG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1800667/000195004726011823/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：KEITH LEE BARNES（董事），14,369 股（佔總股數 0.006%），約 $484,707",
+  "ticker": "VIAV",
+  "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726011826/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Plagens Anthony J（高階主管），1,563 股（佔總股數 0.004%），約 $621,439",
+  "ticker": "TLN",
+  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000195917326008568/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Maurice Hebert（高階主管），600 股（佔總股數 0.001%），約 $125,100",
+  "ticker": "MOH",
+  "url": "https://www.sec.gov/Archives/edgar/data/1179929/000195004726011824/xsl144X01/primary_doc.xml"
  }
 ]
