@@ -1,11 +1,4 @@
 @@HEARTBEAT|||2026-12-03|||2026-10-21T13:41:10+00:00
-2026-11-19T18:35:28+00:00|||PASS|||ca682fe11ef5a2509c595bda053c1be7|||SPCX|||Anthropic Poised to Surge After $107.3 Billion IPO Tops SpaceX
-2026-11-19T18:35:30+00:00|||PASS|||539d0545b73c8b208d718a21788be008|||SPCX|||Trouble For Elon Musk's SpaceX In Texas? Proposed $24 Billion Data Center and Power Plant Face Uncertaint
-2026-11-19T18:35:39+00:00|||PASS|||b824a572336a76a54ffb2063dc11dbf9|||PPTA|||All You Need to Know About Perpetua Resources (PPTA) Rating Upgrade to Buy
-2026-11-19T18:35:47+00:00|||PASS|||44e74a72106cfa9690037f837a6d5c09|||BE|||This May Be The Best Time To Buy Bloom Energy (NYSE:BE)
-2026-11-19T18:36:01+00:00|||PASS|||23582fe295eb1e13b4f01bd190dead5c|||CMI|||Parallel Systems Appoints Technology Industry Veteran Andrew Cummins as Chief Commercial Officer to Drive Commercial Deployment of Autonomous Electric Rail Platform
-2026-11-19T18:36:20+00:00|||SENT|||08b1ec0c4991e20b453355d88a07f9b1|||DUK|||North Carolina utility Duke Energy secures regulatory approval for new data center rate class|||North Carolina 公用事業 Duke Energy 獲監管批准設立新的資料中心電價類別
-2026-11-19T18:36:37+00:00|||PASS|||8511aac7f22b39d5471d5da59e773c7f|||IONQ|||IonQ's SkyWater Acquisition Boosts Q3 Revenues and Expands RPO
 2026-11-19T20:51:03+00:00|||PASS|||35098c06c573915aa55e1cbf54278ae3|||AMZN|||Netflix, Amazon, Fox to bid for 2030 men's World Cup rights; Disney out
 2026-11-19T20:51:09+00:00|||PASS|||31371f698018b05b946d926479856f50|||TSLA|||Can Tesla's Cash Cover $20 Billion Of Spending?
 2026-11-19T20:51:11+00:00|||PASS|||b451970075b5d911d9f4c281695d17f3|||NVDA|||Nvidia’s stock falls further. It has lost $611 billion in six trading days.
@@ -1074,3 +1067,5 @@
 2026-12-03T18:32:05+00:00|||SENT|||4931ac8963ed43b6a046f2d9f5c89076|||NVDA|||A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO|||Jensen Huang 離開與重返 Nvidia 執行長職位的時間軸
 2026-12-03T18:32:59+00:00|||PASS|||f420501e66e9d385974f34ee65056679|||ASML|||ASML to cut 441 jobs Dutch tech unit, not 1,300 as was earlier announced
 2026-12-03T18:34:22+00:00|||PASS|||ff30276994804766de7f88469f8f8146|||SPCX|||Why SpaceX Stockholders Won’t Like a Tesla Merger
+2026-12-03T19:32:15+00:00|||PASS|||06629f64881a22fa115db91b4384f20d|||TSM|||Taiwan's National Development Fund eyes NT$50 billion income from TSMC investment in 2027
+2026-12-03T19:33:38+00:00|||PASS|||4068e79f537d0ebda587c1f0abf46850|||NET|||Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027
