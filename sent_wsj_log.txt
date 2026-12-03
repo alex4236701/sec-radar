@@ -300,3 +300,8 @@
 2026-12-03T00:45:41+00:00|||PASS|||e431bd1a72c8ec9f4707716c5cc48421|||1-2||||||The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley|||
 2026-12-03T00:45:41+00:00|||PASS|||1fab09f2ad4506b9e521fbc098c0a0da|||1-2||||||Nikkei Rises 0.3%, Led by AI-Related Stocks|||
 2026-12-03T00:45:41+00:00|||SENT|||93c1942280662e16ef0b2acb196322bc|||4|||NVDA|||Lutnick Signals He Is Ready to Testify Publicly About Nvidia After Backlash|||盧特尼克在輿論反彈後表示願意公開就輝達議題作證
+2026-12-03T01:45:30+00:00|||JUNK|||0108435335b66da5bd19b7d6e9746f7b|||||||||Oil Gains Amid Rising Middle East Tensions|||
+2026-12-03T01:45:30+00:00|||JUNK|||d1916c76417de7be5c1cb1ac9f93b667|||||||||Gold Stays Under Pressure From Firm Dollar, Higher Oil|||
+2026-12-03T01:45:30+00:00|||DUP|||0b8456eb3b7c6d91bd22014f511fbf93|||3|||NVDA|||Lutnick Says He Is Ready to Testify Publicly About Nvidia After Backlash|||盧特尼克表示願在遭反彈後就輝達議題公開作證
+2026-12-03T01:45:30+00:00|||PASS|||bdab9d0180d0005fe63c1104cfb0ab02|||3||||||Intervention Trigger Not Yet in Sight for Yen|||日圓干預觸發點尚未出現
+2026-12-03T01:45:30+00:00|||PASS|||3290bcd5f4aefa2acacc474d0544c927|||3||||||AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday|||AI 密碼學突破引發比特幣末日論擔憂
