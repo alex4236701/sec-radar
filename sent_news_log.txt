@@ -1,25 +1,4 @@
 @@HEARTBEAT|||2026-12-03|||2026-10-21T13:41:10+00:00
-2026-11-19T20:51:03+00:00|||PASS|||35098c06c573915aa55e1cbf54278ae3|||AMZN|||Netflix, Amazon, Fox to bid for 2030 men's World Cup rights; Disney out
-2026-11-19T20:51:09+00:00|||PASS|||31371f698018b05b946d926479856f50|||TSLA|||Can Tesla's Cash Cover $20 Billion Of Spending?
-2026-11-19T20:51:11+00:00|||PASS|||b451970075b5d911d9f4c281695d17f3|||NVDA|||Nvidia’s stock falls further. It has lost $611 billion in six trading days.
-2026-11-19T20:51:12+00:00|||PASS|||1310215e74651be44b9cf46e02d9c671|||NVDA|||AMD Stock Drops After Short Report Says It Isn’t an Nvidia Replacement
-2026-11-19T20:51:14+00:00|||PASS|||ed33c9607433811dbf77ee8dcacd82b5|||NVDA|||Nvidia adds possible hack to list of very bad things under investigation
-2026-11-19T20:51:15+00:00|||PASS|||0ea84807ba7f9578a5051a0cd73b9881|||NVDA|||The Short Seller Who Called Out Nvidia Has a New Target
-2026-11-19T20:51:18+00:00|||PASS|||26baa859c7fb6be327f8369200e55dc0|||AMD|||AMD Stock Drops After Short Report Says It Isn’t an Nvidia Replacement
-2026-11-19T20:51:19+00:00|||PASS|||2e0c0480f63a905d57096eb1e90997ab|||AMD|||Wall Street Short-Seller Alleges AMD Has Business Ties to China
-2026-11-19T20:51:20+00:00|||PASS|||339b227cd22cf4ae5370fe1b656f4d18|||AMD|||AMD Is Down 8% After Short Seller Hunterbrook Ties AMD’s Firmware to Blacklisted Chinese Server Maker; Resilient Intel Remains Up 5%
-2026-11-19T20:51:24+00:00|||SENT|||7b1272d9a850ffd831a28774756b72be|||AMD|||Advanced Micro Devices (AMD) Closes $8.2 Billion World Labs Acquisition|||Advanced Micro Devices（AMD）完成對 World Labs 的 $8.2 Billion 收購
-2026-11-19T20:51:41+00:00|||PASS|||bb3873ce5e0859f2c05fd824e8739800|||INTC|||Intel CEO Lip-Bu Tan’s Campaign Against A Bloated Culture Reaches The Global IT Division, As Purported Employees Claim Double-Digit Percentage Job Cuts
-2026-11-19T20:51:42+00:00|||PASS|||20c61491c3534d1ff9932d7af09c3675|||INTC|||Intel Hits Its IT Organization With Another Round of Layoffs
-2026-11-19T20:51:44+00:00|||PASS|||20c905b99aea11e312a8835a0568ae54|||INTC|||AMD Is Down 8% After Short Seller Hunterbrook Ties AMD’s Firmware to Blacklisted Chinese Server Maker; Resilient Intel Remains Up 5%
-2026-11-19T20:51:46+00:00|||PASS|||f9cb9873553ceb6f590bee137561b0aa|||INTC|||Why It’s Time to Buy the Pullback in Intel Stock
-2026-11-19T20:52:36+00:00|||PASS|||01710d8d718d9c904c03d339f59a6ec8|||DELL|||Dell’s Denise Millard On ‘Huge Win’ For Partners With Launch Of Automated Deal Registration, Dynamic Pricing
-2026-11-19T20:52:46+00:00|||PASS|||c6901524a85a5478463bea8ba8f9ce89|||PLTR|||Palantir just posted a record quarter—so why did the stock sink?
-2026-11-19T20:53:04+00:00|||PASS|||2c4c9a5a0c4ad4f2c7d66307e48482c2|||NET|||Cloudflare Asks Top Delaware Court to Revive Stock Restructuring
-2026-11-19T20:53:26+00:00|||PASS|||4bfcde1d47259795fb2986fe72b577e5|||SPCX|||Anthropic tops SpaceX with record $2 trillion Nasdaq debut
-2026-11-19T20:53:28+00:00|||PASS|||9afca0ef17db2a688e6a11bf8c26c0f8|||SPCX|||Musk Says Tesla-SpaceX Merger Shouldn’t Earn Extra Pay - SpaceX (NASDAQ:SPCX)
-2026-11-19T20:53:29+00:00|||PASS|||1e25d184e303db49c4dfcae778ef8828|||SPCX|||Elon Musk's Latest Calls For Tesla-SpaceX Merger; Explains Pay Package
-2026-11-19T20:54:13+00:00|||PASS|||2378de6ba2900673ea2f8e1db64c1521|||COIN|||Coinbase CEO Wants AI Agents to Hire and Pay Each Other In Decentralized Economy: 'Freedom of Choice and Real Competition'
 2026-11-20T02:26:10+00:00|||PASS|||580981a8badf83547682dd648f60b39f|||GOOGL|||Google’s SpaceX Stake Lost More Than $10 Billion in Value Last Quarter While Its Share Count Edged Up
 2026-11-20T02:26:13+00:00|||PASS|||da8180251ba04bea1bab0743259f4533|||MU|||Micron Vs. Sandisk: Stress-Testing The $89 Billion Contract Book For A 2027 NAND Glut (MU)
 2026-11-20T02:26:21+00:00|||PASS|||d4f6281eb392bff48d3836231d55cb4b|||ONDS|||Unusual Machines Rallies 7% on Oppenheimer’s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady
@@ -1075,3 +1054,11 @@
 2026-12-03T20:31:39+00:00|||PASS|||01f8ce286cfb77d64226551780bab11a|||MRVL|||Marvell Stock Has Halved. Too Early To Buy?
 2026-12-03T20:32:14+00:00|||PASS|||c19a1611f90ba4805efb8498aae11438|||ASML|||ASML revises Dutch job cut plan down to 441 from 1,300
 2026-12-03T20:33:46+00:00|||PASS|||9867e8a1f640896ddbba3b3ffb4af989|||SPCX|||How Many SpaceX Shares Could Tesla Investors Get in a Merger?
+2026-12-03T21:30:58+00:00|||PASS|||e20ead0d206f91a7ed027085795ac497|||GOOGL|||Waymo eyes $140 billion valuation in $500 million employee share sale - Bloomberg
+2026-12-03T21:32:07+00:00|||SENT|||df9c44ba2082de29ba5b20b82d1e8551|||TSLA|||Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’|||Tesla 董事長談 SpaceX 合併談判：「我們尚未達成協議」
+2026-12-03T21:32:09+00:00|||PASS|||ae90ee2be03aaa2a66329499bbdfbecd|||TSLA|||SpaceX and Tesla Are Both Betting Big on This $100 Billion Business
+2026-12-03T21:32:10+00:00|||PASS|||820d4159dc76052a1abdcc8e0f1d0c1c|||TSLA|||RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk
+2026-12-03T21:32:57+00:00|||PASS|||d475872c42fb2b4a0a8381196cf37066|||CSCO|||Cisco To Cut Another 182 Jobs In California Amid Surging AI-Driven Revenue
+2026-12-03T21:33:40+00:00|||SENT|||686687b72149f1aede8f09b8b3f034ad|||IOT|||Samsara's Q3 revenue jumps 30%; guides for full-year growth of 28%|||Samsara 第三季營收年增 30%；預期全年成長 28%
+2026-12-03T21:33:57+00:00|||PASS|||200fb2806849798fa79ae7204f711644|||SPCX|||SpaceX and Tesla Are Both Betting Big on This $100 Billion Business
+2026-12-03T21:34:15+00:00|||SENT|||8979b5aadb160cf16a75e591738b07c0|||SOLS|||Solstice Advanced Materials Announces $1.0 Billion Increase to Share Repurchase Authorization|||Solstice Advanced Materials 宣布庫藏股授權額度增加 $1.0 Billion
