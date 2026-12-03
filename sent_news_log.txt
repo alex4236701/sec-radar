@@ -1078,3 +1078,13 @@
 2026-12-03T15:33:59+00:00|||PASS|||a7245f1c2d205d76f9e5e59cd1489aca|||OKTA|||Yardstik Launches Embedded to Put Background Checks Inside Platforms, Names Former Okta and LinkedIn Engineering Leader Adam Trachtenberg CTO
 2026-12-03T15:34:30+00:00|||PASS|||983f79e7087dd148f8c8c209d8b1f4f3|||SPCX|||Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger
 2026-12-03T15:35:19+00:00|||PASS|||81f2d4229af07a447535c5f58ebebd5d|||LLY|||FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad
+2026-12-03T16:31:02+00:00|||PASS|||a9c9bf6fb3caff58d4d82437cc73675a|||VSH|||Vishay launches thin film resistor for RF and microwave use
+2026-12-03T16:31:03+00:00|||PASS|||01671256d18fbb0a150125315ff292f1|||VSH|||Vishay Intertechnology Launches Ultra Compact 02016 Thin Film Termination Resistor for Applications Up to 70 GHz
+2026-12-03T16:31:21+00:00|||PASS|||f438b9d40645ea0e65ff33c8336705cb|||AMZN|||Amazon bans AI toys that taught kids about bondage and finding knives
+2026-12-03T16:31:30+00:00|||SENT|||07ac09719818e726e61d749373555145|||TSLA|||Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC|||Tesla 與 SpaceX 目標在聖誕節前完成合併，消息人士告訴 CNBC
+2026-12-03T16:31:32+00:00|||PASS|||05864f35f162b6018b45e538b6b62eea|||TSLA|||Tesla shareholders set to meet as SpaceX merger talks loom
+2026-12-03T16:31:48+00:00|||PASS|||69d00b8994166be3446730a7c6929963|||SNDK|||Sandisk: A $94 Billion AI Reckoning Is Coming (NASDAQ:SNDK)
+2026-12-03T16:32:26+00:00|||PASS|||32cdf6b532eb2dcde352ae064d09248b|||AEIS|||Double the Power, Half the Size: Advanced Energy Launches 1100 W Half-Brick DC-DC Converter
+2026-12-03T16:33:08+00:00|||PASS|||90fc83a26f01635c75c5bdd05ae96d9c|||ZETA|||Needham reiterates Zeta Global stock Buy after Tealium acquisition
+2026-12-03T16:33:38+00:00|||PASS|||b3b1be4c66930d9f0516d768a7481791|||SPCX|||Tesla shareholders set to meet as SpaceX merger talks loom
+2026-12-03T16:34:06+00:00|||PASS|||4f0451913543fbb4ce815fab9034c7b2|||CEG|||Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse
