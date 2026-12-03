@@ -354,3 +354,14 @@
 2026-12-03T10:45:31+00:00|||PASS|||36c5a42d76650feb5b61e30e6f7ffc40|||3||||||Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.|||全民健保尚遠，但醫療保險業眼前面臨更急迫的壓力
 2026-12-03T10:45:31+00:00|||PASS|||b6cd5c1dc37e2bb086c0c9fe485869d2|||1-2||||||The CFO Who Restored AT&T's Credibility on Wall Street|||
 2026-12-03T10:45:31+00:00|||PASS|||e0eb61780cdb5fbe26d691d035d5f75b|||1-2||||||Meet the 'Super Boomers' Who Are Chasing Extreme Pursuits In Retirement|||
+2026-12-03T11:45:31+00:00|||JUNK|||9aea98c8b19344771061559fd559525d|||||||||Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto|||
+2026-12-03T11:45:31+00:00|||PASS|||c36dd376b94a4afa683872f3b2038b61|||3||||||AI Boom Continues to Drive Asia's Factory Activity, But Confidence Weakens|||AI熱潮持續推動亞洲工廠活動，但信心轉弱
+2026-12-03T11:45:31+00:00|||PASS|||34925ae8bcb1c0d37c215234f6643be6|||3||||||Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year|||比亞迪匈牙利廠明年投產，規劃年產30萬輛
+2026-12-03T11:45:31+00:00|||PASS|||43ae3aeda0b60d0e0d0c0de7003c4bca|||1-2||||||Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage|||
+2026-12-03T11:45:31+00:00|||PASS|||6b3ada32b47b39f90aaec1ea745e2ea1|||1-2||||||CEOs Are Getting Older. Does it Matter?|||
+2026-12-03T11:45:31+00:00|||PASS|||870c90c6a07aa56e1464c68c9fc56a36|||3|||META|||EU Says Meta Might Be Breaching Digital Services Act Over Scam Ad Risks|||歐盟指Meta可能因詐騙廣告風險違反數位服務法
+2026-12-03T11:45:31+00:00|||PASS|||d302ca588537f74ac5cc1904eee7cbe1|||1-2||||||Greenspan and Buffett Embodied Peak Human|||
+2026-12-03T11:45:31+00:00|||PASS|||2feb472c2808252b3c3ef30309a845ed|||1-2||||||The Importance of Buffett's Philosophy|||
+2026-12-03T11:45:31+00:00|||PASS|||27addf1eb7457ce79a935d10ca0dcc6d|||3||||||Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built|||好時以28億美元收購蛋白棒品牌Built
+2026-12-03T11:45:31+00:00|||PASS|||e06b83d8824efe292e255669bd174afd|||1-2||||||A Budget Crisis Looms. Babies to the Rescue?|||
+2026-12-03T11:45:31+00:00|||SENT|||7c44fdbfa5e3132f6dc09368615bf56c|||4||||||U.S. Employer Layoff Plans Surged in November, Challenger Says|||挑戰者報告：11月美國雇主裁員計畫激增至75,321人，創2022年以來同月新高
