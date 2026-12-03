@@ -438,3 +438,8 @@
 2026-12-03T19:45:35+00:00|||PASS|||ed3aee16d801eea6e765caeb490523da|||1-2||||||How Well Did You Follow the Stock Market This Year? Take Our Quiz|||
 2026-12-03T19:45:35+00:00|||PASS|||52f268899fbf9d2138355e7c71bd5951|||1-2||||||A 347-Acre Ranch Overlooking the California Coast Lists for $28.5 million|||
 2026-12-03T19:45:35+00:00|||SENT|||2a3d97a54e2e7edc845c4f1579f40513|||4|||TSLA|||Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab|||特斯拉大幅改組自身業務，為 Cybercab 量產讓路
+2026-12-03T20:45:40+00:00|||JUNK|||2c408a03ce9e8ed07db0da56f2e823ec|||||||||Crude Oil Settles Lower on Supply View|||
+2026-12-03T20:45:40+00:00|||PASS|||cb097fd1a268e6ff0cbd8dbcba828213|||1-2||||||Senate Committee Heaps Pressure on Swiss Banking Giant UBS Over Nazi Accounts|||
+2026-12-03T20:45:40+00:00|||PASS|||ad34a4813453eaa50b04455af91a15e8|||3||||||What Happens to U.S. Economy if AI Boom Goes Bust?|||若 AI 熱潮破滅，美國經濟會怎樣？
+2026-12-03T20:45:40+00:00|||SENT|||0f4c6b3ee0fe0a7ed74e1257f4c5ced2|||4||||||Treasury Yields Stabilize at High Levels|||公債殖利率在高檔穩住，市場等待11月就業報告與下週聯準會決策
+2026-12-03T20:45:40+00:00|||SENT|||963a47bc1ded3b1dc64158ceec8b51b3|||4||||||What the Bipartisan Permitting Overhaul Means for the Energy Economy|||兩黨許可審查改革法案過關，對能源經濟意味什麼
