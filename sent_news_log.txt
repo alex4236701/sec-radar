@@ -1,23 +1,4 @@
 @@HEARTBEAT|||2026-12-03|||2026-10-21T13:41:10+00:00
-2026-11-19T09:10:42+00:00|||PASS|||e60c710fa2143b677d119836ee68c9f3|||FCEL|||FuelCell Energy Inc. stock falls Wednesday, underperforms market
-2026-11-19T09:10:54+00:00|||PASS|||e39bd9fbc312acb16d0104dec0f9eae4|||MSFT|||Video: Microsoft’s C.E.O. Satya Nadella Addresses Global Outlook Outage
-2026-11-19T09:10:56+00:00|||PASS|||4e406b04a678a9cf10b934cf17a3e507|||MSFT|||Microsoft’s Windows security fix has a loophole, and hackers could use it to gain full control
-2026-11-19T09:11:01+00:00|||PASS|||92085c2702eed2d875a9702e67dae7c4|||META|||Meta Halts Mark Zuckerberg’s New Share Issuance Plan Amid Investor Lawsuit Alleging CEO Pressured Board t
-2026-11-19T09:11:04+00:00|||PASS|||3847a780b7da6761e22db0e35e2c9d27|||META|||Meta pauses plans to create non-voting share class after investor lawsuit
-2026-11-19T09:11:11+00:00|||PASS|||a9e91427f642e3f8867bc9aeaf5688bd|||NVDA|||Nvidia Sizes Up Arm CEO Haas in Search for Huang Successor
-2026-11-19T09:11:17+00:00|||SENT|||3aeaae72074e2f9598e4ebcdab422d4e|||NVDA|||Nvidia reportedly approaches Arm CEO Rene Haas for top job after Jensen Huang exit|||據報 Nvidia 在 Jensen Huang 離任後接洽 Arm CEO Rene Haas 出任最高職位
-2026-11-19T09:11:26+00:00|||PASS|||8fe5b58340718668065fa491e0563991|||INTC|||Intel conducts another round of layoffs as part of ‘broader strategy,’ company says
-2026-11-19T09:11:32+00:00|||PASS|||99e5dd6be18427aa3c50949f2fc34fa4|||GFS|||GlobalFoundries invests US$10 million in India-based Cyient Semiconductors
-2026-11-19T09:12:27+00:00|||PASS|||3e053896ebf35e3ff851499093a08b5a|||DELL|||A $95 billion backlog at 18x P/E: What Dell dip-buyers are missing
-2026-11-19T09:12:33+00:00|||PASS|||8a35105567de0d2f625b6bb7ec3d1c19|||CRWV|||CoreWeave’s McBee Favors Tech Spending Over Debt Buyback
-2026-11-19T09:12:41+00:00|||PASS|||2f5b772c9330c247ee8f898f94ae86e3|||CRM|||CRM Stock Layoffs: What to Know as Salesforce Reportedly Begins More Job Cuts
-2026-11-19T09:12:49+00:00|||PASS|||9f1c4be9a7f599bbc832ebea03b91631|||PANW|||Palo Alto Networks Shares Rise After Earnings Beat
-2026-11-19T09:13:24+00:00|||PASS|||a2ed151474b408537f81328066796b32|||SPCX|||David Ellison Calls Elon Musk’s $1 Billion Investment ‘an Honor and a Privilege,’ Open to Future Starlink Collaboration
-2026-11-19T09:13:25+00:00|||PASS|||f5ed80db3383687788881949d9bcf26b|||SPCX|||Anthropic Raises $107.3 Billion to Top SpaceX’s Record Debut
-2026-11-19T09:13:26+00:00|||PASS|||ea3db589d0b84de187dab1a19b74c22a|||SPCX|||Anthropic Raises Record $107.3 Billion IPO Surpassing SpaceX
-2026-11-19T09:13:36+00:00|||PASS|||522e07cc0ace35014817bffda794b7fb|||USAR|||USA Rare Earth director Michael Blitzer acquires nearly $3 million in shares
-2026-11-19T09:14:08+00:00|||PASS|||1ac91d6b4ca80f3f3820ac09dea2b507|||IONQ|||IonQ: Crashing On Dilution Pain
-2026-11-19T09:14:23+00:00|||SENT|||9f0b174a89a1285a79fed595424eb58c|||ABBV|||AbbVie expands bispecific cancer med push with up to $2.5 billion deal with Germany's Disco|||AbbVie以最高$2.5 billion與德國Disco達成交易，擴大雙特異性癌症藥物布局
 2026-11-19T18:30:51+00:00|||PASS|||05db1fbfaf6f9846664bf8ebae1fd6e7|||GOOGL|||Amazon and Google will own nearly 30% of Anthropic after today’s IPO, netting a roughly $260 billion paper windfall
 2026-11-19T18:30:59+00:00|||PASS|||e25ded6ce7d4a6215132e54f7b7e4a4b|||UMAC|||Unusual Machines Rallies 7% on Oppenheimer’s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady
 2026-11-19T18:31:17+00:00|||SENT|||d44782d0f8dff475f0f43f7f17cf3814|||VSH|||Vishay Intertechnology Extends Voltage Ratings of Safety Certified MLCCs to 305 VAC|||Vishay Intertechnology 將安全認證 MLCC 的額定電壓擴展至 305 VAC
