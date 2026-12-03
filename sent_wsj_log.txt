@@ -376,3 +376,11 @@
 2026-12-03T12:45:32+00:00|||PASS|||0db462fa429027a22bbe284c5d65ef76|||3||||||Victoria's Secret to Sunset 'Adore Me' Brand, Lifts Outlook as Loss Narrows|||維多利亞的秘密再度上調全年展望、虧損收窄，將結束Adore Me品牌
 2026-12-03T12:45:32+00:00|||DUP|||11723e1fce7ed765447bfb7261f82b80|||3|||NVDA|||The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings|||晨間風險報告：國會想藉黃仁勳聽證會主導輝達敘事
 2026-12-03T12:45:32+00:00|||SENT|||7df64bc6ba746c7f6897022272669b62|||4||||||Exxon Dials Up Diesel Production|||艾克森美孚提高柴油產量；伊朗在荷莫茲海峽擴大攻擊拖船
+2026-12-03T13:45:32+00:00|||JUNK|||16f79d5d9f4471614e34d02b58116aa5|||||||||Paris Hilton's Next Act: Building Her Own Hotel Empire|||
+2026-12-03T13:45:32+00:00|||JUNK|||3522f10a73504bf8ef605070a27ba513|||||||||Stock Futures Fall as Investors Focus on Huang Testimony, Cryptography Concerns|||
+2026-12-03T13:45:32+00:00|||PASS|||05b442447fc42303144d1c1a11981902|||3||||||Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong|||加拿大皇家銀行財報獲利成長並調高股息，資本維持穩健
+2026-12-03T13:45:32+00:00|||PASS|||cd6d542c770da779dead1b5556ecab8f|||1-2||||||Calvin Klein Owner PVH Profit Jumps but Revenue Dips on EMEA Declines|||
+2026-12-03T13:45:32+00:00|||DUP|||4eccb35e5fcf7ecb1e6270e1dd8b1c79|||4||||||Bitcoin Plunges to Two-Year Low on Mounting Cryptography Security Fears|||比特幣暴跌至兩年低點，美國政府警告現行加密系統存在弱點
+2026-12-03T13:45:32+00:00|||PASS|||4eac2143965e074048e03ef18861c6c9|||3||||||Core & Main to Acquire Harrington Process Solutions for $2.05 Billion|||Core & Main 以20.5億美元收購 Harrington Process Solutions
+2026-12-03T13:45:32+00:00|||PASS|||6209b9e280b29f81482d56026db59b9b|||1-2||||||Brown-Forman Sales Fall as Demand Issues Persist|||
+2026-12-03T13:45:32+00:00|||SENT|||ed818848731dc0ceb4daf69f6ef4b46a|||4|||NVDA|||Here Are the Lawmakers to Watch at Jensen Huang's Senate Hearing|||黃仁勳參議院聽證會：這些議員值得關注

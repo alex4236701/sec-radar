@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-03",
- "pending": [
-  {
-   "fp": "ed818848731dc0ceb4daf69f6ef4b46a",
-   "title": "Here Are the Lawmakers to Watch at Jensen Huang's Senate Hearing",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV05jYlhaZk9nNzhHNmRlaEFOaHI3NTQ2LXRHUXk0NlNRWFIxUE9LUHFKV21CZHV5Y095TXZqVk9NZ211LUxxUmR1S3g4T2hpWmJkd2s3T09aRHJOZVdLS0h0c0YyLURpU1RBbmc2MEJOSTdjRWxadVF3UU1xaW1SMTBXSGxRNGVLd3JTMmktS0ppQkNIWHBSMExjUWlOT0pfM19WeXpPM1FETW5a?oc=5",
-   "time": "2026-12-03T12:00:00+00:00",
-   "summary": "",
-   "section": "政治",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 5,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "留意",
-    "zh": "黃仁勳參議院聽證會：這些議員值得關注",
-    "why": "輝達晶片出口與營收揭露爭議在國會持續延燒，聽證會走向牽動AI供應鏈",
-    "impact": "輝達、半導體與AI供應鏈",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
