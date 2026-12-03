@@ -1036,3 +1036,6 @@
 2026-12-03T08:32:02+00:00|||PASS|||13b45755ddf867a002f01c6b300ab469|||MSFT|||Xbox’s ‘reset’: all the news about Microsoft’s layoffs and studio changes
 2026-12-03T08:33:18+00:00|||PASS|||3ae46262f8352a2a9f6108d4a749d6b4|||SNOW|||Snowflake Appoints Brad Floering as Chief Financial Officer
 2026-12-03T08:34:44+00:00|||PASS|||ac5c0027e14ace18430962a9579ec6d8|||LLY|||Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo
+2026-12-03T10:31:31+00:00|||SENT|||06c7def08023971372bd8c977f0a38b9|||QCOM|||Qualcomm faces supply limits in US$5 billion data center push|||Qualcomm 在 US$5 billion 資料中心布局中面臨供應限制
+2026-12-03T10:31:44+00:00|||PASS|||4d2ad82816e4bb209d560d798c54f87d|||SKHY|||SK hynix Names New CTO, Creates US Unit for Big Tech Clients
+2026-12-03T10:33:06+00:00|||PASS|||179e7ee3235b1f4d893437adcd8ae006|||HPE|||AMD Expands Rack-Scale AI Partnership With HPE
