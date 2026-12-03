@@ -395,3 +395,11 @@
 2026-12-03T14:45:32+00:00|||PASS|||b999efe87333f47c0595debe6d9e025d|||1-2||||||Mistral Targets Automotive Sector With New AI Crash-Prediction Model|||
 2026-12-03T14:45:32+00:00|||PASS|||781c2d821f94ffb981abcda8f7bbeff7|||1-2||||||Dollar's Correlation to Risk Appetite Looks Volatile|||
 2026-12-03T14:45:32+00:00|||SENT|||b89337b4c9baf8697a34e4fc1dab9b7b|||4||||||UniCredit Seeks Potential No-Confidence Vote on Commerzbank Management Board|||裕信銀行尋求對德國商業銀行管理董事會提出不信任投票
+2026-12-03T15:18:44+00:00|||JUNK|||58561b85a5bc093f1dc2c3f972bb615c|||||||||Stocks Fall as Bitcoin Tumbles on Fears AI Could Crack Crypto|||
+2026-12-03T15:18:44+00:00|||JUNK|||718589c57aab831f2e36da7c3d0912f6|||||||||Oil Slips as Risk-Off Mood Grips Markets|||
+2026-12-03T15:18:44+00:00|||JUNK|||f6dd9d377aff1e3c12c95bb67ba5d45c|||||||||Natural Gas Lower on Mild December Weather Outlook|||
+2026-12-03T15:18:44+00:00|||PASS|||cccc3679a19cf98b96aae957478c1e9d|||3||||||Hezbollah Protests Spark Violence in Standoff With Lebanon|||真主黨示威引發暴力，與黎巴嫩政府對峙升溫
+2026-12-03T15:18:44+00:00|||PASS|||7c891a3e22c9cbe4f15ddaab2a75bb0c|||1-2||||||Hezbollah Protests Spark Violence in Standoff With Lebanese Government|||
+2026-12-03T15:18:44+00:00|||PASS|||98d9a2840ba5e70782574ec7ece725a7|||1-2||||||How Companies Can Manage Encryption Instability|||
+2026-12-03T15:18:44+00:00|||PASS|||486f26e5c83ba843a703f14913e82e16|||1-2||||||Syrian Navy Head Dies in Incident at Saudi Military Base|||
+2026-12-03T15:18:44+00:00|||SENT|||8921a7e5750b6ff5816dc9ccdd1832a4|||4||||||Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments|||Capital Power 同意以98億美元被阿波羅與加拿大退休基金收購
