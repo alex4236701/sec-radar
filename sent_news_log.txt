@@ -1,37 +1,4 @@
 @@HEARTBEAT|||2026-12-03|||2026-10-21T13:41:10+00:00
-2026-11-19T02:40:47+00:00|||PASS|||3ede09d7f983aa7503722d871dcb7038|||GOOGL|||Judge signs off on sale of Spirit Airlines’ data to Google
-2026-11-19T02:40:53+00:00|||SENT|||296501b6e9a4c80f4c45dbdb5fd4562b|||MU|||Micron Technology (MU) Keeps DRAM Price Fixing Lawsuit Alive After Judge Rejection|||Micron Technology (MU) 在法官駁回後，DRAM 價格操縱訴訟仍持續進行
-2026-11-19T02:41:31+00:00|||PASS|||776651b6559ac41cde46bfdf055f25f5|||MSFT|||Video: Watch: Microsoft’s C.E.O. Satya Nadella Addresses Global Outlook Outage
-2026-11-19T02:41:32+00:00|||PASS|||ad5bc762b4f7146050049427176fc240|||MSFT|||Microsoft CEO Satya Nadella calls Outlook outage a 'perfect storm.' Here's what went wrong
-2026-11-19T02:41:34+00:00|||PASS|||9b3f5b06f7c1c10aa9b4fef178bdc966|||MSFT|||Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit
-2026-11-19T02:41:39+00:00|||PASS|||185bdf7a015e4cb42c220c74f6c10883|||META|||Meta’s $225 Billion AI Spending Forecast Comes With a Cash-Flow Question
-2026-11-19T02:41:40+00:00|||PASS|||5ec00ff60acedf5a46919f7f1ec184a7|||META|||Protesters urge Louisiana regulators to reject Entergy plan for Meta data center
-2026-11-19T02:41:44+00:00|||PASS|||3c9d6471476c9f098af38614917b11f4|||TSLA|||Elon Musk on his compensation if Tesla were to merge with SpaceX
-2026-11-19T02:41:49+00:00|||PASS|||a9f4970e0eba02a1bf10b39f0e41e167|||NVDA|||Exclusive | Wall Street Pledged to Mobilize $500 Billion for Nvidia—But Hasn’t Put Up a Dime
-2026-11-19T02:41:50+00:00|||PASS|||95f9dac10c363b9c1229aaa8315d31fd|||NVDA|||How We Broke Open the Nvidia Investigation
-2026-11-19T02:41:51+00:00|||PASS|||7e68626f3953aac538ee2ac342419eb8|||NVDA|||Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit
-2026-11-19T02:41:53+00:00|||PASS|||cb90b402c3c747cda964015a18ee7d11|||NVDA|||Palmer Luckey thinks China is 'thrilled to have Jensen out,' so he wants the ousted Nvidia CEO reinstated
-2026-11-19T02:41:58+00:00|||SENT|||9acb95ed84df35bf8dd3b832dcf99998|||NVDA|||Nvidia poured $58.1 billion into AI companies’ stock in 9 months—and an analyst warns it’s now “double exposed” if the boom slows|||Nvidia 在 9 個月內向 AI 公司股票投入 $58.1 billion，一位分析師警告若熱潮降溫，Nvidia 將面臨「雙重曝險」
-2026-11-19T02:42:05+00:00|||PASS|||7c7bb6a39083f35c3c197a726d2093d1|||ARM|||Nvidia Sizes Up Arm CEO Haas in Search for Huang Successor
-2026-11-19T02:42:11+00:00|||PASS|||4ed17d5feb47e8db99a5e47973130026|||INTC|||Microsoft’s chip packaging deal hands Intel credibility more than revenue
-2026-11-19T02:42:12+00:00|||PASS|||5e0098307308cc5cac5358b5cadea53c|||INTC|||Why Nvidia Just Slashed Its Stake in Intel Stock by 25%
-2026-11-19T02:42:19+00:00|||PASS|||30df1c87fe80640b0b9c893143ece8a6|||SKHY|||Anthropic IPO Hands SK Hynix Tycoon’s Firm $3 Billion Windfall
-2026-11-19T02:42:20+00:00|||PASS|||0a107b5a03d77827f2ea050dff1a0b5b|||SKHY|||NASDAQ: SKHY Investigation Alert: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
-2026-11-19T02:42:39+00:00|||SENT|||ede83595eb58130f7ad09d6525b19424|||KLIC|||Kulicke and Soffa (KLIC) Surpasses Q4 Earnings and Revenue Estimates|||Kulicke and Soffa (KLIC) 第四季獲利與營收超越預期
-2026-11-19T02:43:00+00:00|||PASS|||884eea5beb231b660156232069756fdd|||NOK|||Nvidia sold over half its stake in Nokia. Analysts aren't panicking
-2026-11-19T02:43:16+00:00|||PASS|||b352d782bcd16c6c916727ec744e23c2|||CRWV|||CoreWeave’s Next $10 Billion Revenue Opportunity Could Change Its Valuation
-2026-11-19T02:43:17+00:00|||PASS|||c951f1372f9d69799dc37e3f62ca449f|||CRWV|||Nvidia Shrinks Neocloud Backing to $32 Billion as CoreWeave and Nebius Rallies Fade Fast
-2026-11-19T02:43:20+00:00|||PASS|||eead6a90998475cd7a92c64c97e1dc60|||NBIS|||Morgan Stanley Projects $37 Billion in Nebius Capex. The Company Has Bigger Plans
-2026-11-19T02:43:21+00:00|||PASS|||d038bd4d9c84912375631b00ec3a56fb|||NBIS|||Nvidia Shrinks Neocloud Backing to $32 Billion as CoreWeave and Nebius Rallies Fade Fast
-2026-11-19T02:43:24+00:00|||PASS|||9a4854011d187a968b7e0137dd416787|||PLTR|||Edison Scientific Hires Former Palantir Healthcare Leader Lewis Woolfson as Head of Forward Deployed Engineering
-2026-11-19T02:43:35+00:00|||SENT|||beb4eb1e3734b37c483fc91d46d858c4|||PANW|||Palo Alto Networks to buy AI startup Applied Compute for US$4.5 billion in stock|||Palo Alto Networks 將以價值 US$4.5 billion 的股票收購 AI 新創 Applied Compute
-2026-11-19T02:43:38+00:00|||PASS|||69c88e75fe36934c11287ffacc0215ae|||PANW|||Palo Alto Networks’ stock gets a fresh AI-fueled boost from earnings
-2026-11-19T02:43:43+00:00|||SENT|||d268de8de06e51317ffecd386b98a8ca|||PANW|||Palo Alto Networks shares surge after earnings beat, raised guidance, and $4.5 billion AI deal|||Palo Alto Networks財報優於預期、上調指引及$4.5 billion AI交易後股價大漲
-2026-11-19T02:44:12+00:00|||PASS|||d442ce21a2f25cd3632a6ab25c384469|||SPCX|||Will Apollo's $40 billion for SpaceX to rent GPUs pay off?
-2026-11-19T02:44:14+00:00|||SENT|||6e3301545a26173e598a19dbe4a4a586|||SPCX|||Billionaire Blavatnik takes $5 billion SpaceX stake, Bloomberg reports|||彭博報導：億萬富翁 Blavatnik 取得 SpaceX 50 億美元股權
-2026-11-19T02:44:17+00:00|||PASS|||6df47bfa27a8f35659fa55893d99d7c0|||SPCX|||Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX
-2026-11-19T02:44:26+00:00|||PASS|||c901a5197d8c801e446e6b7721ee22b5|||USAR|||USA Rare Earth director Michael Blitzer acquires nearly $3 million in shares By Investing.com
-2026-11-19T02:45:07+00:00|||PASS|||429a3a631ab83d8494a3a2c83a58baf7|||COIN|||Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam
 2026-11-19T09:10:42+00:00|||PASS|||e60c710fa2143b677d119836ee68c9f3|||FCEL|||FuelCell Energy Inc. stock falls Wednesday, underperforms market
 2026-11-19T09:10:54+00:00|||PASS|||e39bd9fbc312acb16d0104dec0f9eae4|||MSFT|||Video: Microsoft’s C.E.O. Satya Nadella Addresses Global Outlook Outage
 2026-11-19T09:10:56+00:00|||PASS|||4e406b04a678a9cf10b934cf17a3e507|||MSFT|||Microsoft’s Windows security fix has a loophole, and hackers could use it to gain full control
@@ -1075,3 +1042,5 @@
 2026-12-03T02:31:27+00:00|||PASS|||4b8a018a94a25537191c892af59e18f6|||NVDA|||Nvidia’s Huang Feted at GTC While Company Lawyer Gets Probed
 2026-12-03T02:31:31+00:00|||PASS|||72226db079a8c5d7c228c85be6965806|||MRVL|||Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity
 2026-12-03T02:33:08+00:00|||PASS|||f8e51075dfb6064614addf1c89898d2c|||AKAM|||Akamai to Launch AI Agent Security Solution in First Quarter of 2027
+2026-12-03T03:30:47+00:00|||PASS|||16c592b91f374b1ffe6b2d37c21ec1fb|||MU|||Micron samples 64GB DDR5 modules for on-device AI systems
+2026-12-03T03:35:02+00:00|||PASS|||dbba2d1bf92a19158b4e3aaf7a5994dd|||LLY|||Girls prep basketball: Tigers beat Bobcats in Lilly's coaching debut - The Register-Herald
