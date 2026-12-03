@@ -1069,3 +1069,9 @@
 2026-12-03T18:34:22+00:00|||PASS|||ff30276994804766de7f88469f8f8146|||SPCX|||Why SpaceX Stockholders Won’t Like a Tesla Merger
 2026-12-03T19:32:15+00:00|||PASS|||06629f64881a22fa115db91b4384f20d|||TSM|||Taiwan's National Development Fund eyes NT$50 billion income from TSMC investment in 2027
 2026-12-03T19:33:38+00:00|||PASS|||4068e79f537d0ebda587c1f0abf46850|||NET|||Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027
+2026-12-03T20:30:49+00:00|||SENT|||b4584fb86a84750ee12b0c53307e00f1|||GOOGL|||Waymo in Talks for About $140 Billion Value in Tender Offer|||Waymo 就以約 $140 billion 估值進行要約收購（tender offer）洽談中
+2026-12-03T20:30:53+00:00|||PASS|||e71cc936b2b7850a31248e7fafd03b9b|||MU|||Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine
+2026-12-03T20:31:34+00:00|||PASS|||7b1f9a89543ff84f3db52c54e516282e|||TSLA|||How Many SpaceX Shares Could Tesla Investors Get in a Merger?
+2026-12-03T20:31:39+00:00|||PASS|||01f8ce286cfb77d64226551780bab11a|||MRVL|||Marvell Stock Has Halved. Too Early To Buy?
+2026-12-03T20:32:14+00:00|||PASS|||c19a1611f90ba4805efb8498aae11438|||ASML|||ASML revises Dutch job cut plan down to 441 from 1,300
+2026-12-03T20:33:46+00:00|||PASS|||9867e8a1f640896ddbba3b3ffb4af989|||SPCX|||How Many SpaceX Shares Could Tesla Investors Get in a Merger?
