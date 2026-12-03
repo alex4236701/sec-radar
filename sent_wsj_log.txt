@@ -305,3 +305,13 @@
 2026-12-03T01:45:30+00:00|||DUP|||0b8456eb3b7c6d91bd22014f511fbf93|||3|||NVDA|||Lutnick Says He Is Ready to Testify Publicly About Nvidia After Backlash|||盧特尼克表示願在遭反彈後就輝達議題公開作證
 2026-12-03T01:45:30+00:00|||PASS|||bdab9d0180d0005fe63c1104cfb0ab02|||3||||||Intervention Trigger Not Yet in Sight for Yen|||日圓干預觸發點尚未出現
 2026-12-03T01:45:30+00:00|||PASS|||3290bcd5f4aefa2acacc474d0544c927|||3||||||AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday|||AI 密碼學突破引發比特幣末日論擔憂
+2026-12-03T02:45:30+00:00|||JUNK|||a8b0c0c5c017c5ed6bd07012ad54f67d|||||||||Lutnick's Nvidia Briefing Plan Draws Fire | What's News for Dec. 2|||
+2026-12-03T02:45:30+00:00|||JUNK|||830c169b1ddc6c7d6f872ec4248df4e4|||||||||Asian Stocks Rise as Tech Rally Resumes|||
+2026-12-03T02:45:30+00:00|||PASS|||e894748e20366cb8accd3d614f44e729|||1||||||An Aspen Home Designed by the Architect Behind Neverland Ranch Asks $65 Million|||出自 Neverland 莊園建築師之手的亞斯本豪宅開價 6500 萬美元
+2026-12-03T02:45:30+00:00|||PASS|||e43e46ba2c2814cf37bebff9a6067a54|||1-2||||||The Elite Soldiers Chasing Mexico's Most Dangerous Cartel Kingpins|||
+2026-12-03T02:45:30+00:00|||PASS|||76565e470b8713812f60c19ac4019ab1|||1-2||||||Treasury Yields Remain Elevated as Labor Data Comes In|||
+2026-12-03T02:45:30+00:00|||PASS|||15442decc5be0d11922dc8fbc9bab4c3|||1-2||||||Who Is—and Who Isn't—Getting the Biggest Piece of the Booming Economy|||
+2026-12-03T02:45:30+00:00|||PASS|||aa4cb146760e4d16d60adb62bf1ad74e|||3|||META|||She Brought Meta and Trump Together—Just in Time for the Democratic Onslaught|||她促成 Meta 與川普合流，卻正好撞上對 AI 戒慎的國會
+2026-12-03T02:45:30+00:00|||PASS|||6d26aca497c950bb80309924be4431fa|||1-2||||||America's economic pie keeps growing. But workers are getting the slimmest slice of it in their paychecks in nearly a century.|||
+2026-12-03T02:45:30+00:00|||PASS|||94ca23ba234d01efe676d9ed58b36acc|||1-2||||||Long-Term JGB Yields Rise as AI Stocks Gain|||
+2026-12-03T02:45:30+00:00|||SENT|||7146e95513ec90d86045ff1ad602c44c|||4||||||Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop|||川普政府對全國地面停飛事件背後的承包商加大施壓
