@@ -1051,3 +1051,7 @@
 2026-12-03T07:32:03+00:00|||PASS|||dd286cc2834d17115ee98cee14cf9ebe|||NVDA|||Nvidia lawyer's comments show no one oversaw export controls, US lawmakers say
 2026-12-03T07:33:42+00:00|||PASS|||1fa84ccdcc052947cb19b434a1d8d58c|||SPCX|||TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: ‘Just Merge and
 2026-12-03T07:34:27+00:00|||PASS|||3ce4b5d7e04129898ea66b1565eb8948|||COIN|||Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing
+2026-12-03T08:31:02+00:00|||PASS|||68dd7719bec5973434dda960fcbdaff9|||MU|||Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares
+2026-12-03T08:32:02+00:00|||PASS|||13b45755ddf867a002f01c6b300ab469|||MSFT|||Xbox’s ‘reset’: all the news about Microsoft’s layoffs and studio changes
+2026-12-03T08:33:18+00:00|||PASS|||3ae46262f8352a2a9f6108d4a749d6b4|||SNOW|||Snowflake Appoints Brad Floering as Chief Financial Officer
+2026-12-03T08:34:44+00:00|||PASS|||ac5c0027e14ace18430962a9579ec6d8|||LLY|||Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo
