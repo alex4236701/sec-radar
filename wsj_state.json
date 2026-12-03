@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-03",
- "pending": [
-  {
-   "fp": "298e0a087c16c7d43bb978420c6d5966",
-   "title": "The Six Key Takeaways From Jensen Huang's Capitol Hill Grilling",
-   "url": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-03T19:50:00+00:00",
-   "summary": "In more than three hours of testimony, the Nvidia CEO struggled to convince senators his company had taken national security seriously.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 3,
-    "score": 5,
-    "dup": false,
-    "category": "政策",
-    "direction": "利空",
-    "zh": "黃仁勳國會山莊聽證六大重點：三小時作證難說服參議員輝達重視國安",
-    "why": "輝達執行長聽證未能消除國安疑慮，恐引發出口管制與監管加碼",
-    "impact": "NVDA、AI 晶片供應鏈、半導體族群",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

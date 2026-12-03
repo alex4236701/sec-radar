@@ -443,3 +443,10 @@
 2026-12-03T20:45:40+00:00|||PASS|||ad34a4813453eaa50b04455af91a15e8|||3||||||What Happens to U.S. Economy if AI Boom Goes Bust?|||若 AI 熱潮破滅，美國經濟會怎樣？
 2026-12-03T20:45:40+00:00|||SENT|||0f4c6b3ee0fe0a7ed74e1257f4c5ced2|||4||||||Treasury Yields Stabilize at High Levels|||公債殖利率在高檔穩住，市場等待11月就業報告與下週聯準會決策
 2026-12-03T20:45:40+00:00|||SENT|||963a47bc1ded3b1dc64158ceec8b51b3|||4||||||What the Bipartisan Permitting Overhaul Means for the Energy Economy|||兩黨許可審查改革法案過關，對能源經濟意味什麼
+2026-12-03T21:45:29+00:00|||JUNK|||4e47d6a4d325837de3e80d5de55de457|||||||||Natural Gas Gains 3% After Storage Report|||
+2026-12-03T21:45:29+00:00|||JUNK|||118f7598f4da780c10bedeb1097d5250|||||||||U.S. Stocks Mixed After Nvidia CEO's Senate Testimony|||
+2026-12-03T21:45:29+00:00|||PASS|||3c61c28f3719f3305b05fe72236d2fa0|||1-2||||||How Red Lobster's Marketing Boss Parlayed an Agency Gig Into the CMO Job|||
+2026-12-03T21:45:29+00:00|||PASS|||23e3efccad8a5c62ad5a2ceb1320d7e8|||3||||||Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream|||Wealthfront 推動節稅多空策略走向大眾化
+2026-12-03T21:45:29+00:00|||DUP|||26b096c691d8c7ab7a5ab938f128e083|||4|||NVDA|||Jensen Huang Faces Tough Questions|||黃仁勳面臨尖銳質詢
+2026-12-03T21:45:29+00:00|||SENT|||298e0a087c16c7d43bb978420c6d5966|||5|||NVDA|||The Six Key Takeaways From Jensen Huang's Capitol Hill Grilling|||黃仁勳國會山莊聽證六大重點：三小時作證難說服參議員輝達重視國安
+2026-12-03T21:45:29+00:00|||SENT|||6a12e86d1cb0e3099cab9f651f355b25|||4||||||Ulta Beauty Lifts Full-Year Outlook on Strong Demand|||Ulta Beauty 因需求強勁上調全年財測
