@@ -417,3 +417,15 @@
 2026-12-03T16:45:34+00:00|||PASS|||a6b95c26901559ae2e78114ce4868fe5|||1-2||||||What CEOs Can Learn From Aaron Rodgers's Messy Steelers Exit|||
 2026-12-03T16:45:34+00:00|||PASS|||9b517a3f2f981324b302fd489994207d|||1-2||||||Natural Gas Storage Thins by 24 Bcf|||
 2026-12-03T16:45:34+00:00|||SENT|||3ada65230bc6fa72f3a6bc2060c042ef|||4||||||Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook|||美國財長貝森特與日本財長片山討論日圓前景
+2026-12-03T17:45:31+00:00|||JUNK|||921b74c417a01aa3bf89fb6c5dda2244|||||||||U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto|||
+2026-12-03T17:45:31+00:00|||JUNK|||59a8bdef2330ea205422587d1fd94722|||||||||Opinion | AI Will Make Medical Bills Even Higher|||
+2026-12-03T17:45:31+00:00|||JUNK|||a88059eb63aaa46dfea21776d2d5cbb8|||||||||Opinion | A Strategy for Rebuilding Gaza|||
+2026-12-03T17:45:31+00:00|||DUP|||83fa82220ad5f2984b2ef0d9d208665a|||3||||||UniCredit Pushes for No-Confidence Votes on Commerzbank Executives|||裕信銀行推動對德國商業銀行管理層提出不信任投票
+2026-12-03T17:45:31+00:00|||PASS|||184826fe5d771a0a6a68c12afdc03c03|||1-2||||||EU Losses From 2026's Extreme Summer Weather Top $120 Billion, Study Says|||
+2026-12-03T17:45:31+00:00|||PASS|||3ec3703e5658ef7b3f67385a1a9f6b6a|||1-2||||||Canada's Carney Reveals Climate Plan Focused on Clean-Energy Incentives|||
+2026-12-03T17:45:31+00:00|||PASS|||f11b1fbc3a78b67d131390672ea840f2|||3||||||DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks|||DeepSeek 可能限制最強模型不再開源，理由是網路攻擊等風險
+2026-12-03T17:45:31+00:00|||PASS|||1679240d03aec4e3f8b484529d95757d|||1-2||||||Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base|||
+2026-12-03T17:45:31+00:00|||PASS|||68f35af6c888a67ea142a260a6986934|||3||||||Gold Climbs Amid Crypto Selloff|||加密貨幣重挫引發避險買盤，金價上漲逾 2%
+2026-12-03T17:45:31+00:00|||PASS|||beae0562d62957ddd0cb1b7546cc4901|||3||||||Rubio Told NATO Officials Russia Isn't Serious About Peace in Ukraine|||盧比歐向北約官員表示俄羅斯無意認真談和
+2026-12-03T17:45:31+00:00|||SENT|||db897608e9443f462e08a89f928ec1bb|||4||||||Biogen's Litifilimab Hits Goals in Phase 3 Cutaneous Lupus Erythematosus Study|||渤健 litifilimab 治療皮膚紅斑性狼瘡三期試驗達主要與所有次要終點
+2026-12-03T17:45:31+00:00|||SENT|||459cdb365019496558255922ba6d9b29|||4||||||Customs Cracks Down at the Border, Rattling U.S. Importers|||美國海關加強邊境查核，進口商成本與行政負擔增加
