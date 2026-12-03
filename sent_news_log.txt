@@ -1088,3 +1088,17 @@
 2026-12-03T16:33:08+00:00|||PASS|||90fc83a26f01635c75c5bdd05ae96d9c|||ZETA|||Needham reiterates Zeta Global stock Buy after Tealium acquisition
 2026-12-03T16:33:38+00:00|||PASS|||b3b1be4c66930d9f0516d768a7481791|||SPCX|||Tesla shareholders set to meet as SpaceX merger talks loom
 2026-12-03T16:34:06+00:00|||PASS|||4f0451913543fbb4ce815fab9034c7b2|||CEG|||Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse
+2026-12-03T17:31:03+00:00|||PASS|||84f6c454219cc4b86a12cc446ecbcd4c|||AVGO|||Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone
+2026-12-03T17:31:10+00:00|||PASS|||a89eaad111daf60267fd1cbd6f8fe3c7|||GEV|||GE Vernova sees 5-10 year window for getting SMR costs down: CEO
+2026-12-03T17:32:46+00:00|||PASS|||607350dcafffd8b102ada5f2acaffc0b|||TSLA|||Tesla shareholders set to meet as SpaceX merger talks loom By Reuters
+2026-12-03T17:32:49+00:00|||PASS|||b79a50a953d7dcf23ea9ddf686f93e80|||NVDA|||Nvidia CEO Jensen Huang: 'Our corporate board is serious about succession planning'
+2026-12-03T17:32:52+00:00|||PASS|||f49f49507495cf0cb8ac038028a91c7b|||NVDA|||Huang explains why Nvidia banned Megaspeed in June 2025
+2026-12-03T17:33:01+00:00|||SENT|||7de801c21212cbd0b40c342eb3302368|||INTC|||Intel Cements Win Against $2.2 Billion Patent Award on Appeal|||Intel 在上訴中鞏固對 $2.2 Billion 專利賠償判決的勝訴
+2026-12-03T17:33:55+00:00|||PASS|||37e285b35320d3973ad1819663f3a7b9|||HPE|||HPE CEO: Europe getting act together on AI, still early in deployment
+2026-12-03T17:34:12+00:00|||PASS|||799c7c16b69b27f92dfcef1dfa6a6a53|||PANW|||Software Defined Perimeter Market Report 2026 Forecasts Growth from $12.05 Billion (2025) to $47.17 Billion by 2030, Profiling Microsoft, Cisco, Palo Alto Networks, Zscaler, Cloudflare & Other Key Players
+2026-12-03T17:34:15+00:00|||PASS|||7297ce597e6c24221a1b545bf20de705|||ZS|||Zscaler's Acquisition-Led Rally: Why Exiting the Stock Makes Sense Now
+2026-12-03T17:34:16+00:00|||PASS|||4e971f58994d486e50fef9f5c8bc1594|||ZS|||Software Defined Perimeter Market Report 2026 Forecasts Growth from $12.05 Billion (2025) to $47.17 Billion by 2030, Profiling Microsoft, Cisco, Palo Alto Networks, Zscaler, Cloudflare & Other Key Players
+2026-12-03T17:34:42+00:00|||PASS|||84169734f31b2dee0a3f1ab7b57acdcf|||SPCX|||Groups petition FCC to deny SpaceX’s 800 MHz spectrum acquisition from Grain
+2026-12-03T17:34:42+00:00|||PASS|||080c27338d95dead8dd03736d52a40c8|||SPCX|||Tesla shareholders set to meet as SpaceX merger talks loom By Reuters
+2026-12-03T17:35:03+00:00|||PASS|||f16287fd0e7095c66940e4144fb4cbbf|||CMI|||Cummins’ (CMI) Record Revenue Masked by Elevated Market Expectations
+2026-12-03T17:35:32+00:00|||PASS|||5c28e3bfc9e26c4772efcfca09e5224b|||LLY|||Goshen College Receives $5 Million Grant From Lilly Endowment Inc. to Advance Human-Centered AI Fluency
