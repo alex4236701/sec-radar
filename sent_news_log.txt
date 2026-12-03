@@ -1045,3 +1045,5 @@
 2026-12-03T11:32:35+00:00|||SENT|||4a63d37379e996e8683bd821831d6be7|||META|||EU Escalates Meta Probe Over AI Scams on Facebook, Instagram|||歐盟升級對 Meta 的調查，針對 Facebook、Instagram 上的 AI 詐騙
 2026-12-03T11:32:46+00:00|||SENT|||3bf5384296fbd39d431c807976511080|||TSLA|||What next for SpaceX and Tesla’s mega-merger?|||SpaceX 與 Tesla 的超大型合併案，接下來會如何？
 2026-12-03T11:34:25+00:00|||PASS|||f58ba8005b5705e86048f2d709c01ae6|||SPCX|||Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger
+2026-12-03T12:32:15+00:00|||PASS|||edb10391a8a2eabbe337c94cb8f6275f|||TSLA|||Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger
+2026-12-03T12:33:31+00:00|||PASS|||f50a1ee99b921476b9485985bb2ccf43|||ZETA|||Needham reiterates Zeta Global stock Buy after Tealium acquisition By Investing.com
