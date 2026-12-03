@@ -70,5 +70,45 @@
   "text": "Form 144 內部人預告賣股：Maurice Hebert（高階主管），600 股（佔總股數 0.001%），約 $125,100",
   "ticker": "MOH",
   "url": "https://www.sec.gov/Archives/edgar/data/1179929/000195004726011824/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ADAM BLITZER（高階主管），12,543 股（佔總股數 0.004%），約 $2.36M，依 08/22/2025 採用的 10b5-1 售股計畫",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000195004726011849/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：YVONNE WASSENAAR（董事），2,160 股（佔總股數 0.001%），約 $220,342，依 12/15/2025 採用的 10b5-1 售股計畫",
+  "ticker": "RBRK",
+  "url": "https://www.sec.gov/Archives/edgar/data/1943896/000195004726011874/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：CAMELLIA FITZGERALD（高階主管），1,062 股（佔總股數 0.001%），約 $77,664，依 09/01/2026 採用的 10b5-1 售股計畫",
+  "ticker": "VSAT",
+  "url": "https://www.sec.gov/Archives/edgar/data/797721/000195004726011852/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：SHIV VERMA（高階主管），12,041 股（佔總股數 0.002%），約 $908,132，依 07/31/2026 採用的 10b5-1 售股計畫",
+  "ticker": "HOOD",
+  "url": "https://www.sec.gov/Archives/edgar/data/1783879/000195004726011871/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：CASPER MARC N（高階主管、董事），10,000 股（佔總股數 0.003%），約 $6.98M，依 04/27/2026 採用的 10b5-1 售股計畫",
+  "ticker": "TMO",
+  "url": "https://www.sec.gov/Archives/edgar/data/97745/000195917326008575/xsl144X01/primary_doc.xml"
  }
 ]
