@@ -321,3 +321,8 @@
 2026-12-03T03:45:28+00:00|||PASS|||b847358110be03be0fe58b923a942521|||1-2||||||Vance Embraces Economic Populism as Solution to GOP's Political Woes|||
 2026-12-03T03:45:28+00:00|||DUP|||839aa098afa71527d843326904ee0504|||4|||NVDA|||Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill|||輝達證詞交鋒第二天：議員稱法務長說法與黃仁勳互相矛盾
 2026-12-03T03:45:28+00:00|||SENT|||f66330b25b6ab4ba7af8fff01ec6975f|||4||||||NSA Urges Immediate Cryptographic Upgrade, Citing AI and Quantum Advances|||國安局籲立即升級加密技術，指AI與量子運算進展帶來威脅
+2026-12-03T04:45:30+00:00|||JUNK|||7c5d75a8dea35297bec5f11643c4388b|||||||||Treasury, Eurozone Bond Yields Rise|||
+2026-12-03T04:45:30+00:00|||DUP|||d2431702d0094a2f33ed7ae797f122f7|||3|||NVDA|||U.S. Stocks Mixed as Nvidia, AI Rout Continues|||美股漲跌互見，輝達與AI類股賣壓持續
+2026-12-03T04:45:30+00:00|||DUP|||77efd61a83de1ca6fcdd6fa788b6d8d9|||3||||||Yen Treads Water as Markets Eye Possible Katayama-Bessent Call|||日圓持穩，市場關注片山與貝森特可能通話
+2026-12-03T04:45:30+00:00|||PASS|||f81c1adafa2482a52294de4fb526421a|||1-2||||||How John Kennedy Became the Senate's Most Feared Questioner|||
+2026-12-03T04:45:30+00:00|||PASS|||53aba16243865b6e984a26478cc4ca2c|||1-2||||||Appeals Court Allows Firing-Squad Execution of Fort Hood Shooter|||
