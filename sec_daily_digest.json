@@ -6,5 +6,21 @@
   "text": "Form 144 內部人預告賣股：Ricupati Agostino（高階主管），655 股（佔總股數 0.000%），約 $37,409，依 08/13/2026 採用的 10b5-1 售股計畫",
   "ticker": "RKLB",
   "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000162/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "S-3ASR",
+  "holding": false,
+  "text": "S-3ASR 大型公司例行貨架登記（自動生效，真正發行時另有 424B 申報）",
+  "ticker": "CRM",
+  "url": "https://www.sec.gov/Archives/edgar/data/1108524/000162828026076867/salesforce-sx3asr.htm"
+ },
+ {
+  "date": "2026-12-03",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "CRM",
+  "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
  }
 ]
