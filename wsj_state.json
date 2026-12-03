@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-03",
- "pending": [
-  {
-   "fp": "2a3d97a54e2e7edc845c4f1579f40513",
-   "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
-   "url": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-03T18:15:00+00:00",
-   "summary": "The EV maker is gearing up to mass produce the driverless vehicle, which lacks a steering wheel and pedals, and is only on the road in two states.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "TSLA"
-   ],
-   "ai": {
-    "id": 3,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "留意",
-    "zh": "特斯拉大幅改組自身業務，為 Cybercab 量產讓路",
-    "why": "特斯拉準備量產無方向盤與踏板的無人駕駛車，策略重心重大轉向，成敗未定。",
-    "impact": "TSLA、自駕與電動車供應鏈",
-    "tickers": [
-     "TSLA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
