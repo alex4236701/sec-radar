@@ -1,39 +1,4 @@
 @@HEARTBEAT|||2026-12-03|||2026-10-21T13:41:10+00:00
-2026-11-19T18:30:51+00:00|||PASS|||05db1fbfaf6f9846664bf8ebae1fd6e7|||GOOGL|||Amazon and Google will own nearly 30% of Anthropic after today’s IPO, netting a roughly $260 billion paper windfall
-2026-11-19T18:30:59+00:00|||PASS|||e25ded6ce7d4a6215132e54f7b7e4a4b|||UMAC|||Unusual Machines Rallies 7% on Oppenheimer’s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady
-2026-11-19T18:31:17+00:00|||SENT|||d44782d0f8dff475f0f43f7f17cf3814|||VSH|||Vishay Intertechnology Extends Voltage Ratings of Safety Certified MLCCs to 305 VAC|||Vishay Intertechnology 將安全認證 MLCC 的額定電壓擴展至 305 VAC
-2026-11-19T18:31:40+00:00|||PASS|||7f054110c48159cebbc593a371bf92f1|||AVGO|||Broadcom: The AI Boom Now Comes With A $72 Billion Catch (NASDAQ:AVGO)
-2026-11-19T18:31:43+00:00|||PASS|||ecd51553e6670f86297b87fa9be9fb25|||COHR|||Coherent's $20 Billion Deal Ramps In Early 2028 - I'm Buying Now (NYSE:COHR)
-2026-11-19T18:32:29+00:00|||SENT|||b27586d53128be5934a1af44d61fce09|||RDW|||Redwire wins $15M contract for satellite solar arrays|||Redwire 獲得 $15M 衛星太陽能陣列合約
-2026-11-19T18:32:34+00:00|||PASS|||b4b0d66184c26ea720755cbc3e611c2b|||MSFT|||Microsoft’s Outlook outage didn’t end when it was fixed — a backlog of retried emails can take hours to days to clear
-2026-11-19T18:32:41+00:00|||PASS|||48ed959d87ee408933fd7e05cc876d98|||AMZN|||Amazon and Google will own nearly 30% of Anthropic after today’s IPO, netting a roughly $260 billion paper windfall
-2026-11-19T18:32:44+00:00|||PASS|||fb471ab5ade7a0ab2011491344900258|||META|||Meta Short Interest Climbs After Q3 Earnings Report
-2026-11-19T18:32:48+00:00|||PASS|||6fcd9f025c16008b3a67232abf5e3ce7|||TSLA|||Plant manager fined over alleged union recording at German Tesla plant
-2026-11-19T18:32:50+00:00|||PASS|||5685594cd8a430227ec72529fb1c73ef|||TSLA|||Elon Musk's Latest Calls For Tesla-SpaceX Merger; Explains Pay Package
-2026-11-19T18:32:53+00:00|||PASS|||545e829b57f8126df6e3b5f7604273d7|||NVDA|||Being Bearish on Anthropic: $1 Trillion Compute Bill and Nvidia turmoil
-2026-11-19T18:32:54+00:00|||PASS|||d3c041d14f23593f997c4482d64d92bd|||NVDA|||Elon Musk Calls Jensen Huang “Michael Jordan at His Peak.” Did Nvidia Make a $4 Trillion Mistake?
-2026-11-19T18:32:57+00:00|||PASS|||d06cbb825489c705ea4e2059b2dea7ca|||NVDA|||Jensen Huang Stepped Away From Nvidia. The Stock Has Crashed. Instead of Rushing to Buy the Dip, Here Are 2 AI Stocks Down More Than 15% to Buy Instead.
-2026-11-19T18:33:01+00:00|||PASS|||17a5611aff22d5691b86fb0bdff8677c|||NVDA|||Nvidia’s $500 Billion Financing Plan Has Yet to Put a Dollar to Work, WSJ Reports
-2026-11-19T18:33:06+00:00|||PASS|||ce99d37eed5d64e9ad03a03605887c17|||NVDA|||Wall Street Pledged $500 Billion for Nvidia. Not a Dollar Has Been Deployed.
-2026-11-19T18:33:10+00:00|||PASS|||94dc8d93d8ca7b773726c3f79ed352f8|||NVDA|||$500 billion Nvidia funding deal turned out to be Scotch mist: ‘Capital ... is going to disappear
-2026-11-19T18:33:15+00:00|||SENT|||7c4805cb7d33986f85c786833221f4be|||NVDA|||NVIDIA investigating Gentlemen ransomware breach claims|||NVIDIA 正調查 Gentlemen 勒索軟體入侵指控
-2026-11-19T18:33:20+00:00|||PASS|||b2efbe47cb52aa6bdce4ea5683e4de8b|||AMD|||AMD stock drops after Hunterbrook Media raises export control concerns
-2026-11-19T18:33:23+00:00|||SENT|||0ca6c9cfe621c55c9a51de87b0b822f9|||AMD|||AMD falls on short-seller report of alleged China exposure|||AMD因做空機構報告指稱涉中國曝險而下跌
-2026-11-19T18:33:27+00:00|||PASS|||edd01cc5afb3f16e6ba59030462b64ff|||AMD|||Short seller Hunterbrook shorts AMD citing concerns over China exports
-2026-11-19T18:33:34+00:00|||PASS|||fac984857042e222aad4534467e8dfd6|||INTC|||Intel continues layoffs with cuts to its IT department, hundreds of employees reportedly affected — company’s workforce reduced by 27,800 under Lip-Bu Tan
-2026-11-19T18:33:34+00:00|||PASS|||ea23b1ff2772798c74d0ced6e0641f35|||INTC|||Exclusive: HEO unveils new space intel platform
-2026-11-19T18:33:37+00:00|||PASS|||357860e64dbb25eed317a946662ed4fa|||TSM|||TSMC acquires 0.03% stake in Anthropic for US$500 million
-2026-11-19T18:34:08+00:00|||PASS|||7fa7e70edcfd655c0c28befb7589199d|||CRDO|||Astera Labs and Credo Each Trade About 60% Below Their Highs. Only One Still Needs a $1.46 Billion Second Half
-2026-11-19T18:34:19+00:00|||SENT|||148b57ac7d6dfb2d482d4054d8080b2b|||CSCO|||Hackers Exploit Cisco Expressway Vulnerability Soon After PoC Release|||黑客在 PoC 發布後不久利用 Cisco Expressway 漏洞
-2026-11-19T18:34:21+00:00|||PASS|||95cb619ecf758a32be2b3f5fb6761f43|||CSCO|||Cisco: Its $22 Billion AI Supply Bet Looks Worth Taking
-2026-11-19T18:34:34+00:00|||PASS|||376d1bb086ce63ebd56ebed4ac00ae2a|||DELL|||Exploring Analyst Estimates for Dell Technologies (DELL) Q3 Earnings, Beyond Revenue and EPS
-2026-11-19T18:34:40+00:00|||PASS|||61664a203f29589acb0800416b15d78b|||CRWV|||A CoreWeave co-founder just made an unconventional $30 million wager on its battered bonds
-2026-11-19T18:34:43+00:00|||PASS|||87b3b57e60bb377c4e7066889474c7fc|||CRWV|||CoreWeave’s Venturo Says He Bought $30 Million of Firm’s Bonds
-2026-11-19T18:34:54+00:00|||PASS|||a369b676c1aa44d7ce0882c10705c594|||IBM|||IBM deploys Guardium Data Protection to strengthen Axis Max Life's database security
-2026-11-19T18:34:58+00:00|||PASS|||e0a4faa8a46c688cacfd552ba21962d7|||PANW|||Palo Alto Networks Stock Rises After Earnings Beat
-2026-11-19T18:35:25+00:00|||PASS|||d979f342fa15c98cadda9992db243682|||SPCX|||Verizon’s CEO knows Elon Musk is coming for his business. He says it’ll cost SpaceX over $300 billion to compete
-2026-11-19T18:35:26+00:00|||PASS|||fbf0b41eaf37151ade5d17f2d1361ccf|||SPCX|||Anthropic's $107 billion sale set to top SpaceX's IPO
-2026-11-19T18:35:27+00:00|||PASS|||e1ff59a2ce01814bd6af5b7fe468e066|||SPCX|||Anthropic blows past $2 trillion in Nasdaq debut, tops SpaceX's June listing
 2026-11-19T18:35:28+00:00|||PASS|||ca682fe11ef5a2509c595bda053c1be7|||SPCX|||Anthropic Poised to Surge After $107.3 Billion IPO Tops SpaceX
 2026-11-19T18:35:30+00:00|||PASS|||539d0545b73c8b208d718a21788be008|||SPCX|||Trouble For Elon Musk's SpaceX In Texas? Proposed $24 Billion Data Center and Power Plant Face Uncertaint
 2026-11-19T18:35:39+00:00|||PASS|||b824a572336a76a54ffb2063dc11dbf9|||PPTA|||All You Need to Know About Perpetua Resources (PPTA) Rating Upgrade to Buy
@@ -1102,3 +1067,10 @@
 2026-12-03T17:34:42+00:00|||PASS|||080c27338d95dead8dd03736d52a40c8|||SPCX|||Tesla shareholders set to meet as SpaceX merger talks loom By Reuters
 2026-12-03T17:35:03+00:00|||PASS|||f16287fd0e7095c66940e4144fb4cbbf|||CMI|||Cummins’ (CMI) Record Revenue Masked by Elevated Market Expectations
 2026-12-03T17:35:32+00:00|||PASS|||5c28e3bfc9e26c4772efcfca09e5224b|||LLY|||Goshen College Receives $5 Million Grant From Lilly Endowment Inc. to Advance Human-Centered AI Fluency
+2026-12-03T18:31:31+00:00|||PASS|||56958bd51f5d7e8cb0223fdcd81ab8bf|||MSFT|||Xbox acquires Methodical Games to lead development of new ‘Halo’ title (MSFT:NASDAQ)
+2026-12-03T18:31:41+00:00|||PASS|||189914996f2a8e221501a8c49ed06ce0|||AMZN|||Amazon invests $13M in Texas to replenish nearly 1B gallons of water
+2026-12-03T18:31:46+00:00|||PASS|||fbfacc5236f06d28b75b59a3fdafa904|||TSLA|||Why SpaceX Stockholders Won’t Like a Tesla Merger
+2026-12-03T18:31:57+00:00|||PASS|||8ca1b24c4829f5e12a1d8894d014b98d|||NVDA|||Trump Says Nvidia Investigation Should End If ‘Nothing Is Found’
+2026-12-03T18:32:05+00:00|||SENT|||4931ac8963ed43b6a046f2d9f5c89076|||NVDA|||A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO|||Jensen Huang 離開與重返 Nvidia 執行長職位的時間軸
+2026-12-03T18:32:59+00:00|||PASS|||f420501e66e9d385974f34ee65056679|||ASML|||ASML to cut 441 jobs Dutch tech unit, not 1,300 as was earlier announced
+2026-12-03T18:34:22+00:00|||PASS|||ff30276994804766de7f88469f8f8146|||SPCX|||Why SpaceX Stockholders Won’t Like a Tesla Merger
