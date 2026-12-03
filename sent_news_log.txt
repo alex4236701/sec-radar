@@ -1039,3 +1039,9 @@
 2026-12-03T10:31:31+00:00|||SENT|||06c7def08023971372bd8c977f0a38b9|||QCOM|||Qualcomm faces supply limits in US$5 billion data center push|||Qualcomm 在 US$5 billion 資料中心布局中面臨供應限制
 2026-12-03T10:31:44+00:00|||PASS|||4d2ad82816e4bb209d560d798c54f87d|||SKHY|||SK hynix Names New CTO, Creates US Unit for Big Tech Clients
 2026-12-03T10:33:06+00:00|||PASS|||179e7ee3235b1f4d893437adcd8ae006|||HPE|||AMD Expands Rack-Scale AI Partnership With HPE
+2026-12-03T11:31:53+00:00|||PASS|||324c10cfaef61e80679402583f40f607|||GEV|||GE Vernova Inc. stock rises Wednesday, outperforms market
+2026-12-03T11:31:53+00:00|||PASS|||b722eec00eddd797119382bd6807958d|||GEV|||GE Vernova (GEV) Lifted Guidance Following Permitting Progress, Is It Fully Valued?
+2026-12-03T11:32:32+00:00|||PASS|||08005c8dc72e130c99add6311c13ad02|||AMZN|||Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites
+2026-12-03T11:32:35+00:00|||SENT|||4a63d37379e996e8683bd821831d6be7|||META|||EU Escalates Meta Probe Over AI Scams on Facebook, Instagram|||歐盟升級對 Meta 的調查，針對 Facebook、Instagram 上的 AI 詐騙
+2026-12-03T11:32:46+00:00|||SENT|||3bf5384296fbd39d431c807976511080|||TSLA|||What next for SpaceX and Tesla’s mega-merger?|||SpaceX 與 Tesla 的超大型合併案，接下來會如何？
+2026-12-03T11:34:25+00:00|||PASS|||f58ba8005b5705e86048f2d709c01ae6|||SPCX|||Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger
