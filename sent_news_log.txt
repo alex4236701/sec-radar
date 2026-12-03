@@ -1072,3 +1072,9 @@
 2026-12-03T15:12:44+00:00|||PASS|||c6a21d178d017be071f524103c187a8b|||AVAV|||AeroVironment (AVAV) Q2 Earnings on the Horizon: Analysts' Insights on Key Performance Measures
 2026-12-03T15:12:50+00:00|||PASS|||90d9813111086d4d679bad5437561c75|||SPCX|||Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?
 2026-12-03T15:13:48+00:00|||PASS|||a9f6510c12a4fde6caffd6076bdc7b4c|||LLY|||FDA Signs Off On Novo's New Pill, But Lilly's Lead Is Ironclad
+2026-12-03T15:32:29+00:00|||PASS|||437922e0302e4d6d434396d4ae004f22|||TSLA|||Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger
+2026-12-03T15:32:30+00:00|||PASS|||b20f774c49d9b7b63b1a652cc9ece79a|||NVDA|||Steve Eisman Fears Nvidia’s AI Financing More Than Data Center Bans - NVIDIA (NASDAQ:NVDA)
+2026-12-03T15:33:43+00:00|||PASS|||7c107fd8dd218b9c105b59fa3c649c92|||NBIS|||How Trump’s GPU ban could impact Nebius, IREN, other neoclouds
+2026-12-03T15:33:59+00:00|||PASS|||a7245f1c2d205d76f9e5e59cd1489aca|||OKTA|||Yardstik Launches Embedded to Put Background Checks Inside Platforms, Names Former Okta and LinkedIn Engineering Leader Adam Trachtenberg CTO
+2026-12-03T15:34:30+00:00|||PASS|||983f79e7087dd148f8c8c209d8b1f4f3|||SPCX|||Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger
+2026-12-03T15:35:19+00:00|||PASS|||81f2d4229af07a447535c5f58ebebd5d|||LLY|||FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad
