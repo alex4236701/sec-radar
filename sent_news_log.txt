@@ -1047,3 +1047,22 @@
 2026-12-03T11:34:25+00:00|||PASS|||f58ba8005b5705e86048f2d709c01ae6|||SPCX|||Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger
 2026-12-03T12:32:15+00:00|||PASS|||edb10391a8a2eabbe337c94cb8f6275f|||TSLA|||Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger
 2026-12-03T12:33:31+00:00|||PASS|||f50a1ee99b921476b9485985bb2ccf43|||ZETA|||Needham reiterates Zeta Global stock Buy after Tealium acquisition By Investing.com
+2026-12-03T14:32:47+00:00|||PASS|||6a5ff2c72ef8f6dd3ffe08c2949735c3|||MSFT|||Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely
+2026-12-03T14:32:54+00:00|||PASS|||8287c9aec092f73e0b9b39939a12bf60|||TSLA|||Why SpaceX Investors Don’t Want a Tesla Merger
+2026-12-03T14:32:54+00:00|||PASS|||5e47a2da82d916bf96dd3bb88638d69c|||TSLA|||Tesla-SpaceX Merger Odds on Kalshi Top 75%. Here's Why Investors Might Love It.
+2026-12-03T14:32:56+00:00|||PASS|||9e6c53988da33e5220281624975085ed|||TSLA|||Tesla investors eye new details on potential SpaceX merger at AGM
+2026-12-03T14:32:59+00:00|||PASS|||0ec65294c4b6d2115d71e0ee4a77e3dd|||NVDA|||Sen. Tom Cotton: Nvidia has spent more on lobbying against China export controls than on compliance
+2026-12-03T14:33:05+00:00|||PASS|||8e4e70ad205b81a040c124efb78ac753|||QCOM|||Mentra, Qualcomm and NVIDIA Take the Keynote Stage in Windsor With AI Smart Glasses That Keep Expert Knowledge From Walking Out the Door
+2026-12-03T14:33:08+00:00|||PASS|||841105163e6606dffb1ac12be4f766cc|||INTC|||ASUS And GIGABYTE Tease Intel Z990 Motherboards, Including Models With 3x 8-pin EPS Connectors For Higher-End Nova Lake-S CPUs
+2026-12-03T14:33:59+00:00|||PASS|||19bee1cdcfb71fbcb16041bb45ad4c91|||HPE|||HPE Launches HPE Recertified Program Amid Supply Shortages
+2026-12-03T14:34:03+00:00|||PASS|||3e0d693f9a2dbb923d78bad6db6c8ce7|||ORCL|||Oracle: The $664 Billion Backlog Makes It A Strong Buy Despite Credit Risk (NYSE:ORCL)
+2026-12-03T14:34:13+00:00|||PASS|||ead7a22127b41d95a39c3a4ee2beba42|||SNOW|||Snowflake names new CFO while boosting forecast on 45% product revenue growth
+2026-12-03T14:34:30+00:00|||PASS|||b9a0c90a381f64ab0f6f6b86daf4754b|||TWLO|||Twilio’s AI Startup Searchlight Awards and Genius Grant Program Power the Next Generation of Startups Transforming Customer Engagement in the AI Era
+2026-12-03T14:34:48+00:00|||PASS|||7e8d954ec78df15adfa5cd358f6745ff|||SPCX|||Why SpaceX Investors Don’t Want a Tesla Merger
+2026-12-03T14:34:48+00:00|||PASS|||468871be6d5843c91a4d21d24d3b5857|||SPCX|||Tesla-SpaceX Merger Odds on Kalshi Top 75%. Here's Why Investors Might Love It.
+2026-12-03T14:34:49+00:00|||PASS|||feb70d65cb2410c0937a3fd5e35b86b3|||SPCX|||Russia expands its answer to Elon Musk's Starlink with new satellite launch
+2026-12-03T14:34:52+00:00|||PASS|||eb46309a4a3c2a2c5478edd79d9a4ee7|||SPCX|||Tesla investors eye new details on potential SpaceX merger at AGM
+2026-12-03T14:35:19+00:00|||PASS|||fbb2e50339baf274743ed9badb418855|||CEG|||Vistra and Constellation Energy Soar 11% in a Week as AI Power Stocks Roar Back. Time to Buy?
+2026-12-03T14:35:21+00:00|||PASS|||ef62eb38194176959efd2f18778fa916|||VST|||Vistra and Constellation Energy Soar 11% in a Week as AI Power Stocks Roar Back. Time to Buy?
+2026-12-03T14:35:38+00:00|||PASS|||c831c15ffeb550261bce615a3843d846|||DHR|||Stephen Mandel’s Lone Pine Opened a 4.9 Million Share Danaher Position Worth About $1.1 Billion
+2026-12-03T14:35:52+00:00|||PASS|||824efaf90410fa1b108f515797762b1e|||ELV|||Brightline Wins Anthem Award for Social Impact for Statewide Youth Mental Health Collaboration
