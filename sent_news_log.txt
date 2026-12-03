@@ -1068,3 +1068,10 @@
 2026-12-03T22:34:17+00:00|||PASS|||08b6286f808b25fee93cfad0f75087aa|||SPCX|||Tesla: Rating Downgrade Amid SpaceX Merger Uncertainties (NASDAQ:TSLA)
 2026-12-03T22:34:32+00:00|||PASS|||01a1baebc44e59f2e1b30af51cbba2b8|||SOLS|||Solstice boosts buyback program to $1.5B total By Investing.com
 2026-12-03T22:35:04+00:00|||PASS|||5aab171479d0a8dc1e0e5db42d1b8ff6|||HOOD|||Robinhood (HOOD) Beats Expectations Driven by Record Net New Deposits and Revenue
+2026-12-03T23:30:46+00:00|||PASS|||616bcddd6d03570ee5103ced67cec012|||GOOGL|||Twitch Hires Former Google Exec Stephen Gillett as New CEO
+2026-12-03T23:30:50+00:00|||SENT|||5dfa69871011fc2c3f67314793e46ed1|||MU|||Micron settles Netlist patent dispute for $600 million|||Micron 以 $600 million 和解 Netlist 專利糾紛
+2026-12-03T23:30:52+00:00|||PASS|||92a1b0fb6740fa1e726d62592060b343|||MU|||Attention Micron Stock Fans: Mark Your Calendars for December 9. A Massive $35 Billion Catalyst Is About to Kick In.
+2026-12-03T23:31:57+00:00|||PASS|||1ec0158182d4615da8dee7320f63a631|||TSLA|||Tesla leaves shareholders in the dark on potential SpaceX merger
+2026-12-03T23:32:07+00:00|||PASS|||a56b0843b76b5c75b5a01daf49e8ecf4|||NVDA|||China export controls front and center at Nvidia CEO hearing
+2026-12-03T23:32:28+00:00|||PASS|||b84365a44494834dc7ca1fb64c70e9be|||SKHY|||SKC Names Former SK hynix Executive as ISC CEO
+2026-12-03T23:33:57+00:00|||PASS|||26426e419d51ec1ac210b2ba995d048c|||SPCX|||Tesla leaves shareholders in the dark on potential SpaceX merger
