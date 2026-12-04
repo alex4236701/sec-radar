@@ -54,5 +54,45 @@
   "text": "10-Q 季報",
   "ticker": "AMBA",
   "url": "https://www.sec.gov/Archives/edgar/data/1280263/000119312526488240/amba-20261031.htm"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：CYNTHIA LOCK TREGILLIS（高階主管），432 股（佔總股數 0.000%），約 $135,147，依 03/06/2026 採用的 10b5-1 售股計畫",
+  "ticker": "WDC",
+  "url": "https://www.sec.gov/Archives/edgar/data/106040/000195004726011926/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：GARRETT MARK（董事），97,824 股（佔總股數 0.027%），約 $29.36M",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008608/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Viggiano Aidan（高階主管），9,473 股（佔總股數 0.006%），約 $1.83M，依 09/01/2026 採用的 10b5-1 售股計畫",
+  "ticker": "TWLO",
+  "url": "https://www.sec.gov/Archives/edgar/data/1447669/000192109426001291/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Patwari Binod（Former Officer），411 股（佔總股數 0.000%），約 $217,830",
+  "ticker": "LIN",
+  "url": "https://www.sec.gov/Archives/edgar/data/1707925/000195917326008604/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：CASPER MARC N（高階主管、董事），10,000 股（佔總股數 0.003%），約 $7.02M，依 04/27/2026 採用的 10b5-1 售股計畫",
+  "ticker": "TMO",
+  "url": "https://www.sec.gov/Archives/edgar/data/97745/000195917326008612/xsl144X01/primary_doc.xml"
  }
 ]
