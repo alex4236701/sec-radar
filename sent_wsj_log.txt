@@ -535,3 +535,9 @@
 2026-12-04T14:45:29+00:00|||PASS|||fe968c074b5d2478eaec524806566707|||3||||||Trump Invokes Reagan to Sell $1.5 Trillion Military Plan Stuck in Congress|||川普引用雷根為 1.5 兆美元軍事計畫造勢，國會卡關
 2026-12-04T14:45:29+00:00|||PASS|||9ce0e9baae2527217cbfe95567540121|||1-2||||||Gold Futures Curb Losses Following U.S. Jobs Report|||
 2026-12-04T14:45:29+00:00|||PASS|||2b562b418c29957ac9b1fad2d1c22ea9|||1-2||||||Career Lessons From Unlikely Ascents at Sol de Janeiro and Red Lobster|||
+2026-12-04T15:45:29+00:00|||JUNK|||ec39fb78c63ff6c29dcf772248f814b2|||||||||Gold Futures Rebound as Nvidia News Lifts Markets|||
+2026-12-04T15:45:29+00:00|||JUNK|||7c1c0d120962744972d37c6a50c1ff75|||||||||U.S. Natural Gas Futures Give Back Some Gains|||
+2026-12-04T15:45:29+00:00|||JUNK|||d33f68b90084710c23abed7084cb3ffb|||||||||Crude Futures Extend Losses As Oil Flows Continue|||
+2026-12-04T15:45:29+00:00|||PASS|||687f50285b0edb63ecf5f614d6b50155|||3||||||Medtronic's Sales Growth Slows Despite Broad-Based Gains|||美敦力銷售成長放緩，儘管各業務普遍成長
+2026-12-04T15:45:29+00:00|||PASS|||023a6ae0ba9d5eae4fa02b2dd4c2202e|||3||||||Cognition's $3 Billion Fundraising Reflects 'Massive Market for Intelligence'|||Cognition 募資 30 億美元，反映智慧市場龐大需求
+2026-12-04T15:45:29+00:00|||SENT|||083af7a8a0a53a33d535419f507ad4ea|||5||||||Tech Stocks Slide After OpenAI Slowdown|||OpenAI 成長放緩，科技股下挫
