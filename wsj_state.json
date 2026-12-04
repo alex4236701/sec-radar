@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-04",
- "pending": [
-  {
-   "fp": "c024829cc590ec21f267078c58909116",
-   "title": "The Day Jensen Huang's Master of the Universe Image Crumbled on Capitol Hill",
-   "url": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-04T02:33:00+00:00",
-   "summary": "Senators pressed the Nvidia CEO over conflicting realities between his famously hands-on management style and his testimony about compliance and security.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 7,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利空",
-    "zh": "黃仁勳在國會山莊的形象崩塌：參議員質疑他的說法前後矛盾",
-    "why": "議員追問輝達執行長在合規與安全上的證詞與其親自管理的風格不符，政治與監管風險升高。",
-    "impact": "輝達、AI 晶片出口、半導體族群",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
