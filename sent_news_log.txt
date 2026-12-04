@@ -1058,3 +1058,10 @@
 2026-12-04T19:31:17+00:00|||PASS|||9e3d13d5d2e9945bf4d95d8a091c4dee|||CAT|||Caterpillar Inc. stock underperforms Thursday when compared to competitors despite daily gains
 2026-12-04T19:33:28+00:00|||SENT|||649c9ed9fef627ee27f955a093e4d23d|||ORCL|||Ellison, Oracle Leaders Hit With $2 Billion Data Center Lawsuit|||Ellison、Oracle 高層遭提告，涉及 $2 billion 資料中心訴訟
 2026-12-04T19:33:30+00:00|||PASS|||c264c2791865a0cb694e2ac57ddb601c|||ORCL|||Oracle Stock Tanks, Larry Ellison Falls Out of Top 10 Richest in World With $10 Billion Loss Friday
+2026-12-04T20:30:43+00:00|||PASS|||bbdd5e3fb754350add2e86a9760f4ee3|||GOOGL|||Alphabet Stock Is 29% Off Its High as Waymo Eyes a $140 Billion Valuation
+2026-12-04T20:31:26+00:00|||PASS|||c64a549fcb1221e446c3c18c7f495b88|||TSLA|||Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky
+2026-12-04T20:32:02+00:00|||SENT|||e439e5dc57aad27cd33365aed9ae521b|||TSM|||TSMC to invest additional $100 billion in US By Reuters|||TSMC 將在美國額外投資 $100 billion（路透）
+2026-12-04T20:32:08+00:00|||PASS|||aea349b1e42bd347f9d96da4997cdbe8|||TSM|||TSMC to accelerate US factory expansion at $265bn Arizona site
+2026-12-04T20:33:22+00:00|||PASS|||300f0ca480b00d61ff9ec11a2b1a00ac|||RBRK|||RBRK Investors Have Opportunity to Join Rubrik, Inc. Fraud Investigation with SBS Law
+2026-12-04T20:33:42+00:00|||PASS|||e948d6a8e5e1d2df60087d2ea2049b78|||SPCX|||Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky
+2026-12-04T20:33:43+00:00|||PASS|||73756579abe4089c3b74cf501a533ef5|||SPCX|||Elon Musk Says SpaceX Declined Eminent Domain, 'Pressure Tactics' to Buy Texas Homes for Starship Facility as Few Residents Held Out: ‘True’
