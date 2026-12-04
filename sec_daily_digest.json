@@ -6,5 +6,13 @@
   "text": "8-K 股東會投票結果（項目 5.07）",
   "ticker": "TSLA",
   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：HOU HONG Q（高階主管、董事），2,000 股（佔總股數 0.002%），約 $211,540，依 12/17/2025 採用的 10b5-1 售股計畫",
+  "ticker": "SMTC",
+  "url": "https://www.sec.gov/Archives/edgar/data/88941/000195917326008580/xsl144X01/primary_doc.xml"
  }
 ]
