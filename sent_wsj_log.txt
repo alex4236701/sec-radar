@@ -525,3 +525,13 @@
 2026-12-04T13:45:30+00:00|||PASS|||be2a52bd0d878c4ed7dee9572960c47a|||1-2||||||How to Give Travel-Themed Gifts Like the Pros|||
 2026-12-04T13:45:30+00:00|||PASS|||8044c326292808ec629046889796ef6d|||1-2||||||The U.S. lost 6,000 jobs in November, the Labor Department said, falling far short of expectations|||
 2026-12-04T13:45:30+00:00|||SENT|||400420967d13293e52eb548d2ea65873|||5||||||Job Market Stalled in November, With U.S. Losing 6,000 Jobs|||美國 11 月非農就業減少 6,000 人，遠低於預期
+2026-12-04T14:45:29+00:00|||JUNK|||521a1494ceda7e939da00952256de214|||||||||Stock Market Today: OpenAI Slowdown Sparks Tech Slide, Yields Slip After Jobs Report|||
+2026-12-04T14:45:29+00:00|||JUNK|||1b99ffb2df42689164f72851371b3020|||||||||Treasury Yields Fall as U.S. Sheds Jobs|||
+2026-12-04T14:45:29+00:00|||JUNK|||4d4104bb4ca1c3a881c06cbc5ae28ced|||||||||U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss|||
+2026-12-04T14:45:29+00:00|||JUNK|||d2cdddd9720d9954782e70a8bce7e915|||||||||Dollar Falls as Dismal Payrolls Weigh on Fed Outlook|||
+2026-12-04T14:45:29+00:00|||JUNK|||3b2a5329d580dfd57b52c1786ca45021|||||||||Oil Prices Fall More Than 2% as Supply Concerns Ease|||
+2026-12-04T14:45:29+00:00|||PASS|||acb1e7583ceb4853e8aa268908b576ae|||1-2||||||Canada Unemployment Rate Drops to 6.4% in November|||
+2026-12-04T14:45:29+00:00|||DUP|||8d8ba067aaf82a1f674e48324ebc8ca4|||3|||NVDA|||Trump Defends Nvidia's Jensen Huang After Rocky Senate Hearing|||參議院聽證會風波後，川普力挺輝達執行長黃仁勳
+2026-12-04T14:45:29+00:00|||PASS|||fe968c074b5d2478eaec524806566707|||3||||||Trump Invokes Reagan to Sell $1.5 Trillion Military Plan Stuck in Congress|||川普引用雷根為 1.5 兆美元軍事計畫造勢，國會卡關
+2026-12-04T14:45:29+00:00|||PASS|||9ce0e9baae2527217cbfe95567540121|||1-2||||||Gold Futures Curb Losses Following U.S. Jobs Report|||
+2026-12-04T14:45:29+00:00|||PASS|||2b562b418c29957ac9b1fad2d1c22ea9|||1-2||||||Career Lessons From Unlikely Ascents at Sol de Janeiro and Red Lobster|||
