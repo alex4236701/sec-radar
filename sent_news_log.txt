@@ -1067,3 +1067,4 @@
 2026-12-04T06:31:25+00:00|||PASS|||a377d3d1e13f52b6863f330371e15495|||TSLA|||Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns
 2026-12-04T06:31:37+00:00|||SENT|||cfad76adc7cfa4e5d2ca6c946ae731e7|||TSM|||TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment|||TSMC 將熊本廠升級至 3nm，投資 US$17 billion
 2026-12-04T06:33:31+00:00|||PASS|||285e6bb83836fda2bcf133bcea484ec3|||MP|||MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns
+2026-12-04T07:33:05+00:00|||PASS|||fb82cae0b87509254bb57d466b89a495|||ADI|||Switching Regulators Power Management IC Market Forecast to Grow from $15 Billion (2025) to $30 Billion by 2035, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics & Other Key Players
