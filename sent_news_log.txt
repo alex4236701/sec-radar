@@ -1057,3 +1057,5 @@
 2026-12-04T11:33:47+00:00|||PASS|||33723dbf1ff080f3905b86f1fa0bb6e7|||SPCX|||Tesla-SpaceX Merger by Year-End? Gary Black Predicts $500 a Share Deal, But Warns SPCX Stock Could Plunge 20%
 2026-12-04T11:34:29+00:00|||PASS|||c688035b3d44b698d77009a00982b436|||CRCL|||Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
 2026-12-04T11:34:32+00:00|||PASS|||92971569cf929a070440f0b225d8dbfb|||COIN|||Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
+2026-12-04T12:30:51+00:00|||PASS|||23b3b64ce84f30ef97d6ad86a83f79fb|||TTMI|||TTM Technologies launches 21 new RF surface-mount components By Investing.com
+2026-12-04T12:33:13+00:00|||PASS|||a38ef091bd13631cf4b4d4c79f944586|||NBIS|||Nebius: Deep Dive After Q3 Results And Why I'm Back In The Stock (Rating Upgrade)
