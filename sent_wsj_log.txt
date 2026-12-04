@@ -482,3 +482,5 @@
 2026-12-04T03:45:30+00:00|||PASS|||0338aaeb92cdfa5b599b636c5569d641|||3||||||Reversing Yen Weakness Hinges on Japan's Own Policy Moves|||日圓貶勢要翻轉，取決於日本自身政策動作
 2026-12-04T03:45:30+00:00|||PASS|||2515fa135e4b9d62ff4a57565657e849|||1-2||||||JGB Yields Rise Ahead of U.S. Jobs Data|||
 2026-12-04T04:45:30+00:00|||SENT|||c024829cc590ec21f267078c58909116|||4|||NVDA|||The Day Jensen Huang's Master of the Universe Image Crumbled on Capitol Hill|||黃仁勳在國會山莊的形象崩塌：參議員質疑他的說法前後矛盾
+2026-12-04T05:45:32+00:00|||PASS|||129627e68dd603ab82b0e58b08a9b625|||3||||||India's Central Bank Surprises With Outsized Rate Hike|||印度央行意外大幅升息
+2026-12-04T05:45:32+00:00|||SENT|||e9471bca4fcbb0455b7db4e7e706ecb0|||4||||||Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings|||聯準會與日本央行會議前，日圓再面臨干預風險
