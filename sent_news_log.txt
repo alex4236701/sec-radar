@@ -1079,3 +1079,7 @@
 2026-12-04T15:32:20+00:00|||PASS|||94e1b9d8e71f9e72f74e4f9e65235446|||TSLA|||Tesla shareholders are still waiting for answers about a SpaceX merger
 2026-12-04T15:32:21+00:00|||PASS|||9271478e6351648d3195d203608d30e7|||TSLA|||ARK Invest's Tasha Keeney sees strong case for a Tesla and SpaceX merger
 2026-12-04T15:34:00+00:00|||PASS|||92bcf7f447ded8d1840996b0018c9b6c|||SPCX|||Tesla shareholders are still waiting for answers about a SpaceX merger
+2026-12-04T16:32:26+00:00|||PASS|||2fcb50a9fb1d0f33e07065178619dfc7|||TSLA|||Tesla shares slip as Cybercab remarks and SpaceX merger concerns weigh
+2026-12-04T16:32:56+00:00|||SENT|||4b959e0ffb815cb17f29238112bd5b41|||ASML|||Dutch Reject US Concessions on ASML Export Curbs in Match Act|||荷蘭拒絕美方在 Match Act 中就 ASML 出口管制提出的讓步
+2026-12-04T16:34:05+00:00|||PASS|||c70ba18ba5df28b8735e10b097d64080|||TWLO|||Beat-and-Raise Q2 Financial Results Drive Twilio’s (TWLO) Outperformance
+2026-12-04T16:34:23+00:00|||PASS|||74223edc5a1d0c8c89f1b8eb93044acf|||SPCX|||Tesla shares slip as Cybercab remarks and SpaceX merger concerns weigh
