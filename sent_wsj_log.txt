@@ -498,3 +498,10 @@
 2026-12-04T09:45:29+00:00|||JUNK|||3654864d2e0fdc597856b0d0a9a79a84|||||||||Gold Futures Drop on Stronger Dollar, With Focus on U.S. Jobs Data|||
 2026-12-04T09:45:29+00:00|||JUNK|||45f76673b8bba184182ffbfe55503501|||||||||Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns|||
 2026-12-04T09:45:29+00:00|||PASS|||3457c538de63b84267390d8bd9f3789e|||3||||||Swiss Re Shares Fall After Profit Outlook Disappoints|||瑞士再保險獲利展望不如預期，股價下跌
+2026-12-04T10:45:34+00:00|||JUNK|||fe4f1143b34c385602ab3cd67b22df37|||||||||Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report|||
+2026-12-04T10:45:34+00:00|||JUNK|||1b34fd7e349c4dad8fbe193e7e5b1f3a|||||||||Stock Market Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Jobs Report|||
+2026-12-04T10:45:34+00:00|||PASS|||3dadbf9c7d840bc461dd777efa76767a|||1-2||||||Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says|||
+2026-12-04T10:45:34+00:00|||PASS|||8de31ba5c81aa1b614f2fdf23156b2d7|||3||||||Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD|||經合組織：AI熱潮擴散，明年全球經濟將加速成長
+2026-12-04T10:45:34+00:00|||PASS|||897dd3319fa2916dace03e417d837549|||1-2||||||Eurozone Retail Sales Rise Despite Cost-Of-Living Concerns|||
+2026-12-04T10:45:34+00:00|||PASS|||8facf15ff04416edf8ba6ce26b767f24|||3||||||Blockbuster IPOs Threaten to Flood the Market With Stock|||大型IPO接連登場，恐以大量新股供給衝擊市場
+2026-12-04T10:45:34+00:00|||PASS|||6097857e4f9be7955c2fc7a93c85072d|||1-2||||||They Are 'Harry Potter' Fanatics—and a Complete Embarrassment to Their Kids|||
