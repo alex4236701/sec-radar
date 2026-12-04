@@ -1072,3 +1072,4 @@
 2026-12-04T14:03:59+00:00|||PASS|||e993cca45c3e446229458ebed0b0266a|||TSLA|||Tesla Shareholders Gather in Austin as Musk Discusses SpaceX Merger
 2026-12-04T14:05:14+00:00|||PASS|||1296080d1e548f8f3b75ad81fc69173b|||IBM|||Damco Solutions Launches RAPIDIT WebLite to Bring IBM i Green-Screen Applications to the Browser
 2026-12-04T14:05:45+00:00|||PASS|||5f839e6f838e6616b93ce6c8e0cd159f|||SPCX|||ARK Invest's Tasha Keeney sees strong case for a Tesla and SpaceX merger
+2026-12-04T14:34:56+00:00|||SENT|||8f45aadaa80c83d215c780d19f451391|||LLY|||Eli Lilly says its GLP-1 weight-loss pill has launched in China|||Eli Lilly 表示其 GLP-1 減重藥丸已在中國上市
