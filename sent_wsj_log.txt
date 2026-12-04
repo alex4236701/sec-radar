@@ -505,3 +505,7 @@
 2026-12-04T10:45:34+00:00|||PASS|||897dd3319fa2916dace03e417d837549|||1-2||||||Eurozone Retail Sales Rise Despite Cost-Of-Living Concerns|||
 2026-12-04T10:45:34+00:00|||PASS|||8facf15ff04416edf8ba6ce26b767f24|||3||||||Blockbuster IPOs Threaten to Flood the Market With Stock|||大型IPO接連登場，恐以大量新股供給衝擊市場
 2026-12-04T10:45:34+00:00|||PASS|||6097857e4f9be7955c2fc7a93c85072d|||1-2||||||They Are 'Harry Potter' Fanatics—and a Complete Embarrassment to Their Kids|||
+2026-12-04T11:45:29+00:00|||DUP|||b771aec0251c79dce3b13e96ba98c4dc|||4|||NVDA|||Nvidia's Board Has Put Itself in the Worst of All Worlds|||輝達董事會把自己推入最糟處境
+2026-12-04T11:45:29+00:00|||PASS|||20cd537619c9742ffa79eeabddf0673f|||1-2||||||The Booming Economy Doesn't Benefit All Americans|||
+2026-12-04T11:45:29+00:00|||PASS|||c54daecdff8621cd29d909366b8fc9c2|||1-2||||||Potato Chips Are Trouncing Microchips. Don't Overpay.|||
+2026-12-04T11:45:29+00:00|||DUP|||d3bd79afd5ecca14a42196e0aaf6ee95|||4|||NVDA|||Huang's Senate Hearing Was Bad. Lutnick's Might Be Worse.|||黃仁勳參議院聽證很糟，盧特尼克的可能更糟
