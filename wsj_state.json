@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-04",
- "pending": []
+ "pending": [
+  {
+   "fp": "63eaa0a3b4681b97a07e3877d98a15b2",
+   "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+   "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+   "time": "2026-12-04T19:41:00+00:00",
+   "summary": "Tech shares led U.S. stocks lower following Nvidia Chief Executive Jensen Huang’s struggles on Capitol Hill and a Wall Street Journal report that OpenAI is lagging internal revenue targets.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 6,
+    "score": 4,
+    "dup": false,
+    "category": "市場",
+    "direction": "利空",
+    "zh": "輝達領跌，科技股再度走弱",
+    "why": "黃仁勳國會聽證表現不佳，加上 OpenAI 營收落後內部目標，壓抑 AI 族群。",
+    "impact": "承壓：輝達、AI 相關科技股、那斯達克",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }

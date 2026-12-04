@@ -564,3 +564,10 @@
 2026-12-04T18:45:29+00:00|||JUNK|||113321bafa44371e2b940b47a6051135|||||||||Opinion | Warren Buffett's True Legacy|||
 2026-12-04T18:45:29+00:00|||DUP|||0e3fc044b13e1876c6cf87b86b673774|||3|||NVDA|||Jensen Huang's Senate Reality Check Signals the Tech Reckoning Ahead|||黃仁勳參議院聽證的現實檢驗，預示科技業將面臨清算
 2026-12-04T18:45:29+00:00|||PASS|||7128c7dc13f2a434ea099e1b8dd3ce1d|||1-2||||||The Tiny Ultra-Orthodox Party Set to Play Kingmaker in Israel|||
+2026-12-04T19:45:30+00:00|||JUNK|||bcd582843b7f9701093793301eaab314|||||||||Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns|||
+2026-12-04T19:45:30+00:00|||JUNK|||32f6eab8aa5037ab4ce14b6a61bc4340|||||||||Opinion | Higher Education's Leader of the Opposition|||
+2026-12-04T19:45:30+00:00|||DUP|||4c6deaaa0a7c6879998f85e97e010083|||3||||||Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says|||證管會：承諾提供熱門 IPO 配售的券商是一場 40 億美元詐欺
+2026-12-04T19:45:30+00:00|||PASS|||05347fa4e52b78b9085bbcc242519948|||1-2||||||New York Sues Trump Administration to Block Immigration Detention Facility|||
+2026-12-04T19:45:30+00:00|||PASS|||6c78efa4a781c546a4cbc6bd7209db81|||1-2||||||Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls|||
+2026-12-04T19:45:30+00:00|||PASS|||c3514dd6d1697d009bcf2e0725c2ae20|||1-2||||||Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison|||
+2026-12-04T19:45:30+00:00|||PASS|||2aecd04eb7e657b10b874d76c98a110d|||1-2||||||Low-Flying Aircraft Enters Cuban Airspace, Drops Leaflets in 'Operation Meatstick'|||
