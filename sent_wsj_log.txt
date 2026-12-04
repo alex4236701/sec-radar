@@ -468,3 +468,7 @@
 2026-12-04T00:45:50+00:00|||PASS|||367364f9a32886fc9c964bb59f404491|||3||||||See the Drone 'Hellscape' That Taiwan Hopes Will Stop China|||台灣押注無人機「地獄景象」防線，用空中、水下與水面無人機嚇阻中國
 2026-12-04T00:45:50+00:00|||PASS|||9633c312a35fdd1457bcf64355ecefbc|||1-2||||||San Francisco Sellers Are Underpricing Their Homes to Spark Bidding Wars|||
 2026-12-04T00:45:50+00:00|||PASS|||e8ac37a900bc5701dca89c8f9ad589d0|||1-2||||||Nikkei Rises 0.2%, Led by Chip Stocks|||
+2026-12-04T01:45:32+00:00|||PASS|||3175319d636c6b52c112afe51583398e|||1-2||||||Investors Seek Shelter in Housing Stocks|||
+2026-12-04T01:45:32+00:00|||PASS|||9efed42bb5ad55cfb26714f840e22223|||3||||||Yen's Danger Zone Seen at 162-163 Per Dollar|||日圓危險區間落在每美元162至163日圓
+2026-12-04T01:45:32+00:00|||PASS|||f568b2f3a6a27d990c54cba0a255dbb1|||1-2||||||The Gas Station Trap Near the Airport Is Drawing Crackdowns|||
+2026-12-04T01:45:32+00:00|||PASS|||c907dd6d6da39ca466a7830f161d89be|||3||||||Yen Faces Intervention Risk Between Fed and BOJ Decisions|||日圓面臨干預風險：聯準會與日本央行12月會議之間恐再出手
