@@ -561,3 +561,6 @@
 2026-12-04T18:21:48+00:00|||PASS|||680aff7be5e13c0b26e42fec9f8325e8|||1-2||||||I Tried to Beat My 'Super Age.' It Was a Reality Check.|||
 2026-12-04T18:21:48+00:00|||PASS|||93f20a21b0facf36eaf807724201deba|||1-2||||||Low-Flying Aircraft Enters Cuban Airspace, Drops Leaflets Calling for Freedom|||
 2026-12-04T18:21:48+00:00|||SENT|||336d9c63d4a14cbdd90f235180950778|||4||||||Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions|||下週外匯與債市展望：聯準會領軍，各大央行密集決策
+2026-12-04T18:45:29+00:00|||JUNK|||113321bafa44371e2b940b47a6051135|||||||||Opinion | Warren Buffett's True Legacy|||
+2026-12-04T18:45:29+00:00|||DUP|||0e3fc044b13e1876c6cf87b86b673774|||3|||NVDA|||Jensen Huang's Senate Reality Check Signals the Tech Reckoning Ahead|||黃仁勳參議院聽證的現實檢驗，預示科技業將面臨清算
+2026-12-04T18:45:29+00:00|||PASS|||7128c7dc13f2a434ea099e1b8dd3ce1d|||1-2||||||The Tiny Ultra-Orthodox Party Set to Play Kingmaker in Israel|||
