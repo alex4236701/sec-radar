@@ -1,52 +1,29 @@
 {
- "heartbeat": "2026-12-04",
+ "heartbeat": "2026-12-05",
  "pending": [
   {
-   "fp": "c3c26732480acfb8ef67b0f2dc772fab",
-   "title": "OpenAI Misses Targets",
-   "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
-   "time": "2026-12-04T21:24:00+00:00",
-   "summary": "Plus, Nvidia’s shares plunge, crypto slide continues and equities fall",
+   "fp": "a03423b3d252e5585de3ce33cf991add",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+   "time": "2026-12-04T22:03:00+00:00",
+   "summary": "The AI chip maker had promised investors on Nov. 17 that the filing to the SEC would be sent in the coming weeks.",
    "section": "市場",
    "exclusive": false,
    "tracked": [
     "NVDA"
    ],
    "ai": {
-    "id": 2,
-    "score": 4,
+    "id": 5,
+    "score": 5,
     "dup": false,
-    "category": "產業",
+    "category": "公司",
     "direction": "利空",
-    "zh": "OpenAI 未達目標；輝達股價重挫、加密貨幣續跌、股市下滑",
-    "why": "OpenAI 營收不如預期，拖累 AI 概念股與整體風險資產",
-    "impact": "承壓：AI 概念股、輝達、加密貨幣、科技股",
+    "zh": "輝達因內部控制存在重大缺失，延後提交季報",
+    "why": "AI 龍頭財報延遲並坦承內控缺失，恐引發查核與信任危機",
+    "impact": "NVDA、AI 晶片與半導體族群",
     "tickers": [
      "NVDA"
     ]
-   }
-  },
-  {
-   "fp": "307ffeb7be4e9900c84f84d5e0dfc67d",
-   "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
-   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
-   "time": "2026-12-04T21:27:00+00:00",
-   "summary": "U.S. stocks fell sharply after a revenue-growth warning from OpenAI and unconvincing Senate testimony from Nvidia Chief Executive Jensen Huang extended a crisis of confidence in the artificial-intelligence boom.",
-   "section": "市場",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 3,
-    "score": 4,
-    "dup": false,
-    "category": "市場",
-    "direction": "利空",
-    "zh": "OpenAI 營收與輝達爭議拖累，美股大幅下挫",
-    "why": "OpenAI 營收成長警訊加上黃仁勳國會作證未能說服，AI 信心危機延燒",
-    "impact": "承壓：AI 相關科技股、輝達、大盤",
-    "tickers": []
    }
   }
  ]

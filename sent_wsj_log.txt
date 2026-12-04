@@ -577,3 +577,14 @@
 2026-12-04T21:45:29+00:00|||JUNK|||214325a86dc5cdb5003a4167f5ddaa4a|||||||||Oil Futures Extend Losses on Supply Outlook|||
 2026-12-04T21:45:29+00:00|||PASS|||f4e52ee45c32a5d14023dcf0f4c5d87d|||1-2||||||Retailers Want to Sell More Hanukkah Gifts. They Need to Stop Making Mistakes.|||
 2026-12-04T21:45:29+00:00|||SENT|||63eaa0a3b4681b97a07e3877d98a15b2|||4|||NVDA|||Nvidia Shares Lead Renewed Slide in Tech Shares|||輝達領跌，科技股再度走弱
+2026-12-04T22:45:30+00:00|||JUNK|||472716994d70196da7cc9ba5d700f471|||||||||Opinion | Putin Needs an Endgame. Let's Give Him One|||
+2026-12-04T22:45:30+00:00|||JUNK|||0e4054e043082bd715c6be78f8932ef1|||||||||Opinion | The Spanish Right Wins, and Francisco Franco Is Still Dead|||
+2026-12-04T22:45:30+00:00|||JUNK|||8cf5e650d0d6b7c09da8f1556b9aed90|||||||||Opinion | A Lesson in Digital Fool's Gold|||
+2026-12-04T22:45:30+00:00|||PASS|||c388d62164ec3a06015bdd80d78a28cb|||1-2||||||A Fight Over Money Is Pitting Europe's Past Against Its Future|||
+2026-12-04T22:45:30+00:00|||PASS|||fa6d91741a192a25879a9d2a1dac2689|||1-2||||||Can Logging Save the Sierra Nevada? A New Sawmill Aims to Reduce Wildfires|||
+2026-12-04T22:45:30+00:00|||DUP|||9644fd99e5b1f764d5ede949a8dd545d|||3|||NVDA|||Wall Street's Jensen Huang Comeback Party Is Running on Fumes|||華爾街為黃仁勳回歸而起的慶祝行情後繼無力
+2026-12-04T22:45:30+00:00|||PASS|||6c2083da01e7a0c8cf5ffaa0fc43839c|||1-2||||||A James Bond-Themed Mansion Sets Delray Beach Price Record at Nearly $60 Million|||
+2026-12-04T22:45:30+00:00|||DUP|||7654192c71068f8a7c8c02aa94b75990|||3||||||Wall Street's AI Revival Is Running on Fumes|||華爾街的 AI 反彈動能耗盡
+2026-12-04T22:45:30+00:00|||DUP|||5101e0576a5fb6b97d6ec02a7c8001a2|||5|||NVDA|||Nvidia Misses Key SEC Filing Deadline, Cites "Material Weakness" in Internal Controls|||輝達錯過 SEC 申報期限，坦承內部控制有「重大缺失」
+2026-12-04T22:45:30+00:00|||NEWSDUP|||307ffeb7be4e9900c84f84d5e0dfc67d|||4|||NVDA|||U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh|||OpenAI 營收與輝達爭議拖累，美股大幅下挫
+2026-12-04T22:45:30+00:00|||SENT|||c3c26732480acfb8ef67b0f2dc772fab|||4|||NVDA|||OpenAI Misses Targets|||OpenAI 未達目標；輝達股價重挫、加密貨幣續跌、股市下滑
