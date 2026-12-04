@@ -1075,3 +1075,6 @@
 2026-12-03T23:32:07+00:00|||PASS|||a56b0843b76b5c75b5a01daf49e8ecf4|||NVDA|||China export controls front and center at Nvidia CEO hearing
 2026-12-03T23:32:28+00:00|||PASS|||b84365a44494834dc7ca1fb64c70e9be|||SKHY|||SKC Names Former SK hynix Executive as ISC CEO
 2026-12-03T23:33:57+00:00|||PASS|||26426e419d51ec1ac210b2ba995d048c|||SPCX|||Tesla leaves shareholders in the dark on potential SpaceX merger
+2026-12-04T00:32:37+00:00|||SENT|||c5ce585ea88031a009921c6b8da3b11a|||NVDA|||Trump backs congressional investigation into Nvidia CEO Jensen Huang|||Trump 支持國會對 Nvidia 執行長 Jensen Huang 展開調查
+2026-12-04T00:33:42+00:00|||SENT|||367c2e5d8dffb30a20eb684539e5786a|||DELL|||Dell Technologies Sees $60 Billion in AI Orders as Supply Crunch Looms in 2027|||Dell Technologies 預期 $60 Billion 的 AI 訂單，2027 年供給吃緊隱現
+2026-12-04T00:33:50+00:00|||PASS|||afef67f75bb08660a7bbef57479503f7|||ORCL|||Oracle’s Credit Default Swap Spreads Hit Record Highs. What It Means for ORCL Stock.
