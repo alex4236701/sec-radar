@@ -1,25 +1,4 @@
 @@HEARTBEAT|||2026-12-04|||2026-10-21T13:41:10+00:00
-2026-11-20T20:35:01+00:00|||PASS|||e9ddcc2834751bfcc3673fb6bc3242e0|||UUUU|||Energy Fuels Inc. Securities Violation Investigation – Robbins LLP is Investigating the Officers and Directors of UUUU for Breaches of Fiduciary Duty and Violations of Securities Laws
-2026-11-20T20:35:10+00:00|||PASS|||69cfa7fe1962f32c5b0012e988e1fa47|||GOOGL|||Waymo recalls self-driving cars over closed freeway lanes, manual traffic control By Reuters
-2026-11-20T20:35:14+00:00|||PASS|||3d61dd51553377c08367bed1dcae8481|||GOOGL|||Waymo recalls self-driving cars over closed freeway lanes, manual traffic control
-2026-11-20T20:35:22+00:00|||PASS|||54d3379d58bdc7b74c250a8a6d3c22dd|||AMKR|||What Amkor Technology Stock's Dividend Increase Means For Shareholders
-2026-11-20T20:35:47+00:00|||PASS|||f1481446a02a6c16e3378637dcb96573|||AMZN|||Amazon says Chinese hackers used Cairn AI tool to discover apparent zero-day during attack on university
-2026-11-20T20:35:49+00:00|||PASS|||c4e8e3dcc9db0e75561166db1cf1b1c7|||META|||Meta is stuck in a trading range. The charts show where to buy
-2026-11-20T20:35:54+00:00|||PASS|||440abadc186fe2f6023bd5e5afd0c0ac|||TSLA|||Tesla-SpaceX Merger Could Hand Elon Musk a 60% Stake — and TSLA Holders a 33% Premium, Analyst Says
-2026-11-20T20:35:59+00:00|||SENT|||12fb1d7093e6b29f8ccb331682bfc3c9|||NVDA|||Nvidia shares fall 11.5% as report of SEC accounting probe adds to pressure|||報導稱SEC會計調查加劇壓力，Nvidia股價下跌11.5%
-2026-11-20T20:36:02+00:00|||PASS|||9ae29f6c7f3d807dbe6884a0aeaa61d5|||NVDA|||Nvidia’s accounting practices are focus of probe by Wall Street regulators: report
-2026-11-20T20:36:03+00:00|||PASS|||854c6c8dc5011d63fc9ffc08ad51281b|||NVDA|||Nvidia stock extends $2.5 trillion rout as SEC probe reportedly investigates its accounting
-2026-11-20T20:36:05+00:00|||PASS|||e15ce7922babab3886db9adf97a806ef|||NVDA|||EXCLUSIVE: Nvidia's accounting is a focus of US SEC investigation, sources say
-2026-11-20T20:36:06+00:00|||PASS|||24306ba2e779e28ad1c148534e1c9164|||NVDA|||Is Nvidia's $81 Billion Receivables Pile A Risk?
-2026-11-20T20:36:09+00:00|||PASS|||1acc2abc352c04cc1d68f07ae0809da0|||AMD|||AMD Stock Gets Crushed by Anthropic’s Drop and a Short Report. It’s No Time to Panic.
-2026-11-20T20:36:15+00:00|||PASS|||c44fcbba2632678f6b8ea72415988fd7|||INTC|||Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others
-2026-11-20T20:37:56+00:00|||PASS|||887d36071661225760fdc66a21429a98|||SPCX|||SpaceX Closes $32 Billion Debt Deal at Steep Yields
-2026-11-20T20:37:57+00:00|||PASS|||1f256bae47ac61d748681a68d20e490a|||SPCX|||Tesla-SpaceX Merger Could Hand Elon Musk a 60% Stake — and TSLA Holders a 33% Premium, Analyst Says
-2026-11-20T20:38:01+00:00|||PASS|||cdbc44d10d271135512ce44b24e652bf|||SPCX|||Apollo, Goldman lead $44 billion SpaceX GPU debt financing By Reuters
-2026-11-20T20:38:06+00:00|||PASS|||29c50fb6cd64b59adf2537eb5a9e5cc8|||SPCX|||SpaceX Just Raised $32 Billion for AI Chips. Lenders Want Elon Musk to Keep Them on Earth.
-2026-11-20T20:38:10+00:00|||PASS|||c8675d0eb7a886dac704fe055ec1d8df|||SPCX|||SpaceX Eyes “At Least $32 Billion” of AI Chip Debt the Day Its Biggest Compute Tenant Goes Public
-2026-11-20T20:38:29+00:00|||PASS|||1b7b9c2dc49a1df1650c2fc1029aee71|||PWR|||Earnings Estimates Moving Higher for Quanta Services (PWR): Time to Buy?
-2026-11-20T20:38:55+00:00|||PASS|||9716623aec694d8718146e374324f3c6|||HOOD|||Watch Robinhood’s Quirk on ETFs and the Next Generation of Investors
 2026-11-21T02:35:26+00:00|||PASS|||6357e28e9105e05a499293e93f620770|||GOOGL|||Waymo files two new NHTSA recalls days after California bans its freeway driving
 2026-11-21T02:36:04+00:00|||PASS|||28efc3686156f2ea9e1d6607fbb1360b|||AMZN|||Amazon's split personality: AWS embraces bot commerce while main site enforces bans
 2026-11-21T02:36:10+00:00|||PASS|||1aae5b7077c6487e59f249298173ca3e|||TSLA|||Should Tesla (TSLA) Investors Watch Its Merger Talks And Cybercab FSD Rollout?
@@ -1065,3 +1044,4 @@
 2026-12-04T20:33:22+00:00|||PASS|||300f0ca480b00d61ff9ec11a2b1a00ac|||RBRK|||RBRK Investors Have Opportunity to Join Rubrik, Inc. Fraud Investigation with SBS Law
 2026-12-04T20:33:42+00:00|||PASS|||e948d6a8e5e1d2df60087d2ea2049b78|||SPCX|||Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky
 2026-12-04T20:33:43+00:00|||PASS|||73756579abe4089c3b74cf501a533ef5|||SPCX|||Elon Musk Says SpaceX Declined Eminent Domain, 'Pressure Tactics' to Buy Texas Homes for Starship Facility as Few Residents Held Out: ‘True’
+2026-12-04T21:02:47+00:00|||PASS|||bee2e8eba65f6ff718ac03baa0f9ce23|||TSM|||TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech
