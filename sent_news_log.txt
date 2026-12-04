@@ -1059,3 +1059,11 @@
 2026-12-04T11:34:32+00:00|||PASS|||92971569cf929a070440f0b225d8dbfb|||COIN|||Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
 2026-12-04T12:30:51+00:00|||PASS|||23b3b64ce84f30ef97d6ad86a83f79fb|||TTMI|||TTM Technologies launches 21 new RF surface-mount components By Investing.com
 2026-12-04T12:33:13+00:00|||PASS|||a38ef091bd13631cf4b4d4c79f944586|||NBIS|||Nebius: Deep Dive After Q3 Results And Why I'm Back In The Stock (Rating Upgrade)
+2026-12-04T13:30:39+00:00|||PASS|||60e1ea9e617ed10174842a7e650c5ee1|||WULF|||TeraWulf's $27 Billion AI Bet Has A Capital Recycling Problem
+2026-12-04T13:30:54+00:00|||PASS|||f4e978bf28fed3358283b119ea0371bc|||VSH|||Vishay Intertechnology SiEH4800EW 80 V MOSFET Wins 2026 EE
+2026-12-04T13:30:59+00:00|||PASS|||fec3e16023c1dee03e7cba100424eb54|||AVGO|||Is Broadcom's Cash Keeping Up With Record Sales?
+2026-12-04T13:31:42+00:00|||SENT|||c939a120c00bf94fa5eacae1deae2de2|||NVDA|||Senators Grill Jensen Huang on How Nvidia’s Singapore Sales Hit $23 Billion|||參議員質詢黃仁勳：Nvidia 新加坡銷售額如何達到 $23 Billion
+2026-12-04T13:31:59+00:00|||PASS|||cf809a6e58563c540b750f2f186f631c|||INTC|||Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
+2026-12-04T13:32:16+00:00|||SENT|||69ddc798c075f0da8ad3f3c7116be7a3|||SKHY|||SK Hynix drops $45 billion NAND factory plan in upstate New York- sources|||SK Hynix 放棄紐約州北部 $45 billion NAND 工廠計畫－消息人士
+2026-12-04T13:33:43+00:00|||PASS|||e9418990184e116a2286250b9eaef85e|||RKLB|||Rocket Lab Stock Is Down 66%. Is It Cheap Enough to Buy Yet?
+2026-12-04T13:34:08+00:00|||SENT|||7e72e8721f06652608023d45f21e2896|||APD|||Air Products names Ben Hussa as CFO starting January 2027 By Investing.com|||Air Products 任命 Ben Hussa 為財務長，2027 年 1 月起上任
