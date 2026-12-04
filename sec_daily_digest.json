@@ -14,5 +14,13 @@
   "text": "Form 144 內部人預告賣股：HOU HONG Q（高階主管、董事），2,000 股（佔總股數 0.002%），約 $211,540，依 12/17/2025 採用的 10b5-1 售股計畫",
   "ticker": "SMTC",
   "url": "https://www.sec.gov/Archives/edgar/data/88941/000195917326008580/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Schaeffer Melissa N.（高階主管），2,383 股（佔總股數 0.001%），約 $762,919",
+  "ticker": "APD",
+  "url": "https://www.sec.gov/Archives/edgar/data/2969/000195917326008589/xsl144X01/primary_doc.xml"
  }
 ]
