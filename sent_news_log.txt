@@ -1045,3 +1045,5 @@
 2026-12-04T20:33:42+00:00|||PASS|||e948d6a8e5e1d2df60087d2ea2049b78|||SPCX|||Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky
 2026-12-04T20:33:43+00:00|||PASS|||73756579abe4089c3b74cf501a533ef5|||SPCX|||Elon Musk Says SpaceX Declined Eminent Domain, 'Pressure Tactics' to Buy Texas Homes for Starship Facility as Few Residents Held Out: ‘True’
 2026-12-04T21:02:47+00:00|||PASS|||bee2e8eba65f6ff718ac03baa0f9ce23|||TSM|||TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech
+2026-12-04T21:31:50+00:00|||PASS|||1a69dcc25e87d6ac0e698a362899ebc8|||TSLA|||Is There Really a 95% Chance Tesla and SpaceX Merge to Create a $3.4 Trillion AI Giant?
+2026-12-04T21:33:44+00:00|||PASS|||7b947836725b13f9958817b0e5c7256f|||SPCX|||Is There Really a 95% Chance Tesla and SpaceX Merge to Create a $3.4 Trillion AI Giant?
