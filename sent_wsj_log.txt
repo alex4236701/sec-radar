@@ -541,3 +541,9 @@
 2026-12-04T15:45:29+00:00|||PASS|||687f50285b0edb63ecf5f614d6b50155|||3||||||Medtronic's Sales Growth Slows Despite Broad-Based Gains|||美敦力銷售成長放緩，儘管各業務普遍成長
 2026-12-04T15:45:29+00:00|||PASS|||023a6ae0ba9d5eae4fa02b2dd4c2202e|||3||||||Cognition's $3 Billion Fundraising Reflects 'Massive Market for Intelligence'|||Cognition 募資 30 億美元，反映智慧市場龐大需求
 2026-12-04T15:45:29+00:00|||SENT|||083af7a8a0a53a33d535419f507ad4ea|||5||||||Tech Stocks Slide After OpenAI Slowdown|||OpenAI 成長放緩，科技股下挫
+2026-12-04T16:45:29+00:00|||JUNK|||7441d9501c46698917ae2b0a5d62d4ba|||||||||Opinion | Canada's Broken Healthcare System Isn't Worth Envying|||
+2026-12-04T16:45:29+00:00|||JUNK|||245142da15c15e86daa0234f8a8a17bb|||||||||Opinion | Warren Buffet's True Legacy|||
+2026-12-04T16:45:29+00:00|||PASS|||785c5a92edce20b656eb11d8b3e2b753|||3||||||U.S. Consumer Mood Continuing to Climb in December|||美國12月消費者信心持續攀升
+2026-12-04T16:45:29+00:00|||PASS|||a8de1d2266c7d8ae301ab18b5a6c14ad|||1-2||||||The Hidden Costs of America's Transactional Capitalism|||
+2026-12-04T16:45:29+00:00|||PASS|||9624315c6f2fb5db5e34d5ee87ba1a85|||1-2||||||Essay | The Hidden Costs of America's Transactional Capitalism|||
+2026-12-04T16:45:29+00:00|||SENT|||1a6a28016221863d7ae41bf0bd41960c|||4||||||Freedom Holding Charged With Defrauding Investors Through Brokerage Firm|||Freedom Holding 被控透過券商業務欺騙投資人
