@@ -1,4 +1,4 @@
-@@HEARTBEAT|||2026-12-04|||2026-10-21T13:41:10+00:00
+@@HEARTBEAT|||2026-12-05|||2026-10-21T13:41:10+00:00
 2026-11-21T02:35:26+00:00|||PASS|||6357e28e9105e05a499293e93f620770|||GOOGL|||Waymo files two new NHTSA recalls days after California bans its freeway driving
 2026-11-21T02:36:04+00:00|||PASS|||28efc3686156f2ea9e1d6607fbb1360b|||AMZN|||Amazon's split personality: AWS embraces bot commerce while main site enforces bans
 2026-11-21T02:36:10+00:00|||PASS|||1aae5b7077c6487e59f249298173ca3e|||TSLA|||Should Tesla (TSLA) Investors Watch Its Merger Talks And Cybercab FSD Rollout?
@@ -1047,3 +1047,13 @@
 2026-12-04T21:02:47+00:00|||PASS|||bee2e8eba65f6ff718ac03baa0f9ce23|||TSM|||TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech
 2026-12-04T21:31:50+00:00|||PASS|||1a69dcc25e87d6ac0e698a362899ebc8|||TSLA|||Is There Really a 95% Chance Tesla and SpaceX Merge to Create a $3.4 Trillion AI Giant?
 2026-12-04T21:33:44+00:00|||PASS|||7b947836725b13f9958817b0e5c7256f|||SPCX|||Is There Really a 95% Chance Tesla and SpaceX Merge to Create a $3.4 Trillion AI Giant?
+2026-12-04T22:32:08+00:00|||PASS|||190930491f01a6009dd7e0918f7c8328|||TSLA|||Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Merger Delay
+2026-12-04T22:32:17+00:00|||SENT|||ae09644481557f15f25fd6be80fb600a|||MRVL|||UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call|||UALink 採用者放棄該技術，Marvell 取消原生 UALink 交換器，CEO 在財報電話會議稱「Ethernet always wins」
+2026-12-04T22:32:33+00:00|||PASS|||ea9f15e9b295ee7282c63edc5343bf5c|||TSM|||TSMC adds $100B to Arizona factory because everyone is thirsty for chips
+2026-12-04T22:32:36+00:00|||PASS|||7c66a8bb5eb721e595284c97279cedaa|||TSM|||Trump attempts to pivot from Huang scandal with $325B TSMC announcement
+2026-12-04T22:32:50+00:00|||PASS|||35ab1bbbd509ecda4f78360b22c33dc5|||SKHY|||Trump’s Team “Could Not Clear a Path” for SK Hynix’s $45 Billion New York Plant. Micron’s U.S. Expansion Stands Alone
+2026-12-04T22:33:47+00:00|||SENT|||1adcb2ebdcdb40ab225eae404455b055|||NBIS|||AI Stocks Crash on OpenAI ARR, Core Scientific CEO Interview, Nebius Vineland Data Center Lawsuit|||AI 股崩跌：OpenAI ARR、Core Scientific 執行長專訪、Nebius Vineland 資料中心訴訟
+2026-12-04T22:33:52+00:00|||PASS|||cf67e4c74b70c7c66734e1b1b2a8de09|||PLTR|||A $100 Billion Reason to Buy Palantir Stock Now
+2026-12-04T22:34:28+00:00|||PASS|||06b225286874c23b4916d3ea35b42756|||SPCX|||Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Merger Delay
+2026-12-04T22:34:30+00:00|||PASS|||6290f616b89a70cef95d89a821c072f9|||SPCX|||SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen.
+2026-12-04T22:35:03+00:00|||SENT|||a914962c6f4e66949a65252353283750|||NRG|||NRG Energy discloses data breach affecting customers|||NRG Energy 揭露資料外洩事件，影響客戶
