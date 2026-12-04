@@ -509,3 +509,9 @@
 2026-12-04T11:45:29+00:00|||PASS|||20cd537619c9742ffa79eeabddf0673f|||1-2||||||The Booming Economy Doesn't Benefit All Americans|||
 2026-12-04T11:45:29+00:00|||PASS|||c54daecdff8621cd29d909366b8fc9c2|||1-2||||||Potato Chips Are Trouncing Microchips. Don't Overpay.|||
 2026-12-04T11:45:29+00:00|||DUP|||d3bd79afd5ecca14a42196e0aaf6ee95|||4|||NVDA|||Huang's Senate Hearing Was Bad. Lutnick's Might Be Worse.|||黃仁勳參議院聽證很糟，盧特尼克的可能更糟
+2026-12-04T12:45:39+00:00|||JUNK|||6b9ed192b523ed0916c0b057712575c6|||||||||The New Side-Hustle for College Football Stars: Airbnb Host|||
+2026-12-04T12:45:39+00:00|||JUNK|||548ea841dad1260493664acc6d4e5a2f|||||||||Dollar Could Rise Further if Fed Signals Back-To-Back Hikes|||
+2026-12-04T12:45:39+00:00|||PASS|||93fe40b8925ee935d65acd3dc370d348|||1-2||||||Seven Favorite Leadership Quotes From Warren Buffett|||
+2026-12-04T12:45:39+00:00|||PASS|||db1bbeb82ec6d4d9e9f3bd7202a0228e|||1-2||||||No Lights, No Camera, No Makeup: The Podcasters Sticking to Audio|||
+2026-12-04T12:45:39+00:00|||DUP|||86ca4d1b56d5336b3ddab28300103e27|||3||||||Small Importers Worry About Customs Crackdown|||小型進口商擔憂海關加強查緝
+2026-12-04T12:45:39+00:00|||DUP|||221c9503ffeb281a56949be6afcc1b6c|||3||||||PE Daily: Apollo, CPP Investments to Buy Capital Power for $9.8 Billion|||私募日報：Apollo與CPP投資局以98億美元收購Capital Power；貝恩資本以20.5億美元出售Harrington給Core & Main
