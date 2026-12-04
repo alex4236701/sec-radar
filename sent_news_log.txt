@@ -1,29 +1,4 @@
 @@HEARTBEAT|||2026-12-04|||2026-10-21T13:41:10+00:00
-2026-11-20T08:54:52+00:00|||PASS|||dc42201cd9a7788e1a6b47fb0312a4ae|||GOOGL|||What next for self-driving cars after California Waymo ban?
-2026-11-20T08:54:55+00:00|||PASS|||0c89653663a450e8978dc2368dcf53c8|||MU|||Samsung, Micron, and SK Hynix Accused of Rigging RAM Prices as Lawsuit Moves Forward
-2026-11-20T08:55:18+00:00|||PASS|||848a7de1b2be3442e16d509808e61d47|||ECL|||BMO reiterates Outperform on Ecolab stock, cites growth outlook By Investing.com
-2026-11-20T08:55:26+00:00|||SENT|||7736ad917e4ac84b828c68f2635e515b|||MSFT|||Microsoft Stocks Rise 3.16% as Anthropic Commits $47.2 Billion Minimum to Azure|||Anthropic 承諾至少向 Azure 提供 $47.2 Billion，Microsoft 股價上漲 3.16%
-2026-11-20T08:55:34+00:00|||PASS|||2d4d76aca0a485abde4c2cc23e9278b1|||TSLA|||Gary Black Warns SpaceX-Tesla Merger Could Wipe Out 24% Premium in Weeks: 'Massive Dilution' Could Crush
-2026-11-20T08:55:38+00:00|||PASS|||e4feb3be4278e7f1604341950617c1d2|||TSLA|||Jeff Bezos Laughs Off Merging Amazon and His $41 Billion AI Startup as Elon Musk Explores Tesla-SpaceX De
-2026-11-20T08:55:42+00:00|||PASS|||c0237cdb324208435e86b58892bda26f|||NVDA|||NVDA Stock Down 40% From October Peak Amid China Spying Crisis: California Begins Probe Into Chip Sales
-2026-11-20T08:55:44+00:00|||PASS|||0fcc75d83910458825428786f5b139c8|||NVDA|||Nvidia in advanced talks to buy diffusion AI startup Inception for over $500M - report
-2026-11-20T08:55:46+00:00|||PASS|||ea1c808eb14365f0d45c4aa4a70366b3|||NVDA|||California Attorney General Issues Investigative Subpoena to Nvidia
-2026-11-20T08:55:47+00:00|||PASS|||b4859b502b7614d0d4765ed72c7f84d0|||NVDA|||Alibaba defrauded shareholders by concealing ties to suspected spy in Nvidia scandal, lawsuit says
-2026-11-20T08:55:48+00:00|||PASS|||5f2384f0f4d84dca0291ca0527528c68|||NVDA|||California attorney general issues Nvidia subpoena in probe of China chip diversion
-2026-11-20T08:55:51+00:00|||PASS|||22eb1ceccb53e9a0dab00b4dcf480b19|||NVDA|||Nvidia Nears Acquisition of Diffusion AI Developer for More Than $500 Million
-2026-11-20T08:55:51+00:00|||PASS|||27a043af8a2037444d7d6d406ce238aa|||NVDA|||Nvidia’s stock falls further. It has lost $669 billion in six trading days.
-2026-11-20T08:55:53+00:00|||PASS|||bae6cb3c69e817307d22b95a2bdeb428|||NVDA|||‘SpaceX Has Gone All In With Nvidia’: Nvidia’s Biggest Customer Is Also Its Biggest Stock Holding at $19.7B
-2026-11-20T08:55:59+00:00|||PASS|||2f937d8537b11a74beed529036029d6a|||QCOM|||What Should Qualcomm (QCOM) Investors Watch After 500 California Layoffs And New AI Moves?
-2026-11-20T08:56:02+00:00|||PASS|||d45d536ee900a9380f3426b185fa3db0|||ARM|||Nvidia Could Poach Arm's CEO to Replace Jensen Huang. Here's What That Might Mean for ARM Stock.
-2026-11-20T08:56:20+00:00|||PASS|||81520089c883b167a29cdd8035c39775|||SKHY|||SKHY Investors Have Opportunity to Join SK hynix Inc. Fraud Investigation with SBS Law
-2026-11-20T08:56:20+00:00|||PASS|||bf307643a50b0a4e65269f89d654bec1|||SKHY|||Samsung, Micron, and SK Hynix Accused of Rigging RAM Prices as Lawsuit Moves Forward
-2026-11-20T08:56:21+00:00|||PASS|||6845d8208f66e107e211a9546d72ebe1|||SKHY|||Notice of Investigation of SKHY: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
-2026-11-20T08:56:30+00:00|||PASS|||751be095ffb2df63ad5ebe32ab46a4b7|||LRCX|||Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand
-2026-11-20T08:57:11+00:00|||PASS|||3756118a657e21386ae4103281b0028e|||CRWV|||CoreWeave Changes Its Funding Strategy After Morgan Stanley’s $46 Billion Spending Forecast
-2026-11-20T08:57:41+00:00|||PASS|||23b3014912c212349c35b581c230ebc8|||KEYS|||Keysight Technologies Shares Rise After Q4 Results - Keysight Techs (NYSE:KEYS)
-2026-11-20T08:57:44+00:00|||PASS|||ad5b43b0b04b44c74d5ff0d34a4d7123|||KEYS|||Keysight Technologies perks up on strong Q4 results, guidance (KEYS:NYSE)
-2026-11-20T08:57:53+00:00|||PASS|||a96993078f9df87f77f39d8369f62917|||SPCX|||Gary Black Warns SpaceX-Tesla Merger Could Wipe Out 24% Premium in Weeks: 'Massive Dilution' Could Crush
-2026-11-20T08:57:55+00:00|||PASS|||1bdc0cb763aa8b7f937fa540b82af99a|||SPCX|||Jeff Bezos Laughs Off Merging Amazon and His $41 Billion AI Startup as Elon Musk Explores Tesla-SpaceX De
 2026-11-20T17:55:52+00:00|||PASS|||98ceefbdbaaab4abb155132e57e9020a|||WULF|||TeraWulf starts construction at Kentucky data center campus
 2026-11-20T17:55:58+00:00|||PASS|||c95421afd4f67cef62cb7330db3cccb0|||GOOGL|||Nvidia Falls Behind Alphabet, Loses $2.3 Trillion In Market Value Since October Peak
 2026-11-20T17:56:15+00:00|||PASS|||c3a35f546772588927b1fd6aeeaf6339|||AVGO|||Buy Broadcom Now: Get a $115 Billion AI Giant at Just 18.5x Forward Earnings
@@ -1071,3 +1046,8 @@
 2026-12-04T08:31:19+00:00|||PASS|||5da66cbb4c6d7e87612c51d5e1c79dbf|||NVDA|||‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave
 2026-12-04T08:32:24+00:00|||PASS|||a54099c3a71d9fd2998f3ec1b6d00ae8|||IFNNY|||Switching Regulators Power Management IC Market Forecast to Grow from $15 Billion (2025) to $30 Billion by 2035, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics & Other Key Players
 2026-12-04T08:46:49+00:00|||PASS|||ade2b1799557d9fc03ef489174c0a396|||TXN|||Switching Regulators Power Management IC Market Forecast to Grow from $15 Billion (2025) to $30 Billion by 2035, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics & Other Key Players
+2026-12-04T09:31:38+00:00|||PASS|||b351927007a912f21c045937178e8ce8|||AMZN|||AWS in talks with Samsung, SK Hynix for next-gen HBM
+2026-12-04T09:31:45+00:00|||PASS|||2eb7d0718f6cb3c0b0281dfab63bdda3|||NVDA|||‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind
+2026-12-04T09:32:57+00:00|||SENT|||49efa1e00ea1587b108c6b8f40f4d878|||CRWV|||CoreWeave secures US$3.45 billion loan backed by chips under Meta contract|||CoreWeave 取得 US$3.45 billion 貸款，以 Meta 合約下的晶片作擔保
+2026-12-04T09:33:37+00:00|||PASS|||da5bdc90a27c8ab41144c7b59835b6f8|||SPCX|||Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns
+2026-12-04T09:34:17+00:00|||PASS|||65e5a6066990dce32dd6ab8c0b6ea07c|||CRCL|||Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day
