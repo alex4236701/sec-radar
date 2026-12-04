@@ -1,37 +1,4 @@
 @@HEARTBEAT|||2026-12-04|||2026-10-21T13:41:10+00:00
-2026-11-20T02:26:10+00:00|||PASS|||580981a8badf83547682dd648f60b39f|||GOOGL|||Google’s SpaceX Stake Lost More Than $10 Billion in Value Last Quarter While Its Share Count Edged Up
-2026-11-20T02:26:13+00:00|||PASS|||da8180251ba04bea1bab0743259f4533|||MU|||Micron Vs. Sandisk: Stress-Testing The $89 Billion Contract Book For A 2027 NAND Glut (MU)
-2026-11-20T02:26:21+00:00|||PASS|||d4f6281eb392bff48d3836231d55cb4b|||ONDS|||Unusual Machines Rallies 7% on Oppenheimer’s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady
-2026-11-20T02:26:38+00:00|||PASS|||57fbf02535913fb5cbfb48ed28805efd|||ECL|||BMO reiterates Outperform on Ecolab stock, cites growth outlook
-2026-11-20T02:26:44+00:00|||PASS|||61ffe723f578a19bd110e6d2945fcfbe|||MSFT|||‘The whole internet screams at once’: Downdetector logged 6.4 million U.S. outage reports in a week as Microsoft, the FAA, Chase, and Apple went down
-2026-11-20T02:26:50+00:00|||PASS|||1b0cec43d6051666ab2cf46be924a9bd|||AAPL|||‘The whole internet screams at once’: Downdetector logged 6.4 million U.S. outage reports in a week as Microsoft, the FAA, Chase, and Apple went down
-2026-11-20T02:26:54+00:00|||PASS|||dc9c56b423223a344323c65de3e776af|||TSLA|||Musk Says Tesla-SpaceX Merger Shouldn’t Earn Extra Pay - SpaceX (NASDAQ:SPCX)
-2026-11-20T02:27:02+00:00|||SENT|||5413bd50b99037caa6e88fafd8f47afb|||NVDA|||US approved sale of Nvidia and AMD chips to Chinese companies|||美國批准向中國公司銷售 Nvidia 和 AMD 晶片
-2026-11-20T02:27:09+00:00|||SENT|||3127f57127e000ad9461d2caaaf35a5e|||NVDA|||Nvidia Faces California Subpoena as Its Regulatory Troubles Grow|||Nvidia 面臨 California 傳票，監管麻煩持續增加
-2026-11-20T02:27:12+00:00|||PASS|||6c62890bd01bb69ef37b093057b18f65|||AMD|||AMD stock plunges after short-seller says the chip maker has its own China problems
-2026-11-20T02:27:13+00:00|||PASS|||7d79637b2ebdb9e6ec4e2ed47faea81d|||AMD|||AMD: Why I See Opportunity After The Hunterbrook Short Report (NASDAQ:AMD)
-2026-11-20T02:27:17+00:00|||PASS|||110e8768f4e4a32b03f72d31143fc54d|||QCOM|||Why It’s Time to Buy the Pullback in Qualcomm Stock
-2026-11-20T02:27:19+00:00|||PASS|||6bf8b01eceac8e8e062096aa888c3d83|||ARM|||Who Is Rene Haas? What to Know About the Arm CEO as Nvidia Searches for Jensen Huang's Successor
-2026-11-20T02:27:24+00:00|||PASS|||cb1e9167c1f9cd824a32c6b34a56faec|||INTC|||Crunchbase, Intel add to wave of Bay Area tech layoffs
-2026-11-20T02:27:27+00:00|||PASS|||f9f33c7a06800361fd3e5971afe57f70|||INTC|||Intel cuts more jobs as CEO's restructuring continues
-2026-11-20T02:27:35+00:00|||PASS|||001ee39221f82d39af8e6aeffa8fb70c|||SNDK|||Micron Vs. Sandisk: Stress-Testing The $89 Billion Contract Book For A 2027 NAND Glut (MU)
-2026-11-20T02:27:59+00:00|||PASS|||b809b329fdca449a22bf72bb79c2918e|||ALAB|||Astera Labs and Credo Each Trade About 60% Below Their Highs. Only One Still Needs a $1.46 Billion Second Half
-2026-11-20T02:28:56+00:00|||SENT|||9dc2b59909324e9b1d8f205bfbbb16dd|||KEYS|||Keysight Technologies beats estimates, guides above consensus|||Keysight Technologies 財報優於預期，財測高於市場共識
-2026-11-20T02:28:59+00:00|||PASS|||a59d1c372798e0ffae4d5f3372f8176c|||KEYS|||Compared to Estimates, Keysight (KEYS) Q4 Earnings: A Look at Key Metrics
-2026-11-20T02:29:00+00:00|||PASS|||ff269b042b16ff0ca599182ec1dc0c2a|||KEYS|||Keysight (KEYS) Tops Q4 Earnings and Revenue Estimates
-2026-11-20T02:29:14+00:00|||PASS|||883376e19e583408bc7d4a41720a361f|||SPCX|||Lenders aim to bar SpaceX from launching $40bn of chips into orbit
-2026-11-20T02:29:16+00:00|||PASS|||db6552658f893f42a366192f4c1a9edc|||SPCX|||SpaceX Sells $32 Billion of AI Chip Debt at Yields Topping 8%
-2026-11-20T02:29:17+00:00|||PASS|||2ed3f5ba805b1eed6ebc6ce87d3b8f08|||SPCX|||Anthropic’s IPO nets Goldman Sachs and Morgan Stanley $113 million apiece in fees, eclipsing their SpaceX paydays
-2026-11-20T02:29:21+00:00|||PASS|||8159d2b79a1ef766393166a156141736|||SPCX|||Arizona AG Asks to Delay Vote on $50 Billion SpaceX Data Center
-2026-11-20T02:29:23+00:00|||PASS|||fbb5a4271b8fd125890be05fcc15faf7|||SPCX|||Anthropic IPO Nets Wall Street Underwriters $550 Million, Topping SpaceX
-2026-11-20T02:29:24+00:00|||PASS|||a26edda967a80602bc1356293a8328d0|||SPCX|||Google’s SpaceX Stake Lost More Than $10 Billion in Value Last Quarter While Its Share Count Edged Up
-2026-11-20T02:29:25+00:00|||PASS|||e606ae6812d46b1144294d207d37c5a7|||SPCX|||SpaceX Stock Fails to Reach Orbit After Anthropic’s Blockbuster Debut
-2026-11-20T02:29:27+00:00|||PASS|||3f75264eed9ba2a7d413b24dad43d67d|||SPCX|||‘Misanthropic and evil’: Elon Musk’s SpaceX may get up to $120.5 billion from Anthropic, the AI lab he once slammed
-2026-11-20T02:30:07+00:00|||SENT|||1cab8bc60c040787fceb579252b9c9e4|||NEE|||US DOJ antitrust division closes probe of NextEra Energy's acquisition of Dominion Energy|||美國司法部反壟斷部門結束對 NextEra Energy 收購 Dominion Energy 的調查
-2026-11-20T02:30:18+00:00|||PASS|||3a675fc141f9b473cb60e3d9fd09934e|||DHR|||Point-of-Care/Rapid Diagnostics - Global Strategic Business Report 2026: Capture a $40.7 Billion Market by 2032 with Abbott, Roche, Danaher and Siemens
-2026-11-20T02:30:26+00:00|||PASS|||1064914e8473ba61a60032d94a26cb3a|||HUM|||Humana Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Humana (HUM)
-2026-11-20T02:30:29+00:00|||PASS|||c51382b79ead26e808e565d88c9fc4f1|||UNH|||UnitedHealth Group Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into UnitedHealth Group (UNH)
-2026-11-20T02:30:38+00:00|||PASS|||68ca441f1d9bb7341afb482c8ba7ee99|||RSG|||Gap Cuts Outlook on Weakness at Banana Republic and Old Navy
 2026-11-20T08:54:52+00:00|||PASS|||dc42201cd9a7788e1a6b47fb0312a4ae|||GOOGL|||What next for self-driving cars after California Waymo ban?
 2026-11-20T08:54:55+00:00|||PASS|||0c89653663a450e8978dc2368dcf53c8|||MU|||Samsung, Micron, and SK Hynix Accused of Rigging RAM Prices as Lawsuit Moves Forward
 2026-11-20T08:55:18+00:00|||PASS|||848a7de1b2be3442e16d509808e61d47|||ECL|||BMO reiterates Outperform on Ecolab stock, cites growth outlook By Investing.com
@@ -1081,3 +1048,4 @@
 2026-12-04T01:30:47+00:00|||PASS|||c142ad5668839f267ab3a42fe115d03c|||MU|||Micron Stock Just Had Its Worst November Since 2008. Time to Buy the Dip?
 2026-12-04T01:33:26+00:00|||PASS|||595df0d91614080f09ee924d8bee075b|||CRM|||Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip?
 2026-12-04T02:22:32+00:00|||PASS|||1987a15a4869e0f67cad438fa4ffa2d6|||CSCO|||Cisco Unveils Sec-ACE Benchmark for Cybersecurity AI
+2026-12-04T02:32:46+00:00|||PASS|||e8aa5e08730c0940d81456ab2d454773|||CSCO|||Q2 Metals’ Cisco Lithium project delivers $13.49 Billion NPV in Preliminary Economic Assessment
