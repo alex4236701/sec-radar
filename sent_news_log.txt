@@ -1052,3 +1052,8 @@
 2026-12-04T09:33:37+00:00|||PASS|||da5bdc90a27c8ab41144c7b59835b6f8|||SPCX|||Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns
 2026-12-04T09:34:17+00:00|||PASS|||65e5a6066990dce32dd6ab8c0b6ea07c|||CRCL|||Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day
 2026-12-04T10:34:24+00:00|||PASS|||aa5a97ff313a34e4bcbc11c45f601f2e|||SOLS|||Solstice boosts buyback program to $1.5B total
+2026-12-04T11:31:58+00:00|||PASS|||b2b5c7ed3aee71babe228602dc12eabb|||TSLA|||Tesla-SpaceX Merger by Year-End? Gary Black Predicts $500 a Share Deal, But Warns SPCX Stock Could Plunge 20%
+2026-12-04T11:33:26+00:00|||PASS|||e8bd0a4e59a98818e1938bdd198481d8|||NET|||Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
+2026-12-04T11:33:47+00:00|||PASS|||33723dbf1ff080f3905b86f1fa0bb6e7|||SPCX|||Tesla-SpaceX Merger by Year-End? Gary Black Predicts $500 a Share Deal, But Warns SPCX Stock Could Plunge 20%
+2026-12-04T11:34:29+00:00|||PASS|||c688035b3d44b698d77009a00982b436|||CRCL|||Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
+2026-12-04T11:34:32+00:00|||PASS|||92971569cf929a070440f0b225d8dbfb|||COIN|||Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
