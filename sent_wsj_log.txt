@@ -478,3 +478,6 @@
 2026-12-04T02:45:29+00:00|||PASS|||888c37b79c9d4589ffc04ea95d8c3a82|||3||||||Oil Muted as Positive Supply Signs Vie With War Risks|||油價波動收斂：供給充裕訊號對上中東戰爭風險
 2026-12-04T02:45:29+00:00|||PASS|||bcfa766f5c98cd8e7d7d92d7a6f733d0|||3||||||Buffett Kept Activists at Bay. Now Berkshire's Board Is Bracing for New Threats.|||巴菲特擋住的激進股東，波克夏董事會現在要防新威脅
 2026-12-04T02:45:29+00:00|||SENT|||c8989c8e2bb7cbbfce18bc9b4fde5c56|||4||||||OpenAI Trails Internal Targets in Year-End Push to Increase Revenue|||OpenAI 年底衝刺營收落後內部目標
+2026-12-04T03:45:30+00:00|||JUNK|||028ffed00f9109dbeb9f6d06f4b56d03|||||||||Asian Stocks Fall as Investors Weigh Nvidia Testimony|||
+2026-12-04T03:45:30+00:00|||PASS|||0338aaeb92cdfa5b599b636c5569d641|||3||||||Reversing Yen Weakness Hinges on Japan's Own Policy Moves|||日圓貶勢要翻轉，取決於日本自身政策動作
+2026-12-04T03:45:30+00:00|||PASS|||2515fa135e4b9d62ff4a57565657e849|||1-2||||||JGB Yields Rise Ahead of U.S. Jobs Data|||
