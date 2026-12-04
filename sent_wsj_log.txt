@@ -489,3 +489,7 @@
 2026-12-04T06:45:29+00:00|||PASS|||41b573075cda12538a85103ca2ea6bbe|||3||||||Swiss Re Expects Profit to Fall Next Year on Pricing Pressures|||瑞士再保預期明年獲利下滑，同時宣布最高10億美元庫藏股
 2026-12-04T07:45:30+00:00|||JUNK|||75b4fb94247ab0a34ead989c387e34d6|||||||||U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited|||
 2026-12-04T07:45:30+00:00|||SENT|||f997bbc7c03c17f2683028fcec926ff3|||4||||||South Korean Stocks Slide, Triggering Trading Halts|||南韓股市重挫，觸發交易暫停機制
+2026-12-04T08:45:37+00:00|||JUNK|||5d325ea6d928eff12bcc8a4a19b9706b|||||||||Dollar Hits 21-Month High on Rate-Rise Bets Ahead of Jobs Data|||
+2026-12-04T08:45:37+00:00|||JUNK|||0d7c8d8b8e66e08ff5a80842b294a7d9|||||||||Bitcoin Falls on Mounting Encryption Security Concerns|||
+2026-12-04T08:45:37+00:00|||PASS|||b3d0b4db27db40e719c974f2d0ced052|||1-2||||||European Markets Open Mixed, FTSE 100 Continues Record Run|||
+2026-12-04T08:45:37+00:00|||PASS|||b737159385f21149fce9e744f2dfc45d|||3||||||India Central Bank's Jumbo Rate Hike Means It's Serious About Inflation|||印度央行大幅升息，顯示抗通膨決心
