@@ -571,3 +571,6 @@
 2026-12-04T19:45:30+00:00|||PASS|||6c78efa4a781c546a4cbc6bd7209db81|||1-2||||||Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls|||
 2026-12-04T19:45:30+00:00|||PASS|||c3514dd6d1697d009bcf2e0725c2ae20|||1-2||||||Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison|||
 2026-12-04T19:45:30+00:00|||PASS|||2aecd04eb7e657b10b874d76c98a110d|||1-2||||||Low-Flying Aircraft Enters Cuban Airspace, Drops Leaflets in 'Operation Meatstick'|||
+2026-12-04T20:45:29+00:00|||PASS|||c9dafa1b44825f38b19a629ba6d3b30f|||3||||||German Defense Minister Warns U.S. Against Embracing Putin's Vision for Europe|||德國國防部長警告美國：勿接受普廷對歐洲的願景
+2026-12-04T20:45:29+00:00|||PASS|||112a928f491c116231b7d90323dc1949|||1-2||||||San Francisco Home Sellers Are Winning Big by Pricing Low|||
+2026-12-04T20:45:29+00:00|||PASS|||6cf8df0b162fb33112039ec03b0b9a80|||1-2||||||Oil Posts Back-to-Back Losses on Abundant Supply Outlook|||
