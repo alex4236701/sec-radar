@@ -1049,3 +1049,8 @@
 2026-12-04T01:33:26+00:00|||PASS|||595df0d91614080f09ee924d8bee075b|||CRM|||Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip?
 2026-12-04T02:22:32+00:00|||PASS|||1987a15a4869e0f67cad438fa4ffa2d6|||CSCO|||Cisco Unveils Sec-ACE Benchmark for Cybersecurity AI
 2026-12-04T02:32:46+00:00|||PASS|||e8aa5e08730c0940d81456ab2d454773|||CSCO|||Q2 Metals’ Cisco Lithium project delivers $13.49 Billion NPV in Preliminary Economic Assessment
+2026-12-04T03:30:54+00:00|||PASS|||be361ba3fb3582aca44a49a3309a3271|||GOOGL|||Twitch names former Google exec, Discord Chair Gilltett as CEO
+2026-12-04T03:32:44+00:00|||PASS|||3288c3687f8cb40c63c3446596448225|||CSCO|||Software Defined Perimeter Market Report 2026 Forecasts Growth from $12.05 Billion (2025) to $47.17 Billion by 2030, Profiling Microsoft, Cisco, Palo Alto Networks, Zscaler, Cloudflare & Other Key Players
+2026-12-04T03:33:00+00:00|||PASS|||d25bda54fae6254abe1d076c36e4c45e|||ORCL|||Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG
+2026-12-04T03:33:07+00:00|||SENT|||e6fd472ce3b7ab62af8d708103f8771a|||CRWV|||CoreWeave Seals $4.3 Billion Loan at Lower Cost on Strong Demand|||CoreWeave 敲定 $4.3 Billion 貸款，需求強勁使借貸成本降低
+2026-12-04T03:33:19+00:00|||PASS|||533fe03b3d179c4ba346b7882a1167f0|||IBM|||IBM and AWS target enterprise AI deployment in Asia Pacific
