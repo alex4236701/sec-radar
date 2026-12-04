@@ -1068,3 +1068,5 @@
 2026-12-04T06:31:37+00:00|||SENT|||cfad76adc7cfa4e5d2ca6c946ae731e7|||TSM|||TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment|||TSMC 將熊本廠升級至 3nm，投資 US$17 billion
 2026-12-04T06:33:31+00:00|||PASS|||285e6bb83836fda2bcf133bcea484ec3|||MP|||MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns
 2026-12-04T07:33:05+00:00|||PASS|||fb82cae0b87509254bb57d466b89a495|||ADI|||Switching Regulators Power Management IC Market Forecast to Grow from $15 Billion (2025) to $30 Billion by 2035, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics & Other Key Players
+2026-12-04T08:31:19+00:00|||PASS|||5da66cbb4c6d7e87612c51d5e1c79dbf|||NVDA|||‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave
+2026-12-04T08:32:24+00:00|||PASS|||a54099c3a71d9fd2998f3ec1b6d00ae8|||IFNNY|||Switching Regulators Power Management IC Market Forecast to Grow from $15 Billion (2025) to $30 Billion by 2035, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics & Other Key Players
