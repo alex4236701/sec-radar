@@ -1054,3 +1054,7 @@
 2026-12-04T18:32:29+00:00|||PASS|||9c0a13dbfa28642d07f3d48d51eaf0aa|||SKHY|||SKHY Investigation Alert: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
 2026-12-04T18:33:34+00:00|||PASS|||3d7258c278e07639c112e9a228fd5474|||NOW|||ServiceNow (NOW) Faces Investor Scrutiny Amid cRPO Questions, $41 Billion Market Capitalization Gone
 2026-12-04T18:34:30+00:00|||PASS|||d0f3ad3baf847cfc79c7de7f875953af|||TE|||T1 Energy (TE) Scrutinized Over Accounting Matters Following SEC Investigation
+2026-12-04T19:30:55+00:00|||PASS|||8fa45e4e9ccb8313c7900826fb78b04d|||OUST|||Pope approves ouster of 2 Eastern Rite patriarchs under new rule to remove problematic leaders
+2026-12-04T19:31:17+00:00|||PASS|||9e3d13d5d2e9945bf4d95d8a091c4dee|||CAT|||Caterpillar Inc. stock underperforms Thursday when compared to competitors despite daily gains
+2026-12-04T19:33:28+00:00|||SENT|||649c9ed9fef627ee27f955a093e4d23d|||ORCL|||Ellison, Oracle Leaders Hit With $2 Billion Data Center Lawsuit|||Ellison、Oracle 高層遭提告，涉及 $2 billion 資料中心訴訟
+2026-12-04T19:33:30+00:00|||PASS|||c264c2791865a0cb694e2ac57ddb601c|||ORCL|||Oracle Stock Tanks, Larry Ellison Falls Out of Top 10 Richest in World With $10 Billion Loss Friday
