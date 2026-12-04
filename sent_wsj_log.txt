@@ -487,3 +487,5 @@
 2026-12-04T06:45:29+00:00|||JUNK|||50d1ed225ded7dba792cdf4e3454f5c5|||||||||Oil Prices Extend Losses as Global Supply Concerns Ease|||
 2026-12-04T06:45:29+00:00|||DUP|||96202610864f83971062a8b7085cf83a|||3||||||Asian Markets Turn Lower as Crypto Crash Revives AI Fears|||加密貨幣崩跌再度引發AI疑慮，亞股轉跌
 2026-12-04T06:45:29+00:00|||PASS|||41b573075cda12538a85103ca2ea6bbe|||3||||||Swiss Re Expects Profit to Fall Next Year on Pricing Pressures|||瑞士再保預期明年獲利下滑，同時宣布最高10億美元庫藏股
+2026-12-04T07:45:30+00:00|||JUNK|||75b4fb94247ab0a34ead989c387e34d6|||||||||U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited|||
+2026-12-04T07:45:30+00:00|||SENT|||f997bbc7c03c17f2683028fcec926ff3|||4||||||South Korean Stocks Slide, Triggering Trading Halts|||南韓股市重挫，觸發交易暫停機制
