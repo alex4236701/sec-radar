@@ -1073,3 +1073,9 @@
 2026-12-04T14:05:14+00:00|||PASS|||1296080d1e548f8f3b75ad81fc69173b|||IBM|||Damco Solutions Launches RAPIDIT WebLite to Bring IBM i Green-Screen Applications to the Browser
 2026-12-04T14:05:45+00:00|||PASS|||5f839e6f838e6616b93ce6c8e0cd159f|||SPCX|||ARK Invest's Tasha Keeney sees strong case for a Tesla and SpaceX merger
 2026-12-04T14:34:56+00:00|||SENT|||8f45aadaa80c83d215c780d19f451391|||LLY|||Eli Lilly says its GLP-1 weight-loss pill has launched in China|||Eli Lilly 表示其 GLP-1 減重藥丸已在中國上市
+2026-12-04T15:31:44+00:00|||PASS|||e4844108b171617a89c3ad65f3c876d8|||OUST|||Pope approves ouster of 2 Eastern Rite patriarchs under new rule to remove problematic leaders - The Register-Herald
+2026-12-04T15:32:05+00:00|||PASS|||28710a216980c8267417b23ac86d707c|||CAT|||Caterpillar shares have been cut in half. Jefferies says buy the dip
+2026-12-04T15:32:18+00:00|||SENT|||8d62991c104515155fa6d7c10025f433|||TSLA|||Tesla gets partial China approval for Assisted Driving but not unsupervised FSD|||Tesla 獲中國部分輔助駕駛核准，但無人監督 FSD 未獲准
+2026-12-04T15:32:20+00:00|||PASS|||94e1b9d8e71f9e72f74e4f9e65235446|||TSLA|||Tesla shareholders are still waiting for answers about a SpaceX merger
+2026-12-04T15:32:21+00:00|||PASS|||9271478e6351648d3195d203608d30e7|||TSLA|||ARK Invest's Tasha Keeney sees strong case for a Tesla and SpaceX merger
+2026-12-04T15:34:00+00:00|||PASS|||92bcf7f447ded8d1840996b0018c9b6c|||SPCX|||Tesla shareholders are still waiting for answers about a SpaceX merger
