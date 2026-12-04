@@ -1083,3 +1083,12 @@
 2026-12-04T16:32:56+00:00|||SENT|||4b959e0ffb815cb17f29238112bd5b41|||ASML|||Dutch Reject US Concessions on ASML Export Curbs in Match Act|||荷蘭拒絕美方在 Match Act 中就 ASML 出口管制提出的讓步
 2026-12-04T16:34:05+00:00|||PASS|||c70ba18ba5df28b8735e10b097d64080|||TWLO|||Beat-and-Raise Q2 Financial Results Drive Twilio’s (TWLO) Outperformance
 2026-12-04T16:34:23+00:00|||PASS|||74223edc5a1d0c8c89f1b8eb93044acf|||SPCX|||Tesla shares slip as Cybercab remarks and SpaceX merger concerns weigh
+2026-12-04T17:30:48+00:00|||SENT|||b8453cda1b16731cbfd8822e601c5280|||WULF|||TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is “Backstopped by Google”|||TeraWulf 因 $5 billion Anthropic 債券計畫股價下跌 13%：CFO 稱租約由 Google 擔保
+2026-12-04T17:30:56+00:00|||PASS|||b1e01098997a9a9bed87430dd1de3d6e|||MU|||Micron DRAM lawsuit December 17 stock outlook
+2026-12-04T17:31:57+00:00|||PASS|||379318749fcac8aed64b8a20a36ac09e|||AMZN|||Amazon retail division sees job cuts, again
+2026-12-04T17:32:00+00:00|||PASS|||025e8ca9a7e4b6dd07f181640b07aa8c|||META|||Prediction: Meta Platforms Will Hit $10 Trillion by 2036
+2026-12-04T17:32:03+00:00|||PASS|||fa9f83262d72138a77b49365db274782|||AAPL|||Why Is Apple the Only $5 Trillion Company on the Planet?
+2026-12-04T17:32:05+00:00|||PASS|||5f86e1f10f6ff2937b813e1c31e3f5e6|||TSLA|||Former Tesla president Jon McNeill says Tesla, SpaceX merger has benefits 'on both sides'
+2026-12-04T17:34:02+00:00|||PASS|||d033d22bee6fce85a53c3cfce23397c4|||SPCX|||Former Tesla president Jon McNeill says Tesla, SpaceX merger has benefits 'on both sides'
+2026-12-04T17:34:02+00:00|||PASS|||dec21b1a2e9d80d2d707f71a8c199d17|||SPCX|||Amazon strikes record launch deal with Blue Origin to rival SpaceX's Starlink
+2026-12-04T17:34:50+00:00|||PASS|||38c7c031b9d32eb3545c4b632ffde9b7|||LLY|||If You Invest $10,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030
