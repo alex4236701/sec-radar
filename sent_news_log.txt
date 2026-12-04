@@ -1054,3 +1054,12 @@
 2026-12-04T03:33:00+00:00|||PASS|||d25bda54fae6254abe1d076c36e4c45e|||ORCL|||Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG
 2026-12-04T03:33:07+00:00|||SENT|||e6fd472ce3b7ab62af8d708103f8771a|||CRWV|||CoreWeave Seals $4.3 Billion Loan at Lower Cost on Strong Demand|||CoreWeave 敲定 $4.3 Billion 貸款，需求強勁使借貸成本降低
 2026-12-04T03:33:19+00:00|||PASS|||533fe03b3d179c4ba346b7882a1167f0|||IBM|||IBM and AWS target enterprise AI deployment in Asia Pacific
+2026-12-04T04:30:51+00:00|||PASS|||d2ccdea16d80039b4e88a218e2d358dc|||UMAC|||Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%
+2026-12-04T04:32:03+00:00|||PASS|||cbe1e964edc741a2520b134ea40ae86d|||MSFT|||Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG
+2026-12-04T04:32:09+00:00|||PASS|||8877d5ed87634d9b79d934fb20c1460b|||TSLA|||SpaceX Investors Could Lose Big in Elon Musk’s Tesla Merger, Warns Analyst: ‘They Have No Say’
+2026-12-04T04:32:10+00:00|||PASS|||c441afa16676a41fba270c02b34c7c2f|||TSLA|||Tesla-SpaceX merger hinges on substantial premium for Tesla shareholders: CLSA
+2026-12-04T04:32:18+00:00|||PASS|||318052fbea1bf1370cc7b01224ac5c63|||INTC|||Intel Expected To Debut The Entire Core Ultra Series 4 With 6-28 Cores SKUs On The Same Day, With BFC Variants Coming To Retail First
+2026-12-04T04:32:35+00:00|||PASS|||d8bc013432a8d3f4b697b1490769d7c6|||SKHY|||AWS in talks with Samsung, SK Hynix for next-gen HBM
+2026-12-04T04:34:03+00:00|||PASS|||6fe17c82755f80c13bfa57f49a27acc5|||SPCX|||SpaceX Investors Could Lose Big in Elon Musk’s Tesla Merger, Warns Analyst: ‘They Have No Say’
+2026-12-04T04:34:04+00:00|||PASS|||ae3d90c1a418ea3a31f88ddc37dad748|||SPCX|||Tesla-SpaceX merger hinges on substantial premium for Tesla shareholders: CLSA
+2026-12-04T04:34:05+00:00|||PASS|||323041d0ffa3aacc04f7c3013fe16ea7|||SPCX|||Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds ‘It’s All Paper Anyways’
