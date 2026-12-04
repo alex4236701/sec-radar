@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-05",
- "pending": [
-  {
-   "fp": "a03423b3d252e5585de3ce33cf991add",
-   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
-   "time": "2026-12-04T22:03:00+00:00",
-   "summary": "The AI chip maker had promised investors on Nov. 17 that the filing to the SEC would be sent in the coming weeks.",
-   "section": "市場",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 5,
-    "score": 5,
-    "dup": false,
-    "category": "公司",
-    "direction": "利空",
-    "zh": "輝達因內部控制存在重大缺失，延後提交季報",
-    "why": "AI 龍頭財報延遲並坦承內控缺失，恐引發查核與信任危機",
-    "impact": "NVDA、AI 晶片與半導體族群",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

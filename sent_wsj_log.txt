@@ -588,3 +588,7 @@
 2026-12-04T22:45:30+00:00|||DUP|||5101e0576a5fb6b97d6ec02a7c8001a2|||5|||NVDA|||Nvidia Misses Key SEC Filing Deadline, Cites "Material Weakness" in Internal Controls|||輝達錯過 SEC 申報期限，坦承內部控制有「重大缺失」
 2026-12-04T22:45:30+00:00|||NEWSDUP|||307ffeb7be4e9900c84f84d5e0dfc67d|||4|||NVDA|||U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh|||OpenAI 營收與輝達爭議拖累，美股大幅下挫
 2026-12-04T22:45:30+00:00|||SENT|||c3c26732480acfb8ef67b0f2dc772fab|||4|||NVDA|||OpenAI Misses Targets|||OpenAI 未達目標；輝達股價重挫、加密貨幣續跌、股市下滑
+2026-12-04T23:45:30+00:00|||JUNK|||7bf3dcf0321522541771b099ce66bfca|||||||||Working Out the Ideal Time to Retire Ignites a Reader Debate|||
+2026-12-04T23:45:30+00:00|||JUNK|||3382a83fbcf115944393b1a2261394f1|||||||||Opinion | Congress Can Make a Deal on Tariffs|||
+2026-12-04T23:45:30+00:00|||SENT|||a03423b3d252e5585de3ce33cf991add|||5|||NVDA|||Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls|||輝達因內部控制存在重大缺失，延後提交季報
+2026-12-04T23:45:30+00:00|||SENT|||f7ae3cdf7ba5ba809ed578a87bd2fa52|||4||||||F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat|||F-16 戰機在伊朗附近墜毀，飛行員由無人艇救起
