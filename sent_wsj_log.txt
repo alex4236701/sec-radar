@@ -515,3 +515,13 @@
 2026-12-04T12:45:39+00:00|||PASS|||db1bbeb82ec6d4d9e9f3bd7202a0228e|||1-2||||||No Lights, No Camera, No Makeup: The Podcasters Sticking to Audio|||
 2026-12-04T12:45:39+00:00|||DUP|||86ca4d1b56d5336b3ddab28300103e27|||3||||||Small Importers Worry About Customs Crackdown|||小型進口商擔憂海關加強查緝
 2026-12-04T12:45:39+00:00|||DUP|||221c9503ffeb281a56949be6afcc1b6c|||3||||||PE Daily: Apollo, CPP Investments to Buy Capital Power for $9.8 Billion|||私募日報：Apollo與CPP投資局以98億美元收購Capital Power；貝恩資本以20.5億美元出售Harrington給Core & Main
+2026-12-04T13:45:30+00:00|||JUNK|||39f887211a67edc58bea878d51eaf230|||||||||Business Deals, Mergers and Acquisitions - Latest News and Analysis|||
+2026-12-04T13:45:30+00:00|||JUNK|||25fed85fbe77275d81ef858940b82d1b|||||||||Jobs Report Today: U.S. Lost 6,000 Jobs in November; OpenAI Slowdown Sparks Tech Slide|||
+2026-12-04T13:45:30+00:00|||JUNK|||7df72b0bc26ea59d7a52601cc04ac9b6|||||||||Stock Futures Mostly Lower as Tech Jitters Return|||
+2026-12-04T13:45:30+00:00|||PASS|||9398d29d19d2a7fc8a127f607c0647ef|||3|||ADI|||Analog Devices Profit, Revenue Rise but Forecast Is Mixed|||亞德諾半導體獲利營收成長，但財測好壞參半
+2026-12-04T13:45:30+00:00|||PASS|||41bbe7be413c520173921a5b448f15c3|||1-2||||||The Morning Risk Report: 'I Needed to Be More Careful,' Huang Tells Senators|||
+2026-12-04T13:45:30+00:00|||PASS|||653a20a0af13240ddb8e2cdfed1832eb|||3||||||DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack|||DoorDash 表示客戶資料遭 AI 輔助的網路攻擊外洩
+2026-12-04T13:45:30+00:00|||PASS|||a86b9962b0e95ad56c3896a67058d694|||1-2||||||Explosion at Russian Nuclear-Research Facility Kills Five|||
+2026-12-04T13:45:30+00:00|||PASS|||be2a52bd0d878c4ed7dee9572960c47a|||1-2||||||How to Give Travel-Themed Gifts Like the Pros|||
+2026-12-04T13:45:30+00:00|||PASS|||8044c326292808ec629046889796ef6d|||1-2||||||The U.S. lost 6,000 jobs in November, the Labor Department said, falling far short of expectations|||
+2026-12-04T13:45:30+00:00|||SENT|||400420967d13293e52eb548d2ea65873|||5||||||Job Market Stalled in November, With U.S. Losing 6,000 Jobs|||美國 11 月非農就業減少 6,000 人，遠低於預期
