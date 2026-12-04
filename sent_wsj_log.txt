@@ -547,3 +547,13 @@
 2026-12-04T16:45:29+00:00|||PASS|||a8de1d2266c7d8ae301ab18b5a6c14ad|||1-2||||||The Hidden Costs of America's Transactional Capitalism|||
 2026-12-04T16:45:29+00:00|||PASS|||9624315c6f2fb5db5e34d5ee87ba1a85|||1-2||||||Essay | The Hidden Costs of America's Transactional Capitalism|||
 2026-12-04T16:45:29+00:00|||SENT|||1a6a28016221863d7ae41bf0bd41960c|||4||||||Freedom Holding Charged With Defrauding Investors Through Brokerage Firm|||Freedom Holding 被控透過券商業務欺騙投資人
+2026-12-04T17:45:29+00:00|||JUNK|||84ac76a2a682fdb5216235d71e578186|||||||||Hollywood Tapped Warren Buffett Whenever It Needed an Approachable Money Man|||
+2026-12-04T17:45:29+00:00|||JUNK|||e860651f5b1817a6818d0e0de2d512b8|||||||||U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide|||
+2026-12-04T17:45:29+00:00|||PASS|||3926decd28f889bea9718f844b726f9d|||1-2||||||These Parents Are 'Harry Potter' Fanatics—and an Embarrassment to Their Kids|||
+2026-12-04T17:45:29+00:00|||PASS|||c0382820c4cee289eca34a677008e93e|||1-2||||||These Parents Love 'Harry Potter.' Their Kids Think It's Lame.|||
+2026-12-04T17:45:29+00:00|||PASS|||d0610db15f50e9f70c565f88fd93d4cb|||3||||||Wave-Powered Buoys Aim to Move Data Centers Out to Sea|||海浪發電浮標構想，欲把資料中心搬到海上
+2026-12-04T17:45:29+00:00|||PASS|||9428bc7f7b974cfe5dfaad16a930bacf|||3||||||How One Walmart Executive Changed Card Fees Everywhere|||沃爾瑪高階主管如何改變全球信用卡手續費談判格局
+2026-12-04T17:45:29+00:00|||PASS|||13aa4c0d1e48c9eff43dc0cea756f816|||1-2||||||'Like the Walking Dead': Life After Iran's Bloody Crackdown|||
+2026-12-04T17:45:29+00:00|||PASS|||13832ec32db58089aa882cf2e79b485b|||3||||||Gold Futures Turn Positive as U.S. Jobs Data Hit Dollar, Yields|||美國就業數據意外疲弱，美元與殖利率走低，金價期貨翻升
+2026-12-04T17:45:29+00:00|||SENT|||369c239ef35f57e0efa4c1cfa1c3d1ce|||4||||||NYSE and Nasdaq Are About to Open Overnight. It's Only the Beginning.|||紐約證交所與那斯達克即將開通夜間交易時段，12月6日晚間起上路
+2026-12-04T17:45:29+00:00|||SENT|||31ba338b65a728a973db00a4e5bdad92|||4||||||Bitcoin Continues Slide on Mounting Encryption-Security Concerns|||加密貨幣加密安全疑慮升溫，比特幣續跌，創28個月新低
