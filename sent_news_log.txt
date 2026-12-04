@@ -1067,3 +1067,8 @@
 2026-12-04T13:32:16+00:00|||SENT|||69ddc798c075f0da8ad3f3c7116be7a3|||SKHY|||SK Hynix drops $45 billion NAND factory plan in upstate New York- sources|||SK Hynix 放棄紐約州北部 $45 billion NAND 工廠計畫－消息人士
 2026-12-04T13:33:43+00:00|||PASS|||e9418990184e116a2286250b9eaef85e|||RKLB|||Rocket Lab Stock Is Down 66%. Is It Cheap Enough to Buy Yet?
 2026-12-04T13:34:08+00:00|||SENT|||7e72e8721f06652608023d45f21e2896|||APD|||Air Products names Ben Hussa as CFO starting January 2027 By Investing.com|||Air Products 任命 Ben Hussa 為財務長，2027 年 1 月起上任
+2026-12-04T14:03:29+00:00|||PASS|||01636bce08ed6cd36ab07875c4d83f5d|||TTMI|||TTM Technologies launches 21 new RF surface-mount components
+2026-12-04T14:03:54+00:00|||PASS|||fe1cb81dbe48f2b1f12ca5fcb5d0ce93|||AMZN|||Amazon e-commerce exports from India reach $27B (AMZN:NASDAQ)
+2026-12-04T14:03:59+00:00|||PASS|||e993cca45c3e446229458ebed0b0266a|||TSLA|||Tesla Shareholders Gather in Austin as Musk Discusses SpaceX Merger
+2026-12-04T14:05:14+00:00|||PASS|||1296080d1e548f8f3b75ad81fc69173b|||IBM|||Damco Solutions Launches RAPIDIT WebLite to Bring IBM i Green-Screen Applications to the Browser
+2026-12-04T14:05:45+00:00|||PASS|||5f839e6f838e6616b93ce6c8e0cd159f|||SPCX|||ARK Invest's Tasha Keeney sees strong case for a Tesla and SpaceX merger
