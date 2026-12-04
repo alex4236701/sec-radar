@@ -463,3 +463,8 @@
 2026-12-03T23:45:29+00:00|||JUNK|||31081eda8cac7f4912fcf4889812f766|||||||||Opinion | Jensen Huang's Capitol Hill Crucible|||
 2026-12-03T23:45:29+00:00|||JUNK|||e5759a49b9467afe7494915d59b4cfd5|||||||||Opinion | Jensen Huang Deserves the Hook|||
 2026-12-03T23:45:29+00:00|||DUP|||f9926e4b4d03f9833cb4f3666544ad99|||3||||||Dollar Strongest in 19 Months|||美元走強，創19個月新高
+2026-12-04T00:45:50+00:00|||JUNK|||c5c34ac5efb64f88735bf2b02b8c24a3|||||||||Gold Drops Amid Interest-Rate Headwinds|||
+2026-12-04T00:45:50+00:00|||JUNK|||95a4b14bfda160b10ca19b7b272843e7|||||||||Asian Stocks Rally Need Fundamentals Beyond Buybacks, Support Measures|||
+2026-12-04T00:45:50+00:00|||PASS|||367364f9a32886fc9c964bb59f404491|||3||||||See the Drone 'Hellscape' That Taiwan Hopes Will Stop China|||台灣押注無人機「地獄景象」防線，用空中、水下與水面無人機嚇阻中國
+2026-12-04T00:45:50+00:00|||PASS|||9633c312a35fdd1457bcf64355ecefbc|||1-2||||||San Francisco Sellers Are Underpricing Their Homes to Spark Bidding Wars|||
+2026-12-04T00:45:50+00:00|||PASS|||e8ac37a900bc5701dca89c8f9ad589d0|||1-2||||||Nikkei Rises 0.2%, Led by Chip Stocks|||
