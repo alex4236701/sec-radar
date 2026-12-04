@@ -1057,3 +1057,7 @@
 2026-12-04T22:34:28+00:00|||PASS|||06b225286874c23b4916d3ea35b42756|||SPCX|||Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Merger Delay
 2026-12-04T22:34:30+00:00|||PASS|||6290f616b89a70cef95d89a821c072f9|||SPCX|||SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen.
 2026-12-04T22:35:03+00:00|||SENT|||a914962c6f4e66949a65252353283750|||NRG|||NRG Energy discloses data breach affecting customers|||NRG Energy 揭露資料外洩事件，影響客戶
+2026-12-04T23:31:16+00:00|||PASS|||2656bc8e2a3b14b8bd6ebf7fe23a687b|||TSLA|||Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX
+2026-12-04T23:31:20+00:00|||SENT|||d190c16403d8cc48687454a7264dca5c|||NVDA|||NVIDIA delays quarterly filing amid Huang probe and control failures|||NVIDIA 因 Huang 調查與內部控制缺失而延後提交季度申報
+2026-12-04T23:31:27+00:00|||SENT|||b701e3457156d7825625a17e6a4ef036|||NVDA|||Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations|||Nvidia 董事會調查 Huang 與前銷售主管 Puri 涉及違規
+2026-12-04T23:31:55+00:00|||PASS|||0537481bfba98892f239aa2abaf7c6c0|||TSM|||TSMC CEO C.C. Wei Jokes Every Meeting With Trump Costs Another $100 Billion, As Trump Says First Advanced 1.4-nanometer Chips Will Be Made In US
