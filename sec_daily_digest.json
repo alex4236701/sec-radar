@@ -22,5 +22,37 @@
   "text": "Form 144 內部人預告賣股：Schaeffer Melissa N.（高階主管），2,383 股（佔總股數 0.001%），約 $762,919",
   "ticker": "APD",
   "url": "https://www.sec.gov/Archives/edgar/data/2969/000195917326008589/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/snow-20261031.htm"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Speiser Michael L（關係人），50,741 股（佔總股數 0.014%），約 $14.21M，依 12/27/2024 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000197325126000046/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Phillips Dominic（高階主管），29,619 股（佔總股數 0.008%），約 $1.21M，依 12/29/2025 採用的 10b5-1 售股計畫",
+  "ticker": "IOT",
+  "url": "https://www.sec.gov/Archives/edgar/data/1642896/000192109426001289/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-04",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "AMBA",
+  "url": "https://www.sec.gov/Archives/edgar/data/1280263/000119312526488240/amba-20261031.htm"
  }
 ]
