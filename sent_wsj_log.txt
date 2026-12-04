@@ -472,3 +472,9 @@
 2026-12-04T01:45:32+00:00|||PASS|||9efed42bb5ad55cfb26714f840e22223|||3||||||Yen's Danger Zone Seen at 162-163 Per Dollar|||日圓危險區間落在每美元162至163日圓
 2026-12-04T01:45:32+00:00|||PASS|||f568b2f3a6a27d990c54cba0a255dbb1|||1-2||||||The Gas Station Trap Near the Airport Is Drawing Crackdowns|||
 2026-12-04T01:45:32+00:00|||PASS|||c907dd6d6da39ca466a7830f161d89be|||3||||||Yen Faces Intervention Risk Between Fed and BOJ Decisions|||日圓面臨干預風險：聯準會與日本央行12月會議之間恐再出手
+2026-12-04T02:45:29+00:00|||PASS|||3a74f1ed306250aba7015471c56706e5|||1-2||||||The 48 Hours When Iran's Future Hung in the Balance|||
+2026-12-04T02:45:29+00:00|||PASS|||5a8cb6cc531328aad03de79fec1c26c9|||3||||||Impact of Any Yen Intervention Could Be Short-Lived|||任何日圓干預的影響恐怕只是短暫
+2026-12-04T02:45:29+00:00|||PASS|||096fc21a88a3db330e4a2c8b3eb951ba|||1-2||||||Trump's Iron Grip on the GOP Is Weakening on Capitol Hill|||
+2026-12-04T02:45:29+00:00|||PASS|||888c37b79c9d4589ffc04ea95d8c3a82|||3||||||Oil Muted as Positive Supply Signs Vie With War Risks|||油價波動收斂：供給充裕訊號對上中東戰爭風險
+2026-12-04T02:45:29+00:00|||PASS|||bcfa766f5c98cd8e7d7d92d7a6f733d0|||3||||||Buffett Kept Activists at Bay. Now Berkshire's Board Is Bracing for New Threats.|||巴菲特擋住的激進股東，波克夏董事會現在要防新威脅
+2026-12-04T02:45:29+00:00|||SENT|||c8989c8e2bb7cbbfce18bc9b4fde5c56|||4||||||OpenAI Trails Internal Targets in Year-End Push to Increase Revenue|||OpenAI 年底衝刺營收落後內部目標
