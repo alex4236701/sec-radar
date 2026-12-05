@@ -627,3 +627,5 @@
 2026-12-05T18:45:28+00:00|||PASS|||8c186a68ba78e0b494865ba3b3cc3088|||1-2||||||He Poured Millions Into a Luxury Resort in Venezuela. Now It's Mired in Court.|||
 2026-12-05T18:45:28+00:00|||PASS|||53d14ff19902f3662d0351bf56764ea3|||1-2||||||Five Things to Know about Mike Waltz, Trump's New Press Secretary|||
 2026-12-05T18:57:30+00:00|||PASS|||7c15221d392a9db65371a3a47c0ab3ad|||3||||||Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners|||巴基斯坦礦場遇武裝攻擊釀8死，含3名外籍人士
+2026-12-05T20:45:27+00:00|||PASS|||2b0b1bc501d318187a94ff9e4c067733|||3||||||The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow|||Ikon 滑雪通行證幕後掌門人：成長空間仍大
+2026-12-05T20:45:27+00:00|||PASS|||af1b36cacdf10c5d0ad67afdaa08bfbc|||1-2||||||A Handgun on His Hip, Colombia's New President Turns Drug War Into Theater|||
