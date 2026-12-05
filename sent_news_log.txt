@@ -1046,3 +1046,6 @@
 2026-12-05T02:31:53+00:00|||PASS|||5d20f64fdbbe29cf38a8be1855a46a63|||TSM|||TSMC's extra $100 billion for Arizona may be a headline number, not new money
 2026-12-05T03:31:31+00:00|||PASS|||6de4f25af7e77b3922eba74ff0f2be7a|||META|||Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
 2026-12-05T03:33:48+00:00|||PASS|||f18b2131350c5e048c6be9991aeb882c|||BE|||Bloom Energy Investigation Initiated: Kahn Swick & Foti, LLC Investigates the Officers and Directors of Bloom Energy Corporation - BE
+2026-12-05T04:31:21+00:00|||PASS|||2228b5652f6b1fa2bd5a97ea7cf3f48e|||NVDA|||In Interview With Lawmakers, Nvidia’s C.E.O. Said ‘I Do Not Recall’ 138 Times
+2026-12-05T04:31:38+00:00|||SENT|||2aca87028b8122addbc990dcefcd715e|||TSM|||Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After|||Trump 稱 TSMC 承諾在美投資 $365 Billion，但 TSMC 堅稱投資金額仍為 $265 Billion
+2026-12-05T04:31:41+00:00|||PASS|||587629920a0d2920636fee9657ff686a|||TSM|||TSMC clarifies U.S. investment remains at US$265 billion
