@@ -617,3 +617,5 @@
 2026-12-05T13:45:27+00:00|||JUNK|||2f3aa3762a899877ee95a824536d91e7|||||||||Inside Paris Hilton's High-Tech Spa for Her New Luxury Hotels|||
 2026-12-05T13:45:27+00:00|||JUNK|||271e410fb50369f9688089330ea2c086|||||||||An Ode to Dancers Off Duty|||
 2026-12-05T13:45:27+00:00|||PASS|||16a51d56cd00f8c7bfcaf81c1eb334c8|||1-2||||||The Toll of Caring for Both Your Parents and Children|||
+2026-12-05T14:45:32+00:00|||PASS|||6eee685b08cee8b814faf28198ac63ab|||1-2||||||The 2026 Jeep Grand Cherokee is Ruined By Its Compromised Engine|||
+2026-12-05T14:45:32+00:00|||PASS|||21b211c31c7c15fcf2c9452b2e3e16bb|||1-2||||||Tracking Your Child Lets You Keep Tabs on Your Ex Too. Should You?|||
