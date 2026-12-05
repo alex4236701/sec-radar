@@ -1,4 +1,4 @@
-@@HEARTBEAT|||2026-12-05|||2026-10-21T13:41:10+00:00
+@@HEARTBEAT|||2026-12-06|||2026-10-21T13:41:10+00:00
 2026-11-22T07:13:15+00:00|||PASS|||53ea020559d4df1cce5430014eb86635|||GOOGL|||Waymo Files Two Recalls After Robotaxis Entered Closed Lanes
 2026-11-22T07:13:47+00:00|||PASS|||8ee5806edab597db9a64013fa3ffe640|||MSFT|||Microsoft CEO Satya Nadella addresses buyout offered to about 60,000 employees
 2026-11-22T07:13:55+00:00|||SENT|||53771b5836e518f502cd46225deb5e77|||AMZN|||Amazon nearing $7.5B deal to buy AI start-up Decart: FT|||Amazon接近以$7.5B收購AI新創公司Decart：FT
@@ -1030,3 +1030,10 @@
 2026-12-05T16:33:15+00:00|||PASS|||d91ef209e9eebcb15f88e8b48aa9573e|||CRWV|||CoreWeave’s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings
 2026-12-05T16:34:02+00:00|||SENT|||221e3f02b0220709b7253fd1b9aaefba|||MP|||MP Materials (MP) Is Under Congressional Investigation Over Federal Funding|||MP Materials (MP) 因聯邦資金問題面臨國會調查
 2026-12-05T16:34:18+00:00|||PASS|||e28f86fb5f49dd12392288934530f731|||BE|||Bloom Energy (BE) Is Under Investigation Over Scandium Supply Chain Disclosures
+2026-12-05T23:30:43+00:00|||PASS|||091c935aef81fa37e23da547d5306444|||MU|||Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?
+2026-12-05T23:31:40+00:00|||PASS|||a7d269ba287e2b7349a519a0fd918e1e|||AAPL|||Billionaire Duan Yongping’s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple
+2026-12-05T23:31:43+00:00|||PASS|||f5c9d7d87c04da56263034cbe9224ee8|||NVDA|||A US government stake in Nvidia would cost more than $300 billion: Chart of the Day
+2026-12-05T23:31:51+00:00|||PASS|||26b4e4747e80c5175cbbe04255e2053f|||INTC|||Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster
+2026-12-05T23:32:58+00:00|||SENT|||18e54c467c2e4b4989573154bdc954f3|||CRM|||Salesforce Q3 fiscal 2027 earnings|||Salesforce 2027 會計年度第三季財報
+2026-12-05T23:33:35+00:00|||SENT|||14bb7b811a0053c9d731dfcbcc626fef|||SPCX|||SpaceX Signs a GPU Lease for Up to $51.3 Billion in AI Chips|||SpaceX 簽下最高 $51.3 Billion 的 AI 晶片 GPU 租賃合約
+2026-12-05T23:34:06+00:00|||PASS|||78c8bfd559b35b3ba156d6e5a1ab2a24|||VST|||How Tariffs Could Reprice Vistra Stock And Other U.S. Utility Names
