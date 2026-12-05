@@ -1,18 +1,1 @@
-[
- {
-  "date": "2026-12-04",
-  "form": "SCHEDULE 13G/A",
-  "holding": false,
-  "text": "13G 修正：Capital World Investors，持股 10.50%",
-  "ticker": "AKAM",
-  "url": "https://www.sec.gov/Archives/edgar/data/1086222/000142284926000217/xslSCHEDULE_13G_X02/primary_doc.xml"
- },
- {
-  "date": "2026-12-04",
-  "form": "SCHEDULE 13G/A",
-  "holding": false,
-  "text": "13G 修正：Capital World Investors，持股 2.60%（已降到 5% 以下）",
-  "ticker": "QNT",
-  "url": "https://www.sec.gov/Archives/edgar/data/2110105/000142284926000218/xslSCHEDULE_13G_X02/primary_doc.xml"
- }
-]
+[]
