@@ -595,3 +595,9 @@
 2026-12-05T00:45:31+00:00|||JUNK|||ba4956e046b87288380895b158e7805d|||||||||Treasury Yields Rise for Week Despite Jobs-Related Decline|||
 2026-12-05T00:45:31+00:00|||PASS|||0f5731ab98dd57b7d4835de0d4f95fbe|||1-2||||||The Business Coaches Who Help Startups Go Bust With Dignity|||
 2026-12-05T01:21:39+00:00|||JUNK|||1104f3dcde8e1f10d407acd9be42483c|||||||||The Literary World Is in Denial About AI|||
+2026-12-05T02:45:27+00:00|||PASS|||dadff6b9078a882b2e43a2d8328ef77f|||1-2||||||House of the Week: An Atlanta Home Where Cars Are Part of the Decor|||
+2026-12-05T02:45:27+00:00|||PASS|||d57c93bb215442276e0f2fc2a000abb1|||1-2||||||Lessons From Years of Conversation With Warren Buffett|||
+2026-12-05T02:45:27+00:00|||PASS|||f02767df81114a8395d776eee15ebf03|||1-2|||NVDA|||Nvidia Should Not Be Too Big to Fail|||
+2026-12-05T02:45:27+00:00|||DUP|||1fee462be528ba51ed49b6fae7ecb5cb|||3|||NVDA|||Eight New Things We Learned From the Jensen Huang Testimony Transcript|||從黃仁勳聽證會逐字稿看到的八個新發現
+2026-12-05T02:45:27+00:00|||SENT|||9e2df29784fb21cef5af8f8981f8765b|||4|||NVDA|||The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump's Truce|||輝達醜聞助長對中強硬派，考驗川普的美中休戰
+2026-12-05T02:45:27+00:00|||SENT|||678e93382c551e53e42f481c71632957|||4||||||Bank of America Investors Privately Ask if It's Time for Brian Moynihan to Go|||美國銀行投資人私下詢問，是否該讓執行長莫尼漢下台
