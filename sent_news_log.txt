@@ -1044,3 +1044,5 @@
 2026-12-05T02:31:36+00:00|||PASS|||78d6ae548894750505077cd4cd4af9c4|||TSLA|||Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Lack of News on Possible Merger
 2026-12-05T02:31:52+00:00|||PASS|||e4a31f781a82332726229d9e21ebf81e|||TSM|||TSMC says Arizona investment remains at $265 billion, contradicting Trump By Investing.com
 2026-12-05T02:31:53+00:00|||PASS|||5d20f64fdbbe29cf38a8be1855a46a63|||TSM|||TSMC's extra $100 billion for Arizona may be a headline number, not new money
+2026-12-05T03:31:31+00:00|||PASS|||6de4f25af7e77b3922eba74ff0f2be7a|||META|||Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
+2026-12-05T03:33:48+00:00|||PASS|||f18b2131350c5e048c6be9991aeb882c|||BE|||Bloom Energy Investigation Initiated: Kahn Swick & Foti, LLC Investigates the Officers and Directors of Bloom Energy Corporation - BE
