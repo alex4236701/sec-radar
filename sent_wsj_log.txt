@@ -624,3 +624,5 @@
 2026-12-05T16:45:38+00:00|||PASS|||2e5313567e6a6c5f6d65f83348330e4a|||3||||||Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says|||伊朗外長：若示威者再度起事，政府將強力鎮壓
 2026-12-05T17:45:28+00:00|||PASS|||139c5990756c85d88eba93a695147d6b|||3||||||The Fed Could Spoil a Surprisingly Decent Year for Stocks|||聯準會可能破壞美股出乎意料不錯的一年
 2026-12-05T17:45:28+00:00|||PASS|||9e2482b02370ff00588afc5d6871c84f|||1-2||||||What I Saw Inside Warren Buffett's World in Omaha|||
+2026-12-05T18:45:28+00:00|||PASS|||8c186a68ba78e0b494865ba3b3cc3088|||1-2||||||He Poured Millions Into a Luxury Resort in Venezuela. Now It's Mired in Court.|||
+2026-12-05T18:45:28+00:00|||PASS|||53d14ff19902f3662d0351bf56764ea3|||1-2||||||Five Things to Know about Mike Waltz, Trump's New Press Secretary|||
