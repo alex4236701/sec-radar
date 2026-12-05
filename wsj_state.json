@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-05",
- "pending": []
+ "pending": [
+  {
+   "fp": "9e2df29784fb21cef5af8f8981f8765b",
+   "title": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump's Truce",
+   "url": "https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b?mod=rss_worldnews",
+   "time": "2026-12-05T01:00:00+00:00",
+   "summary": "Jensen Huang’s hearing signaled that lawmakers from both parties want to put national security back at the center of the U.S.-China relationship.",
+   "section": "國際",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 1,
+    "score": 4,
+    "dup": false,
+    "category": "政策",
+    "direction": "利空",
+    "zh": "輝達醜聞助長對中強硬派，考驗川普的美中休戰",
+    "why": "兩黨議員要把國安拉回美中關係核心，恐加碼晶片出口管制。",
+    "impact": "承壓：NVDA、AMD、半導體族群；美中貿易休戰有變數",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }

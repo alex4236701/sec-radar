@@ -594,3 +594,4 @@
 2026-12-04T23:45:30+00:00|||SENT|||f7ae3cdf7ba5ba809ed578a87bd2fa52|||4||||||F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat|||F-16 戰機在伊朗附近墜毀，飛行員由無人艇救起
 2026-12-05T00:45:31+00:00|||JUNK|||ba4956e046b87288380895b158e7805d|||||||||Treasury Yields Rise for Week Despite Jobs-Related Decline|||
 2026-12-05T00:45:31+00:00|||PASS|||0f5731ab98dd57b7d4835de0d4f95fbe|||1-2||||||The Business Coaches Who Help Startups Go Bust With Dignity|||
+2026-12-05T01:21:39+00:00|||JUNK|||1104f3dcde8e1f10d407acd9be42483c|||||||||The Literary World Is in Denial About AI|||
