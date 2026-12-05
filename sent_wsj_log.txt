@@ -592,3 +592,5 @@
 2026-12-04T23:45:30+00:00|||JUNK|||3382a83fbcf115944393b1a2261394f1|||||||||Opinion | Congress Can Make a Deal on Tariffs|||
 2026-12-04T23:45:30+00:00|||SENT|||a03423b3d252e5585de3ce33cf991add|||5|||NVDA|||Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls|||輝達因內部控制存在重大缺失，延後提交季報
 2026-12-04T23:45:30+00:00|||SENT|||f7ae3cdf7ba5ba809ed578a87bd2fa52|||4||||||F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat|||F-16 戰機在伊朗附近墜毀，飛行員由無人艇救起
+2026-12-05T00:45:31+00:00|||JUNK|||ba4956e046b87288380895b158e7805d|||||||||Treasury Yields Rise for Week Despite Jobs-Related Decline|||
+2026-12-05T00:45:31+00:00|||PASS|||0f5731ab98dd57b7d4835de0d4f95fbe|||1-2||||||The Business Coaches Who Help Startups Go Bust With Dignity|||
