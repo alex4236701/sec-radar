@@ -1625,3 +1625,4 @@
 0001628280-26-077513|||2026-12-04|||SENT|||QNT|||留意｜【發行註冊 S-1/F-1】|||https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/qnt-20261204.htm
 0001422849-26-000217|||2026-12-05|||DIGEST|||AKAM|||SCHEDULE 13G/A 13G 修正：Capital World Investors，持股 10.50%|||https://www.sec.gov/Archives/edgar/data/1086222/000142284926000217/xslSCHEDULE_13G_X02/primary_doc.xml
 0001422849-26-000218|||2026-12-05|||DIGEST|||QNT|||SCHEDULE 13G/A 13G 修正：Capital World Investors，持股 2.60%（已降到 5% 以下）|||https://www.sec.gov/Archives/edgar/data/2110105/000142284926000218/xslSCHEDULE_13G_X02/primary_doc.xml
+0001628280-26-077526|||2026-12-05|||SKIP|||VRNS|||4
