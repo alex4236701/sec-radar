@@ -613,3 +613,4 @@
 2026-12-05T10:45:29+00:00|||PASS|||0fdb5843dbe57e38fa403e28b0aee803|||3||||||The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another|||摩根大通性騷擾訴訟接連出狀況：四名律師退出，兩名證人承認作偽證
 2026-12-05T10:45:29+00:00|||PASS|||eedf0e9b265d3282dd71638f4f4b5b9f|||1-2||||||The Agony and Awkwardness of Running With the Boss: 'I Exploded With Sweat'|||
 2026-12-05T11:45:28+00:00|||PASS|||fefa4138b041a2804f8f2a414b20a855|||1-2||||||News Quiz for Dec. 5, 2026|||
+2026-12-05T12:45:28+00:00|||DUP|||7708c0ef14c5d811676c27766f737cbc|||4||||||Bank of America Investors Privately Question CEO's Future|||美國銀行投資人私下質疑執行長未來去留
