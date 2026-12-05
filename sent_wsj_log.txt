@@ -610,3 +610,5 @@
 2026-12-05T09:45:36+00:00|||PASS|||02b9b316aea1ccb134e30deef9c3363a|||1-2||||||Two Economies, Two Cultures: Why Luxe-Lowbrow Mashups Are Everywhere|||
 2026-12-05T09:45:36+00:00|||PASS|||600af044c1f652f48e371adb1dfd8f55|||3||||||German Consumer Confidence Edges Up Despite Worries Over Economy, Inflation|||德國消費者信心小幅回升，仍擔憂經濟與通膨
 2026-12-05T09:45:36+00:00|||PASS|||d4d8405f9d5d8346a7f12888bd0da0ee|||3||||||Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan|||武裝分子襲擊巴基斯坦礦場並挾持包括外國人在內的人質
+2026-12-05T10:45:29+00:00|||PASS|||0fdb5843dbe57e38fa403e28b0aee803|||3||||||The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another|||摩根大通性騷擾訴訟接連出狀況：四名律師退出，兩名證人承認作偽證
+2026-12-05T10:45:29+00:00|||PASS|||eedf0e9b265d3282dd71638f4f4b5b9f|||1-2||||||The Agony and Awkwardness of Running With the Boss: 'I Exploded With Sweat'|||
