@@ -629,3 +629,7 @@
 2026-12-05T18:57:30+00:00|||PASS|||7c15221d392a9db65371a3a47c0ab3ad|||3||||||Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners|||巴基斯坦礦場遇武裝攻擊釀8死，含3名外籍人士
 2026-12-05T20:45:27+00:00|||PASS|||2b0b1bc501d318187a94ff9e4c067733|||3||||||The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow|||Ikon 滑雪通行證幕後掌門人：成長空間仍大
 2026-12-05T20:45:27+00:00|||PASS|||af1b36cacdf10c5d0ad67afdaa08bfbc|||1-2||||||A Handgun on His Hip, Colombia's New President Turns Drug War Into Theater|||
+2026-12-05T21:45:27+00:00|||PASS|||9b4a45210cd5b25a2cc5a265c474aa8c|||1-2||||||Newly Blue States Lay Plans to Curb Immigration Crackdown|||
+2026-12-05T21:45:27+00:00|||PASS|||12f8fb50f6182d56ef20fe1ba4969a07|||1-2||||||Fort Hood Shooter Executed by Military Firing Squad|||
+2026-12-05T21:45:27+00:00|||DUP|||38f9033eedab125533c06f62e6345040|||3||||||U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran|||美方調查伊朗附近 F-16 墜機是否為友軍誤擊
+2026-12-05T21:45:27+00:00|||SENT|||e6f211ca1d98df8135aeb0b48b7744e3|||4||||||Anthropic and OpenAI Lock Down Cryptographic Research After Fresh Findings|||Anthropic 與 OpenAI 在發現新研究結果後鎖定密碼學研究
