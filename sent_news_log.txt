@@ -1066,3 +1066,7 @@
 2026-12-05T01:32:46+00:00|||PASS|||e9f078837dd645d0a0050a17ca14951c|||CRWV|||CoreWeave Stocks Tumble 10.78% as OpenAI Report Tests a $132.5 Billion Backlog
 2026-12-05T01:32:55+00:00|||PASS|||9eb60c4dbfae01aa1a5e7c02b4cd6725|||SNOW|||Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment
 2026-12-05T01:33:30+00:00|||PASS|||19e0fddef4418d643bc5c3c9b0fbaa45|||SPCX|||Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Lack of News on Possible Merger
+2026-12-05T02:30:38+00:00|||PASS|||2364a391aba0df8039b7422e41f60d31|||WULF|||TeraWulf (WULF) Investors Are Losing Appetite Over This Multi-Billion-Dollar Plan
+2026-12-05T02:31:36+00:00|||PASS|||78d6ae548894750505077cd4cd4af9c4|||TSLA|||Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Lack of News on Possible Merger
+2026-12-05T02:31:52+00:00|||PASS|||e4a31f781a82332726229d9e21ebf81e|||TSM|||TSMC says Arizona investment remains at $265 billion, contradicting Trump By Investing.com
+2026-12-05T02:31:53+00:00|||PASS|||5d20f64fdbbe29cf38a8be1855a46a63|||TSM|||TSMC's extra $100 billion for Arizona may be a headline number, not new money
