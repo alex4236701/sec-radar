@@ -606,3 +606,4 @@
 2026-12-05T03:45:26+00:00|||PASS|||8f37c86f8fff704549c0fff86e0679e1|||1-2||||||The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children|||
 2026-12-05T04:45:29+00:00|||PASS|||39ccb841c53386a9b80379f92c3c4d7d|||1-2||||||U.N. Envoy Mike Waltz Named New White House Press Secretary|||
 2026-12-05T06:45:28+00:00|||JUNK|||7067712f380f53d2ee708ad71fcfbeb9|||||||||Treasury Yields Extend Fall After U.S. Data Flurry|||
+2026-12-05T08:45:28+00:00|||PASS|||2c151e6525ad7f9b92aa01933a924f6e|||1-2||||||Exclusive | Potential Palm Beach Teardown Fetches Full $75 Million Asking Price|||
