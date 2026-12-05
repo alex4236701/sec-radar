@@ -1,92 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-05
-@@AI|||2026-12-04|||8
-0000950103-26-016896|||2026-11-04|||SKIP|||ASX|||4
-0001242648-26-000049|||2026-11-04|||SKIP|||SNDK|||4
-0001493152-26-049853|||2026-11-04|||SKIP|||PANW|||4
-0001493152-26-049852|||2026-11-04|||SKIP|||PANW|||4
-0001493152-26-049849|||2026-11-04|||SKIP|||PANW|||4
-0001493152-26-049851|||2026-11-04|||SKIP|||PANW|||4
-0001493152-26-049850|||2026-11-04|||SKIP|||PANW|||4
-0002001011-26-000145|||2026-11-04|||SKIP|||RKLB|||4
-0002001011-26-000144|||2026-11-04|||SKIP|||RKLB|||4
-0001628280-26-069810|||2026-11-04|||SENT|||WULF|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulf-20261104.htm
-0000103730-26-000080|||2026-11-04|||DIGEST|||VSH|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/103730/000010373026000080/form10q.htm
-0000103730-26-000079|||2026-11-04|||SENT|||VSH|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/103730/000010373026000079/vsh-20261104.htm
-0000018230-26-000057|||2026-11-04|||DIGEST|||CAT|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm
-0001000275-26-000119|||2026-11-04|||DIGEST|||AMZN|||144 Form 144 內部人預告賣股：Alexander Keith Brian（董事），900 股，約 $238,473|||https://www.sec.gov/Archives/edgar/data/1018724/000100027526000119/xsl144X01/primary_doc.xml
-0001193125-26-446110|||2026-11-04|||DIGEST|||META|||424B5 424B5 公司發債（初步說明書，尚未定價）|||https://www.sec.gov/Archives/edgar/data/1326801/000119312526446110/d44678d424b5.htm
-0000002488-26-000191|||2026-11-04|||DIGEST|||AMD|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm
-0000050863-26-000195|||2026-11-04|||SENT|||INTC|||利多｜【內部人公開市場買進】|||https://www.sec.gov/Archives/edgar/data/50863/000005086326000195/xslF345X06/form4.xml
-0001709048-26-000261|||2026-11-04|||SENT|||GFS|||利空｜【外國公司重大公告 6-K】|||https://www.sec.gov/Archives/edgar/data/1709048/000170904826000261/gfs-20260930.htm
-0001709048-26-000259|||2026-11-04|||SENT|||GFS|||利多｜【外國公司重大公告 6-K】|||https://www.sec.gov/Archives/edgar/data/1709048/000170904826000259/form6-kshellxearningsrelea.htm
-0001616533-26-000056|||2026-11-04|||SENT|||PENG|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1616533/000161653326000056/peng-20261103.htm
-0001178913-26-005000|||2026-11-04|||SENT|||CAMT|||利多｜【外國公司重大公告 6-K】|||https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm
-0001736297-26-000045|||2026-11-04|||DIGEST|||ALAB|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm
-0001193125-26-446444|||2026-11-04|||SKIP|||VICR|||4
-0001193125-26-445847|||2026-11-04|||SENT|||ORCL|||利空｜【增發新股】|||https://www.sec.gov/Archives/edgar/data/1341439/000119312526445847/d181425d424b5.htm
-0001959173-26-007721|||2026-11-04|||SENT|||SNOW|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1640147/000195917326007721/xsl144X01/primary_doc.xml
-0001628280-26-069792|||2026-11-04|||SENT|||DDOG|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1561550/000162828026069792/ddog-20261104.htm
-0001104659-26-122416|||2026-11-04|||SENT|||AVAV|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1368622/000110465926122416/tm2628954d1_8k.htm
-0001104657-26-000049|||2026-11-04|||SENT|||MTRN|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1104657/000110465726000049/mtrn-20261104.htm
-0001628280-26-069910|||2026-11-04|||SKIP|||LIN|||4
-0001959173-26-007724|||2026-11-04|||SENT|||LIN|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1707925/000195917326007724/xsl144X01/primary_doc.xml
-0001876042-26-000311|||2026-11-04|||DIGEST|||CRCL|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm
-0001876042-26-000309|||2026-11-04|||SENT|||CRCL|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1876042/000187604226000309/crcl-20261104.htm
-0001385849-26-000037|||2026-11-04|||DIGEST|||UUUU|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm
-0000772406-26-000054|||2026-11-04|||DIGEST|||CRUS|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/772406/000077240626000054/crus-20260926.htm
-0000772406-26-000053|||2026-11-04|||SENT|||CRUS|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/772406/000077240626000053/crus-20261104.htm
-0001193125-26-447410|||2026-11-04|||SENT|||MKSI|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm
-0000895419-26-000075|||2026-11-04|||SENT|||WOLF|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/wolf-20261104.htm
-0000820318-26-000023|||2026-11-04|||DIGEST|||COHR|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm
-0001193125-26-447200|||2026-11-04|||SENT|||COHR|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm
-0001032553-26-000048|||2026-11-04|||SKIP|||CIEN|||4
-0001628280-26-070230|||2026-11-04|||SKIP|||ECL|||4
-0001628280-26-070225|||2026-11-04|||SKIP|||ECL|||4
-0001628280-26-070218|||2026-11-04|||SKIP|||ECL|||4
-0001628280-26-070212|||2026-11-04|||SKIP|||ECL|||4
-0001819810-26-000139|||2026-11-04|||SENT|||RDW|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1819810/000181981026000139/rdw-20261104.htm
-0001193125-26-447173|||2026-11-04|||SKIP|||MSFT|||8-K
-0001936006-26-000028|||2026-11-04|||SKIP|||AMZN|||4
-0001160077-26-000013|||2026-11-04|||SKIP|||META|||4
-0000804328-26-000128|||2026-11-04|||DIGEST|||QCOM|||10-K 10-K 年報|||https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm
-0000804328-26-000127|||2026-11-04|||SENT|||QCOM|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom-20261104.htm
-0001973239-26-000142|||2026-11-04|||SENT|||ARM|||留意｜【外國公司重大公告 6-K】|||https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm
-0001973239-26-000141|||2026-11-04|||SENT|||ARM|||利多｜【外國公司重大公告 6-K】|||https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/arm-20261104.htm
-0001944970-26-000033|||2026-11-04|||SKIP|||PENG|||4
-0001104659-26-122721|||2026-11-04|||DIGEST|||VECO|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm
-0001104659-26-122689|||2026-11-04|||SENT|||VECO|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/103145/000110465926122689/veco-20261104x8k.htm
-0001628280-26-070258|||2026-11-04|||SKIP|||ALAB|||8-K
-0001683168-26-008310|||2026-11-04|||SENT|||AAOI|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1158114/000168316826008310/aaoi_8k.htm
-0001950047-26-010713|||2026-11-04|||DIGEST|||SWKS|||144 Form 144 內部人預告賣股：ROBERT TERRY（高階主管），10,000 股，約 $827,540|||https://www.sec.gov/Archives/edgar/data/4127/000195004726010713/xsl144X01/primary_doc.xml
-0000833640-26-000152|||2026-11-04|||SENT|||POWI|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/833640/000083364026000152/powi-20261104.htm
-0001645590-26-000087|||2026-11-04|||SKIP|||HPE|||8-K
-0001193125-26-447507|||2026-11-04|||SENT|||ORCL|||利空｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm
-0001123292-26-001460|||2026-11-04|||SKIP|||CIFR|||4
-0001123292-26-001459|||2026-11-04|||SENT|||CIFR|||留意｜【主動型大股東 13D】|||https://www.sec.gov/Archives/edgar/data/1819989/000112329226001459/xslSCHEDULE_13D_X02/primary_doc.xml
-0001628280-26-070292|||2026-11-04|||DIGEST|||DDOG|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/1561550/000162828026070292/ddog-20260930.htm
-0001950047-26-010678|||2026-11-04|||SENT|||PANW|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1327567/000195004726010678/xsl144X01/primary_doc.xml
-0001628280-26-070185|||2026-11-04|||DIGEST|||VRNS|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/1361113/000162828026070185/vrns-20260930.htm
-0001895148-26-000019|||2026-11-04|||SKIP|||IOT|||4
-0001683168-26-008304|||2026-11-04|||SKIP|||LTRX|||4
-0001683168-26-008303|||2026-11-04|||SKIP|||LTRX|||4
-0001683168-26-008302|||2026-11-04|||SKIP|||LTRX|||4
-0001683168-26-008306|||2026-11-04|||SKIP|||LTRX|||4
-0001683168-26-008305|||2026-11-04|||SKIP|||LTRX|||4
-0001628280-26-070170|||2026-11-04|||SENT|||VIAV|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/912093/000162828026070170/viav-20261104.htm
-0000851205-26-000079|||2026-11-04|||SENT|||CGNX|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/851205/000085120526000079/cgnx-20261104.htm
-0001185185-26-005174|||2026-11-04|||SKIP|||FEIM|||4
-0001185185-26-005173|||2026-11-04|||SKIP|||FEIM|||4
-0001193125-26-447274|||2026-11-04|||SKIP|||VSAT|||4
-0001193125-26-447204|||2026-11-04|||SENT|||VSAT|||留意｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/797721/000119312526447204/d182744d8k.htm
-0001950047-26-010655|||2026-11-04|||SENT|||VSAT|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/797721/000195004726010655/xsl144X01/primary_doc.xml
-0001104657-26-000053|||2026-11-04|||DIGEST|||MTRN|||10-Q 10-Q 季報|||https://www.sec.gov/Archives/edgar/data/1104657/000110465726000053/mtrn-20261002.htm
-0001628280-26-070229|||2026-11-04|||SENT|||LEU|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1065059/000162828026070229/leu-20261104.htm
-0001104659-26-122683|||2026-11-04|||SKIP|||ETN|||4
-0001437749-26-034927|||2026-11-04|||SKIP|||GNRC|||4
-0001538604-26-000006|||2026-11-04|||SKIP|||LLY|||4
-0001950047-26-010688|||2026-11-04|||DIGEST|||ISRG|||144 Form 144 內部人預告賣股：Craig H. Barratt（董事），1,150 股，約 $506,862|||https://www.sec.gov/Archives/edgar/data/1035267/000195004726010688/xsl144X01/primary_doc.xml
-0001225208-26-008658|||2026-11-04|||SKIP|||WM|||4
+@@AI|||2026-12-05|||0
 0000950103-26-016962|||2026-11-05|||SKIP|||META|||4
 0000804328-26-000129|||2026-11-05|||SKIP|||QCOM|||4
 0001840244-26-000023|||2026-11-05|||SKIP|||PLTR|||4
@@ -1709,3 +1623,5 @@
 0001628280-26-077507|||2026-12-04|||DIGEST|||RBRK|||144 Form 144 內部人預告賣股：Lightspeed General Partner IX, LP（關係人），4,544 股（佔總股數 0.003%），約 $544,789|||https://www.sec.gov/Archives/edgar/data/1943896/000162828026077507/xsl144X01/primary_doc.xml
 0001628280-26-077506|||2026-12-04|||DIGEST|||RBRK|||144 Form 144 內部人預告賣股：Lightspeed Management Company, LLC（關係人），2,180 股（佔總股數 0.001%），約 $261,365|||https://www.sec.gov/Archives/edgar/data/1943896/000162828026077506/xsl144X01/primary_doc.xml
 0001628280-26-077513|||2026-12-04|||SENT|||QNT|||留意｜【發行註冊 S-1/F-1】|||https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/qnt-20261204.htm
+0001422849-26-000217|||2026-12-05|||DIGEST|||AKAM|||SCHEDULE 13G/A 13G 修正：Capital World Investors，持股 10.50%|||https://www.sec.gov/Archives/edgar/data/1086222/000142284926000217/xslSCHEDULE_13G_X02/primary_doc.xml
+0001422849-26-000218|||2026-12-05|||DIGEST|||QNT|||SCHEDULE 13G/A 13G 修正：Capital World Investors，持股 2.60%（已降到 5% 以下）|||https://www.sec.gov/Archives/edgar/data/2110105/000142284926000218/xslSCHEDULE_13G_X02/primary_doc.xml
