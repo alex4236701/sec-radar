@@ -1061,3 +1061,5 @@
 2026-12-04T23:31:20+00:00|||SENT|||d190c16403d8cc48687454a7264dca5c|||NVDA|||NVIDIA delays quarterly filing amid Huang probe and control failures|||NVIDIA 因 Huang 調查與內部控制缺失而延後提交季度申報
 2026-12-04T23:31:27+00:00|||SENT|||b701e3457156d7825625a17e6a4ef036|||NVDA|||Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations|||Nvidia 董事會調查 Huang 與前銷售主管 Puri 涉及違規
 2026-12-04T23:31:55+00:00|||PASS|||0537481bfba98892f239aa2abaf7c6c0|||TSM|||TSMC CEO C.C. Wei Jokes Every Meeting With Trump Costs Another $100 Billion, As Trump Says First Advanced 1.4-nanometer Chips Will Be Made In US
+2026-12-05T00:32:22+00:00|||PASS|||6f60ffd3e6c3bbe010066ec112df6ad4|||NVDA|||Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen.
+2026-12-05T00:33:44+00:00|||SENT|||d8c5ad17e259c345bd393da4ea452fcc|||NBIS|||Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion|||Nebius Group 規劃 $45 Billion AI 建設與 1-Gigawatt 擴張的融資方案
