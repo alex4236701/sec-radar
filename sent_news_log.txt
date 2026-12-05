@@ -1,23 +1,4 @@
 @@HEARTBEAT|||2026-12-05|||2026-10-21T13:41:10+00:00
-2026-11-21T16:17:45+00:00|||PASS|||b979fe09b73614e2fe03ab52eb199646|||GOOGL|||Alphabet (GOOGL) Nears $84.8 Billion Raise As It Weighs $3 Billion Settlement
-2026-11-21T16:18:05+00:00|||SENT|||0818fd958e0e9d6c95cf3949918738ba|||AVGO|||Broadcom Backstops Up to $29 Billion of Anthropic’s Leases. Anthropic Just Gave Back Its IPO Pop|||Broadcom 為 Anthropic 的租約提供最高 $29 Billion 的擔保；Anthropic 剛吐回 IPO 漲幅
-2026-11-21T16:18:20+00:00|||PASS|||84c636ec37ad5a09754b886397e6471c|||MSFT|||Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others
-2026-11-21T16:18:25+00:00|||PASS|||bf4b4bfdf4139f032c20508b11f01711|||AMZN|||AWS got hit by an outage too. Here's why you didn't hear about it
-2026-11-21T16:18:28+00:00|||PASS|||37387bce01fe53fd55a06d49ca3c73f0|||AMZN|||Amazon.com (AMZN) Warns It Could Exit New York City Deliveries
-2026-11-21T16:18:31+00:00|||PASS|||e1ccc71b4c878f80eb126c468f8c96f0|||AMZN|||Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day
-2026-11-21T16:18:34+00:00|||PASS|||0671b113bf353443d223bcefdbecad14|||AMZN|||41 Gifts To Buy From Amazon's Early Black Friday Deals
-2026-11-21T16:18:41+00:00|||PASS|||f6a6628e0a5f663c011ac777b4aa485f|||NVDA|||Nvidia Stock Plunges 12% After Reuters Reports an SEC Probe of Its Accounting. It’s Nvidia’s Worst Day Since DeepSeek and It Has Lost $2.7 Trillion Since October
-2026-11-21T16:18:45+00:00|||PASS|||3b1b7f94daab3d1a58eab76db72b7677|||AMD|||AMD Stocks Plunge 7.72% as Short Seller Questions China Firmware Ties
-2026-11-21T16:18:57+00:00|||PASS|||dfa0e23beeafc2f73aa557afc9b876ce|||SKHY|||Samsung, SK hynix tumble as analysts split on chip outlook
-2026-11-21T16:19:46+00:00|||PASS|||6dc368b7a105d89fa43ad2b43eb9b270|||NBIS|||Nebius Group N.V. (NBIS) Facing Short-Seller Pressure Amid Rising AI Spending
-2026-11-21T16:19:49+00:00|||PASS|||f2b3c03de43ab65080372090dba4f1ff|||CIFR|||What Is Cipher Digital (CIFR) Really Getting From $16.6 Billion In HPC Contracts?
-2026-11-21T16:19:51+00:00|||PASS|||421f9450d9d50792daf5a704fc5b3c69|||PLTR|||If You Invest $500 in Palantir Each Month Starting Now, This is What You’d Have in 5 Years
-2026-11-21T16:19:54+00:00|||PASS|||68a173518413cb2f5af7acb5a6fff647|||NOW|||ServiceNow (NOW) Faces Investor Scrutiny Amid cRPO Questions, $41 Billion Market Capitalization Gone – HBSS
-2026-11-21T16:19:57+00:00|||PASS|||03ce558eb60336ed0b82ab4d9f92a9f0|||SNOW|||Jedify Launches MPC Connector on Snowflake Marketplace
-2026-11-21T16:20:06+00:00|||PASS|||af8801ee7b1857a776328238da68e711|||ZS|||Zscaler (ZS) Draws Takeover Interest In Reported Acquisition Talks
-2026-11-21T16:20:08+00:00|||PASS|||43c6ef38d03dd9fefe1f77dff899a75b|||ZS|||CrowdStrike Said in Talks to Buy Cybersecurity Firm Zscaler
-2026-11-21T16:20:13+00:00|||PASS|||efcb49ed2505ab7ce05bea47e5b95ed1|||AKAM|||Akamai Technologies Turns Away AI Business as Power Shortage Meets $14 Billion Deal Surge
-2026-11-21T16:21:13+00:00|||SENT|||7e4f0dbd2702a7f590f21625af3b0f7c|||NEE|||SCC staff, Dominion-NextEra clash over customer protections in $67B merger|||SCC staff、Dominion 與 NextEra 就 $67B 合併案的客戶保障措施發生分歧
 2026-11-22T07:13:15+00:00|||PASS|||53ea020559d4df1cce5430014eb86635|||GOOGL|||Waymo Files Two Recalls After Robotaxis Entered Closed Lanes
 2026-11-22T07:13:47+00:00|||PASS|||8ee5806edab597db9a64013fa3ffe640|||MSFT|||Microsoft CEO Satya Nadella addresses buyout offered to about 60,000 employees
 2026-11-22T07:13:55+00:00|||SENT|||53771b5836e518f502cd46225deb5e77|||AMZN|||Amazon nearing $7.5B deal to buy AI start-up Decart: FT|||Amazon接近以$7.5B收購AI新創公司Decart：FT
@@ -1039,3 +1020,13 @@
 2026-12-05T10:31:43+00:00|||PASS|||4f001b69b26c6eb20cc8b1ff006c15ce|||TSLA|||Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger
 2026-12-05T10:33:11+00:00|||PASS|||b14eb46afbaf2d76974e53c5e205c695|||NET|||The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare
 2026-12-05T10:33:32+00:00|||PASS|||7a21df1995a714f3677bfdd70393cf02|||SPCX|||Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger
+2026-12-05T16:30:55+00:00|||SENT|||07b3bbbb307bb1a32790fac332a196c2|||MU|||Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales — CEO shifts 3D NAND output to high-margin data center SSDs, keeps LPDDR5X and LPDDR6|||Micron 在停止 Crucial 零售銷售後退出智慧型手機行動 NAND 儲存業務——CEO 將 3D NAND 產能轉向高毛利資料中心 SSD，保留 LPDDR5X 與 LPDDR6
+2026-12-05T16:31:47+00:00|||PASS|||cdc8b8c7010717449af53fc6a53ecf57|||TSLA|||NHTSA closes Tesla unintended acceleration recall petition
+2026-12-05T16:31:53+00:00|||SENT|||438fc404fbb94f8449141f2b7f0b6a66|||TSLA|||US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims|||美國駁回要求召回 2.2 million 輛 Tesla 車輛的請願，涉及加速指控
+2026-12-05T16:31:57+00:00|||PASS|||fdb32c7599330e0768d162c85c275176|||NVDA|||Jensen Huang has $120 billion net worth—but fellow Nvidia cofounder Curtis Priem sold out in 2006
+2026-12-05T16:32:02+00:00|||SENT|||bbb4838d6a7eee972f5484fe8bba703d|||NVDA|||Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show|||CNBC：閉門聽證會逐字稿顯示，Nvidia 執行長 Huang 向眾議院議員表示記不得 Megaspeed 的關鍵細節
+2026-12-05T16:32:08+00:00|||PASS|||cf408b5bbe3163b797522b15cd8f795f|||MRVL|||Marvell Stock Has Shed More Than $140 Billion Since June. What Went Wrong?
+2026-12-05T16:32:14+00:00|||PASS|||9783c4274b1eaf73d9f9bf99522fd780|||TSM|||TSMC reiterates US$265 billion investment in US
+2026-12-05T16:33:15+00:00|||PASS|||d91ef209e9eebcb15f88e8b48aa9573e|||CRWV|||CoreWeave’s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings
+2026-12-05T16:34:02+00:00|||SENT|||221e3f02b0220709b7253fd1b9aaefba|||MP|||MP Materials (MP) Is Under Congressional Investigation Over Federal Funding|||MP Materials (MP) 因聯邦資金問題面臨國會調查
+2026-12-05T16:34:18+00:00|||PASS|||e28f86fb5f49dd12392288934530f731|||BE|||Bloom Energy (BE) Is Under Investigation Over Scandium Supply Chain Disclosures
