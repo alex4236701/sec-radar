@@ -1,18 +1,4 @@
 @@HEARTBEAT|||2026-12-05|||2026-10-21T13:41:10+00:00
-2026-11-21T07:31:53+00:00|||PASS|||f5d9a96ddacd00917c8d02bf1fd205b0|||GOOGL|||Waymo Robotaxis Face 2 Recalls Over Closed Freeway Lane Violations, Traffic Control Issues
-2026-11-21T07:32:12+00:00|||PASS|||11de7aad58b1945866fbfcf39582db95|||FCEL|||FuelCell Energy Inc. stock outperforms market despite losses on the day
-2026-11-21T07:32:25+00:00|||PASS|||2662e48ce1f164fa7d1c4c597b152006|||AAPL|||Startup sues Apple in India over tap-to-share contacts feature
-2026-11-21T07:32:29+00:00|||PASS|||460fc2c62117d3178ecbe01842da781b|||NVDA|||After Its Worst Week in 18 Years, Nvidia Now Faces an SEC Investigation. What It Means for Investors
-2026-11-21T07:32:30+00:00|||PASS|||47563e0c053e21088e99526eecb98d29|||NVDA|||Nvidia stock extends $2.7 trillion rout as SEC probe reportedly investigates its accounting
-2026-11-21T07:32:58+00:00|||PASS|||391fab259a0b2bf8d20c5e2ae8693cda|||AMAT|||A $3 Billion Fund Is Betting Big on Applied Materials
-2026-11-21T07:33:34+00:00|||PASS|||d43a6010fe49b87c878925bd9e35325d|||HPE|||HPE's Q4 Earnings Likely to Reflect Rising Demand Across All Offerings
-2026-11-21T07:33:40+00:00|||PASS|||8ff4bd6ed87b547fb0af3c5cc9de3a4b|||ORCL|||Oracle says its $300 billion OpenAI buildout is fully funded after a $20 billion raise
-2026-11-21T07:33:49+00:00|||PASS|||7858774c51b3bce8a13148aaa2635ada|||CRM|||Salesforce Layoff Alert: How to Play CRM Stock Amid Another Round of Job Cuts
-2026-11-21T07:33:59+00:00|||PASS|||53862766117b8efbef8496c5acbe8c25|||ZS|||Crowd Pleaser….Crowdstrike Wants to Buy Zscaler
-2026-11-21T07:34:00+00:00|||PASS|||19ac415eeea44ef0d5c58855dd182747|||ZS|||CrowdStrike weighs Zscaler buyout in potential cybersecurity mega-deal - Bloomberg
-2026-11-21T07:34:01+00:00|||PASS|||350debbaa71297d1e263305f5e68a492|||ZS|||CrowdStrike Is in Talks to Buy Cybersecurity Firm Zscaler
-2026-11-21T07:34:02+00:00|||PASS|||c838b28ad91088f554208d4d48e0c7bd|||ZS|||Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor
-2026-11-21T07:34:27+00:00|||PASS|||ecfdbb92940b0083eb274e129cbd98f0|||SPCX|||SpaceX Lenders Want to Stop Musk From Launching $40 Billion in Nvidia Chips Into Orbit
 2026-11-21T16:17:45+00:00|||PASS|||b979fe09b73614e2fe03ab52eb199646|||GOOGL|||Alphabet (GOOGL) Nears $84.8 Billion Raise As It Weighs $3 Billion Settlement
 2026-11-21T16:18:05+00:00|||SENT|||0818fd958e0e9d6c95cf3949918738ba|||AVGO|||Broadcom Backstops Up to $29 Billion of Anthropic’s Leases. Anthropic Just Gave Back Its IPO Pop|||Broadcom 為 Anthropic 的租約提供最高 $29 Billion 的擔保；Anthropic 剛吐回 IPO 漲幅
 2026-11-21T16:18:20+00:00|||PASS|||84c636ec37ad5a09754b886397e6471c|||MSFT|||Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others
@@ -1049,3 +1035,7 @@
 2026-12-05T04:31:21+00:00|||PASS|||2228b5652f6b1fa2bd5a97ea7cf3f48e|||NVDA|||In Interview With Lawmakers, Nvidia’s C.E.O. Said ‘I Do Not Recall’ 138 Times
 2026-12-05T04:31:38+00:00|||SENT|||2aca87028b8122addbc990dcefcd715e|||TSM|||Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After|||Trump 稱 TSMC 承諾在美投資 $365 Billion，但 TSMC 堅稱投資金額仍為 $265 Billion
 2026-12-05T04:31:41+00:00|||PASS|||587629920a0d2920636fee9657ff686a|||TSM|||TSMC clarifies U.S. investment remains at US$265 billion
+2026-12-05T10:31:05+00:00|||PASS|||1661ae1ae24562eceac2329985701242|||GEV|||GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027
+2026-12-05T10:31:43+00:00|||PASS|||4f001b69b26c6eb20cc8b1ff006c15ce|||TSLA|||Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger
+2026-12-05T10:33:11+00:00|||PASS|||b14eb46afbaf2d76974e53c5e205c695|||NET|||The $200 Billion Post-Quantum Warning From OpenAI, Google, Cloudflare
+2026-12-05T10:33:32+00:00|||PASS|||7a21df1995a714f3677bfdd70393cf02|||SPCX|||Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger
