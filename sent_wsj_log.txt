@@ -641,3 +641,6 @@
 2026-12-06T02:45:26+00:00|||PASS|||9e0359493bceab04dd662437c06db56b|||3||||||Veteran Workers Are the Winners in America's AI Economy|||資深員工成美國AI經濟的贏家
 2026-12-06T03:45:30+00:00|||PASS|||e3f89a1e292e615b9cbe4c3c0f5d34ac|||1-2||||||Travel and Vacations - Latest News, Reviews and Recommendation|||
 2026-12-06T03:45:30+00:00|||PASS|||925b41ad68df6a4ff0ae15b9ccc97335|||3||||||In Poland, the Ukraine War Feels Closer Than Ever Before|||在波蘭，烏克蘭戰爭感覺比以往任何時候都更近
+2026-12-06T10:45:30+00:00|||PASS|||a17594ff8558e471e50377ca4a52ac72|||3||||||The Market's Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive|||市場最愛的指標失準，股票仍然太貴
+2026-12-06T10:45:30+00:00|||PASS|||d63ae710af1a1e2534468e3da9b184cc|||3||||||Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.|||股票交易所本週末起整夜開放，交易員打算等到早上再動
+2026-12-06T10:45:30+00:00|||PASS|||b233bce24851765cb51b6a987f872224|||1-2||||||The Canadian Brothers Ensnared in a Pharma Drug-Importation Sting|||
