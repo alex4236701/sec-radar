@@ -677,3 +677,4 @@
 2026-12-06T20:45:30+00:00|||PASS|||ad0b28ca45bc7670d6bdd29565e84aa0|||3||||||Israeli Opposition Agrees to Form Government That Will Oust Netanyahu|||以色列在野黨同意組成政府，將推翻內唐亞胡
 2026-12-06T21:45:30+00:00|||JUNK|||67c9fa2a44d5e625b6771d6e955e22d0|||||||||Opinion | The Trump Crypto Crash|||
 2026-12-06T21:45:30+00:00|||JUNK|||76b2d9d381db065d1f59b7428e42dd3d|||||||||Opinion | A Race to the Bottom at the U.N.|||
+2026-12-06T22:45:40+00:00|||PASS|||596e833f4ccf2ce5f870a3c9e3aea27a|||3||||||U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz|||美方表示：荷莫茲海峽附近F-16遭友軍誤擊墜落
