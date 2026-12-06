@@ -654,3 +654,10 @@
 2026-12-06T14:45:30+00:00|||PASS|||91a83057cf3b64ce4a74c319b5378f64|||1-2||||||A $32,000 Purple Powder Room Steals the Show Inside a Florida Vacation Home|||
 2026-12-06T14:45:30+00:00|||PASS|||4eafa58c9a60870480fb056b6a82a18d|||1-2||||||Schumer Retirement Puts AOC's Political Plans in Spotlight|||
 2026-12-06T15:45:36+00:00|||PASS|||7f5c503d3c918979a08d8314831b740a|||1-2||||||Stock Funds Are Up 7% as the Year Nears End|||
+2026-12-06T16:45:31+00:00|||JUNK|||e4b892908ae1370a127ed0b176f24029|||||||||Opinion | How the Fed's Regulators Failed at Silicon Valley Bank|||
+2026-12-06T16:45:31+00:00|||JUNK|||b9dfa97cf2878248b02897d096b66616|||||||||Opinion | Sweat Equity and Innovation Create Wealth|||
+2026-12-06T16:45:31+00:00|||JUNK|||dc68599232b4feaa1fb75ef9342b8f9d|||||||||Opinion | Jewish Sovereignty Is Important to Hanukkah|||
+2026-12-06T16:45:31+00:00|||PASS|||102e8afc3740e567597506bacccd153e|||1-2||||||The Canadian Brothers Ensnared in a Pharmaceutical Drug-Importation Sting|||
+2026-12-06T16:45:31+00:00|||DUP|||e1633aa040e27b91d9c7ca0c1d2e7116|||3|||NVDA|||Jensen Huang in the Hot Seat|||黃仁勳身陷風暴：另有OpenAI營收落後目標、加密技術出現破口
+2026-12-06T16:45:31+00:00|||PASS|||5a9be0a15e81295dbfd9d9bfdbffd0f6|||1-2||||||Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.|||
+2026-12-06T16:45:31+00:00|||PASS|||fc2cb341a69b15bc40530641e3ea4422|||1-2||||||Warren Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.|||
