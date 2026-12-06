@@ -665,3 +665,7 @@
 2026-12-06T17:45:30+00:00|||PASS|||71dbfd19ca9fa85e2a2d2af78adce248|||1-2||||||Social Security's Tax Cap Is Juicy Target for Democrats|||
 2026-12-06T18:14:45+00:00|||PASS|||e8babe5a53a821456cfcef15f1a6685e|||3||||||Eager Latin America Is a World Away From the Data-Center Backlash|||拉丁美洲熱情擁抱資料中心，與美國的反彈聲浪截然不同
 2026-12-06T18:45:32+00:00|||PASS|||28af295e1fc0fa65e03f4976182ec747|||3||||||An Upside-Down Lending Trap Is Punishing Apartment Investors|||倒掛式貸款陷阱正重創公寓投資人
+2026-12-06T19:45:30+00:00|||JUNK|||f4af8b5789576c000ce9105b25609bd6|||||||||Policy|||
+2026-12-06T19:45:30+00:00|||PASS|||693cdbad0b252d97cb30e920c6d00ff4|||1-2||||||Supreme Court Confronts One of Trump's Sharpest Deportation Tools|||
+2026-12-06T19:45:30+00:00|||PASS|||0869e4dcfdd2b117d431ec0d25be5bc4|||1-2||||||Five Democrats to Watch in the Race to Succeed Schumer as Leader|||
+2026-12-06T19:45:30+00:00|||PASS|||407def5d4190a105c48151f59c5986ce|||3||||||Israeli Opposition Agrees to a Government That Will Oust Netanyahu|||以色列反對派同意組成將推翻納坦雅胡的政府
