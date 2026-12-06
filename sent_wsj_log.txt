@@ -636,3 +636,5 @@
 2026-12-05T22:45:32+00:00|||DUP|||c23e2535b758f52d6b86ea548f0451e0|||3||||||Anthropic and OpenAI Tighten Access to Research After Encryption Threat|||發現加密漏洞疑慮後，Anthropic 與 OpenAI 收緊研究存取權限
 2026-12-06T00:45:28+00:00|||JUNK|||f6401abcc952d363f14ea9fbb59e7015|||||||||10 of the Best Wealth Management Firms: Well-Known Fiduciary Investment Companies to Consider|||
 2026-12-06T00:45:28+00:00|||PASS|||138b6f5e914669674d4b8b112cd1ee19|||3||||||Did Warren Buffett Say It? Take Our Quiz|||巴菲特說過這句話嗎？來做個測驗
+2026-12-06T01:15:02+00:00|||PASS|||67f6d344911bcd4104c8f00b263ef4b9|||1-2||||||The Hardest Financial Decision in Retirement Isn't Your Portfolio. It's Your House.|||
+2026-12-06T01:15:02+00:00|||PASS|||a6da27377a39245625f6d7b756617729|||1-2||||||How Stephen Miller Learned to Bend the Government Bureaucracy to His Will|||
