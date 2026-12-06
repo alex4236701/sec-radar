@@ -669,3 +669,9 @@
 2026-12-06T19:45:30+00:00|||PASS|||693cdbad0b252d97cb30e920c6d00ff4|||1-2||||||Supreme Court Confronts One of Trump's Sharpest Deportation Tools|||
 2026-12-06T19:45:30+00:00|||PASS|||0869e4dcfdd2b117d431ec0d25be5bc4|||1-2||||||Five Democrats to Watch in the Race to Succeed Schumer as Leader|||
 2026-12-06T19:45:30+00:00|||PASS|||407def5d4190a105c48151f59c5986ce|||3||||||Israeli Opposition Agrees to a Government That Will Oust Netanyahu|||以色列反對派同意組成將推翻納坦雅胡的政府
+2026-12-06T20:45:30+00:00|||JUNK|||62ad1c6cb6db06184f0478ae2ceb76ff|||||||||Opinion | Congress Can Deliver Affordable Electricity|||
+2026-12-06T20:45:30+00:00|||JUNK|||3715d2c1c7bbd73090c4688de1cb4731|||||||||Opinion | Germany Reverts to Appeasing Moscow|||
+2026-12-06T20:45:30+00:00|||JUNK|||27d479b34ffe628fc6fb9bbe952757a7|||||||||Opinion | The Oracle Knew How to Pivot|||
+2026-12-06T20:45:30+00:00|||PASS|||159864251ae73c50da60dfd6c63023b3|||1-2||||||Democratic Governors Mingle—and Prepare to Battle in Presidential Primary|||
+2026-12-06T20:45:30+00:00|||PASS|||b86abbedfccacc31923c8573c78f12b9|||3||||||CIA Director Says Putin Doesn't Want Peace in Ukraine for Now, Despite Trump Hopes|||中情局局長：普丁暫時不想結束烏克蘭戰爭，與川普期待相左
+2026-12-06T20:45:30+00:00|||PASS|||ad0b28ca45bc7670d6bdd29565e84aa0|||3||||||Israeli Opposition Agrees to Form Government That Will Oust Netanyahu|||以色列在野黨同意組成政府，將推翻內唐亞胡
