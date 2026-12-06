@@ -675,3 +675,5 @@
 2026-12-06T20:45:30+00:00|||PASS|||159864251ae73c50da60dfd6c63023b3|||1-2||||||Democratic Governors Mingle—and Prepare to Battle in Presidential Primary|||
 2026-12-06T20:45:30+00:00|||PASS|||b86abbedfccacc31923c8573c78f12b9|||3||||||CIA Director Says Putin Doesn't Want Peace in Ukraine for Now, Despite Trump Hopes|||中情局局長：普丁暫時不想結束烏克蘭戰爭，與川普期待相左
 2026-12-06T20:45:30+00:00|||PASS|||ad0b28ca45bc7670d6bdd29565e84aa0|||3||||||Israeli Opposition Agrees to Form Government That Will Oust Netanyahu|||以色列在野黨同意組成政府，將推翻內唐亞胡
+2026-12-06T21:45:30+00:00|||JUNK|||67c9fa2a44d5e625b6771d6e955e22d0|||||||||Opinion | The Trump Crypto Crash|||
+2026-12-06T21:45:30+00:00|||JUNK|||76b2d9d381db065d1f59b7428e42dd3d|||||||||Opinion | A Race to the Bottom at the U.N.|||
