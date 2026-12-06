@@ -664,3 +664,4 @@
 2026-12-06T17:45:30+00:00|||PASS|||502e33cf455b056029a9ffcd730b1d74|||3||||||Senate Democratic Leader Chuck Schumer Won't Run in 2028|||參議院民主黨領袖舒默宣布不競選2028年連任
 2026-12-06T17:45:30+00:00|||PASS|||71dbfd19ca9fa85e2a2d2af78adce248|||1-2||||||Social Security's Tax Cap Is Juicy Target for Democrats|||
 2026-12-06T18:14:45+00:00|||PASS|||e8babe5a53a821456cfcef15f1a6685e|||3||||||Eager Latin America Is a World Away From the Data-Center Backlash|||拉丁美洲熱情擁抱資料中心，與美國的反彈聲浪截然不同
+2026-12-06T18:45:32+00:00|||PASS|||28af295e1fc0fa65e03f4976182ec747|||3||||||An Upside-Down Lending Trap Is Punishing Apartment Investors|||倒掛式貸款陷阱正重創公寓投資人
