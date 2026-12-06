@@ -1030,3 +1030,7 @@
 2026-12-06T16:34:05+00:00|||SENT|||e5748ace5b481ec08fbf7ec95184b2ea|||BE|||Bloom Energy’s Potential $15 Billion Deal Highlights an Even Bigger Opportunity|||Bloom Energy 潛在 $15 Billion 交易凸顯更大商機
 2026-12-06T16:34:32+00:00|||PASS|||879d2013c0a32de49086049dbf865f27|||CRCL|||Circle (CRCL) Has a $41 Billion Payments Opportunity; Can It Reduce Its Reliance on Reserve Income?
 2026-12-06T18:33:39+00:00|||PASS|||02a3357dec3c1ca4953e7ccffac746e7|||SPCX|||Stock Market Today: Dow Ends Higher On Iran Deal Hopes; SpaceX Rockets 19% In Debut
+2026-12-06T19:31:00+00:00|||PASS|||a0624c9b204b97ba86567c246c8101ae|||AVGO|||Broadcom Could Swing $139 Billion In Value After Earnings
+2026-12-06T19:31:42+00:00|||PASS|||7b4b7e6b51374d293490933fd08fab35|||META|||Meta removes 1.5M Australian teen accounts as ban faces scrutiny (META:NASDAQ)
+2026-12-06T19:32:44+00:00|||PASS|||d7d9e1feed24240cf652191572d14efc|||CRWV|||Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build
+2026-12-06T19:33:23+00:00|||PASS|||9a9cb2d3e8652f60ff989b8b4f38dbe8|||SPCX|||SpaceX Spent $19.6 Billion in a Single Quarter. Here's What It's Buying.
