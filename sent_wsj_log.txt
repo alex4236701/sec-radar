@@ -634,3 +634,5 @@
 2026-12-05T21:45:27+00:00|||DUP|||38f9033eedab125533c06f62e6345040|||3||||||U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran|||美方調查伊朗附近 F-16 墜機是否為友軍誤擊
 2026-12-05T21:45:27+00:00|||SENT|||e6f211ca1d98df8135aeb0b48b7744e3|||4||||||Anthropic and OpenAI Lock Down Cryptographic Research After Fresh Findings|||Anthropic 與 OpenAI 在發現新研究結果後鎖定密碼學研究
 2026-12-05T22:45:32+00:00|||DUP|||c23e2535b758f52d6b86ea548f0451e0|||3||||||Anthropic and OpenAI Tighten Access to Research After Encryption Threat|||發現加密漏洞疑慮後，Anthropic 與 OpenAI 收緊研究存取權限
+2026-12-06T00:45:28+00:00|||JUNK|||f6401abcc952d363f14ea9fbb59e7015|||||||||10 of the Best Wealth Management Firms: Well-Known Fiduciary Investment Companies to Consider|||
+2026-12-06T00:45:28+00:00|||PASS|||138b6f5e914669674d4b8b112cd1ee19|||3||||||Did Warren Buffett Say It? Take Our Quiz|||巴菲特說過這句話嗎？來做個測驗
