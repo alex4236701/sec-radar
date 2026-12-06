@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-06",
- "pending": [
-  {
-   "fp": "4868a321da9b6087d1c087261781282b",
-   "title": "Why Jensen Huang's Affair Is Now an Accounting Nightmare for Nvidia",
-   "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
-   "time": "2026-12-06T10:30:00+00:00",
-   "summary": "Investors are looking for assurances that the chip maker’s historical numbers are still solid, and that its auditor stands behind them.",
-   "section": "市場",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 3,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利空",
-    "zh": "黃仁勳的醜聞為何成為輝達的會計夢魘",
-    "why": "投資人要求輝達保證歷史財報仍可靠，且查核簽證會計師須表態支持，財報可信度受質疑。",
-    "impact": "輝達及AI晶片供應鏈",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
