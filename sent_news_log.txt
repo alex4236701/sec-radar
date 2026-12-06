@@ -1,18 +1,4 @@
 @@HEARTBEAT|||2026-12-06|||2026-10-21T13:41:10+00:00
-2026-11-22T07:13:15+00:00|||PASS|||53ea020559d4df1cce5430014eb86635|||GOOGL|||Waymo Files Two Recalls After Robotaxis Entered Closed Lanes
-2026-11-22T07:13:47+00:00|||PASS|||8ee5806edab597db9a64013fa3ffe640|||MSFT|||Microsoft CEO Satya Nadella addresses buyout offered to about 60,000 employees
-2026-11-22T07:13:55+00:00|||SENT|||53771b5836e518f502cd46225deb5e77|||AMZN|||Amazon nearing $7.5B deal to buy AI start-up Decart: FT|||Amazon接近以$7.5B收購AI新創公司Decart：FT
-2026-11-22T07:14:02+00:00|||PASS|||5f0ad8d6b383e7fdc5dc0fab5a87423b|||TSLA|||Elon Musk's Net Worth Takes a $64 Billion Hit in a Day as Tesla and SpaceX Falter Amid AI Bubble Risks
-2026-11-22T07:14:05+00:00|||PASS|||d5f0028ead53d215e6ce058fb8c8ac97|||NVDA|||Nvidia faces US accounting probe amid deepening turmoil: media
-2026-11-22T07:14:06+00:00|||PASS|||de30230e238906e18b11cfa686264346|||NVDA|||Nvidia Stock Has Suffered $2.75 Trillion Wipeout as Charts Point to a Drop to $100
-2026-11-22T07:14:12+00:00|||SENT|||515ea3d8ff336366075f96b35a5df733|||NVDA|||Nvidia probe in California extends to potential criminal violations: Bloomberg|||Nvidia在加州的調查擴大至可能涉及刑事違規：Bloomberg
-2026-11-22T07:14:21+00:00|||PASS|||5aac3d291772134a7027276c52bb91ea|||TSM|||TSMC Sinks 20% in a Week on Nvidia Jitters and New US Chip Curbs on China. Time to Buy?
-2026-11-22T07:15:06+00:00|||PASS|||024b3e3933be9386f864c1545f5d4a24|||DELL|||Michael Dell's Net Worth Falls $88 Billion From Peak: Can Dell Earnings Turn the Tide?
-2026-11-22T07:15:24+00:00|||PASS|||fab41d1cd5dea3a45dcef5ac0c86f9c8|||PANW|||CrowdStrike-Zscaler Merger Could Make Cybersecurity Rival ‘More Formidable’ Against Palo Alto Networks, Says Jefferies
-2026-11-22T07:15:49+00:00|||PASS|||6a1c015a87b02c73e1aaefc915494e51|||SPCX|||Elon Musk's Net Worth Takes a $64 Billion Hit in a Day as Tesla and SpaceX Falter Amid AI Bubble Risks
-2026-11-22T07:15:53+00:00|||PASS|||fcc13bfcc3e8d2c739dd4605fa72c374|||SPCX|||SpaceX Is Paying Up to 8.36% on $44 Billion of Debt for Nvidia Chips
-2026-11-22T07:16:26+00:00|||PASS|||4d72f2c9b20f538855f2622a7822587d|||BE|||Should You Invest $1,000 in Bloom Energy Right Now?
-2026-11-22T07:16:38+00:00|||PASS|||1ebbc9b2bebc43f7c0879f020b0daaa1|||VST|||1 Compelling Reason to Buy Vistra Stock Before November Ends
 2026-11-22T16:31:55+00:00|||PASS|||3cf5182b9820f7a34b4a56bd7aa6e96c|||AMZN|||China-linked hackers used AI agents to exploit a MONAI Label zero-day, Amazon says
 2026-11-22T16:31:59+00:00|||PASS|||e266bd2510a2b12e25796154526ba75b|||META|||Mark Zuckerberg’s Meta Platforms Is Pouring Up to $145 Billion Into AI This Year. Investors Should Watch This 1 Number.
 2026-11-22T16:32:03+00:00|||PASS|||de5c744b86d89baed4acf2f1962a1749|||TSLA|||This Week in TSLA: Cybercab's Deliveries, SpaceX-Tesla Merger Talk, Model Y Without Steering Wheel and More
@@ -1037,3 +1023,11 @@
 2026-12-05T23:32:58+00:00|||SENT|||18e54c467c2e4b4989573154bdc954f3|||CRM|||Salesforce Q3 fiscal 2027 earnings|||Salesforce 2027 會計年度第三季財報
 2026-12-05T23:33:35+00:00|||SENT|||14bb7b811a0053c9d731dfcbcc626fef|||SPCX|||SpaceX Signs a GPU Lease for Up to $51.3 Billion in AI Chips|||SpaceX 簽下最高 $51.3 Billion 的 AI 晶片 GPU 租賃合約
 2026-12-05T23:34:06+00:00|||PASS|||78c8bfd559b35b3ba156d6e5a1ab2a24|||VST|||How Tariffs Could Reprice Vistra Stock And Other U.S. Utility Names
+2026-12-06T11:31:06+00:00|||PASS|||39f831d15230290e411240044bf059c5|||VSH|||Vishay Precision Group Inc. Advanced Charts | VPG
+2026-12-06T11:31:27+00:00|||PASS|||8ce0e3ff6d08029da9bdf6069fa47d28|||META|||Meta says Australia social media ban hit 1.5 million teen accounts in first year
+2026-12-06T11:31:29+00:00|||PASS|||22bbf6c35d7d30f33ffd91d0e868d1d3|||META|||Meta Says It Blocked 1.5 Million Teen Accounts Under Australia's Social Media Ban
+2026-12-06T11:31:41+00:00|||PASS|||86b17f504d05a4342e9734b26d217590|||TSLA|||Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says
+2026-12-06T11:32:24+00:00|||SENT|||169224cfdc80b87b7b884d243ae72ba8|||SKHY|||Trump’s 300% tariff threat piles pressure on Samsung, SK hynix|||Trump 的 300% 關稅威脅加重 Samsung、SK hynix 壓力
+2026-12-06T11:33:28+00:00|||PASS|||1f6235faf22590b430c4872a9710ae1f|||DDOG|||Datadog: A Great Time To Buy As Its Premium Crumbles
+2026-12-06T11:34:05+00:00|||SENT|||0cea650bcc36418273929b4e3af281f6|||SPCX|||SpaceX Is Leasing $51.3 Billion of Nvidia GPUs at 8.28%. Here’s the Rent It Has to Earn|||SpaceX 以 8.28% 租用 $51.3 billion 的 Nvidia GPU，這是它必須賺到的租金
+2026-12-06T11:34:08+00:00|||PASS|||f3ea9587fe949578bc75894ce819ad79|||SPCX|||Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says
