@@ -1116,3 +1116,18 @@
 2026-12-07T17:33:59+00:00|||PASS|||b40d021b04fd3a7e87885a88fe27d961|||SPCX|||Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger
 2026-12-07T17:34:21+00:00|||PASS|||e41816afdd09bc6fa0e4a6c5be57a3d2|||ROK|||Rockwell Automation Announces Collaboration with Fine Lady Bakeries to Modernize Manufacturing Operations
 2026-12-07T17:34:50+00:00|||PASS|||8e6e581d29d7597cd4898278ca99f5e9|||LLY|||Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments
+2026-12-07T18:30:51+00:00|||SENT|||cbfa2ea4ea63aa37c829eebe3bede4ed|||GOOGL|||Google Announces $17 Billion Georgia Data Center Investment|||Google 宣布在喬治亞州投資 $17 Billion 興建資料中心
+2026-12-07T18:30:56+00:00|||SENT|||b98816153c47d1f9d0869fd02656d584|||MU|||Micron Can Start Buying Back Up to $35 Billion of Stock on Wednesday|||Micron 週三起可開始回購最多 $35 Billion 的股票
+2026-12-07T18:31:29+00:00|||PASS|||6b8f3a7dc396a32052ffc445d40081a9|||AVGO|||Broadcom's $115B AI promise faces its biggest test yet
+2026-12-07T18:32:05+00:00|||PASS|||ded4b21bcb9f974872734949e05081ae|||TSLA|||Is the SpaceX, Tesla merger dead forever?
+2026-12-07T18:32:06+00:00|||PASS|||d6f035add21102c4b15828c15d82b55c|||TSLA|||Tesla, GM Supplier LG Energy Hits Reset After Cyberattack Halts Production
+2026-12-07T18:32:07+00:00|||PASS|||a26cd8ec08e2d0d27a8b8b0a4a94864e|||TSLA|||Even Elon Musk Can’t Beat the Stock Market: Inside the Collapsed Tesla-SpaceX Merger
+2026-12-07T18:32:15+00:00|||SENT|||cb91a2839dcee00208303e3e1435fd12|||NVDA|||Nvidia Made 'Secret Agreement' With China To Acquire Israeli Firm: CBS|||Nvidia 與中國達成「秘密協議」以收購以色列公司：CBS
+2026-12-07T18:32:19+00:00|||PASS|||e6b97651bf8106f28e92168569c65a2a|||AMD|||A Narrow Window Within Which To Buy AMD (NASDAQ:AMD)
+2026-12-07T18:33:20+00:00|||PASS|||8f4d2c3b3748c5d3d5cba301a487073d|||NBIS|||CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%
+2026-12-07T18:33:42+00:00|||PASS|||e84ec280a75407e769edf6f0cf333eb5|||VRNS|||Varonis Systems Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Varonis Systems, Inc. - VRNS
+2026-12-07T18:34:00+00:00|||PASS|||1714c8d7cf12dfa4f7ffde650ebb928c|||SPCX|||Is the SpaceX, Tesla merger dead forever?
+2026-12-07T18:34:01+00:00|||PASS|||1c86e83c8cc5073a45bd122d12f30899|||SPCX|||Even Elon Musk Can’t Beat the Stock Market: Inside the Collapsed Tesla-SpaceX Merger
+2026-12-07T18:34:24+00:00|||PASS|||92dbc21de8f06623b04eb8f35f6b284a|||ROK|||AI Processing Control Market Forecast to Grow from $4.04 Billion (2025) to $11.29 Billion by 2030, Profiling Siemens, ABB, Schneider Electric, Rockwell Automation & 19 Other Key Players
+2026-12-07T18:34:52+00:00|||SENT|||05e232b180eb9cd68005cf5322759090|||LLY|||Eli Lilly launches $30B buyback and raises dividend by 15%|||Eli Lilly 啟動 $30B 庫藏股並將股息調升 15%
+2026-12-07T18:34:57+00:00|||PASS|||8f4a70d43808f92f58083c9597003fc8|||ABBV|||Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE® Technology
