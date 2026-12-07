@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-07",
- "pending": [
-  {
-   "fp": "1fbeaf4d966717bdb37eda2120689f96",
-   "title": "Waymo's Robotaxi Rollout Is Losing Momentum",
-   "url": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-07T01:00:00+00:00",
-   "summary": "The suspension of highway service nationwide, a federal investigation and a Washington, D.C., setback show its technological and regulatory obstacles.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "GOOGL"
-   ],
-   "ai": {
-    "id": 3,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利空",
-    "zh": "Waymo 無人計程車擴張失去動能",
-    "why": "高速公路服務全國暫停、遭聯邦調查，並在華府受挫，技術與監管障礙浮現。",
-    "impact": "Alphabet（GOOGL）、自駕車與Tesla（TSLA）等相關族群",
-    "tickers": [
-     "GOOGL"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
