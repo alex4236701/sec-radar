@@ -758,3 +758,9 @@
 2026-12-07T14:45:40+00:00|||PASS|||521f470614ebd1141913e86c94a72c36|||3||||||New York Times Signs $330 Million Deal to Buy Letterboxd|||紐約時報以 3.3 億美元現金收購影迷社群 Letterboxd
 2026-12-07T14:45:40+00:00|||SENT|||2e3478ed69c86329f3dfca733f60f599|||4|||NVDA|||The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump's Truce|||對中強硬派藉輝達風波，考驗川普的貿易休兵
 2026-12-07T14:45:40+00:00|||SENT|||2412799ea84f354ef0dc1760f828c249|||4||||||Verizon Strikes $8 Billion in Deals to Expand Broadband Reach, 5G Coverage|||威瑞森砍下 80 億美元交易，收購 Fidium 與 Array 擴張寬頻與 5G
+2026-12-07T15:45:32+00:00|||JUNK|||1b923d5bd01d57a61bccb0ca9e412dc6|||||||||Stocks Mixed, Tesla Shares Slide After SpaceX Merger Talks End|||
+2026-12-07T15:45:32+00:00|||JUNK|||826abf3ff6e62f393b09477784003dc5|||||||||Natural Gas Falls as Traders Evaluate Weather Outlook|||
+2026-12-07T15:45:32+00:00|||DUP|||dee1131c4f5e727c0238b4078ab0e1d0|||3|||CRWV|||CoreWeave Secures Financing to Fund Backlog Through 2027|||CoreWeave 取得融資，資金可支撐訂單積壓至 2027 年
+2026-12-07T15:45:32+00:00|||PASS|||fcc6144a7b589a61bb3975450353e682|||3||||||Gold Remains Above $3,800 an Ounce, With Fed Meeting in Focus|||金價守穩每盎司 3,800 美元上方，市場聚焦聯準會會議
+2026-12-07T15:45:32+00:00|||PASS|||0e03d95147aa93779c048bad57c5c269|||1-2||||||U.S. Employment Trends Index Rose in November, Conference Board Says|||
+2026-12-07T15:45:32+00:00|||PASS|||63c025f8070dbb828f8f2baab84e71a4|||3||||||Dollar Expected to Lose Steam|||市場預期聯準會升息，但美元利差支撐正在減弱
