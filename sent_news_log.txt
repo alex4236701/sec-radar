@@ -1053,3 +1053,5 @@
 2026-12-07T05:31:48+00:00|||SENT|||4d10ecd6f4e4e2db4a5df336bdcd8dc0|||NVDA|||FBI Launches Foreign Agent Probe Into Alice Huang After Nvidia CEO Jensen Huang Acknowledged Affair In Co|||FBI 對 Alice Huang 展開外國代理人調查，起因是 Nvidia 執行長 Jensen Huang 在 Co 承認婚外情（標題截斷）
 2026-12-07T05:31:56+00:00|||SENT|||e3f51012aa5b4a68610e8f9710f7545d|||NVDA|||[News] NVIDIA Probes Taiwan Shipments: AI Server Reportedly Freeze in 5 Markets, Foxconn, Wistron Largely Shielded|||[News] NVIDIA 調查台灣出貨：AI 伺服器據報在 5 個市場凍結，Foxconn、Wistron 大致未受波及
 2026-12-07T05:33:02+00:00|||PASS|||e7ab3a2f673a649f428c5f683400eb86|||ORCL|||ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors
+2026-12-07T06:31:39+00:00|||PASS|||4c865dc308d8f7dff8b4e5bcf60441de|||AMZN|||Saltware Breach Exposes Customer AWS Accounts to Unauthorized Access
+2026-12-07T06:32:42+00:00|||PASS|||976d1fdd07c65ec15a62245ad16a5574|||AAOI|||Applied Optoelectronics: $2.2 Billion Locked In, And I'm Buying (NASDAQ:AAOI)
