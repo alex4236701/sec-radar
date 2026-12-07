@@ -1055,3 +1055,5 @@
 2026-12-07T05:33:02+00:00|||PASS|||e7ab3a2f673a649f428c5f683400eb86|||ORCL|||ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors
 2026-12-07T06:31:39+00:00|||PASS|||4c865dc308d8f7dff8b4e5bcf60441de|||AMZN|||Saltware Breach Exposes Customer AWS Accounts to Unauthorized Access
 2026-12-07T06:32:42+00:00|||PASS|||976d1fdd07c65ec15a62245ad16a5574|||AAOI|||Applied Optoelectronics: $2.2 Billion Locked In, And I'm Buying (NASDAQ:AAOI)
+2026-12-07T07:31:40+00:00|||SENT|||7e87b039d95bd5db79dab360166a74b4|||NVDA|||NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw — CEO Jensen Huang Faces Another Congressional Hearing|||南韓雲端遭駭事件被連結到 GPU 瑕疵，NVDA 下滑；執行長 Jensen Huang 將再面對一場國會聽證
+2026-12-07T07:32:12+00:00|||SENT|||4869c1c62186684031d71d60b2969d8a|||SKHY|||[News] China Weighs 3D NAND Bonding Tech Export Curbs, Potentially Affecting Samsung, SK hynix’s YMTC Patent Deals|||[News] 中國評估對 3D NAND bonding 技術實施出口限制，可能影響 Samsung、SK hynix 與 YMTC 的專利協議
