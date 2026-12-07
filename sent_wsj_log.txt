@@ -770,3 +770,7 @@
 2026-12-07T16:45:32+00:00|||SENT|||4c9edccff8382908fa0711fcb5a96ba9|||4||||||The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim|||1.8兆美元公寓貸款問題釀首起銀行倒閉：印第安納州一家近60億美元資產的銀行因公寓貸款曝險過高而倒閉
 2026-12-07T17:45:32+00:00|||JUNK|||d10d7390f8700196148078fa3bf96936|||||||||Opinion | Giving 10% Isn't a New Idea|||
 2026-12-07T17:45:32+00:00|||JUNK|||a1a19fe1cf34bed00795867afab34514|||||||||Opinion | Is It Reasonable to Hope for a Rebuilt Gaza?|||
+2026-12-07T18:45:30+00:00|||PASS|||b3be7e3f56a8fcf8294570a9040f1719|||3||||||California Lawmakers Seek to Embed Safety Auditors in AI Companies|||加州議員擬在AI公司內派駐安全稽核人員
+2026-12-07T18:45:30+00:00|||PASS|||a59c5e54d2f29795be20b9a18b51da66|||1-2||||||Why Shoppers Are Suddenly Flocking Back to Gap|||
+2026-12-07T18:45:30+00:00|||PASS|||ec432276f3ef1a633a6227acdf1316f3|||3||||||Congressional Democrats Ramp Up Scrutiny of Elon Musk and Data Centers|||國會民主黨加強審查馬斯克與資料中心
+2026-12-07T18:45:30+00:00|||PASS|||47fb6e35967a72d22593986203c1b550|||1-2|||SPCX,TSLA|||Without Tesla, SpaceX Is on Its Own Dime|||
