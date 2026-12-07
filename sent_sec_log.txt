@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-07
-@@AI|||2026-12-07|||0
+@@AI|||2026-12-07|||1
 0001950047-26-010805|||2026-11-07|||SENT|||OUST|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1816581/000195004726010805/xsl144X01/primary_doc.xml
 0001104659-26-124038|||2026-11-07|||SKIP|||NVTS|||4
 0000950103-26-017123|||2026-11-07|||SKIP|||META|||4
@@ -1494,3 +1494,4 @@
 0001422849-26-000218|||2026-12-05|||DIGEST|||QNT|||SCHEDULE 13G/A 13G 修正：Capital World Investors，持股 2.60%（已降到 5% 以下）|||https://www.sec.gov/Archives/edgar/data/2110105/000142284926000218/xslSCHEDULE_13G_X02/primary_doc.xml
 0001628280-26-077526|||2026-12-05|||SKIP|||VRNS|||4
 0001560814-26-000022|||2026-12-05|||SKIP|||IONQ|||4
+0001628280-26-077532|||2026-12-07|||SENT|||TSLA|||留意｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm
