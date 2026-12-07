@@ -1134,3 +1134,15 @@
 2026-12-07T19:35:22+00:00|||SENT|||a8640aac84b91e4554a9df629eb606a1|||ORCL|||Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype|||訴訟指控 Larry Ellison 與 Safra Catz 以 AI 炒作 Oracle 股價
 2026-12-07T20:31:44+00:00|||PASS|||4432d2510ab7f55fe32946b0d2814215|||TSLA|||Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says ‘The Bid That Carried This Stock Is Gone’
 2026-12-07T20:34:10+00:00|||PASS|||c26691367aae47f41d53308801ef6cd5|||DUK|||How to buy Duke Blue Devils Holiday Bowl tickets
+2026-12-07T21:31:41+00:00|||PASS|||279418e068755f7af9d91f79b96a9fd3|||TSLA|||SpaceX-Tesla Merger Fails to Launch
+2026-12-07T21:31:42+00:00|||PASS|||7e3a03d6ec3755d040d0f686846c28fc|||TSLA|||Watch The SpaceX-Tesla Merger Never Made Sense
+2026-12-07T21:31:42+00:00|||PASS|||29f42e1be37acb10a4e20867f0b6ab9b|||TSLA|||Watch Tesla-SpaceX Merger Collapse Leaves Investors at Crossroads
+2026-12-07T21:31:48+00:00|||PASS|||70caca71c2eabc06bfcef182fa8d31d5|||NVDA|||Nvidia's 'secret agreement,' shareholder lawsuit send stock lower
+2026-12-07T21:31:49+00:00|||PASS|||39057db624678c14895bcda37154cb95|||NVDA|||Cerebras Stock Plummets After Nvidia Filing Delay, NHN Cloud Security Breach
+2026-12-07T21:31:53+00:00|||PASS|||18bf180194e1ecacd27bf55be3677063|||MRVL|||Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It
+2026-12-07T21:32:42+00:00|||PASS|||09fc01de96751afe2316988b45d45048|||LITE|||Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It
+2026-12-07T21:33:43+00:00|||PASS|||8e5a680d15b460be3ac7198b82652155|||SPCX|||SpaceX-Tesla Merger Fails to Launch
+2026-12-07T21:33:43+00:00|||PASS|||a4bd760bdfe81838a147afea7c0adb02|||SPCX|||Watch Tesla-SpaceX Merger Collapse Leaves Investors at Crossroads
+2026-12-07T21:33:45+00:00|||PASS|||d6a8af26bf745cd8f39f80359a6dbb1b|||SPCX|||SpaceX-Tesla Merger Called Off: Time To Buy Both (NASDAQ:SPCX)
+2026-12-07T21:34:07+00:00|||PASS|||e142f5deb81b53714fea5a0b480c1ccf|||ETN|||Dana Stockholders Approve Combination with Eaton's Mobility Business
+2026-12-07T21:34:23+00:00|||PASS|||d7500d5d6584fdfa3e3c62c191cf9a98|||DUK|||How to buy North Carolina Tar Heels Duke's Mayo Bowl tickets
