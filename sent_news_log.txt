@@ -1093,3 +1093,15 @@
 2026-12-07T15:33:38+00:00|||PASS|||f008431bffb354186175c6168f12a8bf|||NBIS|||Nebius Soars As Bigger Loss Tops Views, Revenue Beats
 2026-12-07T15:34:16+00:00|||PASS|||7e890f80160a7b8f3fe2bec4ab9e0709|||SPCX|||Wall Street falls as Tesla drops 8% after ending SpaceX acquisition talks (SPX:)
 2026-12-07T15:35:01+00:00|||PASS|||3951b92913083bf0f11ab99c85654def|||HOOD|||Optimum Launches Signal, Bringing Institutional Speed to Trading Firms of All Sizes, on Hyperliquid and Robinhood
+2026-12-07T16:30:48+00:00|||PASS|||131ffb44a68e5f47cbcb29f4f037b261|||GOOGL|||Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries
+2026-12-07T16:30:51+00:00|||PASS|||49587c40f1be6e423aaa0f2a0f6cc3fb|||MU|||Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall — city hasn't recognized new cross-site union despite profit-share agreement with workers
+2026-12-07T16:31:37+00:00|||PASS|||526a34d1f8954192e10442a315ddf07f|||GEV|||GE Vernova Secures Contract to Supply Three Gas Turbines for 150 MW Canadian Power Project
+2026-12-07T16:31:52+00:00|||PASS|||45b58a6abe7712582391ebba5f57cae9|||NVDA|||Nvidia stock key levels to watch as DOJ probe extends the selloff
+2026-12-07T16:31:53+00:00|||PASS|||5a05e31c4160338b76d319c057eecadb|||NVDA|||Nvidia Stock Falls Below $140: Is Now the Time to Buy?
+2026-12-07T16:32:17+00:00|||PASS|||01724a5c3028ec4977b3a80e25b5809d|||INTC|||Ex-Intel CEO learned after resignation that leaders need 'time to reflect'
+2026-12-07T16:33:10+00:00|||PASS|||05171160eb0d496613b8451c3ca57266|||ORCL|||Quantinuum Rises Amid First Post-IPO Earnings Report, Oracle System Sale
+2026-12-07T16:33:17+00:00|||SENT|||793fd86faf931a63f4e792960980469a|||CRWV|||CoreWeave Sells $3.7 Billion in Equity, Collects $1.5 Billion in Added Customer Prepayments|||CoreWeave 出售 $3.7 Billion 股權，並額外收取 $1.5 Billion 客戶預付款
+2026-12-07T16:33:26+00:00|||SENT|||0551e6c24e62b31e3b76c62f78cdbac0|||CRWV|||CoreWeave’s Founders Sold $3.3 Billion of Stock. Jim Chanos Calls Its Profitable-Deals Pitch “a Contradiction”|||CoreWeave 創辦人出售 $3.3 Billion 股票，Jim Chanos 稱其「交易有獲利」的說法「自相矛盾」
+2026-12-07T16:34:06+00:00|||PASS|||c8117683481abc3ef9073180ccb928f3|||SPCX|||No Deal: What’s Next For Tesla After Dropping The SpaceX Merger (NASDAQ:TSLA)
+2026-12-07T16:34:08+00:00|||PASS|||84a2544bc1f1502ebafa642a5958e970|||PL|||Planet Labs Ahead of Q3 Earnings: How to Approach the Stock Now?
+2026-12-07T16:34:50+00:00|||SENT|||00f4f5320edb9bba7f06b697df3d1b1a|||QNT|||Quantinuum Rises Amid First Post-IPO Earnings Report, Oracle System Sale|||Quantinuum 在上市後首份財報與 Oracle 系統銷售消息帶動下上漲
