@@ -6,5 +6,21 @@
   "text": "S-3ASR 大型公司例行貨架登記（自動生效，真正發行時另有 424B 申報）",
   "ticker": "CRWV",
   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077535/coreweave-sx3asr.htm"
+ },
+ {
+  "date": "2026-12-07",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：DelSanto Anne（董事），270 股（佔總股數 0.001%），約 $57,629，依 03/13/2026 採用的 10b5-1 售股計畫",
+  "ticker": "AEIS",
+  "url": "https://www.sec.gov/Archives/edgar/data/927003/000195917326008613/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-07",
+  "form": "SCHEDULE 13G/A",
+  "holding": false,
+  "text": "13G 修正：FMR LLC，持股 1.70%（已降到 5% 以下）",
+  "ticker": "GLXY",
+  "url": "https://www.sec.gov/Archives/edgar/data/1859392/000031506626003001/xslSCHEDULE_13G_X02/primary_doc.xml"
  }
 ]
