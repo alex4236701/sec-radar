@@ -1105,3 +1105,14 @@
 2026-12-07T16:34:06+00:00|||PASS|||c8117683481abc3ef9073180ccb928f3|||SPCX|||No Deal: What’s Next For Tesla After Dropping The SpaceX Merger (NASDAQ:TSLA)
 2026-12-07T16:34:08+00:00|||PASS|||84a2544bc1f1502ebafa642a5958e970|||PL|||Planet Labs Ahead of Q3 Earnings: How to Approach the Stock Now?
 2026-12-07T16:34:50+00:00|||SENT|||00f4f5320edb9bba7f06b697df3d1b1a|||QNT|||Quantinuum Rises Amid First Post-IPO Earnings Report, Oracle System Sale|||Quantinuum 在上市後首份財報與 Oracle 系統銷售消息帶動下上漲
+2026-12-07T17:31:34+00:00|||PASS|||ec2f6055185cb81616fda71c98462141|||AAPL|||Apple maneuvers in wallet lawsuit
+2026-12-07T17:31:37+00:00|||PASS|||bac5a4b62ff4f034c7a19177c05017ef|||TSLA|||Don't count out the SpaceX-Tesla merger
+2026-12-07T17:31:39+00:00|||PASS|||d21976261cb60809727e4c3bc3d4ec30|||TSLA|||Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger
+2026-12-07T17:33:12+00:00|||PASS|||b9e841a501cbbab4f822137996eccb77|||ORCL|||I've Been Buying Oracle Despite Fears Over Its $300 Billion OpenAI Deal (NYSE:ORCL)
+2026-12-07T17:33:14+00:00|||PASS|||8afff6ecb7baa3a8d6930e212764a31a|||ORCL|||Oracle Stock Climbs After Quantum Partnership, Layoffs Report
+2026-12-07T17:33:34+00:00|||PASS|||1ec92801ada9f23678856d7534c74d85|||OKTA|||Okta Q3 Earnings Call Details Spending Plans After Record Deals
+2026-12-07T17:33:55+00:00|||PASS|||00cbcc5ea980e95df4c39eb870f53f45|||SPCX|||Don't count out the SpaceX-Tesla merger
+2026-12-07T17:33:57+00:00|||PASS|||3f9a6d26059ae8bb23ea245ac2d882dd|||SPCX|||Tesla’s SpaceX Escape Pod Fails to Launch Despite Musk Support
+2026-12-07T17:33:59+00:00|||PASS|||b40d021b04fd3a7e87885a88fe27d961|||SPCX|||Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger
+2026-12-07T17:34:21+00:00|||PASS|||e41816afdd09bc6fa0e4a6c5be57a3d2|||ROK|||Rockwell Automation Announces Collaboration with Fine Lady Bakeries to Modernize Manufacturing Operations
+2026-12-07T17:34:50+00:00|||PASS|||8e6e581d29d7597cd4898278ca99f5e9|||LLY|||Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments
