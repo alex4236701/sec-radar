@@ -1,23 +1,4 @@
 @@HEARTBEAT|||2026-12-07|||2026-10-21T13:41:10+00:00
-2026-11-23T09:30:32+00:00|||PASS|||8b33a21e98f4b99109a01dd6b7a25f75|||AMKR|||ASE, SPIL to overtake Amkor in 2027 as server CPUs shift beyond TSMC CoWoS
-2026-11-23T09:30:52+00:00|||PASS|||fe59608b995e4cde2cb24c7e2435d448|||RDW|||ICW0.MU interactive stock chart | RDW Fds-RDW Next Gen.E.M.Eq.FdA stock
-2026-11-23T09:30:57+00:00|||PASS|||0ee4c95f347956919f408aa9ff03b267|||MSFT|||Microsoft Outage and FAA Ground Stop Are 'Just the Opening Chapter' Top Cyber Expert Says as AI Gives Hackers a 'Negative Seven Days' Head Start
-2026-11-23T09:31:06+00:00|||PASS|||712ef7af40ae28255b0a295254a506c8|||TSLA|||Tesla Model Y's Full Self-Driving Stops Dead at Green Light, Owner Forced To Accelerate Through Intersection
-2026-11-23T09:31:09+00:00|||PASS|||aca48f7fc7784607d3c95322ab89a4f4|||NVDA|||Anthropic Stock Trend, Jensen Huang’s Potential Return As Nvidia CEO And Dell’s Q4 Results To Keep Tech Investors Busy This Week
-2026-11-23T09:31:10+00:00|||PASS|||9d37e6b9a721bdc2a24415d9168493b8|||NVDA|||Trump calls for Nvidia to rehire Jensen Huang amid China probe (NVDA:NASDAQ)
-2026-11-23T09:31:14+00:00|||SENT|||d73ebf063d29f8de76b8a1f4c374d90b|||NVDA|||US seeks answers on Nvidia's sale of chips to China, Bessent says|||Bessent稱美國要求Nvidia說明對中國銷售晶片一事
-2026-11-23T09:31:19+00:00|||PASS|||d4856f68514f7cd0e853a0ff0f698a2a|||MRVL|||Marvell Technology and Lumentum Selloff Raises Questions Over Pending Merger
-2026-11-23T09:31:30+00:00|||PASS|||97577929edbbc35a3c07840545205d3d|||QCOM|||Qualcomm’s Diversification Gamble Is Paying Off, As New Estimates Show It Has Built An $8 Billion Automotive Chip Business To Lead The Industry In 2027
-2026-11-23T09:31:34+00:00|||PASS|||6be9283c90a347aab03a03028555f17c|||INTC|||Exclusive: Could An “AI Nose” Have Stopped Intel’s $600 Million Israel Fab Disaster? Inside The $9 Million Bet By Ainos To Give Chip Factories a Sense of Smell
-2026-11-23T09:31:50+00:00|||PASS|||f5a7a2e718b8bbce7cbff7b29eff3e52|||SKHY|||Trinity Fab in talks to use SK Hynix's EUV tools
-2026-11-23T09:32:22+00:00|||PASS|||04ee3cd8243c5cbd56209c7bd064bc60|||ENTG|||Entegris and Kioxia Expand Collaboration on 3D NAND Materials Development
-2026-11-23T09:32:28+00:00|||PASS|||2862d3e4858fefa583e77cac93892b5a|||LITE|||Marvell Technology and Lumentum Selloff Raises Questions Over Pending Merger
-2026-11-23T09:32:43+00:00|||PASS|||17abd3ab217ba36781d7357d535bb41b|||DELL|||Anthropic Stock Trend, Jensen Huang’s Potential Return As Nvidia CEO And Dell’s Q4 Results To Keep Tech Investors Busy This Week
-2026-11-23T09:32:44+00:00|||PASS|||feb2d7c656e24e72eae498d7f6dda5fd|||DELL|||Dell Could Swing $25.2 Billion After Earnings
-2026-11-23T09:32:49+00:00|||PASS|||2d604a5e261025d4c9b217ac693f9f92|||ORCL|||Billionaire David Tepper’s Appaloosa Opened a $172 Million Stake in Oracle
-2026-11-23T09:32:52+00:00|||PASS|||a51c6eecdd6d36e283622d4f55901ea4|||CRWV|||CoreWeave (CRWV) Stock Gets An AI Demand Jolt From A Record $81.3 Billion IPO
-2026-11-23T09:33:07+00:00|||SENT|||250fb620b277c301c578deedb5cad413|||PANW|||Palo Alto Networks' Q1 FY2027 Revenue Rises 39%, Operating Profit Falls 69%|||Palo Alto Networks FY2027第一季營收上升39%，營業利潤下跌69%
-2026-11-23T09:33:11+00:00|||PASS|||22b1c61d14089bbcca377ab1dcb0761e|||ZS|||CrowdStrike-Zscaler Acquisition Talks Reported: 5 Things To Know
 2026-11-24T00:07:30+00:00|||PASS|||899dc5a49cedde742262e11f9169d4a8|||AVGO|||Is Broadcom Stock's Drop A Chance To Buy?
 2026-11-24T00:07:36+00:00|||PASS|||d62a3f7b885ec3a3f653ce21ab7d063f|||FCEL|||FuelCell Energy approves 2027 long-term incentive plan for executive officers By Investing.com
 2026-11-24T00:07:42+00:00|||PASS|||cdca9a9e2be5e8c48e77cff3965ae97a|||RRX|||Regal Rexnord Corp. (RRX): Demand Outlook Intact Despite Near-Term Pressures
@@ -1061,3 +1042,5 @@
 2026-12-07T08:31:54+00:00|||PASS|||f77f707a83e8b2c2bfa18ca530ceef5e|||QCOM|||Qualcomm acquires Taiwan eye-tracking startup Ganzin to expand XR portfolio
 2026-12-07T08:34:45+00:00|||PASS|||40d8af70efb37a643cf13f8c7c40ccad|||CVS|||CVS Group names Paul Kenward as new CEO By Investing.com
 2026-12-07T08:34:46+00:00|||PASS|||def012f5f6b91c422f39685c9991d12a|||CVS|||CVS Group appoints ABF Sugar boss Paul Kenward as new chief executive
+2026-12-07T09:32:09+00:00|||PASS|||d6ddf7d3ce8fc38e3d65fb43825b8971|||TSLA|||Here's What Tesla Shares Could Be Worth After a SpaceX Merger
+2026-12-07T09:33:13+00:00|||PASS|||872193c2953dcf812e6a72b3568863f2|||CRM|||Phillip Securities upgrades Salesforce stock rating to Buy on AI growth
