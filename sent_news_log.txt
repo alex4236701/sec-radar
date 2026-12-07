@@ -1045,3 +1045,5 @@
 2026-12-07T02:31:21+00:00|||PASS|||39faa98a9788ec486ba9c8a1979eef63|||QCOM|||Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion
 2026-12-07T02:31:52+00:00|||PASS|||6263843844137a2ad9624c2acff5f088|||TSM|||Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion
 2026-12-07T02:34:14+00:00|||PASS|||3560d4e1ee464e8778dc06677d4c2be8|||ABBV|||AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win
+2026-12-07T03:32:03+00:00|||PASS|||82050e12e3d7126774dc4fe0986fcaec|||TSLA|||Germany's carmakers under siege from Tesla, China and US tariffs on home soil
+2026-12-07T03:33:18+00:00|||SENT|||2ead4261ebabfe4eb48a8896ee7aa15d|||CRWV|||CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion|||CoreWeave 為 AI 擴張定價 $4.3 billion 以 GPU 擔保的貸款
