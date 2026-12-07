@@ -723,3 +723,10 @@
 2026-12-07T10:45:30+00:00|||PASS|||0b7669fb8b4905b6c103604eeb476d2b|||3||||||Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed|||上任六個月，華許仍難說服各界接受他對聯準會的願景
 2026-12-07T10:45:30+00:00|||SENT|||ed61b9a7742e676cab1b942e6e104723|||4||||||Treasury Yields Broadly Stable Ahead of Fed Meeting; Eurozone Yields Mixed|||聯準會會議前美國公債殖利率大致持穩，市場預期聯準會將升息
 2026-12-07T10:45:30+00:00|||SENT|||c399260a7c79e080f73cbacce853fc7e|||4||||||Now six months on the job, Fed Chairman Kevin Warsh is dealing with skepticism from other central-bank officials over his strategy of saying less|||華許上任六個月，少說話的溝通策略遭其他央行官員質疑
+2026-12-07T11:45:31+00:00|||PASS|||8694d291a6a6604595492601be2e49f5|||3||||||The Walls Protecting Bitcoin Are Starting to Crumble|||保護比特幣的防線開始瓦解
+2026-12-07T11:45:31+00:00|||PASS|||f4547be159d93f6204cac7030d95593e|||1-2|||NVDA|||Nvidia Raised Doubts but Bayer Shows Flat Structures Work|||
+2026-12-07T11:45:31+00:00|||PASS|||05aa3f87ddb35646988022e1458a4bfe|||1-2||||||Nonstop Stock Trading Is Hazardous to Your Wealth|||
+2026-12-07T11:45:31+00:00|||PASS|||31d323b6b7afc7911abd32a74993a004|||1-2||||||Trump's Cabinet Keeps Contradicting Him on Russia and Putin|||
+2026-12-07T11:45:31+00:00|||DUP|||b0077ee4a62794af13ba22a87fa17836|||4|||NVDA|||Nvidia Shares Extend Losses as Accounts, Huang Future in Focus|||輝達股價盤後續跌，投資人關注帳目與黃仁勳未來去留
+2026-12-07T11:45:31+00:00|||PASS|||ed6370558a70831f0f6f38bf7b62e2f0|||1-2||||||Weighing U.S. Jobs Data and the Labor Supply|||
+2026-12-07T11:45:31+00:00|||PASS|||b53c1ffb4f7ff53f775f5e76596bb6d0|||3||||||Eurozone Economy Continues Resilient Streak Despite Headwinds From Iran War|||歐元區經濟在伊朗戰爭逆風下仍具韌性

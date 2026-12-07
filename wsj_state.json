@@ -1,4 +1,31 @@
 {
  "heartbeat": "2026-12-07",
- "pending": []
+ "pending": [
+  {
+   "fp": "ccd588ff7cc7f0319a7d52fac1074241",
+   "title": "Alphabet's Wing Drone-Delivery Service Expands Partnership With DoorDash",
+   "url": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-07T11:00:00+00:00",
+   "summary": "The companies are locked in an intensifying competition to deliver food, groceries and other items in ever-shorter times",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "GOOGL"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 3,
+    "dup": false,
+    "category": "公司",
+    "direction": "利多",
+    "zh": "Alphabet 旗下 Wing 無人機外送擴大與 DoorDash 合作",
+    "why": "無人機外送競爭升溫，Alphabet 新業務布局再下一城。",
+    "impact": "受惠：GOOGL、DASH；競爭：AMZN、WMT",
+    "tickers": [
+     "GOOGL",
+     "DASH"
+    ]
+   }
+  }
+ ]
 }
