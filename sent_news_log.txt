@@ -1132,3 +1132,5 @@
 2026-12-07T18:34:52+00:00|||SENT|||05e232b180eb9cd68005cf5322759090|||LLY|||Eli Lilly launches $30B buyback and raises dividend by 15%|||Eli Lilly 啟動 $30B 庫藏股並將股息調升 15%
 2026-12-07T18:34:57+00:00|||PASS|||8f4a70d43808f92f58083c9597003fc8|||ABBV|||Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE® Technology
 2026-12-07T19:35:22+00:00|||SENT|||a8640aac84b91e4554a9df629eb606a1|||ORCL|||Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype|||訴訟指控 Larry Ellison 與 Safra Catz 以 AI 炒作 Oracle 股價
+2026-12-07T20:31:44+00:00|||PASS|||4432d2510ab7f55fe32946b0d2814215|||TSLA|||Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says ‘The Bid That Carried This Stock Is Gone’
+2026-12-07T20:34:10+00:00|||PASS|||c26691367aae47f41d53308801ef6cd5|||DUK|||How to buy Duke Blue Devils Holiday Bowl tickets
