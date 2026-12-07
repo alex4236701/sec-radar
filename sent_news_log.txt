@@ -1050,3 +1050,6 @@
 2026-12-07T04:31:50+00:00|||PASS|||fbc1715813a0f38d914519d7473d07c6|||NVDA|||Taiex plunges more than 2,000 points amid Nvidia probe, new trading rules
 2026-12-07T04:32:21+00:00|||PASS|||e1141173c8ce9efa0d58f44d7d9fb9db|||SKHY|||SK Hynix scraps plan for Solidigm's US$45 billion chip plant in New York
 2026-12-07T04:32:23+00:00|||PASS|||bab1358ac0f5ea573c66ae3c0bc68099|||SKHY|||CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started
+2026-12-07T05:31:48+00:00|||SENT|||4d10ecd6f4e4e2db4a5df336bdcd8dc0|||NVDA|||FBI Launches Foreign Agent Probe Into Alice Huang After Nvidia CEO Jensen Huang Acknowledged Affair In Co|||FBI 對 Alice Huang 展開外國代理人調查，起因是 Nvidia 執行長 Jensen Huang 在 Co 承認婚外情（標題截斷）
+2026-12-07T05:31:56+00:00|||SENT|||e3f51012aa5b4a68610e8f9710f7545d|||NVDA|||[News] NVIDIA Probes Taiwan Shipments: AI Server Reportedly Freeze in 5 Markets, Foxconn, Wistron Largely Shielded|||[News] NVIDIA 調查台灣出貨：AI 伺服器據報在 5 個市場凍結，Foxconn、Wistron 大致未受波及
+2026-12-07T05:33:02+00:00|||PASS|||e7ab3a2f673a649f428c5f683400eb86|||ORCL|||ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors
