@@ -790,3 +790,5 @@
 2026-12-07T22:45:29+00:00|||PASS|||9300d74544985d7da0081140b48e7718|||3||||||AT&T Anticipates Customer Growth in Fourth Quarter|||AT&T預期第四季客戶成長，後付費手機淨增約40萬
 2026-12-07T22:45:29+00:00|||DUP|||5c7971646ef86bec4ca7e101d59eee31|||4|||SPCX,TSLA|||The Tesla-SpaceX Merger Is Put on Ice|||特斯拉與SpaceX合併案暫時擱置
 2026-12-07T22:45:29+00:00|||SENT|||50bd8bbbfac0548389a2c9bbc18f7f3e|||4||||||Toll Bros. Says Rising Rates Weighed Further on Housing Demand|||Toll Brothers：利率上升進一步壓抑住宅需求
+2026-12-07T23:17:13+00:00|||JUNK|||eb7173e1e32debc7c05f75fdb05a5751|||||||||Opinion | Better Antibiotics Would Mean Big Profit for Big Pharma|||
+2026-12-07T23:17:13+00:00|||PASS|||d3f187d7df0ed80d482c27fccaa20069|||3||||||Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself|||收購破產醫院的業者自己也聲請破產
