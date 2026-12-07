@@ -749,3 +749,12 @@
 2026-12-07T13:45:29+00:00|||DUP|||ae86e16be9f5c53c0e1c06ce2db841d6|||4|||LLY|||Eli Lilly Says Retatrutide Beats Zepbound in Phase 3 Study|||禮來宣布 retatrutide 在第三期試驗中減重效果勝過 Zepbound
 2026-12-07T13:45:29+00:00|||DUP|||3c2aae299ca9b16ea1bf8e25ecf5066e|||5|||SPCX,TSLA|||SpaceX, Tesla Call Off Talks to Execute Largest Merger in History|||SpaceX 與特斯拉終止合併談判，無法談攏價格與條件
 2026-12-07T13:45:29+00:00|||PASS|||936eb5551378d48a60b58b1e41d0dc84|||1-2||||||Technology Is Enabling an Always-On Economy|||
+2026-12-07T14:45:40+00:00|||JUNK|||ad924ed53993375331688a99afbc301d|||||||||Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist|||
+2026-12-07T14:45:40+00:00|||JUNK|||029dbbde453fd8d6e5139630af7ff986|||||||||Treasury Yields Slip Ahead of Fed Meeting|||
+2026-12-07T14:45:40+00:00|||PASS|||8336a824850a5a1a4a3e6e843b8e6db2|||1-2||||||New York Gov. Hochul Calls for Higher Taxes to Pay for Universal Child Care|||
+2026-12-07T14:45:40+00:00|||DUP|||e4f455ec2209b22e222b7457dd8cd478|||3|||CRWV|||CoreWeave Seeks Nearly $3 Billion in Stock-and-Warrant Offering|||CoreWeave 尋求近 30 億美元股票加認股權證增資
+2026-12-07T14:45:40+00:00|||PASS|||6c21837ab8e87622521afc488610e2a3|||3||||||Global Ad Spending Surges 11% This Year, With AI and Commerce Fueling a Boom|||全球廣告支出今年大增 11%，AI 與電商推升榮景
+2026-12-07T14:45:40+00:00|||PASS|||f10f48cd0297daca1ed12f592ec83ff0|||1-2||||||Verizon Announces Two Deals Totaling $8 Billion to Expand Broadband Reach, Meet Demand|||
+2026-12-07T14:45:40+00:00|||PASS|||521f470614ebd1141913e86c94a72c36|||3||||||New York Times Signs $330 Million Deal to Buy Letterboxd|||紐約時報以 3.3 億美元現金收購影迷社群 Letterboxd
+2026-12-07T14:45:40+00:00|||SENT|||2e3478ed69c86329f3dfca733f60f599|||4|||NVDA|||The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump's Truce|||對中強硬派藉輝達風波，考驗川普的貿易休兵
+2026-12-07T14:45:40+00:00|||SENT|||2412799ea84f354ef0dc1760f828c249|||4||||||Verizon Strikes $8 Billion in Deals to Expand Broadband Reach, 5G Coverage|||威瑞森砍下 80 億美元交易，收購 Fidium 與 Array 擴張寬頻與 5G

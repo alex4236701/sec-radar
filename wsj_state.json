@@ -1,28 +1,4 @@
 {
  "heartbeat": "2026-12-07",
- "pending": [
-  {
-   "fp": "2e3478ed69c86329f3dfca733f60f599",
-   "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump's Truce",
-   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=rss_markets_main",
-   "time": "2026-12-07T12:41:00+00:00",
-   "summary": "Plus: The JPMorgan sexual assault lawsuit is having one problem after another; a third of everything is now made in China, a huge problem for everyone else.",
-   "section": "市場",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 11,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "留意",
-    "zh": "對中強硬派藉輝達風波，考驗川普的貿易休兵",
-    "why": "輝達晶片走私風波可能升高美中科技與貿易管制壓力，衝擊休戰局勢。",
-    "impact": "受影響：輝達、半導體族群、對中出口企業",
-    "tickers": []
-   }
-  }
- ]
+ "pending": []
 }
