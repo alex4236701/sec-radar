@@ -1047,3 +1047,6 @@
 2026-12-07T02:34:14+00:00|||PASS|||3560d4e1ee464e8778dc06677d4c2be8|||ABBV|||AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win
 2026-12-07T03:32:03+00:00|||PASS|||82050e12e3d7126774dc4fe0986fcaec|||TSLA|||Germany's carmakers under siege from Tesla, China and US tariffs on home soil
 2026-12-07T03:33:18+00:00|||SENT|||2ead4261ebabfe4eb48a8896ee7aa15d|||CRWV|||CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion|||CoreWeave 為 AI 擴張定價 $4.3 billion 以 GPU 擔保的貸款
+2026-12-07T04:31:50+00:00|||PASS|||fbc1715813a0f38d914519d7473d07c6|||NVDA|||Taiex plunges more than 2,000 points amid Nvidia probe, new trading rules
+2026-12-07T04:32:21+00:00|||PASS|||e1141173c8ce9efa0d58f44d7d9fb9db|||SKHY|||SK Hynix scraps plan for Solidigm's US$45 billion chip plant in New York
+2026-12-07T04:32:23+00:00|||PASS|||bab1358ac0f5ea573c66ae3c0bc68099|||SKHY|||CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started
