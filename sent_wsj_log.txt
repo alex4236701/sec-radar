@@ -711,3 +711,15 @@
 2026-12-07T08:55:43+00:00|||PASS|||6d9555f59070f70f1a3d60a5661f65b2|||3||||||LG Energy Partly Resumes Production After Cyberattack|||LG新能源遭網攻後，部分產線恢復運作
 2026-12-07T09:45:30+00:00|||PASS|||6723523b3296f49b36116704d3c3bbda|||3||||||Genmab Shares Drop After Delay to FDA Submission for Lymphoma Drug|||Genmab 淋巴瘤藥物送交 FDA 申請延後，股價下跌
 2026-12-07T09:45:30+00:00|||PASS|||0519e8f552f1eb112bdd55201f12ecdf|||3||||||EU Seeks European Growth With Merger Guidelines Revamp|||歐盟大幅修訂併購審查指引，更重視企業創新潛力
+2026-12-07T10:45:30+00:00|||JUNK|||cf638a811ae27eb151c0f6b3d484965c|||||||||Dollar Index Declines But Stabilizing Treasury Yields Provide Some Support|||
+2026-12-07T10:45:30+00:00|||JUNK|||bc245c9a5a17d0520b77e9be355437eb|||||||||U.S. Stock Indexes Steady as 23-Hour Trade Arrives|||
+2026-12-07T10:45:30+00:00|||JUNK|||8c34e21c81b63aa818b69083aa1295f9|||||||||Stock Market Today: Tech Stocks Dominate First Extended Trading Session|||
+2026-12-07T10:45:30+00:00|||PASS|||11479ff86361e6d0bcef2096e1677f26|||1-2||||||Eurozone Bond Yields Search for Direction, But French Yields Fall|||
+2026-12-07T10:45:30+00:00|||PASS|||59602443b3b83c4eb6fa2a7661886525|||3||||||German Factory Orders Tumbled in October|||德國 10 月工廠訂單大幅下滑，能源價格持續拖累復甦
+2026-12-07T10:45:30+00:00|||PASS|||15ef24324265d5d2fa662bf2f9c96777|||1-2||||||Standard Chartered Makes Progress in Restoring Disrupted Banking Services|||
+2026-12-07T10:45:30+00:00|||PASS|||1a1cfc7a0060aab9b673df4b29a3b5a4|||1-2||||||London's FTSE 100 Extends Gains, on Pace for Record|||
+2026-12-07T10:45:30+00:00|||PASS|||e6cbc4be31795ebbf33b7b486da04586|||3||||||Cybersecurity Stocks Have Their Own Vulnerabilities|||資安股也有自身弱點：競爭加劇、估值過高
+2026-12-07T10:45:30+00:00|||PASS|||3b6425eed9b78a82afb364629b3759a3|||1-2||||||Brits Confront a Future Without Their Beloved Guide to Society's Elite|||
+2026-12-07T10:45:30+00:00|||PASS|||0b7669fb8b4905b6c103604eeb476d2b|||3||||||Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed|||上任六個月，華許仍難說服各界接受他對聯準會的願景
+2026-12-07T10:45:30+00:00|||SENT|||ed61b9a7742e676cab1b942e6e104723|||4||||||Treasury Yields Broadly Stable Ahead of Fed Meeting; Eurozone Yields Mixed|||聯準會會議前美國公債殖利率大致持穩，市場預期聯準會將升息
+2026-12-07T10:45:30+00:00|||SENT|||c399260a7c79e080f73cbacce853fc7e|||4||||||Now six months on the job, Fed Chairman Kevin Warsh is dealing with skepticism from other central-bank officials over his strategy of saying less|||華許上任六個月，少說話的溝通策略遭其他央行官員質疑
