@@ -1084,3 +1084,12 @@
 2026-12-07T14:34:29+00:00|||PASS|||be5a8a2e97ee8ac9c9b00b072490919b|||IOT|||Sanjit Biswas, Samsara CEO: Fortt Knox Earnings
 2026-12-07T14:34:44+00:00|||PASS|||a3bc5c80357f3e69c88b46388411fe1c|||SPCX|||Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement
 2026-12-07T14:35:15+00:00|||SENT|||4d1722acd3d15c4cef397946a9fcc30e|||LEU|||Centrus Accelerates Uranium Enrichment Buildout, Targets Deployment of Cascades 13 Years Ahead of Schedule|||Centrus 加速鈾濃縮產能建置，目標比原定時程提前 13 年部署離心機串聯系統（cascades）
+2026-12-07T15:30:47+00:00|||PASS|||c6f2895b3b786fe077c5f51872ced83c|||GOOGL|||Brazilian Court Orders Google to Pay for AI Fake Doctor Channels
+2026-12-07T15:31:32+00:00|||PASS|||e89689a79752f97e683035399232db0b|||HON|||Brady Corporation earnings on deck as Honeywell deal takes center stage
+2026-12-07T15:32:37+00:00|||SENT|||81cd9507230174677d6d926c6de4d1fc|||PENG|||Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers|||Penguin Solutions 推出支援 CXL 的 DDR4 模組，協助解決 AI 資料中心的記憶體短缺
+2026-12-07T15:33:08+00:00|||SENT|||8f9550c2d93e64f4c93dc74759791bf4|||CSCO|||Cisco Avoids $2.6 Billion Patent Award as Justices Decline Case|||Cisco 免於 $2.6 Billion 專利賠償，最高法院拒絕受理案件
+2026-12-07T15:33:27+00:00|||PASS|||864bb01b8822a7cf2ec3bcf70e080f46|||ORCL|||Oracle Has Lofty AI Ambitions but a Potential $120 Billion Problem Hanging Over the Stock
+2026-12-07T15:33:33+00:00|||PASS|||7fdb54287778fffe38b80f7add8cfe19|||CRWV|||CoreWeave raises $9.5B+ via equity offering and term loan
+2026-12-07T15:33:38+00:00|||PASS|||f008431bffb354186175c6168f12a8bf|||NBIS|||Nebius Soars As Bigger Loss Tops Views, Revenue Beats
+2026-12-07T15:34:16+00:00|||PASS|||7e890f80160a7b8f3fe2bec4ab9e0709|||SPCX|||Wall Street falls as Tesla drops 8% after ending SpaceX acquisition talks (SPX:)
+2026-12-07T15:35:01+00:00|||PASS|||3951b92913083bf0f11ab99c85654def|||HOOD|||Optimum Launches Signal, Bringing Institutional Speed to Trading Firms of All Sizes, on Hyperliquid and Robinhood
