@@ -682,3 +682,8 @@
 2026-12-07T00:38:23+00:00|||PASS|||d41f63996bcd441ce0e1ea6af8f3c3f5|||3||||||A Wartime Middle East Is Learning the Limits of American Power|||戰時中東逐漸體認美國力量的極限
 2026-12-07T00:38:23+00:00|||PASS|||2d25bcdd09e2bbd7330920688635323f|||1-2||||||How Mike Waltz Fought His Way Back Into Trump's White House|||
 2026-12-07T00:38:23+00:00|||SENT|||17c6f7bcce01ae59884b9693587c80b2|||4||||||AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says|||WPP預測：AI推升2026年廣告成長至高於預期的11%
+2026-12-07T01:45:29+00:00|||JUNK|||fe28148c43e1a1288199089860483e99|||||||||Dollar's Further Gains Face a Higher Bar|||
+2026-12-07T01:45:29+00:00|||JUNK|||b601e266ae352deaaeb1c4ef0eb8353e|||||||||Gold Falls as Investors Assess Outlook for U.S. Monetary Policy|||
+2026-12-07T01:45:29+00:00|||PASS|||8fa4e75803f9b4aa1d6c33e38216c7bf|||1-2||||||Oil Flat; Risk-Off Tone Likely Weighing on Sentiment|||
+2026-12-07T01:45:29+00:00|||PASS|||a8d3989d9357b2367ed3a2a64a70db64|||1-2||||||Nikkei Rises 1.0%; Chip Stocks Lead Gains|||
+2026-12-07T01:45:29+00:00|||PASS|||1e0ee03843731587a47cbcca218a1fb6|||1-2||||||Euro Seen as Better Way to Bet on Yen's Recovery|||
