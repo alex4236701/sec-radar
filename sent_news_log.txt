@@ -1156,3 +1156,11 @@
 2026-12-07T22:33:56+00:00|||PASS|||7f96fdd2d72bc323319f4ee012682091|||SPCX|||Watch The SpaceX-Tesla Merger Never Made Sense
 2026-12-07T22:33:57+00:00|||PASS|||d87c882d2b43b175fe38302fd800ea5f|||SPCX|||Dear SpaceX Stock Fans, Mark Your Calendars for December 8. A $105 Billion Wild Card Comes Into Play Tomorrow.
 2026-12-07T22:34:20+00:00|||PASS|||4ff2c3c9cafb1466e2163b2dccd7773b|||ETN|||Dana prices $1.7B senior notes offering to fund Eaton merger
+2026-12-07T23:30:49+00:00|||SENT|||2b94cb91e2d26d7a048cf2bc176a375a|||GOOGL|||Brave Sues Google Over Alleged Antitrust Violations|||Brave 控告 Google 涉嫌違反反壟斷法
+2026-12-07T23:31:38+00:00|||PASS|||356470c88cd3823c192a7f38226ac6fa|||META|||Meta says Australia's under-16 ban cost it 1.5 million Instagram and Facebook accounts
+2026-12-07T23:31:41+00:00|||PASS|||43bdd9516089aca504c67dd9c26253d3|||TSLA|||The Tesla-SpaceX Merger Is Put on Ice
+2026-12-07T23:31:42+00:00|||PASS|||cc378d52ca510578fcf689b220aac7a2|||TSLA|||Stocks Drop Again on Monday, Dragged by Tesla's Failure to Merge With SpaceX and Nvidia's Continued Woes
+2026-12-07T23:31:42+00:00|||PASS|||cb6bd768888f8911560b850db8ef8da1|||TSLA|||Watch Tesla-SpaceX Merger Collapses, Nvidia Crisis Deepens
+2026-12-07T23:31:58+00:00|||SENT|||ac3d04039619e0861a5bf916827decef|||NVDA|||Nvidia investor sues board for damage caused by rehiring Huang|||Nvidia 投資人起訴董事會，指控重新聘回 Huang 造成損害
+2026-12-07T23:33:44+00:00|||PASS|||1f826672bb32af405f9a1f5502b1b0fa|||SPCX|||Watch Tesla-SpaceX Merger Collapses, Nvidia Crisis Deepens
+2026-12-07T23:34:16+00:00|||SENT|||1c32de45941973745b403cb2e1c0f2b2|||NRG|||NRG Energy discloses data breach exposing customer information|||NRG Energy 披露資料外洩，客戶資訊遭曝光
