@@ -774,3 +774,8 @@
 2026-12-07T18:45:30+00:00|||PASS|||a59c5e54d2f29795be20b9a18b51da66|||1-2||||||Why Shoppers Are Suddenly Flocking Back to Gap|||
 2026-12-07T18:45:30+00:00|||PASS|||ec432276f3ef1a633a6227acdf1316f3|||3||||||Congressional Democrats Ramp Up Scrutiny of Elon Musk and Data Centers|||國會民主黨加強審查馬斯克與資料中心
 2026-12-07T18:45:30+00:00|||PASS|||47fb6e35967a72d22593986203c1b550|||1-2|||SPCX,TSLA|||Without Tesla, SpaceX Is on Its Own Dime|||
+2026-12-07T19:45:39+00:00|||JUNK|||03c9c7d808bb726fb15e356ac98d005a|||||||||Opinion | If We Build It, Keep It Secret|||
+2026-12-07T19:45:39+00:00|||JUNK|||d77d6c27934ba65dd63448a807257fa4|||||||||The Best Deals Online Right Now|||
+2026-12-07T19:45:39+00:00|||JUNK|||10b33d4f6b51d96a36a58c83d8c2a51e|||||||||U.S. Treasury Yields Steady|||
+2026-12-07T19:45:39+00:00|||PASS|||51c1f30630612d5bcaa6fa815b1ce46c|||1-2||||||How Making a Simple Painkiller Became a Test of Europe's Industrial Might|||
+2026-12-07T19:45:39+00:00|||PASS|||14e19ecace123da06f903d384f396f73|||3||||||Trump Threatens to Pull Troops and Cut Foreign Aid If Government Shuts Down|||川普威脅若政府關門將撤軍並削減外援
