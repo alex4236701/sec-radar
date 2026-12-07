@@ -1042,3 +1042,6 @@
 2026-12-07T00:31:45+00:00|||PASS|||d0c6c98761f170814d6c0c2b67d274c7|||TSLA|||Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?
 2026-12-07T00:31:53+00:00|||SENT|||9d2b49600d1f28be29f5c762746365bd|||NVDA|||At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions — chips later found in AI drones and cruise missiles, Jetson chips discovered in wreckage|||至少 300 家公司繞過制裁，將 $108 million 的 Nvidia GPU 轉運至俄羅斯——晶片後來在 AI 無人機與巡航飛彈中被發現，殘骸中找到 Jetson 晶片
 2026-12-07T01:31:35+00:00|||PASS|||d08e9f2d32a883a6b061ad0567040063|||NVDA|||DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny (NVDA:NASDAQ)
+2026-12-07T02:31:21+00:00|||PASS|||39faa98a9788ec486ba9c8a1979eef63|||QCOM|||Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion
+2026-12-07T02:31:52+00:00|||PASS|||6263843844137a2ad9624c2acff5f088|||TSM|||Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion
+2026-12-07T02:34:14+00:00|||PASS|||3560d4e1ee464e8778dc06677d4c2be8|||ABBV|||AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win
