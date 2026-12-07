@@ -693,3 +693,6 @@
 2026-12-07T03:45:27+00:00|||PASS|||e2468282a1dee3ad70157e359df6feef|||1-2||||||Asian Currencies Mixed as Traders Digest U.S. Jobs Report|||
 2026-12-07T04:45:33+00:00|||JUNK|||bfb39382128d92ef54f064c5cf0be686|||||||||Asian Stocks Mixed as Wall Street Launches 23-Hour Trading|||
 2026-12-07T04:45:33+00:00|||PASS|||3450bf77f6479878afd529ec20e83f83|||3||||||Singapore Dollar Steady as Fed Decision in Focus|||聯準會決策在即，新加坡元走勢持穩
+2026-12-07T06:45:30+00:00|||PASS|||061ae26047281c0fc539d52a58aaadcc|||3||||||Standard Chartered Suffers Digital Banking Outages Amid Cybersecurity Upgrade|||渣打銀行升級資安後，多個市場的數位銀行服務中斷
+2026-12-07T06:45:30+00:00|||PASS|||9f2a5b59f6859521f7465afc2e4a79d3|||3||||||Arrival of Extended U.S. Trading Lands to Much Fanfare, Little Action in Asia|||美股延長交易時段登場，亞洲雷聲大雨點小
+2026-12-07T06:45:30+00:00|||SENT|||37011519789f1cc06cf7ec55640226b0|||4||||||U.S. 10-Year Treasury Yield Range Seen in Tight Range Around 5%|||美國10年期公債殖利率預期在5%附近窄幅震盪
