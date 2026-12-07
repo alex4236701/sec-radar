@@ -764,3 +764,7 @@
 2026-12-07T15:45:32+00:00|||PASS|||fcc6144a7b589a61bb3975450353e682|||3||||||Gold Remains Above $3,800 an Ounce, With Fed Meeting in Focus|||金價守穩每盎司 3,800 美元上方，市場聚焦聯準會會議
 2026-12-07T15:45:32+00:00|||PASS|||0e03d95147aa93779c048bad57c5c269|||1-2||||||U.S. Employment Trends Index Rose in November, Conference Board Says|||
 2026-12-07T15:45:32+00:00|||PASS|||63c025f8070dbb828f8f2baab84e71a4|||3||||||Dollar Expected to Lose Steam|||市場預期聯準會升息，但美元利差支撐正在減弱
+2026-12-07T16:45:32+00:00|||JUNK|||50f3ab7b417deebd885c68079279a1fb|||||||||Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End|||
+2026-12-07T16:45:32+00:00|||PASS|||14502f4ffa957a5d974ad8eb558bd7dd|||3||||||Energy Bill Divides Environmental and Industry Groups|||能源法案讓環保團體與產業團體意見分歧
+2026-12-07T16:45:32+00:00|||PASS|||8022bea8a5d6a8e831d6a83c64a23ab1|||1-2||||||Israeli Opposition Leader Gambles on a High-Stakes Vote to Oust Netanyahu|||
+2026-12-07T16:45:32+00:00|||SENT|||4c9edccff8382908fa0711fcb5a96ba9|||4||||||The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim|||1.8兆美元公寓貸款問題釀首起銀行倒閉：印第安納州一家近60億美元資產的銀行因公寓貸款曝險過高而倒閉
