@@ -22,5 +22,13 @@
   "text": "13G 修正：FMR LLC，持股 1.70%（已降到 5% 以下）",
   "ticker": "GLXY",
   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000031506626003001/xslSCHEDULE_13G_X02/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-07",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Taffe Norman P（高階主管），550 股（佔總股數 0.001%），約 $121,000，依 03/06/2026 採用的 10b5-1 售股計畫",
+  "ticker": "GNRC",
+  "url": "https://www.sec.gov/Archives/edgar/data/1474735/000195917326008617/xsl144X01/primary_doc.xml"
  }
 ]
