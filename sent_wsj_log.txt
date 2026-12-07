@@ -702,3 +702,7 @@
 2026-12-07T07:45:27+00:00|||PASS|||9470e86a9b552d6d6c1c5e3aedd05e61|||3||||||Germany Factory Orders Tumbled in October|||德國10月工廠訂單大幅下滑
 2026-12-07T07:45:27+00:00|||SENT|||15e6bfb270514868a226e69d12eb7909|||4||||||Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns|||新一輪攻擊再度引發中東供應疑慮，油價反彈
 2026-12-07T07:45:27+00:00|||SENT|||c85dfa48aa8667aba8d478d301023403|||4||||||LG Energy Solution Suspends Global Production After Suspected Cyberattack|||LG新能源疑遭網路攻擊，全球生產暫停
+2026-12-07T08:45:29+00:00|||JUNK|||5f2c046c358b7ed7bf7a5b9ad2fe228c|||||||||Bitcoin Rises as AI Companies Seek to Ease Encryption Fears|||
+2026-12-07T08:45:29+00:00|||PASS|||ccb6e91d5e98ee382aadbb9f4c79083b|||3||||||European Indexes Largely Fall as AI Stocks Weaken|||歐股多數收跌，AI 類股走弱
+2026-12-07T08:45:29+00:00|||PASS|||6abc105c528276fb33f12084ed380fa9|||1-2||||||Dollar Trades Flat as Investors Await Fed Rate Meeting This Week|||
+2026-12-07T08:45:29+00:00|||SENT|||b3af258fa43e78442123e1ef4f3fa058|||4||||||A Third of Everything Is Now Made in China. It's a Huge Problem for Everyone Else.|||全球三分之一製造品出自中國，各國工廠承受擠壓
