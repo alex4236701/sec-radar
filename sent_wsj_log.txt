@@ -678,3 +678,7 @@
 2026-12-06T21:45:30+00:00|||JUNK|||67c9fa2a44d5e625b6771d6e955e22d0|||||||||Opinion | The Trump Crypto Crash|||
 2026-12-06T21:45:30+00:00|||JUNK|||76b2d9d381db065d1f59b7428e42dd3d|||||||||Opinion | A Race to the Bottom at the U.N.|||
 2026-12-06T22:45:40+00:00|||PASS|||596e833f4ccf2ce5f870a3c9e3aea27a|||3||||||U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz|||美方表示：荷莫茲海峽附近F-16遭友軍誤擊墜落
+2026-12-07T00:38:23+00:00|||PASS|||d14c7ac65dcecc08b0947135d664be2e|||3||||||Bitcoin's Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack|||比特幣支持者急於強化防禦，以因應AI驅動攻擊的疑慮
+2026-12-07T00:38:23+00:00|||PASS|||d41f63996bcd441ce0e1ea6af8f3c3f5|||3||||||A Wartime Middle East Is Learning the Limits of American Power|||戰時中東逐漸體認美國力量的極限
+2026-12-07T00:38:23+00:00|||PASS|||2d25bcdd09e2bbd7330920688635323f|||1-2||||||How Mike Waltz Fought His Way Back Into Trump's White House|||
+2026-12-07T00:38:23+00:00|||SENT|||17c6f7bcce01ae59884b9693587c80b2|||4||||||AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says|||WPP預測：AI推升2026年廣告成長至高於預期的11%
