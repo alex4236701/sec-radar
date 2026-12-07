@@ -709,3 +709,5 @@
 2026-12-07T08:55:43+00:00|||PASS|||0db4f9838310832fd2526925185fdc81|||1-2||||||European Gas Prices Fall on Higher U.S. Supplies|||
 2026-12-07T08:55:43+00:00|||PASS|||1cca7ce1fced475d68d75465006c7f59|||3||||||Gold Above $3,800 an Ounce Ahead of Fed Meeting|||聯準會會議前夕，金價突破每盎司3,800美元
 2026-12-07T08:55:43+00:00|||PASS|||6d9555f59070f70f1a3d60a5661f65b2|||3||||||LG Energy Partly Resumes Production After Cyberattack|||LG新能源遭網攻後，部分產線恢復運作
+2026-12-07T09:45:30+00:00|||PASS|||6723523b3296f49b36116704d3c3bbda|||3||||||Genmab Shares Drop After Delay to FDA Submission for Lymphoma Drug|||Genmab 淋巴瘤藥物送交 FDA 申請延後，股價下跌
+2026-12-07T09:45:30+00:00|||PASS|||0519e8f552f1eb112bdd55201f12ecdf|||3||||||EU Seeks European Growth With Merger Guidelines Revamp|||歐盟大幅修訂併購審查指引，更重視企業創新潛力
