@@ -1071,3 +1071,16 @@
 2026-12-07T13:34:56+00:00|||SENT|||2f7f2a7b849fbde5474d39a43b01676d|||APD|||Air Products and Chemicals (APD) Names A New CFO, Is The Stock Cheap Or Pricey?|||Air Products and Chemicals (APD) 任命新財務長，股價是便宜還是偏貴？
 2026-12-07T13:35:30+00:00|||PASS|||6aede3923a15da3ae08dedb09669b212|||LLY|||Eli Lilly Leverages $100 Billion GLP-1 Windfall for Pursuit of New Breakthroughs
 2026-12-07T13:35:42+00:00|||PASS|||993790e72f00f753fcbcdf87e535dbc0|||CVS|||CVS Group names Paul Kenward as new CEO
+2026-12-07T14:30:58+00:00|||PASS|||a684b4d0028c616ee55e6b1d96630887|||MU|||Micron Stock Falls. Why It's Not Getting a Boost From Buyback Hopes.
+2026-12-07T14:31:26+00:00|||SENT|||c11b4be4dbb3e14ac32187758150e18d|||VUZI|||Vuzix wins $2.7M U.S. Army contract for military waveguide tech|||Vuzix 贏得美國陸軍 $2.7M 軍用波導技術合約
+2026-12-07T14:32:16+00:00|||PASS|||5006ae4974d119f30bd00cf30fcdafe9|||TSLA|||Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement
+2026-12-07T14:32:18+00:00|||PASS|||35121431cb46dec30257536203fdfb2d|||TSLA|||Stock futures lower as Tesla drops 8% after ending SpaceX acquisition talks (SPX:)
+2026-12-07T14:32:28+00:00|||SENT|||22d32af30d50088347dd8a9d3f79ac39|||MRVL|||Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI Demand|||Lumentum 與 Marvell 為交易辯護，指出 $1 Billion 成本綜效與 AI 需求
+2026-12-07T14:32:35+00:00|||PASS|||b721744ac5e67b4dfadecaf29c2eee99|||INTC|||BEINCOURT Launches Modular Edge AI Platform for Courts, Running on HP Z Workstations, Powered by Intel
+2026-12-07T14:33:46+00:00|||PASS|||6f452733def475eec60c64021044f1b3|||CRWV|||CoreWeave Is Raising Another $3 Billion. Why the Market Isn’t Panicking This Time.
+2026-12-07T14:33:52+00:00|||SENT|||389e86ad87a7420cb1583139ba22b99f|||CRWV|||CoreWeave Seeks Nearly $3 Billion in Stock-and-Warrant Offering|||CoreWeave 尋求近 $3 billion 的股票加認股權證發行
+2026-12-07T14:33:57+00:00|||PASS|||e98d36de49944beb2b0b163c74d037c9|||CRWV|||CoreWeave raises $9.5B+ via equity offering and term loan By Investing.com
+2026-12-07T14:34:03+00:00|||SENT|||681479b45fe56446ca66176747d41b6a|||CRWV|||CoreWeave Announces the Pricing of a $3.0 Billion Equity Offering|||CoreWeave 宣布 $3.0 billion 股權發行定價
+2026-12-07T14:34:29+00:00|||PASS|||be5a8a2e97ee8ac9c9b00b072490919b|||IOT|||Sanjit Biswas, Samsara CEO: Fortt Knox Earnings
+2026-12-07T14:34:44+00:00|||PASS|||a3bc5c80357f3e69c88b46388411fe1c|||SPCX|||Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement
+2026-12-07T14:35:15+00:00|||SENT|||4d1722acd3d15c4cef397946a9fcc30e|||LEU|||Centrus Accelerates Uranium Enrichment Buildout, Targets Deployment of Cascades 13 Years Ahead of Schedule|||Centrus 加速鈾濃縮產能建置，目標比原定時程提前 13 年部署離心機串聯系統（cascades）
