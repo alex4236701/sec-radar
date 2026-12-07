@@ -1057,3 +1057,7 @@
 2026-12-07T06:32:42+00:00|||PASS|||976d1fdd07c65ec15a62245ad16a5574|||AAOI|||Applied Optoelectronics: $2.2 Billion Locked In, And I'm Buying (NASDAQ:AAOI)
 2026-12-07T07:31:40+00:00|||SENT|||7e87b039d95bd5db79dab360166a74b4|||NVDA|||NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw — CEO Jensen Huang Faces Another Congressional Hearing|||南韓雲端遭駭事件被連結到 GPU 瑕疵，NVDA 下滑；執行長 Jensen Huang 將再面對一場國會聽證
 2026-12-07T07:32:12+00:00|||SENT|||4869c1c62186684031d71d60b2969d8a|||SKHY|||[News] China Weighs 3D NAND Bonding Tech Export Curbs, Potentially Affecting Samsung, SK hynix’s YMTC Patent Deals|||[News] 中國評估對 3D NAND bonding 技術實施出口限制，可能影響 Samsung、SK hynix 與 YMTC 的專利協議
+2026-12-07T08:31:46+00:00|||PASS|||c95dc604791553e03c047e81b0884867|||TSLA|||Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack (GM:NASDAQ)
+2026-12-07T08:31:54+00:00|||PASS|||f77f707a83e8b2c2bfa18ca530ceef5e|||QCOM|||Qualcomm acquires Taiwan eye-tracking startup Ganzin to expand XR portfolio
+2026-12-07T08:34:45+00:00|||PASS|||40d8af70efb37a643cf13f8c7c40ccad|||CVS|||CVS Group names Paul Kenward as new CEO By Investing.com
+2026-12-07T08:34:46+00:00|||PASS|||def012f5f6b91c422f39685c9991d12a|||CVS|||CVS Group appoints ABF Sugar boss Paul Kenward as new chief executive
