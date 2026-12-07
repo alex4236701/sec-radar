@@ -1050,3 +1050,11 @@
 2026-12-07T11:33:43+00:00|||PASS|||ca1b05d0555fe4911d634a2bbd581116|||SPCX|||Here's What Tesla Shares Could Be Worth After a SpaceX Merger
 2026-12-07T11:34:10+00:00|||PASS|||6d0180295c20d86f3c97c88227a0955b|||CEG|||Is CEG Stock's Drop A Chance To Buy?
 2026-12-07T11:34:34+00:00|||SENT|||0404abba9c89d1ac7464c1d5719315c4|||LLY|||Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial|||Eli Lilly 新一代肥胖症藥物在直接對比的後期試驗中，減重效果首度勝過 Zepbound
+2026-12-07T12:31:28+00:00|||SENT|||c32e8e56e722e4f6e39f9202f9c03236|||TSLA|||Elon Musk's Tesla and SpaceX call off merger talks|||Elon Musk 的 Tesla 與 SpaceX 終止合併談判
+2026-12-07T12:31:30+00:00|||PASS|||bdf123a3998eeca02c2ab3b278aab84b|||TSLA|||Tesla, SpaceX won't merge after failing to agree to terms
+2026-12-07T12:31:32+00:00|||PASS|||5b95461da44d0de4b8ba70fccc616ede|||TSLA|||Tesla and SpaceX give up on their mega merger
+2026-12-07T12:32:27+00:00|||PASS|||e5a3498b9a538111dce4672f7ab2dc71|||ASML|||Dutch Trade Minister to Visit US to Stop ASML Export Curbs
+2026-12-07T12:34:02+00:00|||PASS|||9ad9c537b7f63ceb7eb16ae43dce9fd3|||SPCX|||Tesla, SpaceX won't merge after failing to agree to terms
+2026-12-07T12:34:02+00:00|||PASS|||1ca2b88b51c6a193a45677345f86efdc|||SPCX|||Tesla and SpaceX give up on their mega merger
+2026-12-07T12:34:50+00:00|||PASS|||c435d6cb22e6313b77e9db3d11bb6190|||LLY|||Eli Lilly Uses $100 Billion GLP-1 Windfall to Chase New Cures
+2026-12-07T12:34:51+00:00|||PASS|||9ae43df33c918115a78db882d5c53b83|||LLY|||Lilly's next-generation obesity drug tops its current best seller in head-to-head trial
