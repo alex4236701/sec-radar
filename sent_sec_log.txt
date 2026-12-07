@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-07
-@@AI|||2026-12-07|||4
+@@AI|||2026-12-07|||5
 0001950047-26-010805|||2026-11-07|||SENT|||OUST|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1816581/000195004726010805/xsl144X01/primary_doc.xml
 0001104659-26-124038|||2026-11-07|||SKIP|||NVTS|||4
 0000950103-26-017123|||2026-11-07|||SKIP|||META|||4
@@ -1507,3 +1507,5 @@
 0000059478-26-000127|||2026-12-07|||SENT|||LLY|||利多｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm
 0000080255-26-000747|||2026-12-07|||DIGEST|||ENTG|||SCHEDULE 13G/A 13G 修正：PRICE T ROWE ASSOCIATES INC /MD/，持股 10.40%|||https://www.sec.gov/Archives/edgar/data/1101302/000008025526000747/xslSCHEDULE_13G_X02/primary_doc.xml
 0001225208-26-009496|||2026-12-07|||SKIP|||WM|||4
+0001193125-26-489658|||2026-12-07|||SENT|||COHR|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm
+0001950047-26-011946|||2026-12-07|||DIGEST|||FROG|||144 Form 144 內部人預告賣股：BARRY ZWARENSTEIN（董事），1,250 股（佔總股數 0.001%），約 $148,438，依 11/25/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1800667/000195004726011946/xsl144X01/primary_doc.xml
