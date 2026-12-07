@@ -1131,3 +1131,4 @@
 2026-12-07T18:34:24+00:00|||PASS|||92dbc21de8f06623b04eb8f35f6b284a|||ROK|||AI Processing Control Market Forecast to Grow from $4.04 Billion (2025) to $11.29 Billion by 2030, Profiling Siemens, ABB, Schneider Electric, Rockwell Automation & 19 Other Key Players
 2026-12-07T18:34:52+00:00|||SENT|||05e232b180eb9cd68005cf5322759090|||LLY|||Eli Lilly launches $30B buyback and raises dividend by 15%|||Eli Lilly 啟動 $30B 庫藏股並將股息調升 15%
 2026-12-07T18:34:57+00:00|||PASS|||8f4a70d43808f92f58083c9597003fc8|||ABBV|||Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE® Technology
+2026-12-07T19:35:22+00:00|||SENT|||a8640aac84b91e4554a9df629eb606a1|||ORCL|||Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype|||訴訟指控 Larry Ellison 與 Safra Catz 以 AI 炒作 Oracle 股價
