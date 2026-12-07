@@ -38,5 +38,13 @@
   "text": "Form 144 內部人預告賣股：GARRETT MARK（董事），2,176 股（佔總股數 0.001%），約 $652,800",
   "ticker": "SNOW",
   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008620/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-07",
+  "form": "SCHEDULE 13G/A",
+  "holding": false,
+  "text": "13G 修正：PRICE T ROWE ASSOCIATES INC /MD/，持股 10.40%",
+  "ticker": "ENTG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1101302/000008025526000747/xslSCHEDULE_13G_X02/primary_doc.xml"
  }
 ]
