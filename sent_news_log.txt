@@ -1039,3 +1039,5 @@
 2026-12-06T20:31:55+00:00|||SENT|||6f1867034ee912bd406496d1f5ca0147|||NVDA|||No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says|||司法部長 Todd Blanche 表示沒有證據顯示 Huang、Nvidia 犯罪，但調查仍在繼續
 2026-12-06T21:32:08+00:00|||PASS|||4e00d587226c5775e45cf3da72670ace|||INTC|||Intel Raptor Lake Next “Core 2000” Desktop & Mobile CPU Family Leaks Out: Similar Specs, Same Architecture, Strengthened Against Instability
 2026-12-06T21:33:37+00:00|||PASS|||7ebfd7db3672687e5c9ea283bd850b74|||SPCX|||Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?
+2026-12-07T00:31:45+00:00|||PASS|||d0c6c98761f170814d6c0c2b67d274c7|||TSLA|||Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?
+2026-12-07T00:31:53+00:00|||SENT|||9d2b49600d1f28be29f5c762746365bd|||NVDA|||At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions — chips later found in AI drones and cruise missiles, Jetson chips discovered in wreckage|||至少 300 家公司繞過制裁，將 $108 million 的 Nvidia GPU 轉運至俄羅斯——晶片後來在 AI 無人機與巡航飛彈中被發現，殘骸中找到 Jetson 晶片
