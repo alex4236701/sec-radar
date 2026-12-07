@@ -742,3 +742,10 @@
 2026-12-07T12:45:33+00:00|||PASS|||6db1907e4a49f533ba3979b3524c1d8c|||3||||||Accenture Dismisses Americas CEO John Walsh Over Employee Relationship|||埃森哲因員工關係問題解僱美洲區執行長沃爾什
 2026-12-07T12:45:33+00:00|||DUP|||7f743af8a7e381769955b576bfd6874a|||4|||SPCX,TSLA|||SpaceX, Tesla Call Off Talks Toward Largest Merger in History|||SpaceX與特斯拉取消史上最大合併談判，特斯拉盤前下挫
 2026-12-07T12:45:33+00:00|||SENT|||ccd588ff7cc7f0319a7d52fac1074241|||3|||GOOGL|||Alphabet's Wing Drone-Delivery Service Expands Partnership With DoorDash|||Alphabet 旗下 Wing 無人機外送擴大與 DoorDash 合作
+2026-12-07T13:45:29+00:00|||JUNK|||c84b90108efda28b16a920947ff03dd6|||||||||Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns|||
+2026-12-07T13:45:29+00:00|||JUNK|||e7075ecf96f6fc1846a00a5a11622b55|||||||||U.S. Treasury, Eurozone Government Bond Yields Turn Lower|||
+2026-12-07T13:45:29+00:00|||JUNK|||46113c60fdb456fded40a0e6216c4767|||||||||Nasdaq Futures Fall as Nvidia, SpaceX Dominate First 23-Hour Trading Day|||
+2026-12-07T13:45:29+00:00|||PASS|||a9f93ef950227b4223591f512643ec18|||3||||||BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets|||英國央行與監管機構公布區塊鏈資產監管規劃，三年內建立代幣化規則
+2026-12-07T13:45:29+00:00|||DUP|||ae86e16be9f5c53c0e1c06ce2db841d6|||4|||LLY|||Eli Lilly Says Retatrutide Beats Zepbound in Phase 3 Study|||禮來宣布 retatrutide 在第三期試驗中減重效果勝過 Zepbound
+2026-12-07T13:45:29+00:00|||DUP|||3c2aae299ca9b16ea1bf8e25ecf5066e|||5|||SPCX,TSLA|||SpaceX, Tesla Call Off Talks to Execute Largest Merger in History|||SpaceX 與特斯拉終止合併談判，無法談攏價格與條件
+2026-12-07T13:45:29+00:00|||PASS|||936eb5551378d48a60b58b1e41d0dc84|||1-2||||||Technology Is Enabling an Always-On Economy|||
