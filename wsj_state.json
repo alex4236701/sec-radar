@@ -1,4 +1,30 @@
 {
- "heartbeat": "2026-12-07",
- "pending": []
+ "heartbeat": "2026-12-08",
+ "pending": [
+  {
+   "fp": "ae321a831494c9e7d8a71d283553b12b",
+   "title": "What Nvidia's Legal Chief Told Congress About the Jensen Huang Saga",
+   "url": "https://www.wsj.com/politics/policy/what-nvidias-legal-chief-told-congress-about-the-jensen-huang-saga-18090c58?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-07T22:11:00+00:00",
+   "summary": "Five takeaways from Tim Teter’s briefing with House lawmakers, including discussions with the Trump administration and what he knew about Alice Huang.",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 2,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "輝達法務長向國會說明黃仁勳風波：與川普政府的討論與對黃愛麗的了解",
+    "why": "輝達法務長對眾議員簡報，牽涉政府溝通與外國代理人調查，後續政治風險仍在擴大。",
+    "impact": "輝達及AI晶片供應鏈；NVDA",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }

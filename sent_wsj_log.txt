@@ -784,3 +784,9 @@
 2026-12-07T21:45:30+00:00|||JUNK|||21deca72a60533fc618ae115091aaa7e|||||||||U.S. Stocks Fall as Flight From Tech Continues|||
 2026-12-07T21:45:30+00:00|||PASS|||6ad5bc1a1abc7ec44662ede1dc2a0087|||3||||||Record-Breaking El Niño Unleashes Floods, Drought and Wildfires Across the Americas|||創紀錄聖嬰現象肆虐美洲，洪水、乾旱與野火齊發且尚未達高峰
 2026-12-07T21:45:30+00:00|||DUP|||35d793d1b3b40d40cdb4803c45e6284b|||4|||NVDA,SPCX,TSLA|||SpaceX-Tesla Merger Fails to Launch|||SpaceX 與特斯拉合併案告吹；輝達延遲申報後下跌，晶片股持續走弱
+2026-12-07T22:45:29+00:00|||JUNK|||c10409a2eac6791fa5fb747fcec5a79f|||||||||Opinion | Don't Mistake an Oil Shock for an Overheated Economy|||
+2026-12-07T22:45:29+00:00|||JUNK|||761b756438d139157021f4ee094ffa0e|||||||||Opinion | Bukele and the Failure of the Old Order|||
+2026-12-07T22:45:29+00:00|||JUNK|||338016373cd15dac6a76dbac19a59394|||||||||Opinion | Making Netflix Bail Out the BBC|||
+2026-12-07T22:45:29+00:00|||PASS|||9300d74544985d7da0081140b48e7718|||3||||||AT&T Anticipates Customer Growth in Fourth Quarter|||AT&T預期第四季客戶成長，後付費手機淨增約40萬
+2026-12-07T22:45:29+00:00|||DUP|||5c7971646ef86bec4ca7e101d59eee31|||4|||SPCX,TSLA|||The Tesla-SpaceX Merger Is Put on Ice|||特斯拉與SpaceX合併案暫時擱置
+2026-12-07T22:45:29+00:00|||SENT|||50bd8bbbfac0548389a2c9bbc18f7f3e|||4||||||Toll Bros. Says Rising Rates Weighed Further on Housing Demand|||Toll Brothers：利率上升進一步壓抑住宅需求
