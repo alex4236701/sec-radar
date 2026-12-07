@@ -1509,3 +1509,23 @@
 0001225208-26-009496|||2026-12-07|||SKIP|||WM|||4
 0001193125-26-489658|||2026-12-07|||SENT|||COHR|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm
 0001950047-26-011946|||2026-12-07|||DIGEST|||FROG|||144 Form 144 內部人預告賣股：BARRY ZWARENSTEIN（董事），1,250 股（佔總股數 0.001%），約 $148,438，依 11/25/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1800667/000195004726011946/xsl144X01/primary_doc.xml
+0001921094-26-001292|||2026-12-07|||DIGEST|||META|||144 Form 144 內部人預告賣股：Olivan Javier（高階主管），1,466 股（佔總股數 0.000%），約 $936,012，依 11/17/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1326801/000192109426001292/xsl144X01/primary_doc.xml
+0001950047-26-011959|||2026-12-07|||DIGEST|||TSLA|||144 Form 144 內部人預告賣股：VAIBHAV TANEJA（高階主管），2,898 股（佔總股數 0.000%），約 $1.06M|||https://www.sec.gov/Archives/edgar/data/1318605/000195004726011959/xsl144X01/primary_doc.xml
+0001921094-26-001293|||2026-12-07|||DIGEST|||NVDA|||144 Form 144 內部人預告賣股：Dabiri John（董事），439 股（佔總股數 0.000%），約 $56,947，依 12/10/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1045810/000192109426001293/xsl144X01/primary_doc.xml
+0001950047-26-011964|||2026-12-07|||DIGEST|||ICHR|||144 Form 144 內部人預告賣股：GREG SWYT（高階主管），1,379 股（佔總股數 0.004%），約 $37,412，依 02/26/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1652535/000195004726011964/xsl144X01/primary_doc.xml
+0001950047-26-011961|||2026-12-07|||DIGEST|||FROG|||144 Form 144 內部人預告賣股：YOSEPH SELA（董事），50,000 股（佔總股數 0.040%），約 $6.00M，依 09/07/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1800667/000195004726011961/xsl144X01/primary_doc.xml
+0001969223-26-001256|||2026-12-07|||DIGEST|||FROG|||144 Form 144 內部人預告賣股：Notman Tali（高階主管），18,784 股（佔總股數 0.015%），約 $2.23M，依 09/05/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1800667/000196922326001256/xsl144X01/primary_doc.xml
+0001950047-26-011979|||2026-12-07|||DIGEST|||FTNT|||144 Form 144 內部人預告賣股：Margrit Christiane Ohlgart（高階主管），43 股（佔總股數 0.000%），約 $7,665，依 06/10/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1262039/000195004726011979/xsl144X01/primary_doc.xml
+0001950047-26-011955|||2026-12-07|||DIGEST|||RBRK|||144 Form 144 內部人預告賣股：GREYLOCK MANAGEMENT CORPORATIONC/O DONALD A SULLIVAN &ADAM J AMERO（董事），748 股（佔總股數 0.000%），約 $83,105|||https://www.sec.gov/Archives/edgar/data/1943896/000195004726011955/xsl144X01/primary_doc.xml
+0001405026-26-000053|||2026-12-07|||SKIP|||BAND|||4
+0001193125-26-489673|||2026-12-07|||SKIP|||VSAT|||4
+0001123292-26-001617|||2026-12-07|||SKIP|||IRDM|||4
+0001123292-26-001616|||2026-12-07|||SKIP|||IRDM|||4
+0001123292-26-001615|||2026-12-07|||SKIP|||IRDM|||4
+0001123292-26-001614|||2026-12-07|||SKIP|||IRDM|||4
+0001123292-26-001613|||2026-12-07|||SKIP|||IRDM|||4
+0001921094-26-001295|||2026-12-07|||DIGEST|||ROK|||144 Form 144 內部人預告賣股：MILLER JOHN M（高階主管），3,161 股（佔總股數 0.003%），約 $1.24M，依 08/28/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1024478/000192109426001295/xsl144X01/primary_doc.xml
+0001921094-26-001294|||2026-12-07|||DIGEST|||ROK|||144 Form 144 內部人預告賣股：House Rebecca W（高階主管），417 股（佔總股數 0.000%），約 $163,877，依 08/31/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1024478/000192109426001294/xsl144X01/primary_doc.xml
+0002108589-26-000029|||2026-12-07|||SKIP|||HOOD|||4
+0001959173-26-008650|||2026-12-07|||DIGEST|||TMO|||144 Form 144 內部人預告賣股：CASPER MARC N（高階主管、董事），9,720 股（佔總股數 0.003%），約 $6.88M，依 04/27/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/97745/000195917326008650/xsl144X01/primary_doc.xml
+0000097745-26-000186|||2026-12-07|||SKIP|||TMO|||4
