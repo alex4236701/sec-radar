@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-08",
- "pending": [
-  {
-   "fp": "ca39fc06e4108e328c97a80d3fa53a25",
-   "title": "How Jensen Huang and His Top Lawyer Differed in Their Testimony",
-   "url": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-08T03:24:00+00:00",
-   "summary": "Nvidia General Counsel Tim Teter and his boss diverged at times on key questions about Megaspeed and other matters raised by Congress.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 4,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利空",
-    "zh": "黃仁勳與首席法務長在國會證詞出現分歧，涉及Megaspeed等問題",
-    "why": "兩人在關鍵問題上說法不一，可能加深國會對輝達的調查與監管壓力。",
-    "impact": "NVDA、AI 晶片族群",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
