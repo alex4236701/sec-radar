@@ -1,13 +1,3 @@
-2026-12-01T21:45:41+00:00|||JUNK|||0f220abd13d2bfbfb99711c13f0c2a82|||||||||U.S. Natural Gas Futures Gain on Colder Weather Forecasts|||
-2026-12-01T21:45:41+00:00|||JUNK|||2c2f006e81552dfd5c1d7d3b00ae0ae7|||||||||Oil Futures Gain as Market Adds Back Middle East Risk Premium|||
-2026-12-01T21:45:41+00:00|||JUNK|||6b7eb8348e3e1c25f3bdce635fe5a755|||||||||U.S. Stocks Rise on Continued AI Strength|||
-2026-12-01T21:45:41+00:00|||JUNK|||656afab9d82a7a44515c57c7ea718cbf|||||||||Treasury Yields Rise Ahead of Expected Decline in Jobs|||
-2026-12-01T21:45:41+00:00|||JUNK|||b27f6d11a96d30409e97f511a5efb698|||||||||Jensen Speaks|||
-2026-12-01T21:45:41+00:00|||PASS|||1190b895f0b04d499b0c78f20c59f429|||3||||||Americans Are More Exposed to the Stock Market Than Ever Before|||美國人持有股市的比重創歷史新高
-2026-12-01T21:45:41+00:00|||PASS|||5aa0312a685327aa00025f4739b3629d|||3||||||MTU Aero Engines Sees Revenue Surging by 2030 on Aviation, Defense Demand|||MTU航空發動機預期2030年前營收大幅成長，受航空與國防需求帶動
-2026-12-01T21:45:41+00:00|||PASS|||a9047439b1e01f5a9896a3ae38676c48|||3||||||These Technical Measures Warned of Stock Market Whiplash|||這些技術指標早已預警股市劇烈震盪
-2026-12-01T21:45:41+00:00|||DUP|||4224afa7e21ccb81ad852b140f6e9f3a|||4|||OKTA|||Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up|||Okta營收成長、AI產品放量，上調財測
-2026-12-01T21:45:41+00:00|||SENT|||dc542d3199b452c333f724142ce40d5c|||4||||||OpenAI's IPO Countdown Clock Is Ticking|||OpenAI的IPO倒數計時已經啟動
 2026-12-01T22:45:30+00:00|||JUNK|||5e5bb41cb7bdb0fb530d7c207635386e|||||||||Auto & Transport Roundup: Market Talk|||
 2026-12-01T22:45:30+00:00|||JUNK|||a10c66d9b6c3e7498f8ad370b793e464|||||||||Opinion | Trump Makes a Strategic Play for Central Asia|||
 2026-12-01T22:45:30+00:00|||JUNK|||523a41f5620c9237d1038264ce434b64|||||||||Opinion | Iran Beats a Woman for Singing|||
@@ -837,3 +827,11 @@
 2026-12-08T20:50:55+00:00|||JUNK|||0b212d1fe76cb0b5f0b1f75774a2aec4|||||||||Best High-Yield Savings Accounts of December 2026: Up to 5.00%|||
 2026-12-08T20:50:55+00:00|||JUNK|||aa14aec3186d0ba968fb83c7a1774206|||||||||Current Home Equity Loan Rates|||
 2026-12-08T20:50:55+00:00|||JUNK|||cb0d7771182b167f78b029d2d2fbcb4d|||||||||Stock Futures Jump as AI Trade Set for Rebound|||
+2026-12-08T21:45:29+00:00|||JUNK|||d82216c10613ef943c98f5563dec012b|||||||||Opinion | Why Do CEOs Keep Lining Up for Congress's Dunk Tank?|||
+2026-12-08T21:45:29+00:00|||PASS|||b59283b79be973ebce0147c067a4b6fe|||1-2||||||Trend Colder Lifts Natural Gas|||
+2026-12-08T21:45:29+00:00|||PASS|||4cae075059066367e06f3acde99bc0a8|||3||||||Crude Oil Snaps 3-Day Losing Streak|||原油結束三日連跌，中東攻擊增加推升油價
+2026-12-08T21:45:29+00:00|||PASS|||c6214b7cb319f1a999fbfee225fe7dc4|||1-2||||||How AOC Blew the 2028 Democratic Race Wide Open|||
+2026-12-08T21:45:29+00:00|||PASS|||315deb4cdf8c1c5905f08e11f7e7cbdb|||1-2||||||U.S. Stocks Up Ahead of Fed Decision|||
+2026-12-08T21:45:29+00:00|||PASS|||2d245718b268c4c94ca0e6a013e8eea3|||1-2||||||Comex Gold Settles 0.34% Higher at $3771.10|||
+2026-12-08T21:45:29+00:00|||PASS|||abf0274b466f9524e5ec62a9f0a80a90|||1-2||||||A California Mansion With a Moat and 1,000-Square-Foot Closet Asks $135 Million|||
+2026-12-08T21:45:29+00:00|||PASS|||9a47e4e53347f9e12a9738a45033239e|||1-2||||||Markets Waver As Fed Decision Looms|||
