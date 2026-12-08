@@ -825,3 +825,6 @@
 2026-12-08T06:45:39+00:00|||JUNK|||ee9f05bc955ddb19fc1474388737a7af|||||||||Logistics Industry - Latest News and Analysis|||
 2026-12-08T06:45:39+00:00|||JUNK|||b045c9e640676eb4b90d3e0175d1dfa4|||||||||Asian Stocks Broadly Gain, Shrugging off Wall Street Losses|||
 2026-12-08T06:45:39+00:00|||PASS|||ea38f222ead02ff4d4486912f74887a7|||3||||||Euro on Track to Keep Weakening Against The Dollar|||歐元兌美元料延續走弱趨勢
+2026-12-08T07:45:33+00:00|||PASS|||2b77ef6af3bf5316f11c6022861b838b|||3||||||Thyssenkrupp Slips to Net Loss Despite Flat Sales|||蒂森克虜伯雖銷售持平，全年轉為淨虧損
+2026-12-08T07:45:33+00:00|||PASS|||9ca68be56889d71de57638aa1cd6da28|||1-2||||||U.S. Treasury Yields Little Changed as Market Ponders Fed's Rate Path Beyond Expected Hike|||
+2026-12-08T07:45:33+00:00|||PASS|||2e39c70ce925602e9c2d6f5d22a285df|||1-2||||||Dollar Might Be Open to Pullbacks as Fed Looms|||
