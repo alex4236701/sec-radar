@@ -1184,3 +1184,8 @@
 2026-12-08T19:32:59+00:00|||PASS|||b12ade9495b702fa96d8d9ec07c41f6a|||DELL|||TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix
 2026-12-08T19:33:45+00:00|||PASS|||c61983e211a8cdced60abac86dc245d5|||SPCX|||SpaceX: The Tesla Merger Drama Is Over, The Lock-Up Saga Continues (NASDAQ:SPCX)
 2026-12-08T19:34:51+00:00|||SENT|||2f4235b803a2b0996d9e3eeb70e6f780|||APP|||AppLovin shares volatile after Culper Research short report|||AppLovin 股價在 Culper Research 做空報告發布後劇烈波動
+2026-12-08T20:31:13+00:00|||PASS|||904d28b76e9584d5a5fa604cf0b7a37c|||AMZN|||Amazon rolls out delivery robots again for deliveries to Texas customers
+2026-12-08T20:31:16+00:00|||PASS|||cc9065e7d4ca57121ce4b0db39a1361f|||META|||Meta Removed 1.5 Million Accounts Under Australia’s Teen Ban – Yet Kids Are Still Slipping Past Age Checks With Make-Up Tricks
+2026-12-08T20:31:20+00:00|||PASS|||fb4260e75bb9d83a7b805749ae1a80b6|||TSLA|||SpaceX: The Tesla Merger Drama Is Over, The Lock-Up Saga Continues (NASDAQ:SPCX)
+2026-12-08T20:33:03+00:00|||PASS|||e3c3bef9457a37970c2d3f7ec85dc080|||ORCL|||Oracle CEO on Layoffs and the Roles AI Is Creating
+2026-12-08T20:34:52+00:00|||PASS|||62e3531ddb03cb88455d4ad6cf2418b3|||APP|||AppLovin Stock Climbs Despite Short Report Alleging 'Shell and Scam' Storefronts
