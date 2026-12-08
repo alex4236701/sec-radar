@@ -1,43 +1,4 @@
 @@HEARTBEAT|||2026-12-08|||2026-10-21T13:41:10+00:00
-2026-11-24T11:26:23+00:00|||PASS|||696b1b016da61924ce1d413636dcf074|||ONDS|||ONDS Stock Ticks Higher Overnight: Ondas CEO Plans To Slow Acquisition Push, Doubles Down On $1.1B 2027 Revenue Target
-2026-11-24T11:26:30+00:00|||PASS|||f9a05f68a95e0fedb6b41a1b664bf8d4|||NVTS|||Navitas Credit Announces Completion of $675M Asset-Backed
-2026-11-24T11:26:46+00:00|||SENT|||bdce6e6b6af13fc3097ce8ae18332da5|||MSFT|||Microsoft admits hackers accessed clients’ private data|||Microsoft承認駭客曾存取客戶私人資料
-2026-11-24T11:26:50+00:00|||PASS|||e4ea7c208b4027ecddb9e76422318c1c|||AMZN|||Amazon to acquire Decart’s AI optimisation technology
-2026-11-24T11:26:53+00:00|||SENT|||d7dc36662cb8917aeafd279bb1aa1e18|||AMZN|||Amazon faces FAA probe after delivery drone strikes Michigan fiber cable, garage|||Amazon因配送無人機撞上密西根州光纖電纜與車庫，面臨FAA調查
-2026-11-24T11:26:59+00:00|||PASS|||c4315e4c95642e724a0cfeadb8cec2fe|||META|||Meta pauses Class C share issuance amid shareholder lawsuit By Reuters
-2026-11-24T11:27:02+00:00|||PASS|||7f98cb36a7e29e4170f6498bd60f123f|||META|||Meta pauses Class C share issuance amid shareholder lawsuit
-2026-11-24T11:27:06+00:00|||PASS|||1705aa4543dd267d0c309b217fc1c3dc|||TSLA|||Self-driving race: Mercedes wins German approval ahead of Tesla
-2026-11-24T11:27:09+00:00|||SENT|||c6e427e67e40c267b7a029de29c171a6|||TSLA|||SpaceX, Tesla appoint five directors to guide merger talks, FT reports By Reuters|||Reuters 報導：SpaceX、Tesla 任命五名董事指導合併談判
-2026-11-24T11:27:11+00:00|||PASS|||bb2ce0526488cdf8ab176a471aa30aee|||TSLA|||Charged: Wall Street warms to Tesla as merger review takes center stage
-2026-11-24T11:27:15+00:00|||PASS|||4fc648efedcec751fb7fd17973fef911|||NVDA|||Nvidia Could Generate $741 Billion in Revenue Next Year. Here’s What That Means for the Stock.
-2026-11-24T11:27:16+00:00|||PASS|||53b3c55f0a4be0e3aa021e01cd9587e2|||NVDA|||Trump Administration Imposes Sanctions on Megaspeed, Singaporean Firm at Center of Nvidia Scandal
-2026-11-24T11:27:18+00:00|||PASS|||62515fb466c0ef381a23cb4936458350|||AMD|||AMD Stock Rallies Nearly 8% as a Bernstein Analyst Remains Bullish Despite the Hunterbrook Short Report
-2026-11-24T11:27:22+00:00|||SENT|||d5b89734e826af3efcce1d47595859b0|||AMD|||How to Play AMD Stock as Hunterbrook Slams the Company With a New Short Report|||Hunterbrook發布新的做空報告抨擊AMD，AMD股票該如何操作
-2026-11-24T11:27:32+00:00|||PASS|||ed1db9ad8597674c8aaa06603d5c2d29|||TSM|||TSMC eyes US$22.6 billion Texas campus for 2nm chips
-2026-11-24T11:27:34+00:00|||PASS|||df33406c8225f8f9aa69a969308a98b7|||TSM|||TSMC gains $158 billion in value in one day as Jensen Huang returns as Nvidia CEO
-2026-11-24T11:27:42+00:00|||SENT|||e892eef764788241afff67495c881d08|||SKHY|||SoftBank's Masayoshi explored $1T buyout of SK Hynix - The Information|||SoftBank 的孫正義曾探討以 $1T 收購 SK Hynix
-2026-11-24T11:27:44+00:00|||PASS|||c6687687f3e95c59a462384821017bc4|||SKHY|||The Enigma of SoftBank’s $1 Trillion SK Hynix Buyout Attempt
-2026-11-24T11:27:46+00:00|||PASS|||90e550b4417b8c71acbaaf8f45c96e2f|||SKHY|||Why SoftBank weighed a US$1 trillion SK Hynix buyout before backing off
-2026-11-24T11:27:55+00:00|||PASS|||bc91c923c0e4c6e890cf8b91f3a2f4bf|||LRCX|||Lam Research Stock What Record Revenue And AI Demand Mean Now
-2026-11-24T11:28:19+00:00|||PASS|||a2a471daaf77a14059cf30fd0208c111|||CSCO|||Cisco, OpenAI launch open-source project to counter AI-driven cyberattacks
-2026-11-24T11:28:31+00:00|||PASS|||343ee34fc672147efc45d6b692d90f05|||DELL|||Dell’s AI Growth Comes at a Cost as Investors Await Q3 Results
-2026-11-24T11:28:34+00:00|||PASS|||544972d8257003b67e865d822e0fb2ba|||HPE|||HPE Stock Tumbles After Earnings Beat. Strong AI Demand Isn’t Enough.
-2026-11-24T11:28:36+00:00|||PASS|||52933785efe85828fb532d71783e22a2|||HPE|||CEO Antonio Neri Says HPE Circuit To Packet Device Worked ‘As Configured’ In FAA Network Shutdown: CRN Exclusive
-2026-11-24T11:28:46+00:00|||PASS|||1d68d44de0b2eca7a15ef2f3f2ad2884|||CRM|||DataGroomr Introduces MCP Server to Bring Salesforce Data Quality Management into AI Assistants
-2026-11-24T11:28:52+00:00|||PASS|||989c18b05a14115749044917d3155d2f|||ZETA|||Zeta Global Targets $2.3 Billion in 2028 Revenue as Organic Growth Accelerates
-2026-11-24T11:28:58+00:00|||PASS|||520ee0714105a626ce81bdaf99aaf5cd|||ZS|||Davis Polk, Wilson Sonsini Aid CrowdStrike’s Plan to Buy Zscaler
-2026-11-24T11:29:00+00:00|||PASS|||f41b0d434e9f6ddb496c8b664e178daf|||ZS|||CrowdStrike to buy Zscaler in record-setting $43.9B cybersecurity deal
-2026-11-24T11:29:01+00:00|||PASS|||06f48332af75c1fcc0b6607d84b6e3ff|||ZS|||Zscaler Stock Surged on CrowdStrike's $43.9 Billion Buyout. Here's How Much Shareholders Will Actually Get
-2026-11-24T11:29:02+00:00|||PASS|||6c8acf84d10ac8312899971ec2b5b98a|||ZS|||CrowdStrike: The Zscaler Merger Is A Game Changer (Rating Upgrade) (NASDAQ:CRWD)
-2026-11-24T11:29:04+00:00|||PASS|||e0544232f5ac453f7fe2551f1ecc7664|||ZS|||Investors are missing the bigger picture in CrowdStrike's deal to buy Zscaler
-2026-11-24T11:29:07+00:00|||SENT|||af393be58b712a04adfb82dd4d2bb33c|||ZS|||Zscaler’s Chaudhrys to Reap $14.5 Billion From CrowdStrike Deal|||Zscaler創辦人Chaudhrys將從CrowdStrike交易中獲得$14.5 Billion
-2026-11-24T11:29:12+00:00|||PASS|||fa328b890dc9fe4b6dd3c5d4b248e3df|||ZS|||CrowdStrike to Buy Zscaler for $43.9 Billion in AI Security Push
-2026-11-24T11:29:14+00:00|||PASS|||0bb8303bc6cc69c32ad5fdba546b6ebf|||ZS|||CrowdStrike Stock Drops 11% on $43.9 Billion Zscaler Deal on Nov. 23
-2026-11-24T11:29:28+00:00|||SENT|||436432b4a39760b61fd01a4061900a3e|||BB|||BB Stock Rises Overnight: BlackBerry Takes On Browser Security With New Windows Launch Amid US Tech Outage|||BB 股價隔夜上漲：BlackBerry 推出 Windows 新品，進軍瀏覽器安全，正值美國科技服務中斷
-2026-11-24T11:29:45+00:00|||SENT|||bfcd1ca43efd49e8bb880a456fb64e18|||SPCX|||Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report|||Elon Musk 的 $3.5 Trillion SpaceX-Tesla 合併成立五人董事團隊，但他們面臨艱難考驗：報導
-2026-11-24T11:29:47+00:00|||PASS|||3834aad299d165c8c3f5e23cc26837e4|||SPCX|||Not Starlink. Not Starship. This SpaceX Business Could Be Worth $80 Billion on Its Own.
-2026-11-24T11:30:27+00:00|||PASS|||02bbec31c03d52e6432a23f9f17200be|||CRCL|||DOJ moves to forfeit $1.1 billion in frozen USDC from Binance hack as billions remain unrecovered
-2026-11-24T11:30:32+00:00|||PASS|||6b834829d9ff55f34eeb4df4db86825a|||COIN|||California court terminates lawsuit against Coinbase over TerraUSD purchases
 2026-11-24T22:38:12+00:00|||PASS|||40e8e1d7895dd27ea644942d2d0c1a0c|||GOOGL|||Waymo says recall prompted by 11 new incidents of robotaxis entering closed freeway lanes
 2026-11-24T22:38:16+00:00|||PASS|||c469ce436d7ffc05e734df9cd3928838|||GOOGL|||Waymo recalls 4,500 robotaxis after 11 closed lane incidents
 2026-11-24T22:38:19+00:00|||PASS|||f50550a623fb6fc6ccc17fad1b8395c2|||MU|||Micron Stock Is Counting on a Buyback Bounce. Why It’s No Slam Dunk.
@@ -1153,3 +1114,7 @@
 2026-12-08T10:31:58+00:00|||PASS|||8934b4455379216881c36cd7e471a18a|||INTC|||Colorful Teases Its Next-Gen Z990 Motherboards in iGame Vulcan, Ultra & Battle-AX Flavors – Built for Intel Core Ultra 4 with Enhanced Power & Cooling
 2026-12-08T10:32:58+00:00|||PASS|||94a2c31accb54859bfad6904a75692e4|||CRWV|||CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%
 2026-12-08T10:34:16+00:00|||PASS|||dbb91fc18665b82a5caa3431c2867625|||COIN|||Tempo launches post-quantum security group with Coinbase, Stripe and others
+2026-12-08T11:31:25+00:00|||PASS|||40144185609d38b357f059cee08031eb|||META|||Meta Platforms: MTIA Just Got A $20 Billion Price Tag
+2026-12-08T11:33:40+00:00|||PASS|||321ad3ea057f460942e49149816d3907|||PDYN|||Palladyne: A Better Revenue Profile, But Funding Challenges And Dilution Risks Persist
+2026-12-08T11:33:51+00:00|||SENT|||a0779f169955ad27b6e979f8fba12568|||SPCX|||Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk|||Anthropic 將向 SpaceX 支付「最高每月 $3.1 billion」，成為 SpaceX 最大的 AI 風險
+2026-12-08T11:34:47+00:00|||PASS|||8b42aa9865ae8b9c8261631c0caaf4c3|||LLY|||Lilly-backed Epana launches with $118M to fuel mission to surpass ‘outdated’ autoimmune treatments
