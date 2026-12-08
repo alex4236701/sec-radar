@@ -1154,3 +1154,10 @@
 2026-12-08T15:32:45+00:00|||PASS|||e96dff6e1be4790e8aa253863a6a43d0|||CRWV|||CoreWeave stock rating maintained at Hold by Stifel after $9.5bn financing deal
 2026-12-08T15:33:28+00:00|||PASS|||aae72eb81c5ba9cabb79c2f61e5b4461|||AMPX|||Group14 and Amprius Scale U.S. Battery Supply Chain to Power Next-Gen Defense and Drone Applications
 2026-12-08T15:33:32+00:00|||PASS|||a485f224d1add992716590ebd2fec464|||SPCX|||Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.
+2026-12-08T16:30:49+00:00|||PASS|||7b99068294b9305ea48f063e5bc2e4f5|||MU|||Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says
+2026-12-08T16:31:01+00:00|||SENT|||beb50125f073fbca5bde14579bf7ab45|||VSH|||Vishay launches leaded MLCCs for automotive use By Investing.com|||Vishay 推出車用有引線 MLCC
+2026-12-08T16:31:26+00:00|||PASS|||362143fe4cbd2e7ca0029d5421c4cd30|||TSLA|||Tesla Merger Collapse Could Benefit SpaceX: Deutsche Bank - SpaceX (NASDAQ:SPCX)
+2026-12-08T16:33:17+00:00|||PASS|||f3970af1019bd0d148ec5c019f71d1f2|||DELL|||Dell Technologies No Longer Appears in Billionaire Michael and Susan Dell’s Foundation’s 13F, Which Now Holds Just 6 Positions Worth $2.8 Billion
+2026-12-08T16:33:26+00:00|||PASS|||ae871a12c139aa63b761454dadc42664|||ORCL|||Not Good: Some Banks Behind Oracle’s $18 Billion New Mexico Data Center Loans Are Exploring Sales
+2026-12-08T16:34:09+00:00|||PASS|||7ab4acfadfc09173984afe5c19e4c3ba|||SPCX|||Tesla Merger Collapse Could Benefit SpaceX: Deutsche Bank - SpaceX (NASDAQ:SPCX)
+2026-12-08T16:34:15+00:00|||PASS|||4cac469f1e50ec337f35bf961bbe436a|||RKLB|||Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.
