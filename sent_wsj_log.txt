@@ -811,3 +811,8 @@
 2026-12-08T02:45:29+00:00|||PASS|||7b037447c5daf60af4ee10282d794675|||3||||||Australia Sues China-Linked Investors in Rare Earths Company|||澳洲控告與中國有關的稀土公司投資人
 2026-12-08T02:45:29+00:00|||PASS|||dca30d54b0ba4a5ed69b3330c03fcff4|||3||||||JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data|||晶片股下挫與日本GDP疲弱，日本公債殖利率下滑
 2026-12-08T02:45:29+00:00|||PASS|||28aeeb956fd5d361168a593f011b2f81|||1-2||||||Stronger Yen Seen Favoring Japan's Domestic Earners|||
+2026-12-08T03:45:29+00:00|||PASS|||a96bc88b65fde88f1a106ea637b33067|||3||||||How the Iran War Is Pushing 'Shadow Tankers' to Go Legit|||伊朗戰爭下，「影子油輪」為高額報酬冒險穿越荷莫茲海峽、轉向合法運油
+2026-12-08T03:45:29+00:00|||DUP|||527541fe354ace50ce1842d1971b68be|||3|||SPCX,TSLA|||Asian Stocks Mixed After Tesla-SpaceX Merger Talks Collapse|||特斯拉與SpaceX合併談判破局，亞股漲跌互見
+2026-12-08T03:45:29+00:00|||PASS|||06405eb477e532f33f7aaa074c9d6f51|||3||||||Japan Economy Shrank More Than Initially Thought in Third Quarter|||日本第三季經濟萎縮幅度大於初估，但仍不影響下週升息
+2026-12-08T03:45:29+00:00|||SENT|||630217d61d893c985e37723fa8ef0acd|||4|||SPCX,TSLA|||A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour|||估值門檻在最後一刻攪黃特斯拉與SpaceX合併案
+2026-12-08T03:45:29+00:00|||SENT|||57614c86e5e2d76789a92ac83b770eeb|||4|||MSFT|||The Red Flags OpenAI Ignored Before a Mass School Shooting|||校園槍擊案前，OpenAI忽視多項警訊
