@@ -834,3 +834,9 @@
 2026-12-08T08:34:42+00:00|||PASS|||44ccbdaf72766f27d51493b5552dcada|||3||||||Eurozone Bond Yields Fall After Weak German Data, Fading Issuance|||德國數據疲弱、債券供給減少，歐元區公債殖利率下滑
 2026-12-08T08:34:42+00:00|||PASS|||6128d3496ba9c236fface3cad2513db1|||3||||||China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech|||中國政治局延續既有政策路線，同時悄悄加強對科技的重視
 2026-12-08T08:45:30+00:00|||PASS|||e66327e0f498651a5828623fcd9d6d14|||3||||||Overseas Investments Fall in 2026 as Strategic Sectors Lose Momentum, OECD Says|||經合組織：2026年海外投資下滑，戰略性產業動能減弱
+2026-12-08T09:45:29+00:00|||JUNK|||5f9532e2d50377dff2d3e410e0ecdb70|||||||||Gold Broadly Steady Ahead of Fed Meeting, Inflation Data|||
+2026-12-08T09:45:29+00:00|||PASS|||a6ed9948de8cc0d463e118b13badb7f0|||3||||||Thyssenkrupp Shares Slip After Guidance Disappoints|||財測不如預期，蒂森克虜伯股價下跌
+2026-12-08T09:45:29+00:00|||PASS|||4558514511ad8dba9a1b0be98382d930|||1-2||||||Alleged Spy for China Is Arrested in Australia|||
+2026-12-08T09:45:29+00:00|||PASS|||5f4bfac5d1e69dd4985de40cc96ceb1a|||3||||||European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves|||AI情緒改善，歐洲晶片股週一重挫後回升
+2026-12-08T09:45:29+00:00|||PASS|||0388f1b9b9f71e07064a4915abb7cc65|||3||||||Brent Still Below $90 a Barrel Despite Middle East Vessel Attacks|||中東船隻遭攻擊，布蘭特原油仍低於90美元
+2026-12-08T09:45:29+00:00|||SENT|||9b7d51b450bed2aac0191457cd75af20|||4|||AMZN,MSFT|||Microsoft, Amazon Get Tighter EU Scrutiny Over Cloud Software|||微軟、亞馬遜的雲端軟體業務面臨歐盟更嚴格審查

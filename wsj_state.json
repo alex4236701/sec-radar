@@ -1,32 +1,4 @@
 {
  "heartbeat": "2026-12-08",
- "pending": [
-  {
-   "fp": "9b7d51b450bed2aac0191457cd75af20",
-   "title": "Microsoft, Amazon Get Tighter EU Scrutiny Over Cloud Software",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUx5YndVaDhCaVJjLVUxQ2ItMGlPa1pvMWFkZFFfR3d3NzJnX2tFWGlMX0Nuc1dkSU1VT2FXMV9XVzNSTVFSSmFBX295YzdncERtSTAxQ3pYYkJkYnM3Zm5oNERrazZMek1ROEhLdGFicGNJNDIzOXotd3ZjMXMxSVNFUHQteXc2U2tWamNCMUE4SERKcnpWbDlR?oc=5",
-   "time": "2026-12-08T08:09:00+00:00",
-   "summary": "",
-   "section": "科技",
-   "exclusive": false,
-   "tracked": [
-    "AMZN",
-    "MSFT"
-   ],
-   "ai": {
-    "id": 2,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "利空",
-    "zh": "微軟、亞馬遜的雲端軟體業務面臨歐盟更嚴格審查",
-    "why": "歐盟加強監管雲端巨頭，可能衝擊其雲端業務的商業模式與利潤。",
-    "impact": "MSFT、AMZN、雲端服務產業",
-    "tickers": [
-     "MSFT",
-     "AMZN"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
