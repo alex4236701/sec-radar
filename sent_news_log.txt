@@ -1135,3 +1135,5 @@
 2026-12-08T04:33:18+00:00|||PASS|||50e12c4930eeddddac4b600e511d9a5c|||RBRK|||Rubrik director Ravi Mhatre reports $261,362 stock sale
 2026-12-08T04:33:37+00:00|||PASS|||3219e2d8e2678f18ed64ead6d261aac1|||SPCX|||TSLA Stock ‘Definitely Moving Lower’ Without SpaceX Deal, Analyst Warns — CFO Plans Share Sale, Retail Sees More Long-Term Trouble
 2026-12-08T04:33:38+00:00|||PASS|||4d984331ffe0ce63105e0cd4b46046d3|||SPCX|||What Is SpaceX (SPCX) Signaling With Its Multi Billion Dollar AI Lease?
+2026-12-08T05:31:02+00:00|||PASS|||961cd4c76c1f96305e9cdd94e6dd194a|||GLW|||Fiber Optic Components Market Forecast to Grow from $53.49 Billion (2025) to $119.33 Billion by 2035, Profiling Corning, Coherent, Lumentum, Broadcom & Other Key Players
+2026-12-08T05:33:22+00:00|||PASS|||ba035841a90bb1ed378122d4bf92ed2c|||SPCX|||TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings
