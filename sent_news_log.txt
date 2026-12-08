@@ -1120,3 +1120,8 @@
 2026-12-08T11:34:47+00:00|||PASS|||8b42aa9865ae8b9c8261631c0caaf4c3|||LLY|||Lilly-backed Epana launches with $118M to fuel mission to surpass ‘outdated’ autoimmune treatments
 2026-12-08T12:10:09+00:00|||PASS|||4c0912bd6e5825652a592dccded668d6|||TSLA|||Tesla stock falls after SpaceX merger cancellation triggers downgrade
 2026-12-08T12:12:53+00:00|||PASS|||deef10a1e12d8a2513fdc693e8549e11|||NEE|||Public hearings set for proposed Dominion Energy-NextEra merger in South Carolina
+2026-12-08T12:32:26+00:00|||PASS|||0614e7703047bfba17f1d7d01b93d604|||TSLA|||Morning Call Sheet: AI spending, Tesla-SpaceX merger fallout and Fed outlook
+2026-12-08T12:32:30+00:00|||SENT|||d9506f79a870025dbc89480bc83ddedb|||NVDA|||Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect|||Nvidia 承認其 SEC 文件對 Jensen Huang $26 billion 節稅策略的描述有誤
+2026-12-08T12:32:37+00:00|||PASS|||f68260d4331a0cd918a42442002a7f3a|||ARM|||Carestream Healthcare International Launches Its First Mobile 2D C-Arm System, Expanding Surgical Imaging Portfolio
+2026-12-08T12:34:02+00:00|||PASS|||5527c15993befa24902f631c6e32e8c8|||VIAV|||Hanyang University and VIAVI Collaborate on New Digital Twin-Based Testbed Initiative to Advance 6G Research
+2026-12-08T12:34:11+00:00|||PASS|||648cde1038f33b66818e02a10bac3591|||SPCX|||Morning Call Sheet: AI spending, Tesla-SpaceX merger fallout and Fed outlook
