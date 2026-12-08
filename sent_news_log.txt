@@ -1125,3 +1125,18 @@
 2026-12-08T12:32:37+00:00|||PASS|||f68260d4331a0cd918a42442002a7f3a|||ARM|||Carestream Healthcare International Launches Its First Mobile 2D C-Arm System, Expanding Surgical Imaging Portfolio
 2026-12-08T12:34:02+00:00|||PASS|||5527c15993befa24902f631c6e32e8c8|||VIAV|||Hanyang University and VIAVI Collaborate on New Digital Twin-Based Testbed Initiative to Advance 6G Research
 2026-12-08T12:34:11+00:00|||PASS|||648cde1038f33b66818e02a10bac3591|||SPCX|||Morning Call Sheet: AI spending, Tesla-SpaceX merger fallout and Fed outlook
+2026-12-08T13:31:05+00:00|||SENT|||fa89691be4d1058d5d57b5f3f440205b|||VUZI|||Vuzix defense backlog reaches $3.6M with new orders By Investing.com|||Vuzix 國防業務在手訂單達 $3.6M，新增訂單入帳
+2026-12-08T13:31:16+00:00|||PASS|||e87d0d71d8a7fd827e57b022338b5681|||FCEL|||FuelCell Energy Inc. stock falls Monday, underperforms market
+2026-12-08T13:31:22+00:00|||PASS|||18a987caf7f10cb4671dd9add38b5c9c|||HON|||Honeywell Aerospace: Solid Core Operations, Heavy Spin-Off Hangover Keeps Me At Hold
+2026-12-08T13:31:32+00:00|||SENT|||b150cf413cc6dee589abdbf07c086ee0|||MSFT|||Hackers Are Exploiting A Critical Microsoft Exchange Flaw To Hijack Email Accounts, Forcing Microsoft To Revive A Previously Removed Security Protection|||駭客利用關鍵 Microsoft Exchange 漏洞劫持電子郵件帳號，迫使 Microsoft 重新啟用先前移除的安全防護
+2026-12-08T13:32:05+00:00|||PASS|||4b0d20023e72f921fad6699d4d9daaa0|||TSLA|||There's not an obvious industrial rationale behind the Tesla-SpaceX merger: Oxcap's Stuart Pearson
+2026-12-08T13:32:06+00:00|||PASS|||90dd3d7e6943396f4b4c861a648c15b5|||TSLA|||Tesla Stock Can Surge Nearly 36% Without SpaceX Merger, Dan Ives Says — Bets on Physical AI and Optimus
+2026-12-08T13:32:07+00:00|||PASS|||ac508d310f52d58035a73fbc5150bbce|||TSLA|||How SpaceX Stock Still Can Add $30 After Merger With Tesla Is Terminated
+2026-12-08T13:32:23+00:00|||PASS|||38a4ddc8a9d12ca440afdceb1277390e|||ARM|||VW to Fold Financial Arm Into Bank in Latest Restructuring Push
+2026-12-08T13:32:28+00:00|||PASS|||4bc580eba8235f809f32632ae3e65cd9|||TSM|||Brazos County holds town hall on proposed $22.9B TSMC chip plant
+2026-12-08T13:33:29+00:00|||PASS|||68c189c3fafed2d35a13d1d1f241ab25|||ORCL|||Oracle May Have a Potential $120 Billion Problem Hanging Over the Stock
+2026-12-08T13:33:33+00:00|||PASS|||7f8401e7756206eaec1cd757365dfd69|||CRWV|||CoreWeave Secures Parent-Level Funding for $132.5 Billion Backlog Through 2027
+2026-12-08T13:34:21+00:00|||PASS|||75ec19f7d424c2e7810753f8ff1b5b11|||SPCX|||There's not an obvious industrial rationale behind the Tesla-SpaceX merger: Oxcap's Stuart Pearson
+2026-12-08T13:34:22+00:00|||PASS|||d901a12ca446e5326c6b996a2536a037|||SPCX|||Tesla Stock Can Surge Nearly 36% Without SpaceX Merger, Dan Ives Says — Bets on Physical AI and Optimus
+2026-12-08T13:34:23+00:00|||PASS|||0e1632c619029cda2f57eef2774d0a69|||SPCX|||How SpaceX Stock Still Can Add $30 After Merger With Tesla Is Terminated
+2026-12-08T13:34:50+00:00|||PASS|||9fbd94c9b50974200a79b4afc83f19c3|||CEG|||Constellation Software’s Cultura Technologies to Acquire
