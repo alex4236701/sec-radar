@@ -805,3 +805,9 @@
 2026-12-08T01:45:28+00:00|||PASS|||3da7ad50156a0052098d6bec58c911ef|||3||||||Australian Dollar Slumps on Data Showing Economy Has Slowed|||澳洲企業景氣跌至2009年以來新低（疫情除外），澳幣下滑
 2026-12-08T01:45:28+00:00|||SENT|||dec1f9768f2df306b5e588842a36242f|||4||||||The Feedback Loops and Risky Bets Driving the Stock Market's Wild Swings|||自動化交易、高槓桿與選擇權熱潮，正放大美股劇烈震盪的回饋循環
 2026-12-08T01:45:28+00:00|||SENT|||d7d3d1cb3f41d5b350da41d349b43be9|||4||||||Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply|||AI 資料中心吸走晶片供給，車廠恐面臨新一輪晶片短缺
+2026-12-08T02:45:29+00:00|||JUNK|||b323457fc1a652af15c7878830737cdf|||||||||Oil Falls; Crude Market Likely Remains Vulnerable|||
+2026-12-08T02:45:29+00:00|||JUNK|||c30d16742c3300d80bba09ec3860784d|||||||||Gold Falls as Investors Await Fed Policy Signals|||
+2026-12-08T02:45:29+00:00|||PASS|||d11bb4aa6045f6cdf2e39c9703442623|||1-2||||||Schumer Seeks to Woo Republicans and Sees Trump as Wild Card|||
+2026-12-08T02:45:29+00:00|||PASS|||7b037447c5daf60af4ee10282d794675|||3||||||Australia Sues China-Linked Investors in Rare Earths Company|||澳洲控告與中國有關的稀土公司投資人
+2026-12-08T02:45:29+00:00|||PASS|||dca30d54b0ba4a5ed69b3330c03fcff4|||3||||||JGB Yields Fall on Chip Stocks Selloff, Weak Japan GDP Data|||晶片股下挫與日本GDP疲弱，日本公債殖利率下滑
+2026-12-08T02:45:29+00:00|||PASS|||28aeeb956fd5d361168a593f011b2f81|||1-2||||||Stronger Yen Seen Favoring Japan's Domestic Earners|||

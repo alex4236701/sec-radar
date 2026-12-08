@@ -1,4 +1,56 @@
 {
  "heartbeat": "2026-12-08",
- "pending": []
+ "pending": [
+  {
+   "fp": "630217d61d893c985e37723fa8ef0acd",
+   "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
+   "url": "https://www.wsj.com/business/deals/a-valuation-hurdle-torpedoed-the-tesla-spacex-merger-at-the-11th-hour-9f34f42c?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-08T02:00:00+00:00",
+   "summary": "Many investors saw a merger as a foregone conclusion until the companies announced deal talks were off.",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "SPCX",
+    "TSLA"
+   ],
+   "ai": {
+    "id": 2,
+    "score": 4,
+    "dup": false,
+    "category": "併購",
+    "direction": "留意",
+    "zh": "估值門檻在最後一刻攪黃特斯拉與SpaceX合併案",
+    "why": "合併談判破局的細節曝光，原因是估值差距，市場原本多認為必成。",
+    "impact": "TSLA、SPCX",
+    "tickers": [
+     "TSLA"
+    ]
+   }
+  },
+  {
+   "fp": "57614c86e5e2d76789a92ac83b770eeb",
+   "title": "The Red Flags OpenAI Ignored Before a Mass School Shooting",
+   "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f?mod=rss_Technology",
+   "time": "2026-12-08T02:05:00+00:00",
+   "summary": "A Journal analysis found the shooter planned violence and role-played or imagined mass shootings in dozens of chats and pushed past ChatGPT’s refusals hundreds of times",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "MSFT"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "校園槍擊案前，OpenAI忽視多項警訊",
+    "why": "華爾街日報分析指ChatGPT多次未能阻止暴力規劃，恐引發監管與訴訟風險。",
+    "impact": "OpenAI、微軟（MSFT）、AI產業監管",
+    "tickers": [
+     "MSFT"
+    ]
+   }
+  }
+ ]
 }
