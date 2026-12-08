@@ -854,3 +854,14 @@
 2026-12-08T11:45:39+00:00|||PASS|||e128d2021abd009971a996992b906f6c|||3||||||Fed Chairman Warsh's Strategy of Saying Less|||聯準會主席沃許少說話的溝通策略
 2026-12-08T11:45:39+00:00|||PASS|||024c787d9c22cef741f8bc67e89aed38|||1-2||||||Gold Can Glitter Again, but Be Careful What You Wish For|||
 2026-12-08T11:45:39+00:00|||PASS|||2e9f5a65641ec56a52d3ffd48062841c|||3||||||Johnson & Johnson Raises Long-Term Sales Growth View|||嬌生調高長期銷售成長預期
+2026-12-08T12:45:39+00:00|||JUNK|||682b786e3866d203cc18a6f213ce4d03|||||||||Why Musk's Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen | The 10-Point for Dec. 8|||
+2026-12-08T12:45:39+00:00|||PASS|||0a6e06e0ccaea9c3b492cb15de435e41|||3||||||It's Beginning to Look a Lot Like…a Government Shutdown|||政府關門風險升溫，氣氛愈來愈像又要關門
+2026-12-08T12:45:39+00:00|||PASS|||1b2405ab6728c721d47e53b35bdcf47e|||3||||||China's Industrial Spending Is Stoking a Costly 'Arms Race' for Everyone|||中國工業投資引發代價高昂的全球「軍備競賽」
+2026-12-08T12:45:39+00:00|||DUP|||695b437d4145f992f4f1a099962d6610|||3||||||New Chip Shortage Looms Over Automakers|||車廠面臨新一輪晶片短缺
+2026-12-08T12:45:39+00:00|||PASS|||087a8ba0b47e449ba9ea83fcc7b0c2ee|||1-2||||||A German State Has a Far-Right Government for the First Time Since World War II|||
+2026-12-08T12:45:39+00:00|||PASS|||0e06dfec777216d1eeeb3fda4b4a1cd2|||1-2||||||Lessons From My Years of Conversation With Warren Buffett|||
+2026-12-08T12:45:39+00:00|||DUP|||0f99ac55ba099c3ef4f047b41dc81c44|||3|||NVDA|||The Morning Risk Report: Nvidia's Top Lawyer Faces Congress|||晨間風險報告：輝達首席法務長面對國會
+2026-12-08T12:45:39+00:00|||PASS|||77f2904a5541597eed11710fb2df8603|||1-2||||||How Regulators and Rules Standard Bearers Are Navigating the AI Economy|||
+2026-12-08T12:45:39+00:00|||PASS|||56a00926196cf51b9e26666cb1d0dca3|||1-2||||||Thor Industries Logs Lower Sales as RV Market Remains Pressured|||
+2026-12-08T12:45:39+00:00|||PASS|||729a181b546837e6c72a915564dfef96|||1-2||||||United Natural Foods Swings to Profit Despite Lower Sales|||
+2026-12-08T12:45:39+00:00|||SENT|||3e1cb0a3bdf252f6cd6e90db1ac73120|||4|||SPCX,TSLA|||Why Musk's Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen|||馬斯克的特斯拉與SpaceX合併為何破局，為何仍可能重啟
