@@ -797,3 +797,6 @@
 2026-12-07T23:45:28+00:00|||PASS|||5e72463345839c0329b456199e755557|||1-2||||||The WSJ Dollar Index Falls 0.17% to 99.34|||
 2026-12-07T23:45:28+00:00|||SENT|||ae321a831494c9e7d8a71d283553b12b|||4|||NVDA|||What Nvidia's Legal Chief Told Congress About the Jensen Huang Saga|||輝達法務長向國會說明黃仁勳風波：與川普政府的討論與對黃愛麗的了解
 2026-12-07T23:45:28+00:00|||SENT|||96cf97d1925ff366cd1964b42a2b8da0|||4||||||Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk|||Northern Star 拒絕 Gold Fields 最新逾 250 億美元收購提案，不願洽談
+2026-12-08T00:45:29+00:00|||PASS|||8bc7265c6813d2c20e82b18cc743e022|||3||||||Twitchy Trading Strategies Are Fueling Market Volatility|||神經質的交易策略正在加劇市場波動
+2026-12-08T00:45:29+00:00|||PASS|||93a7f70f8d0479d88dadd7d5b753fbd5|||1-2||||||Nikkei Falls 1.1%, Dragged by Electronics Makers, Trading Houses|||
+2026-12-08T00:45:29+00:00|||SENT|||fc53c581d2e311d382334c7dde4347ce|||4||||||Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in Event of Shutdown|||獨家｜赫格塞斯起草命令：若政府關門，停止援助烏克蘭並從歐洲撤軍
