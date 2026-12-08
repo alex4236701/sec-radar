@@ -14,5 +14,45 @@
   "text": "Form 144 內部人預告賣股：ABBAS GIZMAN I（董事），275 股（佔總股數 0.001%），約 $100,177",
   "ticker": "TLN",
   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000195917326008672/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-08",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ARIC MCKINNIS（高階主管），900 股（佔總股數 0.001%），約 $68,823，依 09/01/2026 採用的 10b5-1 售股計畫",
+  "ticker": "FORM",
+  "url": "https://www.sec.gov/Archives/edgar/data/1039399/000195004726012027/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-08",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "DELL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm"
+ },
+ {
+  "date": "2026-12-08",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Marie Myers（高階主管），109,069 股（佔總股數 0.008%），約 $4.92M，依 06/26/2026 採用的 10b5-1 售股計畫",
+  "ticker": "HPE",
+  "url": "https://www.sec.gov/Archives/edgar/data/1645590/000162828026077934/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-08",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Parker Harris（高階主管、董事），138,725 股（佔總股數 0.017%），約 $25.38M，依 12/18/2025 採用的 10b5-1 售股計畫",
+  "ticker": "CRM",
+  "url": "https://www.sec.gov/Archives/edgar/data/1108524/000162828026077932/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-08",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "IOT",
+  "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077929/iot-20261031.htm"
  }
 ]
