@@ -847,3 +847,10 @@
 2026-12-08T10:45:29+00:00|||DUP|||3d53441691d8ef4249c91573dc652225|||4||||||The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.|||聯準會即將升息，市場更關注後續還會升多少
 2026-12-08T10:45:29+00:00|||PASS|||8df6b05652027c3617c54f94221cc225|||3||||||German Industrial Production Slumps Ahead of ECB Rate Call|||歐洲央行利率決策前夕，德國工業生產下滑
 2026-12-08T10:45:29+00:00|||SENT|||f66e8a6bf3cad6ec3332feb508b6ae70|||5||||||Federal Reserve officials are set to raise interest rates by a quarter point Wednesday for the second time in three months, and a growing number of them think more increases will be needed next year|||聯準會本週三料升息一碼，三個月內第二度升息，且愈來愈多官員認為明年還需續升
+2026-12-08T11:45:39+00:00|||DUP|||52a972219997675ad15b8cf3b9dc9933|||4|||AMZN,MSFT|||Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software|||微軟、亞馬遜的雲端軟體業務面臨歐盟更嚴格審查
+2026-12-08T11:45:39+00:00|||PASS|||6e0bfc4e31125595be5d266d97c94fe4|||3||||||Will Warsh Backstop the Market?|||沃許會成為市場的後盾嗎？
+2026-12-08T11:45:39+00:00|||PASS|||fbc351c9499bf70eba5ecbdece29858c|||1-2||||||How CEOs Should Define Geopolitical Risk Now|||
+2026-12-08T11:45:39+00:00|||PASS|||d0fca90ac9b0d3d9ec545de75e71f9d7|||1-2||||||Why the 1% of the 1% Keeps Coming Back to St. Barts|||
+2026-12-08T11:45:39+00:00|||PASS|||e128d2021abd009971a996992b906f6c|||3||||||Fed Chairman Warsh's Strategy of Saying Less|||聯準會主席沃許少說話的溝通策略
+2026-12-08T11:45:39+00:00|||PASS|||024c787d9c22cef741f8bc67e89aed38|||1-2||||||Gold Can Glitter Again, but Be Careful What You Wish For|||
+2026-12-08T11:45:39+00:00|||PASS|||2e9f5a65641ec56a52d3ffd48062841c|||3||||||Johnson & Johnson Raises Long-Term Sales Growth View|||嬌生調高長期銷售成長預期

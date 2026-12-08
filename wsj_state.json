@@ -1,4 +1,32 @@
 {
  "heartbeat": "2026-12-08",
- "pending": []
+ "pending": [
+  {
+   "fp": "3e1cb0a3bdf252f6cd6e90db1ac73120",
+   "title": "Why Musk's Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen",
+   "url": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_markets_main",
+   "time": "2026-12-08T11:01:00+00:00",
+   "summary": "Plus, Pete Hegseth drafts a shutdown order to halt Ukraine aid and pull troops from Europe, and see what’s driving wild market swings.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "SPCX",
+    "TSLA"
+   ],
+   "ai": {
+    "id": 5,
+    "score": 4,
+    "dup": false,
+    "category": "併購",
+    "direction": "留意",
+    "zh": "馬斯克的特斯拉與SpaceX合併為何破局，為何仍可能重啟",
+    "why": "合併談判破局後仍留有重啟可能，市場對兩家公司的預期持續反覆。",
+    "impact": "TSLA、SPCX 股價受合併傳聞擾動",
+    "tickers": [
+     "TSLA",
+     "SPCX"
+    ]
+   }
+  }
+ ]
 }
