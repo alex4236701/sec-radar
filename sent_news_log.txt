@@ -1189,3 +1189,13 @@
 2026-12-08T20:31:20+00:00|||PASS|||fb4260e75bb9d83a7b805749ae1a80b6|||TSLA|||SpaceX: The Tesla Merger Drama Is Over, The Lock-Up Saga Continues (NASDAQ:SPCX)
 2026-12-08T20:33:03+00:00|||PASS|||e3c3bef9457a37970c2d3f7ec85dc080|||ORCL|||Oracle CEO on Layoffs and the Roles AI Is Creating
 2026-12-08T20:34:52+00:00|||PASS|||62e3531ddb03cb88455d4ad6cf2418b3|||APP|||AppLovin Stock Climbs Despite Short Report Alleging 'Shell and Scam' Storefronts
+2026-12-08T21:31:02+00:00|||PASS|||ec64937fd998c6f886109fb3c1bc8672|||AVGO|||Broadcom Could Swing By $159 Billion After Earnings
+2026-12-08T21:31:21+00:00|||SENT|||9919e364272e93b5f443c4c5fbfa36a4|||RRX|||Regal Rexnord climbs as activist Jana takes stake, endorses division sales|||Regal Rexnord 走高，激進投資人 Jana 入股並支持出售部門
+2026-12-08T21:31:24+00:00|||PASS|||9dbe8806acf3ff83e2d26f1bd635371a|||RRX|||Regal Rexnord’s Plan for Unit Sales Endorsed by Activist Jana
+2026-12-08T21:32:00+00:00|||PASS|||1a373bd09223ee8e69496ad56a0e6934|||TSLA|||Tesla & SpaceX Merger Collapses: Both Stocks Fall - What's Next?
+2026-12-08T21:33:18+00:00|||SENT|||239723873cff623f79fe4ee7c9191418|||ZETA|||Zeta Global completes Tealium acquisition, adds $170M revenue By Investing.com|||Zeta Global 完成收購 Tealium，新增 $170M 營收
+2026-12-08T21:33:51+00:00|||PASS|||2d0d5c62b021a6d25ef194fd50bddb92|||SPCX|||Jim Chanos Sizes SpaceX’s Funding Needs: “That’s $1T.” Its 2027 Capex Alone Could Reach $240 Billion
+2026-12-08T21:33:52+00:00|||PASS|||3a8cf72ae4601462db78aebf3510835f|||SPCX|||New York Times sues SpaceX to stop Grok from stealing news in real time
+2026-12-08T21:33:53+00:00|||PASS|||42314dabd98666c33edaea4af0e4fab0|||SPCX|||Tesla & SpaceX Merger Collapses: Both Stocks Fall - What's Next?
+2026-12-08T21:34:36+00:00|||PASS|||18b7ac314e42fa982444f46a793af285|||CRCL|||AI agent safety startup White Circle closes $60M investment
+2026-12-08T21:34:59+00:00|||PASS|||53949705d0fb7fff424684664088c1ff|||WM|||Canada's competition regulator probes waste management firm GFL's buyout of peer
