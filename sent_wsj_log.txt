@@ -849,3 +849,11 @@
 2026-12-08T13:45:30+00:00|||PASS|||c599b1a45172ee6118ea0d6251f18f80|||1-2||||||AOC Says She Is Running for Senate, Ending Presidential Run Speculation|||
 2026-12-08T13:45:30+00:00|||PASS|||e7fb066f101c6a123f8fb9c34adf3069|||3|||AMZN|||Amazon Expands Same-Day Delivery to More Than 3,000 U.S. Cities|||亞馬遜將當日送達擴大至全美逾 3,000 個城市，加碼生鮮與沃爾瑪競爭
 2026-12-08T13:45:30+00:00|||PASS|||7827c38357a52a36542e9d3d34bd53a5|||3|||NVDA|||Nvidia Shares Rise as Investors Embrace Extended Trading|||輝達股價反彈，投資人積極利用新延長交易時段
+2026-12-08T14:45:32+00:00|||JUNK|||546c27eeb8e73abb7d118a19513b656b|||||||||Stock Market Today: Stocks Stage Tentative Rebound|||
+2026-12-08T14:45:32+00:00|||JUNK|||b0b06f1401395907e5f0b4ef65281261|||||||||Sterling Likely to Hold Steady Ahead of Fed Rate Decision|||
+2026-12-08T14:45:32+00:00|||JUNK|||f293705743b569342f58766bd97d6a31|||||||||Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook|||
+2026-12-08T14:45:32+00:00|||PASS|||0c5554fef718c7226d305379fb1dbee7|||3|||CSCO|||Cisco's President Says AI Can Liberate 'Legacy' Companies|||思科總裁：AI可讓傳統企業重獲新生
+2026-12-08T14:45:32+00:00|||PASS|||0cb79b3898c8551648bd1874eb407320|||1-2||||||Canada Goods-Trade Surplus Narrows in October|||
+2026-12-08T14:45:32+00:00|||PASS|||7c0e2e2aa854b0f6343293bca25d72c1|||3||||||U.S. Trade Deficit Widens in October|||美國10月貿易逆差擴大，進口增5.8%、出口增2.8%
+2026-12-08T14:45:32+00:00|||PASS|||b11fabf3a7768aa53eb533c007d31d20|||1-2||||||Treasury Yields Mixed Ahead of Fed, Potential Government Shutdown|||
+2026-12-08T14:45:32+00:00|||SENT|||9a786589d5bd362e54323c0e069d4a26|||4||||||Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount|||卡達指控伊朗攻擊液化天然氣運輸船，波斯灣航運風險升高
