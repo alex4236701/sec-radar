@@ -1128,3 +1128,10 @@
 2026-12-08T02:25:22+00:00|||PASS|||867b527cd0bbddaf9798409af450133b|||SPCX|||Cathie Wood Buys SpaceX After Tesla Merger Talks Collapse, Adds AMD And CoreWeave
 2026-12-08T02:25:24+00:00|||PASS|||e92c7dd65afd3338e756ff4e68d1f022|||SPCX|||A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour
 2026-12-08T02:32:13+00:00|||PASS|||5df980baadca17f4811f5f484fa7bdcb|||SKHY|||Samsung, SK Hynix face fresh pressure as US proposes new tariffs
+2026-12-08T04:31:17+00:00|||PASS|||81f8809b20c2224b1ee918f653bdd285|||TSLA|||TSLA Stock ‘Definitely Moving Lower’ Without SpaceX Deal, Analyst Warns — CFO Plans Share Sale, Retail Sees More Long-Term Trouble
+2026-12-08T04:31:18+00:00|||PASS|||0817a84b0e508b25f9d78d7430412631|||TSLA|||Watch Tesla-SpaceX Collaboration to Continue Despite Merger Collapse
+2026-12-08T04:32:31+00:00|||PASS|||2cb7286c81ee2ebafed4aaef6b3f2bb6|||ALAB|||Astera Labs bets on CXL to extend DDR4 lifespan, eyes Leo revenue by 2027
+2026-12-08T04:32:56+00:00|||PASS|||d021a1858b860d2cd6e15800c185845f|||CRWV|||Cathie Wood Buys SpaceX After Tesla Merger Talks Collapse, Adds AMD And CoreWeave
+2026-12-08T04:33:18+00:00|||PASS|||50e12c4930eeddddac4b600e511d9a5c|||RBRK|||Rubrik director Ravi Mhatre reports $261,362 stock sale
+2026-12-08T04:33:37+00:00|||PASS|||3219e2d8e2678f18ed64ead6d261aac1|||SPCX|||TSLA Stock ‘Definitely Moving Lower’ Without SpaceX Deal, Analyst Warns — CFO Plans Share Sale, Retail Sees More Long-Term Trouble
+2026-12-08T04:33:38+00:00|||PASS|||4d984331ffe0ce63105e0cd4b46046d3|||SPCX|||What Is SpaceX (SPCX) Signaling With Its Multi Billion Dollar AI Lease?
