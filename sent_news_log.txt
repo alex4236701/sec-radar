@@ -1118,3 +1118,5 @@
 2026-12-08T11:33:40+00:00|||PASS|||321ad3ea057f460942e49149816d3907|||PDYN|||Palladyne: A Better Revenue Profile, But Funding Challenges And Dilution Risks Persist
 2026-12-08T11:33:51+00:00|||SENT|||a0779f169955ad27b6e979f8fba12568|||SPCX|||Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk|||Anthropic 將向 SpaceX 支付「最高每月 $3.1 billion」，成為 SpaceX 最大的 AI 風險
 2026-12-08T11:34:47+00:00|||PASS|||8b42aa9865ae8b9c8261631c0caaf4c3|||LLY|||Lilly-backed Epana launches with $118M to fuel mission to surpass ‘outdated’ autoimmune treatments
+2026-12-08T12:10:09+00:00|||PASS|||4c0912bd6e5825652a592dccded668d6|||TSLA|||Tesla stock falls after SpaceX merger cancellation triggers downgrade
+2026-12-08T12:12:53+00:00|||PASS|||deef10a1e12d8a2513fdc693e8549e11|||NEE|||Public hearings set for proposed Dominion Energy-NextEra merger in South Carolina
