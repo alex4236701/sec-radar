@@ -866,3 +866,10 @@
 2026-12-08T15:45:33+00:00|||PASS|||f1ab503bc6ba4c6f22fd1d2e25895aa5|||1-2||||||Natural Gas Bounces on Short Covering|||
 2026-12-08T15:45:33+00:00|||SENT|||026c7d8bcd8e5d06d615267e29cdd0bb|||4||||||Gold Fields Walks Away From $25 Billion Northern Star Bid After Being Rebuffed|||金田放棄250億美元收購北極星，遭對方拒絕後撤回
 2026-12-08T15:45:33+00:00|||SENT|||2e8b1a86697c484f852a2edacbd51b7a|||5||||||Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say|||美官員：伊朗石油出口將因封鎖而全面中斷
+2026-12-08T16:45:28+00:00|||JUNK|||ec6531639ae6dc8769d1da601d956848|||||||||Opinion | C-Suites Don't Set the Laws|||
+2026-12-08T16:45:28+00:00|||JUNK|||17b1c2fb1b15b7ad6676c5ef7c56f3ab|||||||||Opinion | Electricity Ended Chandlers|||
+2026-12-08T16:45:28+00:00|||PASS|||5ed2b9d29cb10e8ee9a1cc57b84dd462|||1-2||||||Canada's Trade Surplus Narrows in October With Drop in Aircraft, Gold Shipments|||
+2026-12-08T16:45:28+00:00|||PASS|||46e4b7ee6bf3d31ab76a0ad40864c082|||1-2||||||Nearly Two Million Fewer Children Are on Food Stamps|||
+2026-12-08T16:45:28+00:00|||PASS|||719f7d7382551225fe457a6490b9e4a7|||1-2||||||AOC Says She Is Running for Senate, Ending Speculation on Presidential Campaign|||
+2026-12-08T16:45:28+00:00|||PASS|||1e01084b3638519b3c4ae390336a5c25|||3||||||What's at Stake for Ukraine in Trump's Battle With Democrats|||川普與民主黨對峙，烏克蘭恐成附帶犧牲品
+2026-12-08T16:45:28+00:00|||PASS|||dd83d9be690980781aef45e3f280ca56|||3||||||Canada's Antitrust Watchdog Eyes GFL Deal for Secure Waste|||加拿大反壟斷機構擴大調查GFL以45億美元收購Secure Waste
