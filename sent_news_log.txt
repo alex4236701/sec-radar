@@ -1137,3 +1137,8 @@
 2026-12-08T04:33:38+00:00|||PASS|||4d984331ffe0ce63105e0cd4b46046d3|||SPCX|||What Is SpaceX (SPCX) Signaling With Its Multi Billion Dollar AI Lease?
 2026-12-08T05:31:02+00:00|||PASS|||961cd4c76c1f96305e9cdd94e6dd194a|||GLW|||Fiber Optic Components Market Forecast to Grow from $53.49 Billion (2025) to $119.33 Billion by 2035, Profiling Corning, Coherent, Lumentum, Broadcom & Other Key Players
 2026-12-08T05:33:22+00:00|||PASS|||ba035841a90bb1ed378122d4bf92ed2c|||SPCX|||TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings
+2026-12-08T06:31:44+00:00|||PASS|||b91ee11944a9a737bc0ffaf635c2ea12|||TSLA|||TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings
+2026-12-08T06:31:51+00:00|||SENT|||13e864b5d9194408ab2d2ed142c6fc17|||NVDA|||Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro|||Nvidia 律師表示，他記得最早的中國晶片轉運疑慮可能涉及 Supermicro
+2026-12-08T06:32:55+00:00|||PASS|||da6cd95da002f0394742825a5006210c|||CRWV|||CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion
+2026-12-08T06:32:57+00:00|||PASS|||8d5a8aebe26cfd2afb7cc24a8557c341|||NBIS|||CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion
+2026-12-08T06:33:03+00:00|||PASS|||a63e3d5d663a5ec623abb2422eb7bff1|||PLTR|||Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role
