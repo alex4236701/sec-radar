@@ -828,3 +828,8 @@
 2026-12-08T07:45:33+00:00|||PASS|||2b77ef6af3bf5316f11c6022861b838b|||3||||||Thyssenkrupp Slips to Net Loss Despite Flat Sales|||蒂森克虜伯雖銷售持平，全年轉為淨虧損
 2026-12-08T07:45:33+00:00|||PASS|||9ca68be56889d71de57638aa1cd6da28|||1-2||||||U.S. Treasury Yields Little Changed as Market Ponders Fed's Rate Path Beyond Expected Hike|||
 2026-12-08T07:45:33+00:00|||PASS|||2e39c70ce925602e9c2d6f5d22a285df|||1-2||||||Dollar Might Be Open to Pullbacks as Fed Looms|||
+2026-12-08T08:34:42+00:00|||JUNK|||50322560bc6946dad42b93f720e462b8|||||||||Oil Prices Slip as Supply-Surplus Concerns Outweigh Middle East Shipping Risks|||
+2026-12-08T08:34:42+00:00|||JUNK|||41565b436c7ee87544bfb00d01e6da40|||||||||European Stock Indexes All Higher as Tech, Banks Gain|||
+2026-12-08T08:34:42+00:00|||PASS|||2cd05b95573af443c12c291a718f89e4|||3||||||LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors|||倫敦證交所集團入股新創Reflexivity，推動AI代理進入交易室
+2026-12-08T08:34:42+00:00|||PASS|||44ccbdaf72766f27d51493b5552dcada|||3||||||Eurozone Bond Yields Fall After Weak German Data, Fading Issuance|||德國數據疲弱、債券供給減少，歐元區公債殖利率下滑
+2026-12-08T08:34:42+00:00|||PASS|||6128d3496ba9c236fface3cad2513db1|||3||||||China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech|||中國政治局延續既有政策路線，同時悄悄加強對科技的重視
