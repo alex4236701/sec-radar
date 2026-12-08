@@ -1161,3 +1161,9 @@
 2026-12-08T16:33:26+00:00|||PASS|||ae871a12c139aa63b761454dadc42664|||ORCL|||Not Good: Some Banks Behind Oracle’s $18 Billion New Mexico Data Center Loans Are Exploring Sales
 2026-12-08T16:34:09+00:00|||PASS|||7ab4acfadfc09173984afe5c19e4c3ba|||SPCX|||Tesla Merger Collapse Could Benefit SpaceX: Deutsche Bank - SpaceX (NASDAQ:SPCX)
 2026-12-08T16:34:15+00:00|||PASS|||4cac469f1e50ec337f35bf961bbe436a|||RKLB|||Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.
+2026-12-08T17:30:49+00:00|||PASS|||04a3d52504be92a019847a2530617f16|||GOOGL|||Waymo Vehicle Involved in Hit-and-Run on California Highway Amid Driverless Freeway Ban
+2026-12-08T17:31:10+00:00|||PASS|||a64e871b333e8a0ca42d22299b798792|||VSH|||Vishay Intertechnology Axial and Radial Leaded MLCCs Simplify Assembly and Reduce the Risk of Cracking
+2026-12-08T17:31:14+00:00|||PASS|||c1bc315715ea611d08a5d930d7129362|||AVGO|||Broadcom's Stock May Surge Following Quarterly Results This Week (NASDAQ:AVGO)
+2026-12-08T17:31:40+00:00|||PASS|||16fd9875ff943200634302f63c2de8b8|||MSFT|||Neocloud Projects “Have Slipped.” Microsoft Has a $17.4 Billion Nebius Contract Riding on Them
+2026-12-08T17:33:34+00:00|||PASS|||6e098417cdaa34ea7299f27673fb837a|||NBIS|||Neocloud Projects “Have Slipped.” Microsoft Has a $17.4 Billion Nebius Contract Riding on Them
+2026-12-08T17:34:56+00:00|||SENT|||f2c61d320dcbc0c16344f03552ddc226|||NEE|||NextEra, Dominion to end South Carolina nuclear plant surcharge early in merger agreement|||NextEra、Dominion 在合併協議中同意提前終止南卡羅來納州核電廠附加費
