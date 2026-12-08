@@ -873,3 +873,9 @@
 2026-12-08T16:45:28+00:00|||PASS|||719f7d7382551225fe457a6490b9e4a7|||1-2||||||AOC Says She Is Running for Senate, Ending Speculation on Presidential Campaign|||
 2026-12-08T16:45:28+00:00|||PASS|||1e01084b3638519b3c4ae390336a5c25|||3||||||What's at Stake for Ukraine in Trump's Battle With Democrats|||川普與民主黨對峙，烏克蘭恐成附帶犧牲品
 2026-12-08T16:45:28+00:00|||PASS|||dd83d9be690980781aef45e3f280ca56|||3||||||Canada's Antitrust Watchdog Eyes GFL Deal for Secure Waste|||加拿大反壟斷機構擴大調查GFL以45億美元收購Secure Waste
+2026-12-08T17:45:30+00:00|||JUNK|||3efa1d38476e993fba7890b40e45cad5|||||||||Opinion | The Best and Worst of American Business|||
+2026-12-08T17:45:30+00:00|||PASS|||d61328efaac06cd89d77b85084313238|||1-2||||||Jane Krakowski's Vocal-Cord Polyp Helped Her Win Her First Pro Stage Role|||
+2026-12-08T17:45:30+00:00|||PASS|||eeb3fac722b80ca84aac25fa03bff958|||3||||||OpenAI Is Stumbling at Exactly the Wrong Time|||OpenAI 在最不該出錯的時刻接連失誤
+2026-12-08T17:45:30+00:00|||PASS|||f257e4d3416a8bd7bf88b2e8458f0fec|||1-2||||||I Went to the High Arctic as Russia's War With Ukraine Hits the Region|||
+2026-12-08T17:45:30+00:00|||PASS|||91cc2ae3dbfde5b75f828322109489bb|||1-2||||||Vol. 39, No. 9: Windmills, Turbines|||
+2026-12-08T17:45:30+00:00|||PASS|||4f9b2061b32a5c39d2c38cf4fc74b210|||3||||||Volkswagen Cuts 2026 View|||福斯汽車下調 2026 年展望
