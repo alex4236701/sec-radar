@@ -1179,3 +1179,8 @@
 2026-12-08T18:33:43+00:00|||PASS|||a4afddc340943b473cd6bd3304c69973|||NET|||Hacking bitcoin 'won't even require' quantum computing: Cloudflare CEO
 2026-12-08T18:34:05+00:00|||PASS|||e5ada3e3385447055d8cfc6a55aa5e39|||SPCX|||TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’
 2026-12-08T18:34:06+00:00|||PASS|||94111cd7514efd03e58ebc6b7b985f31|||SPCX|||Tesla Merger Breakdown Positive for SpaceX Shares: Deutsche Bank
+2026-12-08T19:30:54+00:00|||PASS|||209063f3e3f417a603f3c1662942d7ba|||ONDS|||Ondas earnings on deck: Can defense rollup execute amid dilution fears
+2026-12-08T19:31:47+00:00|||PASS|||e34edfe1a5e2a5b0ea956b350a689be4|||PENG|||Reasons to Buy Penguin Solutions Stock Despite a 34% Six-Month Decline
+2026-12-08T19:32:59+00:00|||PASS|||b12ade9495b702fa96d8d9ec07c41f6a|||DELL|||TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix
+2026-12-08T19:33:45+00:00|||PASS|||c61983e211a8cdced60abac86dc245d5|||SPCX|||SpaceX: The Tesla Merger Drama Is Over, The Lock-Up Saga Continues (NASDAQ:SPCX)
+2026-12-08T19:34:51+00:00|||SENT|||2f4235b803a2b0996d9e3eeb70e6f780|||APP|||AppLovin shares volatile after Culper Research short report|||AppLovin 股價在 Culper Research 做空報告發布後劇烈波動
