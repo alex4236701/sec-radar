@@ -879,3 +879,9 @@
 2026-12-08T17:45:30+00:00|||PASS|||f257e4d3416a8bd7bf88b2e8458f0fec|||1-2||||||I Went to the High Arctic as Russia's War With Ukraine Hits the Region|||
 2026-12-08T17:45:30+00:00|||PASS|||91cc2ae3dbfde5b75f828322109489bb|||1-2||||||Vol. 39, No. 9: Windmills, Turbines|||
 2026-12-08T17:45:30+00:00|||PASS|||4f9b2061b32a5c39d2c38cf4fc74b210|||3||||||Volkswagen Cuts 2026 View|||福斯汽車下調 2026 年展望
+2026-12-08T18:45:31+00:00|||JUNK|||7db4df1919d2141c88be1749076cfe71|||||||||Opinion | Buffett and Huang: The Best and Worst of American Business|||
+2026-12-08T18:45:31+00:00|||JUNK|||051ee6afe277e90544659b4b9001bcbb|||||||||Stocks Edge Higher as Tesla Continues Slide|||
+2026-12-08T18:45:31+00:00|||PASS|||d84306521bc7f8421646accb6dd92840|||3||||||Congress Has a Long Wishlist and Just Days to Go Until Shutdown|||國會待辦清單一長串，距政府關門只剩幾天
+2026-12-08T18:45:31+00:00|||PASS|||08575fdb5d51eca4a43ddeb81cdb9b56|||3||||||Volkswagen Trims 2026 Sales View, Sees Job Cuts Weighing on Margin|||福斯下修2026年銷售預期，裁員拖累獲利率
+2026-12-08T18:45:31+00:00|||SENT|||19d61e8be622ada69fe3f5594d6edf81|||4||||||Bank of Japan's Governor Signals Possible December Rate Hike|||日銀總裁暗示12月可能升息
+2026-12-08T18:45:31+00:00|||SENT|||286e9c3659d3bcba66c6b594f93eab6a|||4|||NVDA|||U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips|||美國起訴中國高層，指控協助 Megaspeed 轉運輝達晶片

@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-08",
- "pending": [
-  {
-   "fp": "286e9c3659d3bcba66c6b594f93eab6a",
-   "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
-   "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-08T17:22:00+00:00",
-   "summary": "Charges are first chip-smuggling prosecution since Jensen Huang’s affair with Alice Huang became public.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 4,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "利空",
-    "zh": "美國起訴中國高層，指控協助 Megaspeed 轉運輝達晶片",
-    "why": "這是黃仁勳風波曝光後首起晶片走私起訴，輝達的出口管制風險再升高。",
-    "impact": "輝達（NVDA）、AI 晶片供應鏈、對中出口",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
