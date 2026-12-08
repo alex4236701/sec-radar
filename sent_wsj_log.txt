@@ -800,3 +800,8 @@
 2026-12-08T00:45:29+00:00|||PASS|||8bc7265c6813d2c20e82b18cc743e022|||3||||||Twitchy Trading Strategies Are Fueling Market Volatility|||神經質的交易策略正在加劇市場波動
 2026-12-08T00:45:29+00:00|||PASS|||93a7f70f8d0479d88dadd7d5b753fbd5|||1-2||||||Nikkei Falls 1.1%, Dragged by Electronics Makers, Trading Houses|||
 2026-12-08T00:45:29+00:00|||SENT|||fc53c581d2e311d382334c7dde4347ce|||4||||||Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in Event of Shutdown|||獨家｜赫格塞斯起草命令：若政府關門，停止援助烏克蘭並從歐洲撤軍
+2026-12-08T01:45:28+00:00|||JUNK|||10693297b3fc7c83eb8bef1b86bec486|||||||||Treasury Yields Fall Slightly|||
+2026-12-08T01:45:28+00:00|||PASS|||6dc5723e227cfd08ba6688e3c41a5b25|||1-2||||||Aussie Dollar Down, But Not Out as RBA Looms|||
+2026-12-08T01:45:28+00:00|||PASS|||3da7ad50156a0052098d6bec58c911ef|||3||||||Australian Dollar Slumps on Data Showing Economy Has Slowed|||澳洲企業景氣跌至2009年以來新低（疫情除外），澳幣下滑
+2026-12-08T01:45:28+00:00|||SENT|||dec1f9768f2df306b5e588842a36242f|||4||||||The Feedback Loops and Risky Bets Driving the Stock Market's Wild Swings|||自動化交易、高槓桿與選擇權熱潮，正放大美股劇烈震盪的回饋循環
+2026-12-08T01:45:28+00:00|||SENT|||d7d3d1cb3f41d5b350da41d349b43be9|||4||||||Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply|||AI 資料中心吸走晶片供給，車廠恐面臨新一輪晶片短缺
