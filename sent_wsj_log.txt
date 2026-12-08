@@ -833,3 +833,4 @@
 2026-12-08T08:34:42+00:00|||PASS|||2cd05b95573af443c12c291a718f89e4|||3||||||LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors|||倫敦證交所集團入股新創Reflexivity，推動AI代理進入交易室
 2026-12-08T08:34:42+00:00|||PASS|||44ccbdaf72766f27d51493b5552dcada|||3||||||Eurozone Bond Yields Fall After Weak German Data, Fading Issuance|||德國數據疲弱、債券供給減少，歐元區公債殖利率下滑
 2026-12-08T08:34:42+00:00|||PASS|||6128d3496ba9c236fface3cad2513db1|||3||||||China's Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech|||中國政治局延續既有政策路線，同時悄悄加強對科技的重視
+2026-12-08T08:45:30+00:00|||PASS|||e66327e0f498651a5828623fcd9d6d14|||3||||||Overseas Investments Fall in 2026 as Strategic Sectors Lose Momentum, OECD Says|||經合組織：2026年海外投資下滑，戰略性產業動能減弱
