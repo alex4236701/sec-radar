@@ -54,5 +54,13 @@
   "text": "10-Q 季報",
   "ticker": "IOT",
   "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077929/iot-20261031.htm"
+ },
+ {
+  "date": "2026-12-08",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：YVONNE WASSENAAR（董事），369 股（佔總股數 0.000%），約 $41,583，依 08/19/2026 採用的 10b5-1 售股計畫",
+  "ticker": "FROG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1800667/000195004726012036/xsl144X01/primary_doc.xml"
  }
 ]
