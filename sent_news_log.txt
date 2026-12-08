@@ -1,68 +1,4 @@
 @@HEARTBEAT|||2026-12-09|||2026-10-21T13:41:10+00:00
-2026-11-24T22:38:12+00:00|||PASS|||40e8e1d7895dd27ea644942d2d0c1a0c|||GOOGL|||Waymo says recall prompted by 11 new incidents of robotaxis entering closed freeway lanes
-2026-11-24T22:38:16+00:00|||PASS|||c469ce436d7ffc05e734df9cd3928838|||GOOGL|||Waymo recalls 4,500 robotaxis after 11 closed lane incidents
-2026-11-24T22:38:19+00:00|||PASS|||f50550a623fb6fc6ccc17fad1b8395c2|||MU|||Micron Stock Is Counting on a Buyback Bounce. Why It’s No Slam Dunk.
-2026-11-24T22:38:25+00:00|||PASS|||4e8a04f82b36186738e5169917832b4e|||UMAC|||Form 4 Unusual Machines Inc: Stacy Rochelle Wright (Chief Revenue Officer) For: 20 November By Investing.com
-2026-11-24T22:38:32+00:00|||PASS|||a0ac3b8d16f301c9cd3865d7d0c34fc7|||VSH|||Vishay launches LoRa wireless sensor module for industry
-2026-11-24T22:38:35+00:00|||PASS|||37f862afe96dfb2dff3002a51c4d7403|||NVTS|||Can Earnings Beat Change The Case For Navitas Stock
-2026-11-24T22:38:37+00:00|||PASS|||4c56a5d656b06770308627aaad16d2b1|||AVGO|||Broadcom After The TPU Scare: A 16x Stock With $98 Billion Wall Street Is Missing (NASDAQ:AVGO)
-2026-11-24T22:38:51+00:00|||PASS|||190320ff34111b79f03ae316ae9c0376|||MSFT|||Microsoft's historic cloud outage exposed an engineering “fog of war”
-2026-11-24T22:38:54+00:00|||PASS|||4afd9913334ae7f133f756e912686ffb|||MSFT|||Microsoft Declares ‘Code Red’ After Historic 365 Outage
-2026-11-24T22:38:56+00:00|||PASS|||6fdc209a8d60acf2b71f6cf15c0de481|||MSFT|||Microsoft declares internal ‘Code Red’ after historic 24-hour outage - Reuters
-2026-11-24T22:38:58+00:00|||PASS|||9714a721d406d5976bd184ef10fa10a5|||MSFT|||EXCLUSIVE: Microsoft declares 'Code Red' after historic outage, internal memos show
-2026-11-24T22:38:59+00:00|||PASS|||810f1ff51003866614fecb14b93b24f7|||MSFT|||Midday Need to Know: Chip stocks slide, Microsoft outage, and more (SP500:)
-2026-11-24T22:39:01+00:00|||PASS|||9e20b1011073db32ab6970d9b08bffaf|||MSFT|||Microsoft engineers faced 'fog of war' during 24-hour outage: report (MSFT:NASDAQ)
-2026-11-24T22:39:04+00:00|||PASS|||4d4a77c41ad4bbf9c6fc581ed7ced44c|||AMZN|||Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia
-2026-11-24T22:39:05+00:00|||PASS|||f08f0833020c5c08dfc1b7cb770d971f|||AMZN|||Amazon says hackers’ AI agents found and exploited 0-day with little human input
-2026-11-24T22:39:11+00:00|||PASS|||292914fca3e9350715cea955f58e84bb|||META|||Meta Stock Dips Premarket As Class C Share Pause Delays $60 Billion AI Funding Plan
-2026-11-24T22:39:14+00:00|||PASS|||9638a2d56591d34d51de48b7a05886ff|||TSLA|||Tesla-SpaceX Merger: The AI Logic, Valuation Math, and Risks
-2026-11-24T22:39:15+00:00|||PASS|||84e0d4f52ac55dbb9f8847359b81e6bb|||TSLA|||Tesla robotaxi business valued at $80B in updated UBS model
-2026-11-24T22:39:17+00:00|||PASS|||d179abbede282e4f77902268ffdcc8b6|||TSLA|||Tesla (TSLA), SpaceX race for year-end merger deal before new Congress
-2026-11-24T22:39:19+00:00|||PASS|||a2b72f74148efc905bd9368cf7fb89d2|||NVDA|||The Morning Risk Report: SEC Is Probing Nvidia Amid Departure of CEO Jensen Huang
-2026-11-24T22:39:22+00:00|||PASS|||e8d48e91ab9e2bf960e992158164de6c|||NVDA|||Schumer accuses Nvidia CEO of violating US export control law
-2026-11-24T22:39:25+00:00|||PASS|||3d76c24dee4c150c5060dc2ae65146d7|||MRVL|||Generate A Return From Marvell Stock, Set For A Large Post-Earnings Swing
-2026-11-24T22:39:29+00:00|||PASS|||aa743c1dd8c1c822edc4e792ee5eac27|||INTC|||Legendary Cooler Master Hyper 212 Halo CPU air cooler drops to an all-time low of $15 — keep your AMD or Intel processor running cool on the cheap
-2026-11-24T22:39:31+00:00|||PASS|||fe5523091dae0c3d4e6c53c9fcfeeb17|||INTC|||Tech layoffs 2026: Tracking the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others
-2026-11-24T22:39:33+00:00|||PASS|||c500d4518856a61724d96f77229d787e|||TSM|||Taiwan Semiconductor Manufacturing (NYSE:TSM) Stock May Be Reasonable After New Export Curbs
-2026-11-24T22:39:36+00:00|||PASS|||1f3a5ed8c51de41c3909f252be408074|||TSM|||TSMC's $22.6 Billion Texas Chip Plant Hinges on Two Tax Breaks
-2026-11-24T22:39:39+00:00|||PASS|||1a6f0982bc4f484f77a24107d23b6e57|||TSM|||[News] TSMC Reportedly Eyes US$22.6B Fab for 2nm and Beyond in Brazos County, Texas, Targeting 2031 Completion
-2026-11-24T22:39:42+00:00|||PASS|||32ef0733678f094caba00f9eb9228aaf|||TSM|||TSMC unit seeks Texas property tax limit for proposed $22.6 billion chip making facility
-2026-11-24T22:39:48+00:00|||PASS|||efda7cb1a78bdb330c5dcf3d66382c11|||SNDK|||Large-Cap Stocks: The Biggest Earnings Winners Grind Sandisk, Dell Into The Dust
-2026-11-24T22:39:59+00:00|||PASS|||c3f3d6864413c9502c9f23581eea1a61|||VECO|||Veeco Instruments: Same Value Whether The Merger Deal Closes Or Breaks - Hold
-2026-11-24T22:40:21+00:00|||SENT|||468818b566c0390bc3708c9a127bc792|||AAOI|||Applied Optoelectronics Climbs 5% on $2.2 Billion Hyperscaler Supply Deal; Lumentum and Coherent Drop 6%|||Applied Optoelectronics 因 $2.2 Billion 超大規模雲端業者供應協議上漲 5%；Lumentum 和 Coherent 下跌 6%
-2026-11-24T22:40:26+00:00|||PASS|||2973094681b5575964e9ea0d0c47052d|||CSCO|||OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems
-2026-11-24T22:40:29+00:00|||PASS|||9c5cf11bc966b69cab76ec44b766ea64|||SWKS|||Did Skyworks Solutions, Inc. Insiders Breach their Fiduciary Duties to Shareholders?
-2026-11-24T22:40:41+00:00|||SENT|||74171506f38eecee4f11fc0f5f323478|||ADI|||Analog Devices Tops Fiscal Q4 Views, Gives Mixed Outlook|||Analog Devices 第四財季表現優於預期，給出喜憂參半的展望
-2026-11-24T22:40:44+00:00|||PASS|||70b5cfadbed0ddbde63750e0820824e4|||DELL|||Dell’s Earnings Were Strong. Investors Remain Unsure About Tech.
-2026-11-24T22:40:47+00:00|||SENT|||5f69489d9c565aade48a67bca86f51d9|||DELL|||Dell lifts its annual sales forecast to $202 billion as AI server orders hit a record|||Dell 將全年銷售額預測上調至 $202 billion，AI 伺服器訂單創新高
-2026-11-24T22:40:51+00:00|||SENT|||da061b912f342b05fd0afb5e9afe60ea|||DELL|||Dell earnings beat on AI strength, company authorizes $25 billion buyback|||Dell受惠於AI需求，財報優於預期並批准$25 billion庫藏股計畫
-2026-11-24T22:40:55+00:00|||PASS|||239be97a3a063cd7ebdf048b80f7563a|||HPE|||HPE CEO Antonio Neri On ‘Amazing’ Channel Performance, Accelerating ‘Momentum’ In 2027 And Latest On FAA Network Shutdown Investigation
-2026-11-24T22:40:58+00:00|||PASS|||701c8b41ec6abe4ee27ac17baf5b57f4|||ORCL|||Oracle Commodity Holding Revives 2% Royalty on Pulacayo-Paca Silver Mining Project
-2026-11-24T22:41:00+00:00|||PASS|||e3bd907023a39bff40bcb3e6e5aa1ce0|||CRWV|||Scott Galloway Says Neoclouds Are “Going to Default.” CoreWeave’s Interest Bill Is the Problem
-2026-11-24T22:41:12+00:00|||PASS|||953a27010ee6c833bd5622259b17ec58|||ZETA|||Did Zeta Global Holdings Corp. Insiders Breach their Fiduciary Duties to Shareholders?
-2026-11-24T22:41:18+00:00|||PASS|||a282d684e0ded1b5f374a07b657027d3|||ZS|||CrowdStrike’s Record Q3 Meets a $43.9 Billion Test: Analysts Weigh Zscaler Deal
-2026-11-24T22:41:19+00:00|||PASS|||b95305209ecbf8562194902f596ad5eb|||ZS|||Zscaler Analysts Weigh CrowdStrike's $43.9 Billion Takeover
-2026-11-24T22:41:22+00:00|||SENT|||9ea39c83faa3104f96b169a144e7e56d|||ZS|||CrowdStrike’s all-stock bid for Zscaler: deal structure shifts risk to target holders|||CrowdStrike對Zscaler提出全股票收購要約：交易結構將風險轉向目標公司股東
-2026-11-24T22:41:25+00:00|||PASS|||1922ec639f17e2285c457caf63103821|||ZS|||CrowdStrike’s Acquisition Of Zscaler Is Not Perfect, But Is Still Net Positive (CRWD)
-2026-11-24T22:41:26+00:00|||PASS|||8e64be064d2df2d55811dd2d79a38773|||ZS|||CrowdStrike's ARR growth and proposed Zscaler acquisition create upside: analysts
-2026-11-24T22:41:27+00:00|||PASS|||5cf96882d3f7e38fbbf19f369a2ab0d3|||ZS|||Wedbush cuts Zscaler stock rating on CrowdStrike acquisition
-2026-11-24T22:41:28+00:00|||PASS|||a59f536a6561135ccf44837d7455a79e|||ZS|||CrowdStrike Stock Drops On Zscaler Acquisition
-2026-11-24T22:41:29+00:00|||PASS|||acb90bbd5177d2bc60490cd7b99eb03a|||ZS|||CrowdStrike is spending $43.9 billion to buy Zscaler in a huge cybersecurity deal as tech outages spread
-2026-11-24T22:41:52+00:00|||SENT|||643bb842e988545aa9f1b0019adf279e|||AMBA|||Ambarella (AMBA) Misses Q3 Earnings and Revenue Estimates|||Ambarella (AMBA) 第三季獲利與營收未達預期
-2026-11-24T22:42:05+00:00|||PASS|||077b193719bc33f06673f368a50b9fec|||SPCX|||Tesla-SpaceX Merger: The AI Logic, Valuation Math, and Risks
-2026-11-24T22:42:07+00:00|||PASS|||51ef2a33c8975b72abb4b74540baf430|||SPCX|||Here's Why SpaceX Stock Slumped Today, And Why it Could Come Under More Pressure as Tesla Merger Talks Continue
-2026-11-24T22:42:08+00:00|||PASS|||23d2a51faa81109f730c74cccd48d5d7|||SPCX|||Possible Tesla merger could aid SpaceX's S&P 500 entry, ⁠J.P. Morgan says
-2026-11-24T22:42:09+00:00|||PASS|||79cad0a7e35a6c3e42daaf8bb58b2de3|||SPCX|||Tesla (TSLA), SpaceX race for year-end merger deal before new Congress
-2026-11-24T22:42:10+00:00|||PASS|||618af0d767b07db427d15f7da1f240fd|||SPCX|||Amazon Launches Satellites for Network to Rival Starlink
-2026-11-24T22:42:16+00:00|||SENT|||c2a277a1b8d43db78a172c6740c7c19e|||BKSY|||BlackSky acquires data firm EpochGeo|||BlackSky 收購資料公司 EpochGeo
-2026-11-24T22:42:19+00:00|||PASS|||0876d53aabff34439e78b3c9aeac1fa3|||BKSY|||BlackSky acquires EpochGeo to expand defense analytics
-2026-11-24T22:42:26+00:00|||PASS|||d0fd24eab7d236b28dec38df8bccab1f|||USAR|||USA Rare Earth (USAR) Lands $1.6 Billion To Build A Domestic Rare Earth Chain
-2026-11-24T22:42:46+00:00|||PASS|||add7af80050ff5494e804e056ded4b8f|||CEG|||Constellation Energy Corporation (CEG) Upgraded to Buy: Here's What You Should Know
-2026-11-24T22:42:52+00:00|||PASS|||c1b01f670793a3820c46de2a66c77dae|||DUK|||DRT Aerospace, a GenNx360 Capital Partners Portfolio Company, Acquires Duke Manufacturing
-2026-11-24T22:43:01+00:00|||PASS|||7f3f12b2d6a4d7d76495b2c0ef50ffb4|||CRCL|||Kraken's Krak plans early 2027 launch of US credit cards with bitcoin cashback, including one secured by USDC
-2026-11-24T22:43:03+00:00|||PASS|||81078b278412f9319f423c1c89e19be6|||CRCL|||Justice Department Moves to Forfeit $1.1B in USDC From North Korea's Binance Hack
-2026-11-24T22:43:07+00:00|||PASS|||7a69227c68b8dff1d0395e5811803daa|||COIN|||Europol operation involving Binance, Coinbase and Chainalysis traces more than $28.5 million in crypto behind illegal streaming services
-2026-11-24T22:43:10+00:00|||PASS|||7c4ac711c5dc6d7f663dbfa188ab4d05|||HOOD|||Robinhood co-leads $5 million seed round for onchain trading platform Rialto
 2026-11-25T10:10:44+00:00|||PASS|||f38a74f6ce5ab8bc5d26ba6b99139e31|||GOOGL|||Malaysia Regulator Sues Google, Seeks Nearly $150 Million Over YouTube Content
 2026-11-25T10:10:45+00:00|||PASS|||18a3070d565d7074bd62282bba48e1c7|||GOOGL|||AI Concerns Resurface? ORCL, GOOGL, SPCX, CRWV Credit Default Swap Spreads Hit Records As NVDA, ANT Tumble
 2026-11-25T10:10:49+00:00|||SENT|||94ea956aca75111ee80b4d3a0d1d9e18|||GOOGL|||Malaysia’s MCMC sues Google for RM300mil over YouTube content|||馬來西亞 MCMC 因 YouTube 內容向 Google 提起 RM300mil 訴訟
@@ -1210,3 +1146,13 @@
 2026-12-08T22:34:17+00:00|||PASS|||4c25a8fbc681e6862cfee912ae4a65f3|||CMI|||Pat Cummins reveals truth about whether Aussie cricket star is 'banned' from Test team
 2026-12-08T22:34:39+00:00|||PASS|||19f249eb1cd0385ea842176f875c9da6|||CRCL|||Circle defeats medtech company's bid to recover $1 million in USDC lost to a typo
 2026-12-08T22:34:47+00:00|||PASS|||c5fdc15824b5c55e289dced06546ba9e|||LLY|||Eli Lilly Stock: The $100 Billion Question Every Investor Should Be Asking
+2026-12-08T23:30:58+00:00|||PASS|||7c1323681db07496092302ce7740d1a9|||AVGO|||Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?
+2026-12-08T23:31:04+00:00|||PASS|||3b4144e1f8b8a92f1a87de7bbc53a28c|||FCEL|||FuelCell Energy Inc. stock falls Tuesday, underperforms market
+2026-12-08T23:32:16+00:00|||PASS|||b1c9a2f98259054d41671ed2ba9b069e|||TSLA|||Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says
+2026-12-08T23:32:24+00:00|||SENT|||b8fbc0fa9db07bef58ee829de682378e|||AMD|||AMD appoints Mark Papermaster as president and CTO, Forrest Norrod to retire|||AMD 任命 Mark Papermaster 為總裁兼 CTO，Forrest Norrod 將退休
+2026-12-08T23:32:46+00:00|||SENT|||fefb2b486758b2c9f78bdd52c60c47cb|||AMAT|||Applied Materials CEO Addresses $250 Million Export-Control Fine|||Applied Materials CEO 回應 $250 Million 出口管制罰款
+2026-12-08T23:33:05+00:00|||PASS|||9efd46465fc9da856a9a6eb58a913d3a|||CRDO|||Credo: Time To Buy The Fear In The AI Crash (NASDAQ:CRDO)
+2026-12-08T23:33:35+00:00|||PASS|||593fae2c25b87cb55ef9e59699624fb5|||CRM|||CRM Investors Have Opportunity to Join Salesforce, Inc. Fraud Investigation with SBS Law
+2026-12-08T23:33:37+00:00|||PASS|||6686dce07caf483267cf0a99da236961|||CRM|||Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Billion
+2026-12-08T23:34:11+00:00|||PASS|||1e1be98d1513c6e14de0dfc44748f906|||SPCX|||Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says
+2026-12-08T23:34:12+00:00|||PASS|||2f343cb6c2bd56985d605593493d5fd2|||SPCX|||Watch Was Musk's Merger Miss a Win for SpaceX Investors?
