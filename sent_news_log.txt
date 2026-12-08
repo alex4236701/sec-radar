@@ -1121,3 +1121,9 @@
 2026-12-08T00:32:36+00:00|||PASS|||da84e86affe134e15f88a4d9a7390c88|||SNDK|||SanDisk Unveils Two Guardian Series Storage Products
 2026-12-08T00:33:52+00:00|||PASS|||902ae88464ad4501ae3e4f579b067639|||HPE|||Hewlett Packard Enterprise (HPE) Lifts Outlook On AI Push But Is The Valuation Already Priced In
 2026-12-08T00:36:00+00:00|||PASS|||69adbeae3400d909dcefb414d846fcea|||CVS|||Healthcare Dealmakers—CVS Health's breakup, Oura's $625M virtual care purchase and more
+2026-12-08T02:23:36+00:00|||PASS|||9f5e631cae73d66d3e7f9176f5505bf3|||TSLA|||A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour
+2026-12-08T02:23:40+00:00|||PASS|||20f74f0a98a2d086bcd409b019fc25b3|||AMD|||Cathie Wood Buys SpaceX After Tesla Merger Talks Collapse, Adds AMD And CoreWeave
+2026-12-08T02:24:39+00:00|||PASS|||1b10f26b238381334efb45c435cf947c|||ORCL|||Artificial Intelligence as a Service (AIaaS) Market Forecast to Grow from $19.93 Billion (2025) to $102.69 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, Oracle & 17 Other Key Players
+2026-12-08T02:24:52+00:00|||PASS|||ed865ecb9c3808c2e3ccb2ceb4d1cfa8|||IBM|||Artificial Intelligence as a Service (AIaaS) Market Forecast to Grow from $19.93 Billion (2025) to $102.69 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, Oracle & 17 Other Key Players
+2026-12-08T02:25:22+00:00|||PASS|||867b527cd0bbddaf9798409af450133b|||SPCX|||Cathie Wood Buys SpaceX After Tesla Merger Talks Collapse, Adds AMD And CoreWeave
+2026-12-08T02:25:24+00:00|||PASS|||e92c7dd65afd3338e756ff4e68d1f022|||SPCX|||A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour
