@@ -1146,3 +1146,11 @@
 2026-12-08T14:33:42+00:00|||PASS|||eeefcf646e5e2c3a86e085f926e72822|||CRM|||SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences
 2026-12-08T14:33:55+00:00|||PASS|||1de8b20e2a21ae3e1aa54d2070912929|||NET|||Cloudflare partners with Nebius to secure AI applications on the Nebius cloud
 2026-12-08T14:34:18+00:00|||PASS|||659f28fe31ec319476b4b1afc70a2a0c|||RKLB|||Rocket Lab Is Up 6% in a Year but 64% Off Its May High. Time to Buy Before Neutron Flies?
+2026-12-08T15:30:46+00:00|||PASS|||3c192053ae6887b503fe424f1e689917|||MU|||‘Micron Just Needs to Buy Back the Whole Company,’ Says Gerber Kawasaki’s Ross Gerber. The Stock Has Soared 140% This Year. Here’s What It Means for a 65-Year-Old With $250,000 in Micron
+2026-12-08T15:31:00+00:00|||PASS|||f109868b46d18d83e81be5ce7d4a23c2|||AVGO|||Broadcom's AI boom faces next big test with Q4 earnings (AVGO:NASDAQ)
+2026-12-08T15:31:16+00:00|||SENT|||a6689fce74b680c0f9cbe7281b717657|||MSFT|||EU antitrust investigation concludes Microsoft and Amazon are "gatekeepers"
+2026-12-08T15:31:20+00:00|||PASS|||d559ca0093653383a3a882547ec105e1|||AMZN|||22 Cereals Sold at Walmart, Aldi, Amazon and Other Retailers Recalled After Reports of Choking
+2026-12-08T15:31:33+00:00|||PASS|||1fb2db5f4cdcac287ee5f015090f01dd|||TSLA|||Why Tesla's valuation may have been too hard to price for a SpaceX merger
+2026-12-08T15:32:45+00:00|||PASS|||e96dff6e1be4790e8aa253863a6a43d0|||CRWV|||CoreWeave stock rating maintained at Hold by Stifel after $9.5bn financing deal
+2026-12-08T15:33:28+00:00|||PASS|||aae72eb81c5ba9cabb79c2f61e5b4461|||AMPX|||Group14 and Amprius Scale U.S. Battery Supply Chain to Power Next-Gen Defense and Drone Applications
+2026-12-08T15:33:32+00:00|||PASS|||a485f224d1add992716590ebd2fec464|||SPCX|||Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.
