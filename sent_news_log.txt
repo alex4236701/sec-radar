@@ -1,54 +1,4 @@
 @@HEARTBEAT|||2026-12-08|||2026-10-21T13:41:10+00:00
-2026-11-24T00:07:30+00:00|||PASS|||899dc5a49cedde742262e11f9169d4a8|||AVGO|||Is Broadcom Stock's Drop A Chance To Buy?
-2026-11-24T00:07:36+00:00|||PASS|||d62a3f7b885ec3a3f653ce21ab7d063f|||FCEL|||FuelCell Energy approves 2027 long-term incentive plan for executive officers By Investing.com
-2026-11-24T00:07:42+00:00|||PASS|||cdca9a9e2be5e8c48e77cff3965ae97a|||RRX|||Regal Rexnord Corp. (RRX): Demand Outlook Intact Despite Near-Term Pressures
-2026-11-24T00:07:50+00:00|||PASS|||328387a3e16a249a4a108285ecd76d00|||MSFT|||Norway says hackers exploited Microsoft security flaw to attack energy firms Equinor, Skagerak Energi
-2026-11-24T00:07:52+00:00|||PASS|||cdda7f53a08e070a127baf0513bbafc8|||MSFT|||Microsoft mega outage: Report reveals testing gaps and emails that never arrived
-2026-11-24T00:07:53+00:00|||PASS|||6369048e7e520098d239bd78c74b918e|||MSFT|||Nvidia Adds Record $888 Billion as Jensen Huang Returns - Microsoft (NASDAQ:MSFT), NVIDIA (NASDAQ:NVDA)
-2026-11-24T00:08:00+00:00|||SENT|||99d155ea1f9e49a62f4a7c0460f6d7fc|||AMZN|||Amazon to acquire AI startup Decart's chip software, hire founders|||Amazon 將收購 AI 新創 Decart 的晶片軟體並聘用創辦人
-2026-11-24T00:08:05+00:00|||PASS|||25c2cb49b4522a1a837546bc35c0f4a1|||META|||SpaceX Is “Following the Exact Same Pattern That Meta Followed” After Its IPO, per Steve Jurvetson. Time to Buy?
-2026-11-24T00:08:06+00:00|||PASS|||2a3d3360b6030e64b70b748e42164d8d|||META|||George Soros, Cathie Wood and 45 Other Big Funds Bought Meta Last Quarter. It’s Down 18% Since. Time to Buy?
-2026-11-24T00:08:10+00:00|||PASS|||50f8968708b8efbec299ebf51a79a829|||TSLA|||Tesla (TSLA) Is Advancing Toward A $3.5 Trillion Merger
-2026-11-24T00:08:10+00:00|||PASS|||f6aecc61c1d2cd010884ab37dbb586f1|||TSLA|||Tesla Soars 13% as FSD V15 Rolls Out: Musk Calls It a “Banger Release”
-2026-11-24T00:08:13+00:00|||PASS|||8c01906d98bfb6217c1e6035ef3040d1|||NVDA|||$2.8 trillion: The value of Huang's return to Nvidia
-2026-11-24T00:08:15+00:00|||PASS|||8d9b33aa6fb2fda8af2b6f88f57c217c|||NVDA|||Bets Against Nvidia Stock Lost $11.3 Billion on Monday. The Wild Swings Are Just Starting.
-2026-11-24T00:08:17+00:00|||PASS|||97879bc2a92b332ff49002213e519d0e|||AMD|||AMD: 80% Growth, $49 Billion In Commitments, And The Cash-Flow Test (Rating Downgrade)
-2026-11-24T00:08:20+00:00|||PASS|||fc16c620bc17d5b183738ab9e93d9e76|||MRVL|||Marvell Q3: A $90 Billion AI Reckoning Is Coming (NASDAQ:MRVL)
-2026-11-24T00:08:27+00:00|||SENT|||3c18be4e6af811f9da9e8a5a88925ce0|||ARM|||Arm locks in CEO Rene Haas through 2033, ending Nvidia succession speculation|||Arm 將 CEO Rene Haas 留任至 2033 年，終結其接任 Nvidia CEO 的猜測
-2026-11-24T00:08:33+00:00|||PASS|||db0f3fb56f1cecb43aff61d1b6ec50db|||TSM|||Taiwan Semiconductor Short Interest Climbs After Q3 Results
-2026-11-24T00:08:39+00:00|||PASS|||33962f4cc60bfbc5aabbd4a36bf8eb16|||SKHY|||SK hynix advances 21% on tech surge, report of potential SoftBank buyout (SKHY:NASDAQ)
-2026-11-24T00:08:48+00:00|||PASS|||858f7337dbe22913015519f09c451e87|||ASML|||ASML reports €557m share buyback transactions last week By Investing.com
-2026-11-24T00:08:51+00:00|||PASS|||038dd8f67bd4adb2d2e7cb5286a2d707|||ASML|||ASML reports €557m share buyback transactions last week
-2026-11-24T00:09:12+00:00|||PASS|||06c8dfa7d962a5ba7d19a5fd511bba1a|||SMTC|||Semtech (SMTC) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates
-2026-11-24T00:09:15+00:00|||SENT|||9a3b0a103570220a71f6cebf7d82a829|||SMTC|||Semtech (SMTC) Q3 Earnings and Revenues Surpass Estimates|||Semtech (SMTC) 第三季獲利與營收超出預期
-2026-11-24T00:09:23+00:00|||PASS|||9ba3d86fb13f5ff597a0424872e026b0|||CSCO|||Cisco, OpenAI Launch Project to Safeguard Agentic AI
-2026-11-24T00:09:25+00:00|||PASS|||d18bc5a4c6994ffa627347ea707ce51b|||CSCO|||Cisco and OpenAI launch Shirudo open-source infrastructure shield to prevent AI-driven cyberattacks
-2026-11-24T00:09:35+00:00|||PASS|||2d7cc368afd33630be8f2027fa90e253|||ADI|||Analog Devices To Rally Over 66%? Here Are 10 Top Analyst Forecasts For Monday
-2026-11-24T00:09:38+00:00|||PASS|||9d29d48f097e0c5206f43269975dc42f|||DELL|||Dell and HPE report earnings after a 20% rally on AI server price hikes
-2026-11-24T00:09:42+00:00|||PASS|||f918b705e8da8f88393aab850e8f3965|||HPE|||HPE’s stock slides despite record revenue growth and upbeat forecast
-2026-11-24T00:09:43+00:00|||PASS|||408cd9017f1f0a4b1e77df1058bc8243|||HPE|||HPE Stock Drops After Earnings Beat. Here’s Why.
-2026-11-24T00:09:48+00:00|||SENT|||322214844dc2af330cf771d9d6dd1510|||HPE|||HPE delivers quarterly results beat, raises guidance; stocks slips after big rally By Investing.com|||HPE季度業績優於預期、上調財測；股價在大漲後回落
-2026-11-24T00:09:51+00:00|||PASS|||bc0b631c64efca16bc6d1589ee55f985|||HPE|||Dell and HPE report earnings after a 20% rally on AI server price hikes
-2026-11-24T00:09:57+00:00|||SENT|||5e6ac3589c4f55d76d68d43d60e774fe|||VRT|||Vertiv launches medium-voltage UPS for AI data center sector|||Vertiv 推出面向 AI 資料中心產業的中壓 UPS
-2026-11-24T00:10:08+00:00|||PASS|||da376b140ccf64ae9c3c5e9259baa2a7|||CRM|||Salesforce Ex-CEO's AI Startup Sierra Hits $30 Billion Valuation. It Doubled In Just Six Months.
-2026-11-24T00:10:09+00:00|||PASS|||242697f7f7ad8719365648d4f6e98df4|||CRM|||Salesforce: I See Limited Downside Prior To Q3 Earnings, Stock's Quality Still Solid (CRM)
-2026-11-24T00:10:17+00:00|||PASS|||51343d354551fb633d3656e78801f0c8|||PANW|||Palo Alto Networks' Acquisition Spree Continues - Palo Alto Networks (NASDAQ:PANW)
-2026-11-24T00:10:21+00:00|||SENT|||76ec04bcceed4e28349912adbdb59c2e|||PANW|||Palo Alto Networks in talks to buy AI cyber startup Terra - Calcalist|||Palo Alto Networks 傳正洽談收購 AI 網路安全新創 Terra
-2026-11-24T00:10:30+00:00|||SENT|||7a52ab1c198829054fddfea7b5aaf856|||ZS|||CrowdStrike CEO defends Zscaler acquisition, calls it a 'winning combination'|||CrowdStrike CEO 為收購 Zscaler 辯護，稱這是「雙贏組合」
-2026-11-24T00:10:35+00:00|||SENT|||0d074cd97b9ebd2931e3c3865c326965|||ZS|||CrowdStrike to buy Zscaler for $44B in cyber mega-merger|||CrowdStrike 將以 $44B 收購 Zscaler，促成網路安全業大型合併
-2026-11-24T00:11:00+00:00|||PASS|||8693f1da5b7296f90f5baca797694c24|||SPCX|||SpaceX Is “Following the Exact Same Pattern That Meta Followed” After Its IPO, per Steve Jurvetson. Time to Buy?
-2026-11-24T00:11:01+00:00|||PASS|||cb645c29ed26ae389d8e8b1057aba3d2|||SPCX|||Anthropic options post solid debut, trailing SpaceX record
-2026-11-24T00:11:06+00:00|||SENT|||08f8cfd471b5b0aaf75da06eef24a8ed|||SPCX|||Apollo and Goldman Sachs lead $44bn SpaceX GPU financing deal|||Apollo 和 Goldman Sachs 領銜 $44bn SpaceX GPU 融資交易
-2026-11-24T00:11:08+00:00|||PASS|||b1b9c501c7f90209a15cdc07d095b942|||SPCX|||SpaceX Stock Rebounds as Musk Starlink Talk Fuels Hopes of Tesla Merger
-2026-11-24T00:11:30+00:00|||PASS|||3fa25ff36cf08ad97b192beaecaf80f9|||CMI|||Cummins’ $23 Million Secrets Loss to C3.ai Cut to $1.5 Million
-2026-11-24T00:11:50+00:00|||SENT|||67e518e9daf5ff9de8f8aff7ebc7e4dc|||NEE|||DOJ closes NextEra-Dominion antitrust probe as state hearings continue|||DOJ結束對NextEra-Dominion的反壟斷調查，州級聽證會仍在進行
-2026-11-24T00:11:57+00:00|||PASS|||79d817e61a0eace44a789be44fa6bdf3|||CRCL|||DOJ Moves to Forfeit Over $1.1B in USDC From the Binance Hack
-2026-11-24T00:12:05+00:00|||SENT|||c06503d4e51984e9b4fdb3e73ddb3900|||CRCL|||DOJ seeks $1.17 billion in USDC tied to Binance hack; Circle could issue replacement tokens|||美國司法部尋求沒收與 Binance 遭駭事件相關的 $1.17 billion USDC；Circle 可能發行替代代幣
-2026-11-24T00:12:18+00:00|||PASS|||1d954ec72d082c6c645bdbf00e270a51|||LLY|||Lilly to acquire Huntington's disease drug developer LoQus23 for up to $725 million
-2026-11-24T00:12:20+00:00|||PASS|||3bb9e2f82dfd4e610ed0780157f8c5a7|||LLY|||Eli Lilly (LLY) Acquires Huntington's Disease Drug Developer
-2026-11-24T00:12:22+00:00|||SENT|||e262e9eacac28fef0ac16482bbb85aed|||LLY|||Lilly’s Buyout Spree Sees A New Huntington’s Disease Bet – Here’s Why Lilly Is Acquiring LoQus23|||Lilly 收購 LoQus23，押注亨丁頓舞蹈症治療
-2026-11-24T00:12:36+00:00|||SENT|||846ccaf41ce0fe634167f4735ca89c5f|||HUM|||UnitedHealth, Humana and CVS Shares Fall as Medicare Advantage Rating Changes Threaten $107 Billion in Payments|||UnitedHealth、Humana 和 CVS 股價下跌，Medicare Advantage 評級變動恐威脅 $107 Billion 款項
-2026-11-24T00:12:46+00:00|||PASS|||2c152fef9cffbfc4368449b4e53b7074|||CVS|||CVS Health’s Planned Breakup Hasn’t Quieted Antitrust Critics
 2026-11-24T11:26:23+00:00|||PASS|||696b1b016da61924ce1d413636dcf074|||ONDS|||ONDS Stock Ticks Higher Overnight: Ondas CEO Plans To Slow Acquisition Push, Doubles Down On $1.1B 2027 Revenue Target
 2026-11-24T11:26:30+00:00|||PASS|||f9a05f68a95e0fedb6b41a1b664bf8d4|||NVTS|||Navitas Credit Announces Completion of $675M Asset-Backed
 2026-11-24T11:26:46+00:00|||SENT|||bdce6e6b6af13fc3097ce8ae18332da5|||MSFT|||Microsoft admits hackers accessed clients’ private data|||Microsoft承認駭客曾存取客戶私人資料
@@ -1164,3 +1114,10 @@
 2026-12-07T23:31:58+00:00|||SENT|||ac3d04039619e0861a5bf916827decef|||NVDA|||Nvidia investor sues board for damage caused by rehiring Huang|||Nvidia 投資人起訴董事會，指控重新聘回 Huang 造成損害
 2026-12-07T23:33:44+00:00|||PASS|||1f826672bb32af405f9a1f5502b1b0fa|||SPCX|||Watch Tesla-SpaceX Merger Collapses, Nvidia Crisis Deepens
 2026-12-07T23:34:16+00:00|||SENT|||1c32de45941973745b403cb2e1c0f2b2|||NRG|||NRG Energy discloses data breach exposing customer information|||NRG Energy 披露資料外洩，客戶資訊遭曝光
+2026-12-08T00:31:15+00:00|||PASS|||49f179e3609b968c751832e839a3e316|||GEV|||GE Vernova Stock Rises 20.1% YTD: Right Time to Buy the Stock?
+2026-12-08T00:31:19+00:00|||PASS|||d174b8cd050716c918056cd5d67bab55|||ECL|||Ecolab Earns CDP A Rating for Water Security for Eighth Consecutive Year
+2026-12-08T00:32:04+00:00|||PASS|||25adfcbec99f4004b9fa3056955ef5f5|||TSLA|||Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse
+2026-12-08T00:32:11+00:00|||SENT|||6755a0d352200e05c82718b902800597|||NVDA|||Nvidia stock sinks on SEC filing delay, DOJ investigation, and more|||Nvidia 股價因 SEC 申報延遲、DOJ 調查等消息下跌
+2026-12-08T00:32:36+00:00|||PASS|||da84e86affe134e15f88a4d9a7390c88|||SNDK|||SanDisk Unveils Two Guardian Series Storage Products
+2026-12-08T00:33:52+00:00|||PASS|||902ae88464ad4501ae3e4f579b067639|||HPE|||Hewlett Packard Enterprise (HPE) Lifts Outlook On AI Push But Is The Valuation Already Priced In
+2026-12-08T00:36:00+00:00|||PASS|||69adbeae3400d909dcefb414d846fcea|||CVS|||Healthcare Dealmakers—CVS Health's breakup, Oura's $625M virtual care purchase and more
