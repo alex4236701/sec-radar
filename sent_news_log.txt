@@ -1167,3 +1167,15 @@
 2026-12-08T17:31:40+00:00|||PASS|||16fd9875ff943200634302f63c2de8b8|||MSFT|||Neocloud Projects “Have Slipped.” Microsoft Has a $17.4 Billion Nebius Contract Riding on Them
 2026-12-08T17:33:34+00:00|||PASS|||6e098417cdaa34ea7299f27673fb837a|||NBIS|||Neocloud Projects “Have Slipped.” Microsoft Has a $17.4 Billion Nebius Contract Riding on Them
 2026-12-08T17:34:56+00:00|||SENT|||f2c61d320dcbc0c16344f03552ddc226|||NEE|||NextEra, Dominion to end South Carolina nuclear plant surcharge early in merger agreement|||NextEra、Dominion 在合併協議中同意提前終止南卡羅來納州核電廠附加費
+2026-12-08T18:31:10+00:00|||PASS|||fc5f96cfb0d680ce6e30cdc5191f2823|||CIEN|||Ciena (CIEN) Upgraded to Buy: Here's Why
+2026-12-08T18:31:34+00:00|||PASS|||e0789eba92ee4a72186763405a8821fe|||ECL|||Ecolab Inc. stock underperforms Monday when compared to competitors
+2026-12-08T18:31:47+00:00|||PASS|||79a62dc0292985606732eafbe826f022|||HON|||Honeywell adds OneWeb satellite service in bid for U.S. military aviation market
+2026-12-08T18:31:54+00:00|||PASS|||154a9b00175926ddb0673aac3a919fc5|||META|||Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock
+2026-12-08T18:32:15+00:00|||PASS|||8972caeec327ee9aeddd162648c22bb5|||TSLA|||TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’
+2026-12-08T18:32:15+00:00|||PASS|||32fbacd7bb9eaa516a69483c960e3c4f|||TSLA|||Tesla Merger Breakdown Positive for SpaceX Shares: Deutsche Bank
+2026-12-08T18:32:21+00:00|||PASS|||67bfb14f117397c883d6b02837ddf773|||AMD|||Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock
+2026-12-08T18:32:35+00:00|||PASS|||16a6621163dfff4b153f560dd83fbd72|||SNDK|||Sandisk Dropped 13% in a Month. Its CEO Says Big Buyers “Don’t Go to the Spot Market.” Time to Buy?
+2026-12-08T18:33:24+00:00|||PASS|||faf0262156e3f24c001ab768149b0301|||CRWV|||Cathie Wood Added CoreWeave as It Priced a $3 Billion Stock Sale. The Stock Is Up 2% Today but Down 36% This Year. Here’s What It Means for a 65-Year-Old With $100,000 in CoreWeave
+2026-12-08T18:33:43+00:00|||PASS|||a4afddc340943b473cd6bd3304c69973|||NET|||Hacking bitcoin 'won't even require' quantum computing: Cloudflare CEO
+2026-12-08T18:34:05+00:00|||PASS|||e5ada3e3385447055d8cfc6a55aa5e39|||SPCX|||TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’
+2026-12-08T18:34:06+00:00|||PASS|||94111cd7514efd03e58ebc6b7b985f31|||SPCX|||Tesla Merger Breakdown Positive for SpaceX Shares: Deutsche Bank
