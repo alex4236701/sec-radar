@@ -821,3 +821,4 @@
 2026-12-08T04:45:38+00:00|||PASS|||d41d2327d39116622fa6d25308d4e712|||1-2||||||China's Export Machine Roared On in November|||
 2026-12-08T04:45:38+00:00|||SENT|||ca39fc06e4108e328c97a80d3fa53a25|||4|||NVDA|||How Jensen Huang and His Top Lawyer Differed in Their Testimony|||黃仁勳與首席法務長在國會證詞出現分歧，涉及Megaspeed等問題
 2026-12-08T04:45:38+00:00|||SENT|||0288f282d440a4e26ca9ad9635e18388|||4||||||Chinese exports jumped more than 30% from a year earlier in November, putting the country on track to surpass its $1.19 trillion trade surplus last year|||中國11月出口年增逾30%，貿易順差有望超越去年的1.19兆美元
+2026-12-08T05:45:31+00:00|||SENT|||374bcd9277d03275e29656f4258a50a7|||4||||||The Bond Market Is Flashing a New Warning on AI|||債券市場對AI釋出新警訊
