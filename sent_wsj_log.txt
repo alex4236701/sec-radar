@@ -1,60 +1,3 @@
-2026-12-01T20:02:12+00:00|||JUNK|||a8e5aa24ac08ceb345bfe599d5f2020f|||||||||11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider|||
-2026-12-01T20:02:12+00:00|||JUNK|||0b212d1fe76cb0b5f0b1f75774a2aec4|||||||||Best High-Yield Savings Accounts of December 2026: Up to 5.00%|||
-2026-12-01T20:02:12+00:00|||JUNK|||aa14aec3186d0ba968fb83c7a1774206|||||||||Current Home Equity Loan Rates|||
-2026-12-01T20:02:12+00:00|||JUNK|||893d72898224d360407b133d6879c338|||||||||Treasury Yields Rise; 10-Year Touches 5% Again|||
-2026-12-01T20:02:12+00:00|||JUNK|||0d0edb6a9373826e60a1acd9022fe55f|||||||||U.S. Dollar Slips After Muted Reaction to U.S. Data|||
-2026-12-01T20:02:12+00:00|||JUNK|||863abdeffaeffffe953ed7e47a2feb49|||||||||Best Small-Business Loans in December 2026|||
-2026-12-01T20:02:12+00:00|||JUNK|||cbdec4b6ce818b32fc41b4109ee960e8|||||||||Best Business Debt Consolidation Loans in December 2026|||
-2026-12-01T20:02:12+00:00|||JUNK|||8fe427cb501f12630c5e628ab7eefde5|||||||||U.S. Natural Gas Futures Rebound With Help From Weather|||
-2026-12-01T20:02:12+00:00|||JUNK|||437a35664eb59704039d88a5ea0ac638|||||||||Opinion | AI Can Broaden Our Minds|||
-2026-12-01T20:02:12+00:00|||JUNK|||133e07354683cbac0530301d762d06c8|||||||||Opinion | Jensen Huang Demonstrates the Value of High Standards|||
-2026-12-01T20:02:12+00:00|||JUNK|||5b5051caa0dbc9fe4d6777da2a9af251|||||||||Opinion | How to Reform America's Air-Traffic Control|||
-2026-12-01T20:02:12+00:00|||JUNK|||8f5f0bdb03459ed7c244197bfe577de9|||||||||Opinion | Putin's Restraint on Nuclear Weapons Is Self-Interested|||
-2026-12-01T20:02:12+00:00|||JUNK|||40b5eadb850f49653edc548e2f249cb1|||||||||Opinion | The Key Question of the Nvidia Scandal|||
-2026-12-01T20:02:12+00:00|||JUNK|||4aeac55c104b0843373e11fdc4747237|||||||||Best Car Insurance Companies of 2026|||
-2026-12-01T20:02:12+00:00|||JUNK|||a42cf6d09256842be7eeb48a0ac44a19|||||||||Energy, Oil, Gas, Nuclear & Renewables - Latest News and Analysis|||
-2026-12-01T20:02:12+00:00|||JUNK|||9dff93db6fb5f4050afa60e0a8a99d84|||||||||Gold Settles Lower As Yields, U.S. Dollar Rise|||
-2026-12-01T20:02:12+00:00|||JUNK|||bdfc24c1eca1f17be07da152d4dbff70|||||||||Nasdaq Rises as Markets Continue to Stabilize|||
-2026-12-01T20:02:12+00:00|||JUNK|||499db184c5decef79977ea40ebc00c75|||||||||'What Should My Children Do?' Review: Real Education In the Age of AI|||
-2026-12-01T20:02:12+00:00|||PASS|||ab2d6890799ca08f522f9a806673d983|||1-2||||||El Salvador Takes Its Gang-Fighting Strategy to Haiti|||
-2026-12-01T20:02:12+00:00|||PASS|||5bee41899f65c4c7611b4fb058137897|||3||||||BOE's Breeden Says Another Rate Rise Isn't Guaranteed|||英國央行副總裁：再升息並非必然
-2026-12-01T20:02:12+00:00|||PASS|||01f4e6fcf8360413f6092bd6b0131c46|||3||||||The Growing Corporate Push for Smaller, Specialized AI|||企業推動採用更小型、專用的 AI 模型
-2026-12-01T20:02:12+00:00|||PASS|||d54963e8fa2797e5ff9b2060f8565ca8|||1-2||||||How a $100,000 Watchmaker Handled an Accidental $3,000 Hit|||
-2026-12-01T20:02:12+00:00|||DUP|||5d380e8187b8063abb4e1ade7754e09f|||4|||NVDA|||What's at Stake in Jensen Huang's Closed-Door Testimony|||黃仁勳閉門作證，攸關什麼？
-2026-12-01T20:02:12+00:00|||PASS|||a04810a1c30a9cc4eb2d352fae4a4006|||1-2||||||India Votes to Expand Parliament, Reserving a Third of Seats for Women|||
-2026-12-01T20:02:12+00:00|||PASS|||d21c5804aecd78776faa3e8ec269170e|||3||||||U.S. Factory Activity Expanded in November|||美國 11 月製造業活動持續擴張，PMI 55.4
-2026-12-01T20:02:12+00:00|||PASS|||eef6e31a70c0893ef1549439f67e1a21|||1-2||||||The Forgotten Prehistory of Private Funds|||
-2026-12-01T20:02:12+00:00|||PASS|||e314be26c30c8207373138f991100a65|||1-2||||||The Silicon Valley Investor Who Knows Absolutely Everyone|||
-2026-12-01T20:02:12+00:00|||PASS|||142d6306f11bdd7160839d83ea85180d|||1-2||||||The Forgotten Prehistory of Private Funds | The Intelligent Investor for Dec. 1|||
-2026-12-01T20:02:12+00:00|||PASS|||e01b5287e4b2ed625944dfe8016d1638|||3||||||Ford's Closure of Nearly Century-Old Plant Shows Global Industry's Turmoil|||福特關閉近百年歷史工廠，德國廠投資減記 20 億美元
-2026-12-01T20:02:12+00:00|||PASS|||bffa82d2540c66083dd6a7338b2b2643|||1-2||||||Russian Strikes in Ukraine Kill Five, Damage Major Bridge|||
-2026-12-01T20:02:12+00:00|||PASS|||5521ff86c8611d1cc5cd49d9d4a2eac1|||1-2||||||Vince Vaughn on the Car Accident That Led to 'Wedding Crashers'|||
-2026-12-01T20:02:12+00:00|||PASS|||236c63c75fb563959ac10fae742ad3e5|||1-2||||||Relationship at Heart of Postwar Europe Is Being Tested Like Never Before|||
-2026-12-01T20:02:12+00:00|||PASS|||f974c842e019718dc77ab278b46a50e5|||3|||NVDA|||Nvidia's Role as an Underwriter of the AI Boom|||輝達扮演 AI 熱潮的資金支持者角色
-2026-12-01T20:02:12+00:00|||PASS|||a316177bc0c92cb55556ae09b841cf87|||3|||NVDA|||Nvidia's Board Has Some Answering To Do, Too|||輝達董事會也得有所交代
-2026-12-01T20:02:12+00:00|||PASS|||53312d7d00238bc7b03010a823cc0d94|||1-2||||||A $5 Christmas Tree Comes With a Catch: You Have to Find It Yourself|||
-2026-12-01T20:02:12+00:00|||DUP|||673056be79ae14a0f146179f2f6e8d13|||4|||NVDA|||Nvidia CEO Says He Doesn't Think He Gave Alice Huang Sensitive Information|||輝達執行長：不認為自己向黃愛麗絲透露過敏感資訊
-2026-12-01T20:02:12+00:00|||PASS|||bbea978cd1a3d9ce5df616e01018bf58|||3|||AMZN|||Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them|||亞馬遜新 AI 策略：開放權重模型加上自家專用晶片
-2026-12-01T20:02:12+00:00|||PASS|||a700fc54d62861da4f8433b4c657990b|||3||||||Trump Says Turkey Giving Up Russian Missile System to Get F-35|||川普：土耳其放棄俄製飛彈系統以換取 F-35
-2026-12-01T20:02:12+00:00|||PASS|||fd8c0ca8822e7de6adf4a0cc3c235292|||3||||||Canada's Big Banks Set to Round Out Strong Year|||加拿大大型銀行即將為強勁一年收尾
-2026-12-01T20:02:12+00:00|||PASS|||d169e04c6e430af55dd8f4697b85029f|||1-2||||||Chuck Schumer Defeats Chris Van Hollen for Senate Majority Leader|||
-2026-12-01T20:02:12+00:00|||PASS|||3952d9c47c5f10aa747ee8f323054b19|||1-2||||||Exclusive | More Protein, Less Sugar: American School Lunches Are Getting an Overhaul|||
-2026-12-01T20:02:12+00:00|||PASS|||76c78e860a6188a91514581e67c25cc4|||3|||MSFT|||Saudi Engineer Accused of Bugging OpenAI to Be Released on $1 Million Bond|||沙烏地工程師被控竊聽 OpenAI，將以 100 萬美元保釋金獲釋
-2026-12-01T20:02:12+00:00|||PASS|||7c5245bba993305c5d1a6c23c8760dbc|||1-2||||||Canada Manufacturing PMI Ticks Up in November as Conditions Remain Soft|||
-2026-12-01T20:02:12+00:00|||PASS|||028d1fd869639ecc415f1bf1a3cf9636|||3||||||Authorities Probe Suspicious Package at U.K. Air Base After Positive Test|||英國空軍基地現可疑包裹，初步檢測呈陽性，當局展開調查
-2026-12-01T20:02:12+00:00|||PASS|||32adf5fe4928b9d9127bed6d2b20d72c|||3||||||Li Auto Stuck in Red Despite Sales Growth|||理想汽車銷售成長但仍陷虧損
-2026-12-01T20:02:12+00:00|||SENT|||3669abbfc01d69ebb32ab0992e4737ed|||4|||NVDA|||Rubio Navigates Nvidia Scandal as Both China Hawk and Trump Loyalist|||盧比歐在輝達醜聞中周旋：既是對中強硬派，也是川普的忠實盟友
-2026-12-01T20:02:12+00:00|||SENT|||e102a8ab55193c2e3bcf9a2eecfb2e19|||4||||||Oil Prices Soar Amid Persistent Middle East Attacks|||中東攻擊持續，油價大漲
-2026-12-01T20:02:12+00:00|||SENT|||b4ede58df67577daa79b296a49ee6500|||4|||GOOGL,AMD|||Waymo Picks AMD Chips to Power Autonomous Ride-Hailing Fleet|||Waymo 選用 AMD 晶片驅動自動駕駛叫車車隊
-2026-12-01T20:02:12+00:00|||SENT|||8f5fc7bf245a248f92585c462b79097c|||4|||MU|||Micron CEO Still Sees Memory Crunch Lasting Through 2028|||美光執行長：記憶體供給吃緊將持續到 2028 年
-2026-12-01T20:02:12+00:00|||SENT|||c37866d0fb25e8b4025a0f7f195087a6|||4||||||Bets For Faster Fed Rate Hikes Keep Dollar Supported|||市場押注聯準會更快升息，美元獲支撐
-2026-12-01T20:45:30+00:00|||JUNK|||fea0cfc58c7ada2f9d611ad434c906ae|||||||||Markets & Finance|||
-2026-12-01T20:45:30+00:00|||JUNK|||3b7665e3b3b79ef7b994ad9f6c80f175|||||||||It's Prime Time for Charity Scams. Here's How to Spot Them.|||
-2026-12-01T20:45:30+00:00|||JUNK|||de9b967d230397220296d849af5f5466|||||||||Oil Futures Rise as Middle East Tensions Persist|||
-2026-12-01T20:45:30+00:00|||PASS|||8b04c5165a379d46d3a86cdb19b747ef|||1-2||||||Why Karl Marx's Ideas Are Making a Comeback in Europe|||
-2026-12-01T20:45:30+00:00|||PASS|||cf6729038cdbf3a674bda41bf5025f67|||1-2||||||The Countryside Renovation That Brought Her 1930s Estate Back to the 17th Century|||
-2026-12-01T20:45:30+00:00|||PASS|||af735618383671622c56d3541450d545|||1-2||||||U.N. Maritime Group Delays Green Shipping Rules, Again|||
-2026-12-01T20:45:30+00:00|||SENT|||c85e1e96b559afe8eccec80ef3cd40e8|||3|||GOOGL|||Google's AI School Push Runs Into Growing Backlash|||Google 推動 AI 進校園遭反彈，「AI 模式」搜尋面臨新集體訴訟
 2026-12-01T21:45:41+00:00|||JUNK|||0f220abd13d2bfbfb99711c13f0c2a82|||||||||U.S. Natural Gas Futures Gain on Colder Weather Forecasts|||
 2026-12-01T21:45:41+00:00|||JUNK|||2c2f006e81552dfd5c1d7d3b00ae0ae7|||||||||Oil Futures Gain as Market Adds Back Middle East Risk Premium|||
 2026-12-01T21:45:41+00:00|||JUNK|||6b7eb8348e3e1c25f3bdce635fe5a755|||||||||U.S. Stocks Rise on Continued AI Strength|||
@@ -887,3 +830,6 @@
 2026-12-08T18:45:31+00:00|||SENT|||286e9c3659d3bcba66c6b594f93eab6a|||4|||NVDA|||U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips|||美國起訴中國高層，指控協助 Megaspeed 轉運輝達晶片
 2026-12-08T19:45:34+00:00|||PASS|||cf1ba8e0e095b525026955519b47fcf8|||1-2||||||Exclusive | Trump to Spend 23 Days in Florida, Longest Stretch of His Presidency|||
 2026-12-08T19:45:34+00:00|||SENT|||3fe627ddafc38fc06d1612208e1f7e77|||4||||||Senate Struggles to Pass Megabill With Just Days Until Shutdown|||參議院在政府關門倒數幾天之際，難以通過大型預算法案
+2026-12-08T20:45:29+00:00|||JUNK|||ead06533ce821128965e1cc846ceb8da|||||||||Stocks Gain as Tesla Continues Slide|||
+2026-12-08T20:45:29+00:00|||PASS|||b1058d9c28b0ffaa8acda3f7d29dbced|||3||||||Kim Jong Un Rolls Into Beijing With More Leverage Than Ever|||金正恩訪問北京，籌碼比以往任何時候都更多
+2026-12-08T20:45:29+00:00|||PASS|||3325a2877a01f986dd50a14da34bbbaa|||1-2||||||Trump's Pugnacious Communications Director Stepping Down|||
