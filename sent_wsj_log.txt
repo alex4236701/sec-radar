@@ -840,3 +840,10 @@
 2026-12-08T09:45:29+00:00|||PASS|||5f4bfac5d1e69dd4985de40cc96ceb1a|||3||||||European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves|||AI情緒改善，歐洲晶片股週一重挫後回升
 2026-12-08T09:45:29+00:00|||PASS|||0388f1b9b9f71e07064a4915abb7cc65|||3||||||Brent Still Below $90 a Barrel Despite Middle East Vessel Attacks|||中東船隻遭攻擊，布蘭特原油仍低於90美元
 2026-12-08T09:45:29+00:00|||SENT|||9b7d51b450bed2aac0191457cd75af20|||4|||AMZN,MSFT|||Microsoft, Amazon Get Tighter EU Scrutiny Over Cloud Software|||微軟、亞馬遜的雲端軟體業務面臨歐盟更嚴格審查
+2026-12-08T10:45:29+00:00|||JUNK|||86c9a532e128d4205b7440276beb3d4b|||||||||Stock Market Today: Stock Futures Point to Tech Rebound|||
+2026-12-08T10:45:29+00:00|||JUNK|||587e48d411f1a26ecd8cec9eed4f6c0b|||||||||Nasdaq Futures Rise as AI Trade Steadies|||
+2026-12-08T10:45:29+00:00|||JUNK|||90ec10f7b56c39f774775483cdeed165|||||||||U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply|||
+2026-12-08T10:45:29+00:00|||PASS|||cb7a741489b4c5ff79017c0a56123782|||1-2||||||Buffett's Investments Traced the Rise and Fall of American Brands|||
+2026-12-08T10:45:29+00:00|||DUP|||3d53441691d8ef4249c91573dc652225|||4||||||The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.|||聯準會即將升息，市場更關注後續還會升多少
+2026-12-08T10:45:29+00:00|||PASS|||8df6b05652027c3617c54f94221cc225|||3||||||German Industrial Production Slumps Ahead of ECB Rate Call|||歐洲央行利率決策前夕，德國工業生產下滑
+2026-12-08T10:45:29+00:00|||SENT|||f66e8a6bf3cad6ec3332feb508b6ae70|||5||||||Federal Reserve officials are set to raise interest rates by a quarter point Wednesday for the second time in three months, and a growing number of them think more increases will be needed next year|||聯準會本週三料升息一碼，三個月內第二度升息，且愈來愈多官員認為明年還需續升
