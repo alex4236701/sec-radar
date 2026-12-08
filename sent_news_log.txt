@@ -1149,3 +1149,7 @@
 2026-12-08T09:31:57+00:00|||SENT|||3c46dc82d020a0d4558ce12e8b2179b2|||NVDA|||Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit|||Nvidia 10-Q 延遲：據報部分董事會成員在週三截止日前要求更多時間，投資人訴訟持續
 2026-12-08T09:32:43+00:00|||PASS|||515f9f638c17f4dbd1dd029aa7bdabb2|||CSCO|||Cisco reports fiscal Q4 earnings today: Buy, hold, or wait for a pullback?
 2026-12-08T09:34:28+00:00|||PASS|||3028822bcbd0f8d3faaac2ef5cc730c9|||LLY|||Eli Lilly Uses $100 Billion GLP-1 Windfall to Chase New Cures (2)
+2026-12-08T10:30:46+00:00|||PASS|||61f66d447d6b087c3f70de8c7037cc9a|||MU|||Micron Should Buy Back Entire Company, Investor Says — Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring
+2026-12-08T10:31:58+00:00|||PASS|||8934b4455379216881c36cd7e471a18a|||INTC|||Colorful Teases Its Next-Gen Z990 Motherboards in iGame Vulcan, Ultra & Battle-AX Flavors – Built for Intel Core Ultra 4 with Enhanced Power & Cooling
+2026-12-08T10:32:58+00:00|||PASS|||94a2c31accb54859bfad6904a75692e4|||CRWV|||CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%
+2026-12-08T10:34:16+00:00|||PASS|||dbb91fc18665b82a5caa3431c2867625|||COIN|||Tempo launches post-quantum security group with Coinbase, Stripe and others
