@@ -1,16 +1,3 @@
-2026-12-01T23:45:31+00:00|||JUNK|||25ade2293a4142ba56b18ad9e119ec8f|||||||||Crude Posts Back-to-Back Gains on Middle East Tension|||
-2026-12-01T23:45:31+00:00|||PASS|||c4d95245a0ff05b9113294487d3c63a6|||1-2||||||Prosus Posts Lower Net Profit on Smaller Gain From Tencent Stock Sales|||
-2026-12-01T23:45:31+00:00|||PASS|||5ddc1acb4955c340d81cfc451584dae2|||1-2||||||Volatility Dents Consumer Mood of Wealthier Americans|||
-2026-12-01T23:45:31+00:00|||DUP|||98d7a50ad2f4aaa1a6af35abf8057bcd|||4|||NVDA|||Jensen Huang Tells Lawmakers His Affair Didn't Compromise National Security|||黃仁勳向議員表示其婚外情未危及國家安全
-2026-12-01T23:45:31+00:00|||PASS|||28fedaa8561a39f31c462c18e3f8aae2|||3||||||House Passes Sweeping Permitting Overhaul in Final Weeks of GOP Control|||眾議院在共和黨掌控最後幾週通過大規模許可制度改革
-2026-12-01T23:45:31+00:00|||DUP|||2ea5764a9e1c4d939d249327fa48f1db|||4||||||Legendary Investor Warren Buffett Dead at 96|||傳奇投資人巴菲特去世，享年96歲
-2026-12-01T23:45:31+00:00|||PASS|||b9182e19a6f20f363dda0ab51bfd10be|||1-2||||||House Passes Bill Promising More Access to Epstein Files|||
-2026-12-01T23:45:31+00:00|||PASS|||1173e115c088b94dc2d47850115c7837|||1-2||||||South Korea's Inflation Eases in November|||
-2026-12-01T23:45:31+00:00|||NEWSDUP|||71c374d2ab920880810c9887c3232fd2|||4|||MRVL|||Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand|||Marvell第三季營收升至31.6億美元，資料中心需求強勁
-2026-12-01T23:45:31+00:00|||SENT|||6b98ef9490cbd8add62828fba82ca558|||4|||NVDA|||Jensen Speaks, Stocks Rise and Bond Yields Jump | Markets P.M. for Dec. 1|||黃仁勳發言後股市上漲、債券殖利率跳升
-2026-12-01T23:45:31+00:00|||SENT|||d63a8e3571008bd1beb054d999774efb|||4|||NVDA|||Nvidia's Rally Ripples Across Markets|||輝達股價走強，帶動各大市場連動上揚
-2026-12-01T23:45:31+00:00|||SENT|||fc2c92a7d845ef4a6464b6509b6605f0|||4||||||OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty|||OPEC及盟國將減產檢討延長至2027年，內部有分歧、戰爭前景不明
-2026-12-01T23:45:31+00:00|||SENT|||42372fd336d1194432be44019583908a|||4||||||Warren Buffett, the 'Oracle of Omaha,' Dies at 96|||股神巴菲特辭世，享年96歲
 2026-12-02T00:45:30+00:00|||DUP|||b33ec3be7effd1cdad611596080440f2|||3|||NVDA|||Nvidia's Relief Rally Stalls|||輝達的解套反彈動能停滯
 2026-12-02T00:45:30+00:00|||DUP|||c235d77b611e7c1dfbae8474cc1b8f0e|||3||||||Oil Futures Pick Up as Middle East Tensions Persist|||中東緊張局勢持續，原油期貨回升
 2026-12-02T00:45:30+00:00|||PASS|||6a1ed755f35b46bf31e8b19b45f07e72|||1-2||||||I Read All 59 of Warren Buffett's Annual Letters. These Are the Best Parts.|||
@@ -832,3 +819,6 @@
 2026-12-08T22:45:28+00:00|||PASS|||a01e4f321ac1930e671d7bb497ee140e|||1-2||||||EEOC Scraps Company Race and Sex Reporting Rules|||
 2026-12-08T22:45:28+00:00|||PASS|||7c82bc330d78dd6c6da0982454c3ef92|||3||||||Petco Expects Full-Year Sales Decline Amid Industry Headwinds|||Petco 預期全年銷售下滑，受產業逆風拖累
 2026-12-08T22:45:28+00:00|||DUP|||3994bc4c67fa10b314a524397b75479b|||4|||NVDA|||Nvidia Chip-Smuggling Case Widens as U.S. Charges Chinese Executive|||輝達晶片走私案擴大，美方起訴中國籍高層
+2026-12-08T23:45:31+00:00|||JUNK|||960448e79c795f115bff8808f0e24652|||||||||Opinion | Is Your A-Minus From AI?|||
+2026-12-08T23:45:31+00:00|||PASS|||cb6ee76efcef42576333dfa660a147e9|||1-2||||||The WSJ Dollar Index Rises 0.09% to 99.43|||
+2026-12-08T23:45:31+00:00|||SENT|||d2453ebbd537a3f66bc0176f882863f0|||4||||||Samsung to Buy Modexus Solutions|||三星以約145億美元現金收購Modexus Solutions
