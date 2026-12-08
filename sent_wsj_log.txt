@@ -857,3 +857,12 @@
 2026-12-08T14:45:32+00:00|||PASS|||7c0e2e2aa854b0f6343293bca25d72c1|||3||||||U.S. Trade Deficit Widens in October|||美國10月貿易逆差擴大，進口增5.8%、出口增2.8%
 2026-12-08T14:45:32+00:00|||PASS|||b11fabf3a7768aa53eb533c007d31d20|||1-2||||||Treasury Yields Mixed Ahead of Fed, Potential Government Shutdown|||
 2026-12-08T14:45:32+00:00|||SENT|||9a786589d5bd362e54323c0e069d4a26|||4||||||Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount|||卡達指控伊朗攻擊液化天然氣運輸船，波斯灣航運風險升高
+2026-12-08T15:45:33+00:00|||JUNK|||03c43df6893000cc0e1494e00c65cb5f|||||||||Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks|||
+2026-12-08T15:45:33+00:00|||JUNK|||31bb49409c5e9aaa61e2793ff81fd635|||||||||Stocks Stage Tentative Rebound|||
+2026-12-08T15:45:33+00:00|||JUNK|||2ed45835f58231e3dab24f7e6e5b8803|||||||||Gold Rises But Big Moves Seen as Unlikely for Now|||
+2026-12-08T15:45:33+00:00|||PASS|||7fd743f4e45f99e66202d9512fb67b74|||3|||AMZN|||Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities|||亞馬遜將當日生鮮配送擴及全美逾3000個城市
+2026-12-08T15:45:33+00:00|||PASS|||9f9b2e131c31b9622961db9e02cf8358|||1-2||||||Why Jim Collins Says Business Leaders Are Asking the Wrong First Question on AI|||
+2026-12-08T15:45:33+00:00|||DUP|||659151038562bff7554252800483faef|||3||||||Crude Oil Flat Amid New Middle East Fighting|||中東戰事再起，原油期貨持平
+2026-12-08T15:45:33+00:00|||PASS|||f1ab503bc6ba4c6f22fd1d2e25895aa5|||1-2||||||Natural Gas Bounces on Short Covering|||
+2026-12-08T15:45:33+00:00|||SENT|||026c7d8bcd8e5d06d615267e29cdd0bb|||4||||||Gold Fields Walks Away From $25 Billion Northern Star Bid After Being Rebuffed|||金田放棄250億美元收購北極星，遭對方拒絕後撤回
+2026-12-08T15:45:33+00:00|||SENT|||2e8b1a86697c484f852a2edacbd51b7a|||5||||||Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say|||美官員：伊朗石油出口將因封鎖而全面中斷
