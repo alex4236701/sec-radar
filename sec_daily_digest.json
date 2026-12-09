@@ -46,5 +46,13 @@
   "text": "Form 144 內部人預告賣股：Chandhok Nikhil（高階主管），22,000 股（佔總股數 0.009%），約 $1.10M，依 08/17/2026 採用的 10b5-1 售股計畫",
   "ticker": "CRCL",
   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000195917326008699/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-09",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Briggs Teresa（董事），3,000 股（佔總股數 0.001%），約 $880,680",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008704/xsl144X01/primary_doc.xml"
  }
 ]
