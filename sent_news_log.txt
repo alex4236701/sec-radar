@@ -1166,3 +1166,5 @@
 2026-12-09T01:32:08+00:00|||PASS|||15671701eb10716a602e2ef5e32b501f|||MRVL|||Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off
 2026-12-09T01:32:56+00:00|||PASS|||193a1bd1d0f350f231e0e8c3bb5997bb|||LITE|||Marvell CEO on Lumentum merger: Combined company effectively grew 2x from where we were a year ago
 2026-12-09T01:32:57+00:00|||PASS|||7697086ba7fa04f1cb210d830f3c45a0|||LITE|||Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off
+2026-12-09T02:31:39+00:00|||SENT|||86944ccb66183711aae0e53e61800425|||ASML|||US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress|||美國對 Nvidia 晶片與 ASML 設備的出口限制預料將通過國會
+2026-12-09T02:33:59+00:00|||PASS|||931809f6d7b070c7d173355a9bd3d703|||CMI|||Cummins executive Bonnie Fetch acquires $16,459 in stock
