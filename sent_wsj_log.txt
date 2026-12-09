@@ -1,13 +1,3 @@
-2026-12-02T01:45:30+00:00|||JUNK|||b88dabc68b631bcca2e0d7b22f27bbb9|||||||||Oil Rises Amid Ongoing Middle East Tensions|||
-2026-12-02T01:45:30+00:00|||PASS|||888e270781977e75cae541635864f561|||3||||||House Passes Permitting Overhaul in Final Weeks of GOP Control|||眾議院在共和黨掌控的最後幾週通過許可審查改革法案
-2026-12-02T01:45:30+00:00|||PASS|||8ed41525035c00fa59c42e4d95aaf678|||3||||||Bearish Bets Could Fuel Hang Seng, Kospi Rally|||花旗：看空押注過度擁擠，恐推升恆生與韓國綜合指數軋空行情
-2026-12-02T01:45:30+00:00|||PASS|||56b4795fbead25edecc3f82f7d9fec75|||1-2||||||This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It|||
-2026-12-02T01:45:30+00:00|||PASS|||b9d100fdfabaa8bbdbcc569e9394fcd4|||3||||||China's Economic Activity Remained Subdued in November|||中國 11 月經濟活動依然疲弱
-2026-12-02T01:45:30+00:00|||PASS|||8666526f207a20bbbafdbb6ed14d8c6e|||1-2||||||Why Buffett's Philosophy Is More Relevant Than Ever|||
-2026-12-02T01:45:30+00:00|||PASS|||9b8e3245cc7cee39f72876bc4d61d3ea|||3||||||Japan May Opt to Save Firepower Despite Yen Slide|||日圓貶值，日本可能選擇保留干預火力暫不出手
-2026-12-02T01:45:30+00:00|||PASS|||5a684ce02ad8e8a411281b200cf28a24|||3||||||Yen Weakens Past Another Key Level as Dollar Strength Persists|||美國經濟數據撐美元，日圓再度貶破 160 關卡
-2026-12-02T01:45:30+00:00|||PASS|||2c608cf2c7bfe7aff8afc6332dcd7d95|||3||||||Bank of Canada Gov. Macklem Expects Inflation to Remain Persistent|||加拿大央行總裁預期通膨將持續偏高
-2026-12-02T01:45:30+00:00|||SENT|||1924dd740149923a344e01bed2ec62e1|||4|||NVDA|||Nvidia Executive Who Had Affair With Huang Is On Leave|||與黃仁勳有婚外情的輝達高層已請假
 2026-12-02T02:45:28+00:00|||JUNK|||0c24616afe02f22f1761eb2ec7503dec|||||||||Gold Falls as Market Conditions Challenge its Recovery|||
 2026-12-02T02:45:28+00:00|||PASS|||5bb6d3d6becca64c82057ef7617a5c75|||1-2||||||Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes|||
 2026-12-02T02:45:28+00:00|||DUP|||26f7942ace00d57ee1ba96d4e50993ea|||3||||||The Singular Life of Warren Buffett, Told Through the WSJ Archives|||從華爾街日報檔案回顧巴菲特的傳奇一生
@@ -819,3 +809,8 @@
 2026-12-09T00:45:38+00:00|||PASS|||8f8c26b7ac1ee222ae144d720c121df3|||3||||||U.S. 10-Year Treasury Auction Shows Strong Demand|||美國10年期公債標售顯示需求強勁
 2026-12-09T00:45:38+00:00|||PASS|||9b0b1977ba8785081ccde114e82bff82|||1-2||||||Asian Stocks Lower on AI Doubts, Tariff Jitters|||
 2026-12-09T00:45:38+00:00|||SENT|||e76d454957fb693ee87b2b49b41e40fa|||4||||||The AI Drag on the Stock Market Is Even Worse Than It Looks|||AI概念股對股市的拖累比表面更嚴重
+2026-12-09T01:45:27+00:00|||JUNK|||85c5a2cbf101ec7ab3ed982716c38eb1|||||||||Dollar Gains Appear Limited Ahead of Fed|||
+2026-12-09T01:45:27+00:00|||PASS|||bc14bb1e3bf1f16877716aa779cf37bf|||3||||||Why Boeing Can't Make Wings Fast Enough to Keep Up With 737 MAX Orders|||波音機翼產能跟不上737 MAX訂單，老廠精密鑽孔出現瓶頸
+2026-12-09T01:45:27+00:00|||PASS|||db2aad15feb8c7b01510d74995c19db7|||1-2||||||Robot Soldiers, Satellites Help China Push Boundaries of Military Tech|||
+2026-12-09T01:45:27+00:00|||PASS|||64e6de227754d1d0bd0273e485157174|||1-2||||||Nikkei Falls 1.3% as Chip, Metals Stocks Weigh|||
+2026-12-09T01:45:27+00:00|||PASS|||1ad94a7fd07f3db8dda3fb523641e601|||3||||||Reserve Bank of New Zealand Raises Rates, Points to More on Horizon|||紐西蘭央行升息，並暗示後續還會再升

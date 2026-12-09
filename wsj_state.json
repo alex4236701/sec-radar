@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-09",
- "pending": []
+ "pending": [
+  {
+   "fp": "b1a8bc53d6fb2f14236d2e2ff4886adb",
+   "title": "Nvidia's Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+   "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+   "time": "2026-12-09T01:00:00+00:00",
+   "summary": "Whether the accounting firm can rely on the Nvidia CEO’s word could make or break his return to the company.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 1,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "輝達的審計機構普華永道，如今握有決定黃仁勳能否重返公司的實權",
+    "why": "審計師是否信任黃仁勳的說法，攸關其復職與輝達財報風波的走向。",
+    "impact": "NVDA；財報與公司治理風險",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }
