@@ -1,7 +1,3 @@
-2026-12-02T05:45:34+00:00|||JUNK|||13867bf57e28ab250e248a20a796310e|||||||||Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip|||
-2026-12-02T05:45:34+00:00|||PASS|||c495e93550b05c5d14d9b92b6c65dd53|||1-2||||||Warren Buffett's Advice for Living a Financially Savvy Life|||
-2026-12-02T05:45:34+00:00|||PASS|||2574ef28bdd8f6f79e094c5b19b6f8d8|||3|||NVDA|||Asian Equities Off Their Highs After Nvidia CEO's Testimony|||黃仁勳國會作證後，亞股自高點回落
-2026-12-02T05:45:34+00:00|||SENT|||51bc3e9ea0fc01cfde0be382915ffe9e|||4||||||Russian Experts Are Helping Iran With ICBM Technologies|||俄羅斯專家協助伊朗發展洲際彈道飛彈技術
 2026-12-02T06:45:33+00:00|||PASS|||94a0b3d79847963518f17055430e3ca2|||3||||||Copper Slumps Amid AI Roller Coaster But Physical Supply Remains Tight|||銅價受AI行情大起大落重挫，但實體供給依然吃緊
 2026-12-02T06:45:33+00:00|||PASS|||9d1c2f842c905435576e273ac968057d|||1-2||||||Five Things to Know About Robert Garcia, House Democrats' New Top Cop|||
 2026-12-02T06:45:33+00:00|||SENT|||096fa1b029dd43c749a6b5d9f4bddfb2|||4|||NVDA|||Five Takeaways From Jensen Huang's Marathon Interview With Lawmakers|||黃仁勳接受國會議員馬拉松式質詢的五大重點
@@ -812,3 +808,5 @@
 2026-12-09T04:45:29+00:00|||PASS|||2a824bdb0a3fe842d0d97acb3a3510bb|||3||||||China's Inflationary Momentum Fades as Domestic Demand Stays Subdued|||中國通膨動能減弱，內需持續疲弱
 2026-12-09T04:45:29+00:00|||SENT|||e43b5d85b7abe2abd92f05e4a838573e|||4||||||Houthis Strike Landmark Skyscraper in Riyadh, Wounding 13|||青年運動武裝攻擊利雅德地標摩天大樓，造成13人受傷
 2026-12-09T04:45:29+00:00|||SENT|||92d633063fa30c848b767f69ccc528e3|||4||||||Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply|||力拓砸29億美元押注，強化美國銅供應
+2026-12-09T05:45:38+00:00|||DUP|||2fcbbb5f2e374f70a5e82962f12a6e74|||3||||||Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13|||青年運動武裝攻擊沙烏地利雅德地標摩天大樓，13 人受傷
+2026-12-09T05:45:38+00:00|||SENT|||2b629ff144679e241798674a699a47ae|||4||||||Morgan Stanley Trims Oil Forecasts on Expected Surplus|||摩根士丹利下調油價預測，預期供過於求
