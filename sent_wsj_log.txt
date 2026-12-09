@@ -797,3 +797,11 @@
 2026-12-09T20:45:31+00:00|||PASS|||10e47390c3346ff854144fb4b96f4f82|||1-2||||||U.S. Treasury Yields Choppy After Fed Rate Hike|||
 2026-12-09T20:45:31+00:00|||PASS|||7f1ab4d5d2801579e76660dfc9de0811|||1-2||||||Analysts Forecast 30 Bcf Withdrawal in Nat Gas Storage|||
 2026-12-09T20:45:31+00:00|||PASS|||4588be335c37d3007f59f4df17da9180|||1-2||||||Major U.S. Stock Indexes Fall; Fed's Warsh Defends Rate Increase|||
+2026-12-09T21:42:55+00:00|||JUNK|||ea4b36dc533004652020c8b07cecce84|||||||||Treasury Yields Fall as Markets Digest Fed's Hawkish Move|||
+2026-12-09T21:42:55+00:00|||PASS|||7f16fe8aafb7d6e514868dc085d67df5|||1-2||||||Supreme Court Airs Concerns About Trump's Third-Country Deportations|||
+2026-12-09T21:42:55+00:00|||PASS|||49c0b4b7f8623b0ddcfff420f7d70cb5|||1-2||||||House Votes to Prevent Shutdown as Senate Struggles With Megabill|||
+2026-12-09T21:42:55+00:00|||PASS|||8ac9ec0f977a2ed8d9abd311b0bd99bc|||1-2||||||'In Person' Review: How to Make the Office Work|||
+2026-12-09T21:42:55+00:00|||DUP|||ecb55f6998e5bbce2900750ff0538e44|||3|||NVDA|||Fed Hikes Rates|||聯準會升息，市場等待輝達延後的季度財報文件
+2026-12-09T21:42:55+00:00|||DUP|||5e98337722d9669b8c99c8ab144204ed|||3||||||U.S. Stocks Little Changed After Fed Hikes Rates, Hints at More Increases|||聯準會升息後美股大致持平，暗示還會再升息
+2026-12-09T21:42:55+00:00|||PASS|||189529f6c0f6fcba21b160e4a93ba857|||3||||||Adobe Reports Higher Profit in First Release Under New CEO|||Adobe 新任執行長上任後首份財報：獲利與營收雙雙成長
+2026-12-09T21:42:55+00:00|||PASS|||c787d6c66458162c135615f4ae2e4c0c|||1-2||||||Vail Resorts Loss Widens as Management Hopes for Demand Resurgence|||
