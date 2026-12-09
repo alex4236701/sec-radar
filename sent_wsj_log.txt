@@ -1,9 +1,3 @@
-2026-12-02T00:45:30+00:00|||DUP|||b33ec3be7effd1cdad611596080440f2|||3|||NVDA|||Nvidia's Relief Rally Stalls|||輝達的解套反彈動能停滯
-2026-12-02T00:45:30+00:00|||DUP|||c235d77b611e7c1dfbae8474cc1b8f0e|||3||||||Oil Futures Pick Up as Middle East Tensions Persist|||中東緊張局勢持續，原油期貨回升
-2026-12-02T00:45:30+00:00|||PASS|||6a1ed755f35b46bf31e8b19b45f07e72|||1-2||||||I Read All 59 of Warren Buffett's Annual Letters. These Are the Best Parts.|||
-2026-12-02T00:45:30+00:00|||PASS|||8fe37588fb7329385c26f3a4e1913bfc|||3||||||The Signature Warren Buffett Bets That Made Him the 'Oracle of Omaha'|||巴菲特代表性投資盤點：從危機出手到選股明星
-2026-12-02T00:45:30+00:00|||PASS|||e25801ffed770fd431d0bcff7a904869|||1-2||||||Singapore Airlines to Invest Up to $940.7M in Struggling Air India|||
-2026-12-02T00:45:30+00:00|||PASS|||66ea86572f45f568655e21a99d0417ca|||3||||||Australia's Zip Plans Nasdaq Listing for U.S. Payments Business|||澳洲 Zip 計劃讓美國支付業務在那斯達克上市
 2026-12-02T01:45:30+00:00|||JUNK|||b88dabc68b631bcca2e0d7b22f27bbb9|||||||||Oil Rises Amid Ongoing Middle East Tensions|||
 2026-12-02T01:45:30+00:00|||PASS|||888e270781977e75cae541635864f561|||3||||||House Passes Permitting Overhaul in Final Weeks of GOP Control|||眾議院在共和黨掌控的最後幾週通過許可審查改革法案
 2026-12-02T01:45:30+00:00|||PASS|||8ed41525035c00fa59c42e4d95aaf678|||3||||||Bearish Bets Could Fuel Hang Seng, Kospi Rally|||花旗：看空押注過度擁擠，恐推升恆生與韓國綜合指數軋空行情
@@ -822,3 +816,6 @@
 2026-12-08T23:45:31+00:00|||JUNK|||960448e79c795f115bff8808f0e24652|||||||||Opinion | Is Your A-Minus From AI?|||
 2026-12-08T23:45:31+00:00|||PASS|||cb6ee76efcef42576333dfa660a147e9|||1-2||||||The WSJ Dollar Index Rises 0.09% to 99.43|||
 2026-12-08T23:45:31+00:00|||SENT|||d2453ebbd537a3f66bc0176f882863f0|||4||||||Samsung to Buy Modexus Solutions|||三星以約145億美元現金收購Modexus Solutions
+2026-12-09T00:45:38+00:00|||PASS|||8f8c26b7ac1ee222ae144d720c121df3|||3||||||U.S. 10-Year Treasury Auction Shows Strong Demand|||美國10年期公債標售顯示需求強勁
+2026-12-09T00:45:38+00:00|||PASS|||9b0b1977ba8785081ccde114e82bff82|||1-2||||||Asian Stocks Lower on AI Doubts, Tariff Jitters|||
+2026-12-09T00:45:38+00:00|||SENT|||e76d454957fb693ee87b2b49b41e40fa|||4||||||The AI Drag on the Stock Market Is Even Worse Than It Looks|||AI概念股對股市的拖累比表面更嚴重
