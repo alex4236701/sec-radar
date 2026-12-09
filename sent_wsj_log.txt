@@ -1,6 +1,3 @@
-2026-12-02T06:45:33+00:00|||PASS|||94a0b3d79847963518f17055430e3ca2|||3||||||Copper Slumps Amid AI Roller Coaster But Physical Supply Remains Tight|||銅價受AI行情大起大落重挫，但實體供給依然吃緊
-2026-12-02T06:45:33+00:00|||PASS|||9d1c2f842c905435576e273ac968057d|||1-2||||||Five Things to Know About Robert Garcia, House Democrats' New Top Cop|||
-2026-12-02T06:45:33+00:00|||SENT|||096fa1b029dd43c749a6b5d9f4bddfb2|||4|||NVDA|||Five Takeaways From Jensen Huang's Marathon Interview With Lawmakers|||黃仁勳接受國會議員馬拉松式質詢的五大重點
 2026-12-02T07:45:33+00:00|||JUNK|||e4366c50af60a0bd0035b5d3a4615a11|||||||||U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook|||
 2026-12-02T07:45:33+00:00|||PASS|||2516c0e71d272f9767a3f037321d2601|||3||||||Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland|||科萊恩同意以47億美元收購紐約上市的亞什蘭
 2026-12-02T07:45:33+00:00|||PASS|||5ea5a299641010b8de6d442e227fb9df|||1-2||||||Ten-Year Treasurys Key Portfolio Diversifiers at Yields Around 5%|||
@@ -811,3 +808,4 @@
 2026-12-09T05:45:38+00:00|||DUP|||2fcbbb5f2e374f70a5e82962f12a6e74|||3||||||Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13|||青年運動武裝攻擊沙烏地利雅德地標摩天大樓，13 人受傷
 2026-12-09T05:45:38+00:00|||SENT|||2b629ff144679e241798674a699a47ae|||4||||||Morgan Stanley Trims Oil Forecasts on Expected Surplus|||摩根士丹利下調油價預測，預期供過於求
 2026-12-09T06:08:06+00:00|||SENT|||42372fd336d1194432be44019583908a|||5||||||Warren Buffett, the 'Oracle of Omaha,' Dies at 96|||「奧馬哈先知」華倫·巴菲特辭世，享壽96歲
+2026-12-09T06:45:32+00:00|||JUNK|||fea0cfc58c7ada2f9d611ad434c906ae|||||||||Markets & Finance|||
