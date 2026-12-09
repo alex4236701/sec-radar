@@ -1,10 +1,3 @@
-2026-12-02T13:45:32+00:00|||JUNK|||a4c60f88027f12463c2aa05571c81f45|||||||||Retail Industry - Latest News and Analysis|||
-2026-12-02T13:45:32+00:00|||JUNK|||0668f4a7754834ed1ea14ed2ed4be7d6|||||||||Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions|||
-2026-12-02T13:45:32+00:00|||DUP|||5fb2949fe1c15e02fb7ec8a568e79834|||3|||DELL|||Dell Lifts Outlook as Revenue Doubles on Server Demand|||戴爾財測上修，伺服器需求帶動營收翻倍
-2026-12-02T13:45:32+00:00|||PASS|||bc79ad050587792ac4e4fc4c21b48662|||3||||||Cracker Barrel Bumps Up Outlook as Customer Satisfaction Improves|||Cracker Barrel 上修財測，顧客滿意度改善
-2026-12-02T13:45:32+00:00|||PASS|||ee30712abe594481cb0ef84dcbfa9947|||3||||||Macy's Lifts Outlook Again Ahead of Holiday Season|||梅西百貨再度上修財測，迎接年終購物旺季
-2026-12-02T13:45:32+00:00|||PASS|||79eeb781cd04753350b13961b59ecb45|||1-2||||||The Accidental Blockbuster That Upended Watchmaking's Boldest Brand|||
-2026-12-02T13:45:32+00:00|||PASS|||fa006e92749aa430832321751bc3fe0b|||3|||CSCO|||Cisco, OpenAI Launch Project to Safeguard Agentic AI|||思科與 OpenAI 啟動計畫，保護代理式 AI 安全
 2026-12-02T14:45:33+00:00|||JUNK|||55deba71cd783de98062bee8e294cece|||||||||Oil Futures Extend Gains on Middle East Tensions|||
 2026-12-02T14:45:33+00:00|||PASS|||d5e42cc0e25d3c90d92ad5fd4c4ed1ed|||3||||||Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped|||Anthropic研究指出抗量子加密標準的強韌度不如預期
 2026-12-02T14:45:33+00:00|||PASS|||52afe598bebed8904cfb771c0967dd54|||3||||||ADP Says Private-Sector Hiring Climbed Again in November|||ADP：11月民間就業增加7.6萬人，高於預期
@@ -799,3 +792,10 @@
 2026-12-09T12:45:49+00:00|||SENT|||3cef81bc5943900a3edf77cc2109778a|||4|||NVDA|||How Nvidia CEO Jensen Huang and His Top Lawyer Differed in Their Testimony|||輝達執行長黃仁勳與首席法律顧問的證詞出現分歧
 2026-12-09T12:45:49+00:00|||SENT|||31343849706a303c497e9d02da3f501a|||4||||||Wing Delays Drag on Boeing's 737 Max Output|||機翼延遲拖累波音737 Max產量
 2026-12-09T12:45:49+00:00|||SENT|||07c3bd86e540b4e38c291ed14c8ede28|||4||||||Melrose Considering $11.44 Billion Takeover Proposal From Advent|||Melrose考慮Advent提出的114.4億美元收購提案
+2026-12-09T13:45:30+00:00|||PASS|||af7a35d2e4d14482d89ea118c1cef099|||1-2||||||Exclusive | Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion|||
+2026-12-09T13:45:30+00:00|||PASS|||028d1fd869639ecc415f1bf1a3cf9636|||1-2||||||Exclusive | Authorities Probe Suspicious Package at U.K. Air Base After Positive Test|||
+2026-12-09T13:45:30+00:00|||DUP|||40825c1cd7e80b9cd13ba28aae790eaa|||4||||||Trump Pressed Fed to Lower Rates in Email to Board|||川普在電子郵件中向聯準會理事會施壓要求降息
+2026-12-09T13:45:30+00:00|||PASS|||72c66788e1274b17dd483bfe576c455e|||3||||||Chewy Sales Grow on Strength of Core Business, New Growth Areas|||Chewy 核心業務與新成長領域帶動營收成長，並上調全年財測
+2026-12-09T13:45:30+00:00|||PASS|||cd43462afcefff54f68f75baad4f947d|||3||||||Lowe's Targets Market Share Gains, Technology-Driven Cost Savings|||Lowe's 公布五大策略，鎖定搶攻市占與科技降本
+2026-12-09T13:45:30+00:00|||PASS|||7bd3dd53048f53daabdaed6864afee1a|||3||||||Campbell's Says Turnaround Is Taking Hold Despite Lower Sales|||金寶湯稱轉型見成效，但首季獲利較去年同期大減
+2026-12-09T13:45:30+00:00|||SENT|||67bd158514d8e1539840bf3dfe69afc8|||4||||||Europe Readies 'Kill Switch' to Counter Chinese Imports|||歐盟備妥「緊急開關」機制，可迅速對中國進口品課徵關稅
