@@ -1,15 +1,3 @@
-2026-12-02T11:58:51+00:00|||JUNK|||61729da2407dd188dc8da486419e8525|||||||||Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook|||
-2026-12-02T11:58:51+00:00|||PASS|||af7a35d2e4d14482d89ea118c1cef099|||3||||||Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion|||獨家：奈及利亞IPO募資20億美元後，丹格特煉油廠將考慮國際上市
-2026-12-02T11:58:51+00:00|||PASS|||50a4ccfe5a4c72d6e3947b5b4b361478|||3||||||Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision|||加拿大豐業銀行季度獲利成長，信貸損失準備金減少
-2026-12-02T11:58:51+00:00|||PASS|||a8c4c89e63ed785af7bc363478c645db|||1-2||||||Plan to Curb Emissions From Shipping Is Delayed, Again|||
-2026-12-02T11:58:51+00:00|||PASS|||5f1256f68ba8f21aaa8c00d074c486cf|||1-2||||||How the Buffett Rule Tested Washington, America and the Billionaire|||
-2026-12-02T11:58:51+00:00|||PASS|||ef879fdcb2caccf3a04c9ef401ff1068|||3||||||Halliburton Names Shannon Slocum to Succeed Jeff Miller as President, CEO|||哈里伯頓宣布由史洛肯接任總裁暨執行長，取代米勒
-2026-12-02T12:45:40+00:00|||PASS|||0cb9724b30e235f14e60699de7603302|||1-2||||||Insurer ASR Nederland Sees AI Helping to Shrink Its Workforce by 15% Over Three Years|||
-2026-12-02T12:45:40+00:00|||PASS|||c1a2eb30f037ba351035b7797dff02f7|||3||||||Macy's Again Lifts Outlook as Same-Store Sales Rise Ahead of Holiday Season|||梅西百貨再度上調財測，同店銷售成長，迎接年終購物旺季
-2026-12-02T12:45:40+00:00|||PASS|||d9ae2db200b24353ae6dbea317e93aea|||1-2|||NVDA|||Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete|||
-2026-12-02T12:45:40+00:00|||PASS|||13683d8dde09bac1f614d2688ef2eaa9|||3||||||Bank of Montreal Boosts Dividend After Rise in Quarterly Profit|||蒙特婁銀行季度獲利成長，一年內第二度調高股息
-2026-12-02T12:45:40+00:00|||PASS|||e3e45292bd19e80578f2455ce264798b|||1-2|||GOOGL|||The Morning Risk Report: Google's AI School Push Runs Into Growing Backlash|||
-2026-12-02T12:45:40+00:00|||PASS|||3bbd2e2e98a9e0a166c06554da2bfd51|||1-2||||||Dubai's Benchmark Stock Index Erases Wartime Losses as Banks, Property Shares Rise|||
 2026-12-02T13:45:32+00:00|||JUNK|||a4c60f88027f12463c2aa05571c81f45|||||||||Retail Industry - Latest News and Analysis|||
 2026-12-02T13:45:32+00:00|||JUNK|||0668f4a7754834ed1ea14ed2ed4be7d6|||||||||Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions|||
 2026-12-02T13:45:32+00:00|||DUP|||5fb2949fe1c15e02fb7ec8a568e79834|||3|||DELL|||Dell Lifts Outlook as Revenue Doubles on Server Demand|||戴爾財測上修，伺服器需求帶動營收翻倍
@@ -804,3 +792,10 @@
 2026-12-09T11:45:31+00:00|||SENT|||5a3189af5551c339299a73782261e950|||4||||||Elizabeth Warren's Next Target: AI Companies|||華倫將成為參議院銀行委員會主席，提出最完整的AI監管政策，矛頭指向AI公司
 2026-12-09T11:45:31+00:00|||SENT|||0e932a1dd88321acffda501a25d5b070|||4||||||Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse|||投資人拋售最熱門的AI股，賣壓持續擴大
 2026-12-09T11:45:31+00:00|||SENT|||a63ab23be35eca34083a76c44af010c9|||5||||||A top aide to President Trump emailed the Federal Reserve's board of governors with a message from the president calling for lower interest rates ahead of this week's policy meeting|||川普高層助理寄信給聯準會理事會，轉達總統要求降息的訊息，時間就在本週政策會議前
+2026-12-09T12:45:49+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
+2026-12-09T12:45:49+00:00|||PASS|||8e5b8c9044d69ac1e8544263880a1244|||1-2||||||AOC Makes Her Move. Who Will Be Next?|||
+2026-12-09T12:45:49+00:00|||PASS|||3668644fac3990731f82bbaf941e040a|||3|||ORCL|||Oracle's CEO on Its Big AI Bet: 'The Industry's in a Bit of an Arms Race'|||甲骨文執行長談AI大舉押注：產業正陷入軍備競賽
+2026-12-09T12:45:49+00:00|||PASS|||69d97b8e5587b42bc70370e6f1180e7a|||3||||||Nscale Cans Planned Purchase of AI-Software Startup Anyscale|||Nscale取消收購AI軟體新創Anyscale，將先推動IPO
+2026-12-09T12:45:49+00:00|||SENT|||3cef81bc5943900a3edf77cc2109778a|||4|||NVDA|||How Nvidia CEO Jensen Huang and His Top Lawyer Differed in Their Testimony|||輝達執行長黃仁勳與首席法律顧問的證詞出現分歧
+2026-12-09T12:45:49+00:00|||SENT|||31343849706a303c497e9d02da3f501a|||4||||||Wing Delays Drag on Boeing's 737 Max Output|||機翼延遲拖累波音737 Max產量
+2026-12-09T12:45:49+00:00|||SENT|||07c3bd86e540b4e38c291ed14c8ede28|||4||||||Melrose Considering $11.44 Billion Takeover Proposal From Advent|||Melrose考慮Advent提出的114.4億美元收購提案
