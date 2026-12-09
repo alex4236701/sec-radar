@@ -1,7 +1,3 @@
-2026-12-02T08:45:31+00:00|||JUNK|||45ff0e19f3008055be70adb3ae1b80ba|||||||||European Stock Indexes Edge Higher at Open|||
-2026-12-02T08:45:31+00:00|||PASS|||0f627de71889cc7faa8ae5b5584da113|||3||||||Kering Aims to Double Jewelry Revenue by 2030|||開雲集團目標2030年珠寶營收翻倍
-2026-12-02T08:45:31+00:00|||PASS|||28c0248e32680fbcb7ddf5d14b4209ae|||1-2||||||Swiss Inflation Inches Lower Ahead of SNB Meeting|||
-2026-12-02T08:45:31+00:00|||DUP|||5411b9d551b66a38f734ea99d8236c01|||3||||||Japanese Yen's Slide Raises Intervention Risk|||日圓貶勢加劇，干預風險升高
 2026-12-02T09:45:32+00:00|||JUNK|||49b481ab7285ff23c68fa0119694c202|||||||||Gold Rises But Rate-Hike Expectations Continue to Weigh|||
 2026-12-02T09:45:32+00:00|||PASS|||a976ff6c3051cd6d03aa823de5674079|||1-2||||||North Korea's Kim Jong Un Welcomes New Envoys 'Friendly Toward Us'|||
 2026-12-02T09:45:32+00:00|||PASS|||f670c9fedebb09b1cf6260f2c86d1874|||1-2||||||French, Belgian Bonds Outperform Amid Light Selloff in Eurozone Bonds|||
@@ -807,3 +803,7 @@
 2026-12-09T07:45:34+00:00|||PASS|||04284728c934c9cea98087b74607d9cc|||3||||||TUI Forecasts Higher Earnings Despite Challenging Geopolitical Landscape|||TUI預期獲利成長，儘管地緣政治局勢嚴峻
 2026-12-09T07:45:34+00:00|||PASS|||4c93b3c7a796d815d3e976637b98e770|||3||||||German Exports Decline as Industrial Momentum Shows Signs of Slowing|||德國10月出口下滑幅度超預期，工業動能放緩
 2026-12-09T07:45:34+00:00|||PASS|||45e6d3e46d7a82657a09e39577ec3a4b|||1-2||||||Economic Divergences in Eurozone Might Justify Caution on Euro|||
+2026-12-09T08:45:30+00:00|||PASS|||b5c562d594f56d4b2ffd414c2cba2d54|||1-2||||||Eurozone Bond Yields Rise, Eyes on French Politics|||
+2026-12-09T08:45:30+00:00|||PASS|||0e0b5c1cb847adb1e95181250f39890c|||3||||||Fed's Signals About Future Policy Are Key For Dollar|||聯準會政策訊號成為美元走向關鍵
+2026-12-09T08:45:30+00:00|||PASS|||6f47a20c83295224a81ff6a686d4138c|||1-2||||||German Manufacturers Eye Opportunity in AI Boom|||
+2026-12-09T08:45:30+00:00|||SENT|||ccacae7ce023c437d702a5f4e794077e|||4||||||Nexans to Buy Cable Maker Viakable in $4.4 Billion Deal|||Nexans 以 44 億美元收購電纜製造商 Viakable
