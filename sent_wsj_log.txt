@@ -1,10 +1,3 @@
-2026-12-02T07:45:33+00:00|||JUNK|||e4366c50af60a0bd0035b5d3a4615a11|||||||||U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook|||
-2026-12-02T07:45:33+00:00|||PASS|||2516c0e71d272f9767a3f037321d2601|||3||||||Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland|||科萊恩同意以47億美元收購紐約上市的亞什蘭
-2026-12-02T07:45:33+00:00|||PASS|||5ea5a299641010b8de6d442e227fb9df|||1-2||||||Ten-Year Treasurys Key Portfolio Diversifiers at Yields Around 5%|||
-2026-12-02T07:45:33+00:00|||PASS|||ebd2f58b510ce2ee4959b17c1527db21|||1-2||||||Zara Owner Inditex's Sales Growth Slows Before Key Festive Shopping Season|||
-2026-12-02T07:45:33+00:00|||DUP|||607dd46f59df65f50793cc4b34dff2a3|||4||||||Oil Prices Rise as Attacks on Shipping Renew Supply Concerns|||荷莫茲海峽航運再遭攻擊，油價上漲
-2026-12-02T07:45:33+00:00|||PASS|||0b0c656139d60a20a2b72bc557a9fedc|||1-2||||||Dollar Strength Expected to Peak in First Quarter 2027|||
-2026-12-02T07:45:33+00:00|||SENT|||b485477ce274fcef13606d908435e940|||4||||||Gold Fields Raises Cash Component in Bid for Northern Star Resources|||Gold Fields提高現金比重，競標收購Northern Star Resources
 2026-12-02T08:45:31+00:00|||JUNK|||45ff0e19f3008055be70adb3ae1b80ba|||||||||European Stock Indexes Edge Higher at Open|||
 2026-12-02T08:45:31+00:00|||PASS|||0f627de71889cc7faa8ae5b5584da113|||3||||||Kering Aims to Double Jewelry Revenue by 2030|||開雲集團目標2030年珠寶營收翻倍
 2026-12-02T08:45:31+00:00|||PASS|||28c0248e32680fbcb7ddf5d14b4209ae|||1-2||||||Swiss Inflation Inches Lower Ahead of SNB Meeting|||
@@ -809,3 +802,8 @@
 2026-12-09T05:45:38+00:00|||SENT|||2b629ff144679e241798674a699a47ae|||4||||||Morgan Stanley Trims Oil Forecasts on Expected Surplus|||摩根士丹利下調油價預測，預期供過於求
 2026-12-09T06:08:06+00:00|||SENT|||42372fd336d1194432be44019583908a|||5||||||Warren Buffett, the 'Oracle of Omaha,' Dies at 96|||「奧馬哈先知」華倫·巴菲特辭世，享壽96歲
 2026-12-09T06:45:32+00:00|||JUNK|||fea0cfc58c7ada2f9d611ad434c906ae|||||||||Markets & Finance|||
+2026-12-09T07:45:34+00:00|||JUNK|||241e2b482b62fcb820ec865ce42ba327|||||||||U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike|||
+2026-12-09T07:45:34+00:00|||PASS|||cbc4643f2ebd11b8140a90ba9478c677|||3||||||Gold Trades Cautiously Ahead of Fed|||聯準會決議前夕，黃金謹慎交易
+2026-12-09T07:45:34+00:00|||PASS|||04284728c934c9cea98087b74607d9cc|||3||||||TUI Forecasts Higher Earnings Despite Challenging Geopolitical Landscape|||TUI預期獲利成長，儘管地緣政治局勢嚴峻
+2026-12-09T07:45:34+00:00|||PASS|||4c93b3c7a796d815d3e976637b98e770|||3||||||German Exports Decline as Industrial Momentum Shows Signs of Slowing|||德國10月出口下滑幅度超預期，工業動能放緩
+2026-12-09T07:45:34+00:00|||PASS|||45e6d3e46d7a82657a09e39577ec3a4b|||1-2||||||Economic Divergences in Eurozone Might Justify Caution on Euro|||
