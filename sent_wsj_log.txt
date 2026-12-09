@@ -1,10 +1,3 @@
-2026-12-02T14:45:33+00:00|||JUNK|||55deba71cd783de98062bee8e294cece|||||||||Oil Futures Extend Gains on Middle East Tensions|||
-2026-12-02T14:45:33+00:00|||PASS|||d5e42cc0e25d3c90d92ad5fd4c4ed1ed|||3||||||Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped|||Anthropic研究指出抗量子加密標準的強韌度不如預期
-2026-12-02T14:45:33+00:00|||PASS|||52afe598bebed8904cfb771c0967dd54|||3||||||ADP Says Private-Sector Hiring Climbed Again in November|||ADP：11月民間就業增加7.6萬人，高於預期
-2026-12-02T14:45:33+00:00|||PASS|||abc27913cd15c9d4a11bf3c1053ed5ba|||1-2||||||​​Practical Gifts From a Tech Columnist's List|||
-2026-12-02T14:45:33+00:00|||PASS|||d792c7e4048ce5e607615b33ca649b43|||3||||||Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning|||福特因一氧化碳中毒致2死，召回逾70萬輛車
-2026-12-02T14:45:33+00:00|||PASS|||24aead0f6abff739588daeb78491e9ef|||1-2||||||Judge Allows Former Executive's Lawsuit Against WPP to Proceed|||
-2026-12-02T14:45:33+00:00|||PASS|||da37ef80839f1c8b4c180fe2cf433cbc|||3|||AMZN|||Amazon Embraces Open Model Boom|||亞馬遜擁抱開放模型熱潮
 2026-12-02T15:45:34+00:00|||JUNK|||1df5d972da518c12d1d739ded6a3a290|||||||||Treasury Yields Rise as U.S. Job Creation Accelerates|||
 2026-12-02T15:45:34+00:00|||JUNK|||7133c7ce77659092fa16c2265f447624|||||||||Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up|||
 2026-12-02T15:45:34+00:00|||JUNK|||9b152bc0cdaa5fd25c5802b16624d88f|||||||||U.S. Natural Gas Futures Extend Gains|||
@@ -799,3 +792,11 @@
 2026-12-09T13:45:30+00:00|||PASS|||cd43462afcefff54f68f75baad4f947d|||3||||||Lowe's Targets Market Share Gains, Technology-Driven Cost Savings|||Lowe's 公布五大策略，鎖定搶攻市占與科技降本
 2026-12-09T13:45:30+00:00|||PASS|||7bd3dd53048f53daabdaed6864afee1a|||3||||||Campbell's Says Turnaround Is Taking Hold Despite Lower Sales|||金寶湯稱轉型見成效，但首季獲利較去年同期大減
 2026-12-09T13:45:30+00:00|||SENT|||67bd158514d8e1539840bf3dfe69afc8|||4||||||Europe Readies 'Kill Switch' to Counter Chinese Imports|||歐盟備妥「緊急開關」機制，可迅速對中國進口品課徵關稅
+2026-12-09T14:45:31+00:00|||JUNK|||0abd16e770b7e1b691055232ebe5ef8d|||||||||Fed Meeting Today: Tech Stocks Slip Ahead of Rate Decision|||
+2026-12-09T14:45:31+00:00|||JUNK|||94885882e95c81d3a19394e73aeec5e6|||||||||Tech, Media & Telecom Roundup: Market Talk|||
+2026-12-09T14:45:31+00:00|||JUNK|||e2681d0daaec60c61de02afebe0a066c|||||||||Treasury Yields Fall as Markets Wait for Fed Outlook|||
+2026-12-09T14:45:31+00:00|||JUNK|||29c3ab8c17a8491325687babb06ada24|||||||||Bitcoin Jumps as ETF Investors Buy the Dip|||
+2026-12-09T14:45:31+00:00|||PASS|||aa374c8b99313baace562f21731d69eb|||3||||||Campbell's Says Its Turnaround Is Starting to Take Hold|||金寶湯稱轉型開始見效
+2026-12-09T14:45:31+00:00|||PASS|||75376bbac75e4a4af44db4fd5c01f019|||1-2||||||Yes, a Smart Home Can Be Worth the Grief|||
+2026-12-09T14:45:31+00:00|||PASS|||f3ef6b21f2e2475cbc720ff6615ca7d1|||3||||||Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay|||阿波羅任命佐托為資產管理執行長，並全面改革高階主管薪酬
+2026-12-09T14:45:31+00:00|||PASS|||987807517e10745c74dea66e9b2addb7|||1-2||||||The AI Backlash Builds|||
