@@ -1,10 +1,3 @@
-2026-12-02T19:45:36+00:00|||JUNK|||97f8b86cd8b15404520602e03ab6b5ac|||||||||Gold Futures Settle Higher Looking for a Floor|||
-2026-12-02T19:45:36+00:00|||JUNK|||50e6c471b11e505b97a9c2fc18165955|||||||||Opinion | Schumer's Hollow Victory|||
-2026-12-02T19:45:36+00:00|||PASS|||9a889ac6a57a1fe14e9abd873b8c6926|||1-2||||||'Warren Will Call You': How Our WSJ Reporters Got to Know Buffett Over Decades|||
-2026-12-02T19:45:36+00:00|||PASS|||f79323e8580805433f0d3cd61136c54c|||1-2||||||Congress Passes Bill Promising More Access to Epstein Files|||
-2026-12-02T19:45:36+00:00|||PASS|||0fc1d4cbecedef8114fd61dfd9ef1148|||3||||||Regal Entertainment Inks New Supply Pact With Coke in Another Blow to Pepsi|||Regal影城與可口可樂簽新供應協議，再度衝擊百事
-2026-12-02T19:45:36+00:00|||PASS|||0ccd39cb8b3f8b5c920b5bd11a99d954|||1-2||||||Hedge Funder's Aspen Mansion Lists for Almost Double What He Paid in 2022|||
-2026-12-02T19:45:36+00:00|||DUP|||9e36d2c42f48846adc86d915d6b5d07d|||3|||NVDA|||Tech Stocks Pare Losses After Huang's Surprise Appearance|||黃仁勳驚喜現身華盛頓GTC大會，科技股跌幅收斂
 2026-12-02T20:45:33+00:00|||JUNK|||41d2a9c018dd23de5e9ac20bd95aebc8|||||||||U.S. Natural Gas Futures Gain Ahead of Storage Data|||
 2026-12-02T20:45:33+00:00|||PASS|||e9030e8ac4f2e3f576244b4ee1b262e7|||3||||||How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever|||巴菲特與蒙格如何打造史上最強商業搭檔
 2026-12-02T20:45:33+00:00|||PASS|||cfcf37e86a7a5b08c894b167b00d77d5|||1-2||||||What's It Like to Live Under a Volcano? This Family Decided to Find Out|||
@@ -787,3 +780,14 @@
 2026-12-09T17:45:29+00:00|||SENT|||553a4449e201833b0bf1d05dbbbc0f13|||4|||META|||Meta Faces U.K. Antitrust Investigation Over AI Agents|||Meta 因 AI 代理人遭英國展開反壟斷調查
 2026-12-09T18:45:47+00:00|||PASS|||d2abe0cbaeb3c1f00289c33ec9b716f8|||3||||||Oil Little Changed Amid Gulf Shipping Risks and Rising Stocks|||波斯灣油輪遭襲持續，但美國原油庫存增加，油價持平
 2026-12-09T18:45:47+00:00|||PASS|||dcf654bf5d09c4fd2abd3e9800793994|||1-2||||||She's a Top Contender to Lead the U.N., but Is Dogged by Sudan Allegations|||
+2026-12-09T19:45:33+00:00|||JUNK|||0211c5de394c2a39579462121c68549e|||||||||Opinion | What's Coming for Howard Lutnick|||
+2026-12-09T19:45:33+00:00|||JUNK|||911cb04712481d1273a6d197e67d7669|||||||||Dollar Rises on Fed Hike|||
+2026-12-09T19:45:33+00:00|||PASS|||fd8c0ca8822e7de6adf4a0cc3c235292|||1-2||||||Canada's Big Banks Set to Round Out Strong Year|||
+2026-12-09T19:45:33+00:00|||PASS|||cf583987d66cb5e813fc6e5da48a8d4f|||1-2||||||PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn't Work|||
+2026-12-09T19:45:33+00:00|||PASS|||d9dc54f3a6ca7c2cae41c3fa5a6ec2c5|||3||||||Bank of Canada Signals Wait-and-See Approach to Rate Policy|||加拿大央行對利率政策採觀望態度
+2026-12-09T19:45:33+00:00|||PASS|||5baa7a5e906ada7ef4638d7ca524123d|||1-2||||||Supreme Court Airs Concerns About Trump's Most Aggressive Deportations|||
+2026-12-09T19:45:33+00:00|||PASS|||4bee98ce340c3bec5ac15eba67f1459a|||1-2||||||FBI Director Patel Makes Unannounced Trip to Russia|||
+2026-12-09T19:45:33+00:00|||SENT|||4c768a718306c7beab263e1aa559e4f7|||4|||META|||Meta Faces U.K. Antitrust Scrutiny Over AI Agents|||Meta因AI代理人遭英國反壟斷機構調查
+2026-12-09T19:45:33+00:00|||SENT|||39626e95cce4ad4ed28e6ab9224e9fcf|||5||||||The Fed raised interest rates by a quarter point, ignoring an appeal from Trump to cut rates instead|||聯準會升息一碼，無視川普降息要求，並預告明年利率更高
+2026-12-09T19:45:33+00:00|||SENT|||067be75915365ea19836c1a41d8aef9c|||5||||||Fed Hikes Rates Again and Signals More Increases Are Likely|||聯準會再度升息，暗示未來還會繼續升
+2026-12-09T19:45:33+00:00|||SENT|||918decf847db9f8b4b47db320b9daeb8|||4||||||Stocks Slide After Fed Statement|||聯準會聲明後股市下滑

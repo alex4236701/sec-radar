@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-09",
- "pending": [
-  {
-   "fp": "4c768a718306c7beab263e1aa559e4f7",
-   "title": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
-   "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?mod=rss_Technology",
-   "time": "2026-12-09T17:39:00+00:00",
-   "summary": "U.K. antitrust officials launched an investigation into Meta Platforms, saying the company behind the Muse artificial-intelligence agent might be stifling competition.",
-   "section": "科技",
-   "exclusive": false,
-   "tracked": [
-    "META"
-   ],
-   "ai": {
-    "id": 7,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "利空",
-    "zh": "Meta因AI代理人遭英國反壟斷機構調查",
-    "why": "英國啟動調查，指Meta的AI代理人Muse可能壓抑競爭，監管風險升高。",
-    "impact": "META；大型科技股監管壓力增加",
-    "tickers": [
-     "META"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
