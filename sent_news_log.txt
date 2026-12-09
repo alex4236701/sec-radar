@@ -1182,3 +1182,6 @@
 2026-12-09T07:34:36+00:00|||PASS|||97381f9565e20e33cfa642fa83bf7a8f|||CEG|||Constellation Software’s Cultura Technologies to Acquire Agriculture and Weather Risk Management Intelligence Businesses
 2026-12-09T08:31:40+00:00|||PASS|||ef0ca5ac34b7752bfa488bc043f90b4e|||TSLA|||Tesla Stock Risks 26% Drop as Analyst Says SpaceX Merger Collapse Removes ‘Blanketed' Valuation Support
 2026-12-09T08:33:30+00:00|||PASS|||6327e8142cf08f29ee097afcd3eb333b|||SPCX|||Tesla Stock Risks 26% Drop as Analyst Says SpaceX Merger Collapse Removes ‘Blanketed' Valuation Support
+2026-12-09T09:30:51+00:00|||PASS|||43ee015b92cb576c76b7aa3c54fba2e7|||MU|||Micron’s $130B Buyback Opportunity: Why This One Analyst Reportedly Sees A Massive Shareholder Return Ahead
+2026-12-09T09:31:47+00:00|||SENT|||e7b0edff68846799b5b97879b3b2a39c|||META|||EU court dismisses Meta challenge against EU ban on targeted advertising By Reuters|||歐盟法院駁回 Meta 對歐盟禁止定向廣告的挑戰
+2026-12-09T09:34:38+00:00|||SENT|||dd8feed9de9cae4c8a58c41ab9607630|||IONQ|||IonQ Sees Over $500 Million in Revenue This Year, Sets Sights on $1 Billion|||IonQ 預期今年營收超過 $500 million，目標看向 $1 billion
