@@ -30,5 +30,13 @@
   "text": "Form 144 內部人預告賣股：Kleinerman Christian（高階主管），2,729 股（佔總股數 0.001%），約 $815,971，依 12/26/2025 採用的 10b5-1 售股計畫",
   "ticker": "SNOW",
   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008696/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-09",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Horowitz Bradley（董事），463 股（佔總股數 0.000%），約 $23,150，依 09/08/2026 採用的 10b5-1 售股計畫",
+  "ticker": "CRCL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1876042/000195917326008698/xsl144X01/primary_doc.xml"
  }
 ]
