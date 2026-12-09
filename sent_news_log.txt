@@ -1249,3 +1249,11 @@
 2026-12-09T20:34:29+00:00|||PASS|||4ef0c82de098dfe9990eeba637677daf|||AVAV|||A 60-Year-Old Who Bought 1,000 AeroVironment Shares at $63 Just Watched It Soar 30% on a Record $2 Billion Backlog. Here’s How Much His Gain Has Grown
 2026-12-09T20:34:40+00:00|||PASS|||9b9c60a5047a2c28955524e0d1adeb06|||VSAT|||Equatys buys 160 direct-to-device satellites from Viasat for $2.6 billion
 2026-12-09T20:35:29+00:00|||PASS|||e2ffcefbdad569fb2da9ec9aa8b55e02|||ABBV|||Viking Therapeutics gains amid AbbVie takeover speculation
+2026-12-09T21:31:00+00:00|||SENT|||e46a9e819c7489a6b00cdb2ccbc469e3|||AVGO|||Broadcom perks up as semiconductor strength aids Q4 results, guidance (AVGO:NASDAQ)|||Broadcom 因半導體業務強勁提振第四季業績與財測 (AVGO:NASDAQ)
+2026-12-09T21:31:13+00:00|||PASS|||cdfe3c960db3387bdf5037d81c45da17|||HON|||In-Plant Logistics Market Forecast to Grow from $16.23 Billion (2026) to $28.94 Billion by 2032, Profiling Siemens, Honeywell, Konecranes, Linde Material Handling, STILL & 27 Other Key Players
+2026-12-09T21:31:22+00:00|||PASS|||d2d737af672b83c6d304b2ee00f490d3|||NVDA|||Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?
+2026-12-09T21:31:25+00:00|||PASS|||441a9050f6cc927864add721b84ed42a|||MRVL|||Marvell at Barclays tech conference: merger bets on ai optics By Investing.com
+2026-12-09T21:32:02+00:00|||PASS|||d52002a6d375c562f0accafbbe675210|||AMAT|||Applied Materials (AMAT) Agreed To A $252.5 Million Export Control Penalty
+2026-12-09T21:32:16+00:00|||SENT|||f4630d2a3db29b9b975d3946b69306d0|||COHU|||Cohu acquires Oasis Materials to secure ceramic heater supply By Investing.com|||Cohu 收購 Oasis Materials 以確保陶瓷加熱器供應
+2026-12-09T21:33:30+00:00|||PASS|||2a6aaa1632e88da22238ef7b663e3511|||SPCX|||Musk’s Own SpaceX Lockup Ends “In June Next Year.” Tesla’s $2.9 Billion SpaceX Stake Gets Out First
+2026-12-09T21:33:53+00:00|||PASS|||2bb5573fdbad230c4be9e341d8497f1c|||LIN|||In-Plant Logistics Market Forecast to Grow from $16.23 Billion (2026) to $28.94 Billion by 2032, Profiling Siemens, Honeywell, Konecranes, Linde Material Handling, STILL & 27 Other Key Players
