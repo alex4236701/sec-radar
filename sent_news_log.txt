@@ -1,41 +1,4 @@
 @@HEARTBEAT|||2026-12-09|||2026-10-21T13:41:10+00:00
-2026-11-25T10:10:44+00:00|||PASS|||f38a74f6ce5ab8bc5d26ba6b99139e31|||GOOGL|||Malaysia Regulator Sues Google, Seeks Nearly $150 Million Over YouTube Content
-2026-11-25T10:10:45+00:00|||PASS|||18a3070d565d7074bd62282bba48e1c7|||GOOGL|||AI Concerns Resurface? ORCL, GOOGL, SPCX, CRWV Credit Default Swap Spreads Hit Records As NVDA, ANT Tumble
-2026-11-25T10:10:49+00:00|||SENT|||94ea956aca75111ee80b4d3a0d1d9e18|||GOOGL|||Malaysia’s MCMC sues Google for RM300mil over YouTube content|||馬來西亞 MCMC 因 YouTube 內容向 Google 提起 RM300mil 訴訟
-2026-11-25T10:10:56+00:00|||SENT|||0b631681fe432b7f7743b34db017829b|||MU|||Samsung, Micron to pay up to US$1.5 billion in patent fees|||Samsung、Micron 將支付最高 US$1.5 billion 專利費
-2026-11-25T10:11:09+00:00|||PASS|||52e41c073a9670afb93e8ad05200639e|||VSH|||Vishay launches LoRa wireless sensor module for industry By Investing.com
-2026-11-25T10:11:16+00:00|||PASS|||2040f0c3ebeb1ac31f17cb1049f9fd7b|||AVGO|||Billionaire David Tepper Dumped Appaloosa's Stake in AMD and Broadcom and Piled Into an Artificial Intelligence (AI) Stock Trading at 44x Forward Adjusted EPS
-2026-11-25T10:11:30+00:00|||PASS|||16f0c2a90e2e40c304cbcb844c2aa4a4|||MSFT|||Microsoft declares internal Code Red after nearly 24-hour Microsoft 365 outage
-2026-11-25T10:11:32+00:00|||PASS|||b67c7855ceeb1b060fdc32c34b2d9fab|||MSFT|||Microsoft Declares 'Code Red' as Memos Reveal a 'Fog of War' During the Outlook Outage
-2026-11-25T10:11:33+00:00|||PASS|||663f64bdf580b46b2020c5a5411e9558|||MSFT|||Microsoft issues ‘Code Red’ alert following outage: Report
-2026-11-25T10:11:38+00:00|||PASS|||14be78d3595c799d8ccdce51c7a837f0|||AAPL|||Tim Cook Could Have Purchased Any of 489 S&P 500 Companies With $903 Billion. Instead, He Bought Something That Transformed Apple Forever.
-2026-11-25T10:11:40+00:00|||PASS|||04f7b30647512c52d1e6590b63b6b6d5|||TSLA|||Tesla's $3.5 trillion merger talks have a surprising catch
-2026-11-25T10:11:41+00:00|||PASS|||d6b01700528ae1e8afb00c6cef9645bd|||TSLA|||Thinking of Buying SpaceX Stock? Gary Black Says Wait for a Potential Tesla Merger to Send It Below $100
-2026-11-25T10:11:45+00:00|||PASS|||3f8cf6f056c33c839e66600aa00e229f|||NVDA|||Donald Trump Floats Jensen Huang Pardon, US Stake In Nvidia – But NVDA Loses Momentum
-2026-11-25T10:11:47+00:00|||PASS|||b05ae20723979e3ac62c46554d585990|||AMD|||Billionaire David Tepper Dumped Appaloosa's Stake in AMD and Broadcom and Piled Into an Artificial Intelligence (AI) Stock Trading at 44x Forward Adjusted EPS
-2026-11-25T10:11:48+00:00|||PASS|||61890b1700f4b77b86112d64dade3098|||AMD|||1 Reason to Buy AMD Stock Before 2027
-2026-11-25T10:11:56+00:00|||PASS|||21b9e6b796b66dbcd4261ce4ec61fcee|||TSM|||TSMC plans celebration for Arizona milestone as it weighs US$22.6 billion Texas campus
-2026-11-25T10:11:57+00:00|||PASS|||ff7c1d4a7a956d5fa8417dc7a5f75670|||TSM|||Taipower to pour NT$109.6 billion into grid for TSMC-led chip boom in southern Taiwan
-2026-11-25T10:12:43+00:00|||PASS|||6a0ac7ef1211d167e510982536fbd1a1|||CSCO|||Cisco Unveils Shirudo to Bridge Security Patch Gaps
-2026-11-25T10:12:45+00:00|||PASS|||86dd6e2bfdaaecf7d082d87ea280a149|||NOK|||Aixtron and Nokia Strengthen InP Photonics Collaboration
-2026-11-25T10:12:56+00:00|||PASS|||0c1c881054eaa2cfac7b393c575f60d9|||DELL|||Dell and HP beat expectations, but their fortunes are diverging as AI dynamics crush the PC market
-2026-11-25T10:12:57+00:00|||PASS|||8197350f799eac05fd434c35b3226e02|||DELL|||Large-Cap Stocks: The Biggest Earnings Winners Grind Sandisk, Dell Into The Dust
-2026-11-25T10:13:02+00:00|||PASS|||948c74ba27d78f83341db19f1ea74461|||ORCL|||AI Concerns Resurface? ORCL, GOOGL, SPCX, CRWV Credit Default Swap Spreads Hit Records As NVDA, ANT Tumble
-2026-11-25T10:13:04+00:00|||PASS|||0799fefda4453c119c784a9b5e60599b|||ORCL|||Billionaire David Tepper Bought $172 Million of Oracle. Oracle Is Targeting “More Than $30 Billion” of Free Cash Flow
-2026-11-25T10:13:06+00:00|||PASS|||c1495f39d42eded1bd1ee719e5331cee|||CRWV|||AI Concerns Resurface? ORCL, GOOGL, SPCX, CRWV Credit Default Swap Spreads Hit Records As NVDA, ANT Tumble
-2026-11-25T10:13:39+00:00|||PASS|||74674fc82fb9eda0d293f8fe6cb1419b|||ZS|||CrowdStrike foresees stronger channel momentum with Zscaler acquisition
-2026-11-25T10:13:39+00:00|||PASS|||db48959cdf2f32ea1479b63c2c8b2123|||ZS|||CrowdStrike agrees to US$43.9B Zscaler acquisition
-2026-11-25T10:13:41+00:00|||PASS|||c454727ac1db18c0af25c8b06ffca521|||ZS|||CrowdStrike to Acquire Zscaler: Can it Boost Falcon Platform Growth?
-2026-11-25T10:13:55+00:00|||PASS|||23d8c64ee72c23f7d42d62bc9c500f6c|||AMBA|||Ambarella and Liquid AI Partner to Accelerate Device-Native Agentic AI for Physical AI Applications
-2026-11-25T10:14:07+00:00|||PASS|||c7f61d11919e5dd90309bcfe9aca9bb1|||SPCX|||Ross Gerber Warns SpaceX Could ‘Dilute’ Shareholders With TSLA Stock Amid Merger Talks, Explains Why He A
-2026-11-25T10:14:07+00:00|||PASS|||55787a7cf339014cc37d451b50d95e66|||SPCX|||AI Concerns Resurface? ORCL, GOOGL, SPCX, CRWV Credit Default Swap Spreads Hit Records As NVDA, ANT Tumble
-2026-11-25T10:14:09+00:00|||PASS|||2e6c117977ea5dcc81f3f0a851eeece5|||SPCX|||Jensen Huang's Return Could Make a Tesla/SpaceX Merger More Likely
-2026-11-25T10:14:09+00:00|||PASS|||e0a9a4b23c2ef5d346d7d24a8dc56867|||SPCX|||Thinking of Buying SpaceX Stock? Gary Black Says Wait for a Potential Tesla Merger to Send It Below $100
-2026-11-25T10:14:10+00:00|||PASS|||fdae31d059b8ba9f2ac8d4f2dec2eff8|||SPCX|||Dear SpaceX Stock Fans, ANT’s IPO Just Gave You a Reason to Buy — But Don’t Go All In Yet
-2026-11-25T10:14:29+00:00|||SENT|||979168a939900de9b5cb5625c3dc8e31|||TE|||T1 Energy (TE) Scrutinized Over Accounting Matters Following SEC Investigation -- HBSS|||T1 Energy (TE) 因 SEC 調查而遭檢視會計事項——HBSS
-2026-11-25T10:14:54+00:00|||PASS|||9d20f56b26509df01f62aa13baf5e056|||CRCL|||Payward's Krak plans early 2027 launch of US credit cards with bitcoin cashback, including one secured by USDC
-2026-11-25T10:15:01+00:00|||PASS|||1f0d2c52a6645162e2925161e0b8eacf|||TMO|||Thermo Fisher Scientific nabs FDA expanded use clearance for EXENT analyser system
-2026-11-25T10:15:03+00:00|||PASS|||b64931394c9960568627c21d48b54794|||LLY|||DePauw University awarded $5 million from Lilly Endowment Inc. for AI initiatives
 2026-11-25T21:52:11+00:00|||PASS|||41517bcbd8b67b7e0b4f35242572540c|||GOOGL|||Waymo Recalls 4,488 Robotaxis After Closed Freeway Failures
 2026-11-25T21:52:13+00:00|||PASS|||5e9809695a36f1de755c05a2f448ba61|||GOOGL|||Alphabet Stocks Drop 5.56% as Credit Default Swaps Hit Record
 2026-11-25T21:52:15+00:00|||PASS|||931b66cf2532d56c3619f93b786de3c4|||MU|||Micron, Sandisk lead technology stocks with attractive valuations after Q3 earnings (VGT:NYSEARCA)
@@ -1185,3 +1148,8 @@
 2026-12-09T09:30:51+00:00|||PASS|||43ee015b92cb576c76b7aa3c54fba2e7|||MU|||Micron’s $130B Buyback Opportunity: Why This One Analyst Reportedly Sees A Massive Shareholder Return Ahead
 2026-12-09T09:31:47+00:00|||SENT|||e7b0edff68846799b5b97879b3b2a39c|||META|||EU court dismisses Meta challenge against EU ban on targeted advertising By Reuters|||歐盟法院駁回 Meta 對歐盟禁止定向廣告的挑戰
 2026-12-09T09:34:38+00:00|||SENT|||dd8feed9de9cae4c8a58c41ab9607630|||IONQ|||IonQ Sees Over $500 Million in Revenue This Year, Sets Sights on $1 Billion|||IonQ 預期今年營收超過 $500 million，目標看向 $1 billion
+2026-12-09T10:31:58+00:00|||SENT|||b4446767b228cdf1331bc9bbfc2ad01d|||AAPL|||Apple Challenges EU’s $2 Billion Antitrust Fine|||Apple 就歐盟 $2 Billion 反壟斷罰款提出挑戰
+2026-12-09T10:32:01+00:00|||PASS|||b8fd5b4437991d92e21c0edb41c448c5|||TSLA|||Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Merger T
+2026-12-09T10:32:07+00:00|||PASS|||8e21a7481f0ded485b79e76336816aa8|||AMD|||AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system
+2026-12-09T10:32:32+00:00|||SENT|||e9c5ebc3787f061942b95bb485652e3e|||SKHY|||SK Hynix shelves sale of stake in China packaging plant|||SK Hynix 擱置出售中國封裝廠持股
+2026-12-09T10:33:23+00:00|||PASS|||21bf9a0bc414d09a7555644333b65bb2|||ORCL|||Oracle’s $17 Billion Contract Bump Tees Up Scrutiny for Ellison
