@@ -1161,3 +1161,8 @@
 2026-12-09T00:30:59+00:00|||PASS|||afe60b23a03d74a62504f94ef51db840|||MU|||Micron: A look at memory ahead of Q1 2027 earnings
 2026-12-09T00:32:49+00:00|||PASS|||b97380de7cf0920f8876329ea010949c|||MRVL|||marvell aec architecture options
 2026-12-09T00:34:53+00:00|||PASS|||0038693475d7711c4959f61c32edd9b1|||SPCX|||Tesla Walked Away From a SpaceX Merger Over Valuation. Its $2.9 Billion SpaceX Stake Didn’t Go Anywhere
+2026-12-09T01:32:05+00:00|||PASS|||9119e9d6faa919c68ca34e1e34706ac6|||AMD|||AMD Acquires Robotics Simulation Firm Robotec.ai
+2026-12-09T01:32:07+00:00|||PASS|||0a20ee2738140133fa741605294bf5fe|||MRVL|||Marvell CEO on Lumentum merger: Combined company effectively grew 2x from where we were a year ago
+2026-12-09T01:32:08+00:00|||PASS|||15671701eb10716a602e2ef5e32b501f|||MRVL|||Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off
+2026-12-09T01:32:56+00:00|||PASS|||193a1bd1d0f350f231e0e8c3bb5997bb|||LITE|||Marvell CEO on Lumentum merger: Combined company effectively grew 2x from where we were a year ago
+2026-12-09T01:32:57+00:00|||PASS|||7697086ba7fa04f1cb210d830f3c45a0|||LITE|||Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off
