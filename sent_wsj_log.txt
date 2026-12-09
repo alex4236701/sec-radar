@@ -1,7 +1,3 @@
-2026-12-02T20:45:33+00:00|||JUNK|||41d2a9c018dd23de5e9ac20bd95aebc8|||||||||U.S. Natural Gas Futures Gain Ahead of Storage Data|||
-2026-12-02T20:45:33+00:00|||PASS|||e9030e8ac4f2e3f576244b4ee1b262e7|||3||||||How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever|||巴菲特與蒙格如何打造史上最強商業搭檔
-2026-12-02T20:45:33+00:00|||PASS|||cfcf37e86a7a5b08c894b167b00d77d5|||1-2||||||What's It Like to Live Under a Volcano? This Family Decided to Find Out|||
-2026-12-02T20:45:33+00:00|||SENT|||9a823ef25754c99b5397fdb98edf7a75|||4|||NVDA|||Plan for Lutnick to Give Closed-Door Nvidia Briefing Angers Some Lawmakers|||盧特尼克將舉行輝達閉門簡報，部分議員不滿
 2026-12-02T21:45:30+00:00|||JUNK|||972655fd32a53f2ccb8cf86032648adc|||||||||Oil Futures Rally Loses Some Steam|||
 2026-12-02T21:45:30+00:00|||JUNK|||f110673906d5d02f6ae084bc02ec66b5|||||||||U.S. Stocks Mixed as AI Rebound Stalls|||
 2026-12-02T21:45:30+00:00|||JUNK|||d90f523cb634bdab3a3b19f8f52d9874|||||||||Opinion | India Is About to Get a Bigger Parliament|||
@@ -791,3 +787,13 @@
 2026-12-09T19:45:33+00:00|||SENT|||39626e95cce4ad4ed28e6ab9224e9fcf|||5||||||The Fed raised interest rates by a quarter point, ignoring an appeal from Trump to cut rates instead|||聯準會升息一碼，無視川普降息要求，並預告明年利率更高
 2026-12-09T19:45:33+00:00|||SENT|||067be75915365ea19836c1a41d8aef9c|||5||||||Fed Hikes Rates Again and Signals More Increases Are Likely|||聯準會再度升息，暗示未來還會繼續升
 2026-12-09T19:45:33+00:00|||SENT|||918decf847db9f8b4b47db320b9daeb8|||4||||||Stocks Slide After Fed Statement|||聯準會聲明後股市下滑
+2026-12-09T20:45:31+00:00|||JUNK|||0fd9d86161c893c3e0007e680baf64fd|||||||||Crude Oil Settles Lower Following EIA Report|||
+2026-12-09T20:45:31+00:00|||PASS|||37b4c8c9824ae55858016915e4afb445|||1-2||||||AI Boost Puts Singapore Economy on Track for Best Performance in Years|||
+2026-12-09T20:45:31+00:00|||PASS|||c495e93550b05c5d14d9b92b6c65dd53|||1-2||||||Warren Buffett's Advice for Living a Financially Savvy Life|||
+2026-12-09T20:45:31+00:00|||PASS|||c3c69897995f0934a00768e0110997aa|||3||||||House Moves to Prevent Shutdown as Senate Struggles With Megabill|||眾議院設法避免政府關門，參議院審理大型法案陷入僵局
+2026-12-09T20:45:31+00:00|||PASS|||733042f220921a4b9481aa44e35c5704|||1-2||||||Maxine Waters Fights to Keep Her Role as a Top Wall Street Watchdog|||
+2026-12-09T20:45:31+00:00|||PASS|||88fa11d5fadc1c923fd031601cc93865|||1-2||||||Gold Dipped After Fed Decision|||
+2026-12-09T20:45:31+00:00|||PASS|||117f6237d762125b881c23a65b556ee3|||3||||||USDA Starts New Probe into Two Brazilian Meatpackers|||美國農業部對兩家巴西肉品加工廠展開新調查
+2026-12-09T20:45:31+00:00|||PASS|||10e47390c3346ff854144fb4b96f4f82|||1-2||||||U.S. Treasury Yields Choppy After Fed Rate Hike|||
+2026-12-09T20:45:31+00:00|||PASS|||7f1ab4d5d2801579e76660dfc9de0811|||1-2||||||Analysts Forecast 30 Bcf Withdrawal in Nat Gas Storage|||
+2026-12-09T20:45:31+00:00|||PASS|||4588be335c37d3007f59f4df17da9180|||1-2||||||Major U.S. Stock Indexes Fall; Fed's Warsh Defends Rate Increase|||
