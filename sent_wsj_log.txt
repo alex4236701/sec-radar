@@ -1,10 +1,3 @@
-2026-12-02T02:45:28+00:00|||JUNK|||0c24616afe02f22f1761eb2ec7503dec|||||||||Gold Falls as Market Conditions Challenge its Recovery|||
-2026-12-02T02:45:28+00:00|||PASS|||5bb6d3d6becca64c82057ef7617a5c75|||1-2||||||Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes|||
-2026-12-02T02:45:28+00:00|||DUP|||26f7942ace00d57ee1ba96d4e50993ea|||3||||||The Singular Life of Warren Buffett, Told Through the WSJ Archives|||從華爾街日報檔案回顧巴菲特的傳奇一生
-2026-12-02T02:45:28+00:00|||PASS|||3bca837aec2e1b4a6330cf7cbdd4f66e|||3||||||Canada Nonfarm Payrolls Climb in September After Two Months of Declines|||加拿大9月非農就業人數在連兩個月下滑後回升
-2026-12-02T02:45:28+00:00|||PASS|||f37326668dc580a7021ae07b0aca8d10|||3||||||Asian Equities Climb as AI Optimism Persists|||AI樂觀情緒延續，亞洲股市走揚
-2026-12-02T02:45:28+00:00|||PASS|||b1fc9cbc2c4d4f00c4f3568639613e32|||1-2||||||Australia's Economic Growth More Sluggish Than Expected|||
-2026-12-02T02:45:28+00:00|||SENT|||bc9b5c10129e9248e7381bff48ee4697|||4||||||Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz|||伊朗石油正從美國封鎖的荷莫茲海峽中滲出
 2026-12-02T03:45:30+00:00|||JUNK|||afebcf73c9131efab36df20f6d740b16|||||||||Gilt Yields Rise as Inflation Concerns Linger|||
 2026-12-02T03:45:30+00:00|||PASS|||27a69108b47b3753755b2198e8f4a588|||1-2||||||Remy Cointreau Shares Jump as Turnaround Efforts Progress|||
 2026-12-02T03:45:30+00:00|||PASS|||e9f04911b394ca2ef278de4c37472b1c|||1-2||||||How to Fix the Problems Plaguing Patient Portals|||
@@ -814,3 +807,11 @@
 2026-12-09T01:45:27+00:00|||PASS|||db2aad15feb8c7b01510d74995c19db7|||1-2||||||Robot Soldiers, Satellites Help China Push Boundaries of Military Tech|||
 2026-12-09T01:45:27+00:00|||PASS|||64e6de227754d1d0bd0273e485157174|||1-2||||||Nikkei Falls 1.3% as Chip, Metals Stocks Weigh|||
 2026-12-09T01:45:27+00:00|||PASS|||1ad94a7fd07f3db8dda3fb523641e601|||3||||||Reserve Bank of New Zealand Raises Rates, Points to More on Horizon|||紐西蘭央行升息，並暗示後續還會再升
+2026-12-09T02:45:29+00:00|||JUNK|||c5c502a6b84eab8279bfe21916b813d5|||||||||Asian Stocks Fall as Markets Await Fed Rate Decision|||
+2026-12-09T02:45:29+00:00|||JUNK|||1e35016c9b8b34f9f67c1ce3dd4788fd|||||||||Gold Prices Fall Ahead of Fed Decision|||
+2026-12-09T02:45:29+00:00|||PASS|||021e497b168ae5e4822a87d01b80d16d|||3||||||Wall Street Is Searching for Allies in the Changing Mix of the Democratic Party|||舒默退休、AOC 將角逐其席位，華爾街尋找民主黨新盟友
+2026-12-09T02:45:29+00:00|||PASS|||b502a4e081998fedcbb24394138a6f2a|||1-2||||||Credit-Card Travel Insurance Doesn't Always Cover as Much as You Think|||
+2026-12-09T02:45:29+00:00|||PASS|||004bc3471f6dfce5a4ce9f59bc60bf5e|||1-2||||||Oil Flat; Middle East Flows Seem Resilient|||
+2026-12-09T02:45:29+00:00|||PASS|||b3050efa895ba3db6efe6da5d5b078dd|||1-2||||||JGB Yields Fall as Chip Stocks Drop|||
+2026-12-09T02:45:29+00:00|||SENT|||b1a8bc53d6fb2f14236d2e2ff4886adb|||4|||NVDA|||Nvidia's Auditor, PwC, Now Holds the Real Power Over Jensen Huang|||輝達的審計機構普華永道，如今握有決定黃仁勳能否重返公司的實權
+2026-12-09T02:45:29+00:00|||SENT|||c8303ff60dad626ae5b180901f86eae5|||4||||||Citi Lowers Kospi Target to 7500 on 2027 Earnings Uncertainty|||花旗將韓國 Kospi 目標價從 10000 下調至 7500，理由是 2027 年獲利不確定
