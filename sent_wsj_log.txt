@@ -1,13 +1,3 @@
-2026-12-02T17:45:33+00:00|||JUNK|||b791cbbb2af8633c654771fb37951451|||||||||9 Gifts That Can Make Any House Feel Like a Lived-In Home|||
-2026-12-02T17:45:33+00:00|||JUNK|||7e296d36a9c25876bbb57a2432224d88|||||||||Opinion | The Talkies' Lesson for AI|||
-2026-12-02T17:45:33+00:00|||PASS|||6ef6716f13b4ac8dca954a609628cb3e|||3||||||Senate Committee Heaps Pressure on UBS Over Nazi Accounts|||參議院委員會就納粹帳戶問題向瑞銀施壓
-2026-12-02T17:45:33+00:00|||PASS|||9a5843f904c069e98916d6cceff70b6b|||3||||||Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth|||卡夫亨氏執行長：靠投資而非拆分來推動成長
-2026-12-02T17:45:33+00:00|||PASS|||0d4acbe8b8908d3e6e96db3f7de3157c|||3||||||Starbucks Is Open to M&A to Expand Its Reach|||星巴克財務長：願以併購擴大版圖
-2026-12-02T17:45:33+00:00|||PASS|||375f998c16375ed2a0e3080402dd5d27|||3||||||Macy's Shares Slip as Divisions Post Slower Growth|||梅西百貨三大部門成長放緩，股價下滑
-2026-12-02T17:45:33+00:00|||DUP|||27b659bf45b48b471e8a5d185dafadbb|||4|||GOOGL|||Google to Invest $17 Billion in New Georgia Data-Center Campus|||Google 將投資 170 億美元興建喬治亞州資料中心園區
-2026-12-02T17:45:33+00:00|||DUP|||8ef0ca29a5f5020e9ba806dd27b51b41|||4|||NVDA|||Aftermath of Jensen Huang Testimony Stalls Tech-Stock Rebound|||黃仁勳閉門作證後，科技股反彈停滯
-2026-12-02T17:45:33+00:00|||PASS|||2408bb2c6796c663a5a9466cb595265e|||3||||||UPS CEO Eyes Drug, Data Center Logistics as Next Growth Drivers|||UPS 執行長看好藥品與資料中心物流為下一波成長動能
-2026-12-02T17:45:33+00:00|||PASS|||57b53cbd039b159325ee08d2c81ea456|||1-2||||||'Warren Will Call You': How WSJ Got to Know Buffett Over Decades|||
 2026-12-02T18:45:34+00:00|||JUNK|||cdc03272399437ee13abbe283784cfad|||||||||Opinion | True Conservatism on Both Sides of the Pond|||
 2026-12-02T18:45:34+00:00|||JUNK|||dd52516f31d51831401e1735fe376c04|||||||||Opinion | Is Hanukkah a Holiday for All Jews—or Some?|||
 2026-12-02T18:45:34+00:00|||PASS|||9124a0a4fdc4a8f1fba7daa6d3494293|||3||||||See How Exxon Is Revamping Its Biggest Refinery to Make More Diesel|||艾克森美孚改造最大煉油廠以增產柴油
@@ -794,3 +784,10 @@
 2026-12-09T16:45:44+00:00|||PASS|||cc2e661edd4b5ce63d7e567fab0ed804|||1-2||||||The Signs That It's Time to Dump the Office Diva, Aaron Rodgers-style|||
 2026-12-09T16:45:44+00:00|||PASS|||7d937b152c65ac49d1b5f6debe1e072b|||3|||TSLA|||See How Musk Could Hit His $1 Trillion Tesla Pay Target|||解析馬斯克如何達成特斯拉 1 兆美元薪酬目標
 2026-12-09T16:45:44+00:00|||SENT|||65f960ccc5675038a384b0a07eb0a903|||4|||NVDA|||Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China|||Megaspeed否認授權中國主管將輝達晶片轉運至中國
+2026-12-09T17:45:29+00:00|||PASS|||f199730e796276f42b552db8dba26c2e|||3||||||Home sales fell in November to their lowest level in 16 years and their second-lowest since the 1990s, a sign that an already stagnant housing market is weakening further|||11月房屋銷售降至16年來最低，房市進一步轉弱
+2026-12-09T17:45:29+00:00|||PASS|||bbea978cd1a3d9ce5df616e01018bf58|||3|||AMZN|||Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them|||亞馬遜新AI策略：開放權重模型加上專為運行它們設計的晶片
+2026-12-09T17:45:29+00:00|||PASS|||2d3641a4fa163c5f21ea90188e77660a|||3||||||Apollo Elevates John Zito in CEO Succession Plan|||阿波羅提拔約翰·齊托，納入執行長接班計畫
+2026-12-09T17:45:29+00:00|||PASS|||fb073bac1a3f7c3eae739dee908aa79c|||1-2||||||A Riverfront Compound on One of Aspen's Most Exclusive Streets Asks $89 Million|||
+2026-12-09T17:45:29+00:00|||PASS|||724f9e6aaece7d0b67bd4e46243b5b09|||3|||AMZN|||Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head|||紐約市長曼達尼與亞馬遜就配送規範對決升溫
+2026-12-09T17:45:29+00:00|||PASS|||f7c44420ef16fb48dc11a1e721669c5b|||1-2||||||Major U.S. Stock Indexes Down Ahead of Fed Decision|||
+2026-12-09T17:45:29+00:00|||SENT|||553a4449e201833b0bf1d05dbbbc0f13|||4|||META|||Meta Faces U.K. Antitrust Investigation Over AI Agents|||Meta 因 AI 代理人遭英國展開反壟斷調查
