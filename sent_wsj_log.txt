@@ -1,10 +1,3 @@
-2026-12-02T16:45:40+00:00|||JUNK|||566e44cd41b1fbd61881ce6499c968e0|||||||||U.S. Crude Oil Stockpiles Extend Build to Four Weeks|||
-2026-12-02T16:45:40+00:00|||PASS|||3a72ba5feec88b1a167b636f9dc20e34|||3||||||XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships|||小鵬汽車尋求透過 Robotaxi 合作夥伴將自動駕駛技術變現
-2026-12-02T16:45:40+00:00|||PASS|||9aa6162dc3c380820bf49b0e5d107281|||3||||||Dallas Mavericks and City Agree to a New $3.2 Billion Downtown Arena Deal|||達拉斯獨行俠與市府達成 32 億美元新市中心球館協議
-2026-12-02T16:45:40+00:00|||PASS|||17387b2fe2698ab636ddf5d54a7450a7|||1-2||||||It's Boom Times for Majoring in the Business of Sports|||
-2026-12-02T16:45:40+00:00|||DUP|||fb923b640cd7f94a197750cd1fdaedf7|||4|||NVDA|||Jensen Huang Makes Surprise Appearance at Nvidia Conference|||黃仁勳在輝達大會意外現身，法務長同日赴國會閉門說明安全疑慮
-2026-12-02T16:45:40+00:00|||SENT|||2a7b23f079f951122bb06de35f4666c5|||4|||NVDA|||Tech Rebound Stalls After Jensen Huang's Testimony|||黃仁勳作證後科技股反彈停滯，議員對閉門證詞不滿
-2026-12-02T16:45:40+00:00|||SENT|||35a6ab0272a2d93f9f998bb271ade8d5|||4|||SPCX,TSLA|||The Board Ties Complicating a Potential SpaceX-Tesla Merger|||董事會關係成為 SpaceX 與特斯拉潛在合併的複雜因素
 2026-12-02T17:45:33+00:00|||JUNK|||b791cbbb2af8633c654771fb37951451|||||||||9 Gifts That Can Make Any House Feel Like a Lived-In Home|||
 2026-12-02T17:45:33+00:00|||JUNK|||7e296d36a9c25876bbb57a2432224d88|||||||||Opinion | The Talkies' Lesson for AI|||
 2026-12-02T17:45:33+00:00|||PASS|||6ef6716f13b4ac8dca954a609628cb3e|||3||||||Senate Committee Heaps Pressure on UBS Over Nazi Accounts|||參議院委員會就納粹帳戶問題向瑞銀施壓
@@ -797,3 +790,7 @@
 2026-12-09T15:45:48+00:00|||PASS|||40e893604d5ebdded941471bb711e137|||1-2||||||Landlords' Debt Woes Claim a Banking Victim|||
 2026-12-09T15:45:48+00:00|||PASS|||afcd9308b444c86a7397039e74618145|||3||||||Homes sales in November plunged to their lowest level since 2010|||11月成屋銷售暴跌至2010年以來最低
 2026-12-09T15:45:48+00:00|||PASS|||4971ff3f0dd464a26f9ebfba97b1f554|||3||||||Trump's Calls For Rate Cuts Could Have Limited Impact on Dollar|||川普喊降息對美元影響可能有限
+2026-12-09T16:45:44+00:00|||PASS|||652581aeb29d2246fd85c66b0312ce2a|||3||||||Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI|||Spotify 將裁員 5%，因 AI 衝擊音樂串流產業轉型
+2026-12-09T16:45:44+00:00|||PASS|||cc2e661edd4b5ce63d7e567fab0ed804|||1-2||||||The Signs That It's Time to Dump the Office Diva, Aaron Rodgers-style|||
+2026-12-09T16:45:44+00:00|||PASS|||7d937b152c65ac49d1b5f6debe1e072b|||3|||TSLA|||See How Musk Could Hit His $1 Trillion Tesla Pay Target|||解析馬斯克如何達成特斯拉 1 兆美元薪酬目標
+2026-12-09T16:45:44+00:00|||SENT|||65f960ccc5675038a384b0a07eb0a903|||4|||NVDA|||Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China|||Megaspeed否認授權中國主管將輝達晶片轉運至中國
