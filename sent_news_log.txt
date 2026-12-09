@@ -1176,3 +1176,9 @@
 2026-12-09T13:20:38+00:00|||PASS|||ebd709755998d11aea96c4bab14c414e|||IBM|||Zafin Appoints Former IBM Global Consulting Executive Dave McCann as Chief Revenue Officer
 2026-12-09T13:21:08+00:00|||PASS|||294dd8445447b9a9935cd75c737a23a3|||SPCX|||Tesla Stock Falls Again as Failed SpaceX Merger Weighs on Shares
 2026-12-09T13:34:15+00:00|||PASS|||92a1743de18e5b353e22dc451b932107|||CEG|||Form 8K Constellation Acquisition Corp I Class A For: 9 December
+2026-12-09T14:30:52+00:00|||PASS|||de001ded2269cb6027f1b79d7097497a|||GOOGL|||Digging into Google’s Quantum AI paper, Simple Tech acquires Hype — Live
+2026-12-09T14:31:47+00:00|||PASS|||507d89f6360342432ae13e78163ee23f|||MRVL|||marvell aec introduction slide
+2026-12-09T14:32:01+00:00|||PASS|||c3beff2afcc949e04879289c8c0b815a|||INTC|||Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
+2026-12-09T14:32:09+00:00|||SENT|||7329cfd8820e6b2d5de7828fa560caf5|||GFS|||GlobalFoundries secures $300M CHIPS Act R&D award|||GlobalFoundries 取得 $300M CHIPS Act 研發獎助
+2026-12-09T14:33:27+00:00|||PASS|||de4044d6e2e45ed8308cec06b179142b|||CRM|||Avochato Launches Slack Marketplace App, Connecting Business Texting, Calls and WhatsApp to Salesforce AgentExchange
+2026-12-09T14:34:02+00:00|||PASS|||12f758fc736d99b051ce698e49057541|||SPCX|||Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'
