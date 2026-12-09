@@ -1182,3 +1182,18 @@
 2026-12-09T14:32:09+00:00|||SENT|||7329cfd8820e6b2d5de7828fa560caf5|||GFS|||GlobalFoundries secures $300M CHIPS Act R&D award|||GlobalFoundries 取得 $300M CHIPS Act 研發獎助
 2026-12-09T14:33:27+00:00|||PASS|||de4044d6e2e45ed8308cec06b179142b|||CRM|||Avochato Launches Slack Marketplace App, Connecting Business Texting, Calls and WhatsApp to Salesforce AgentExchange
 2026-12-09T14:34:02+00:00|||PASS|||12f758fc736d99b051ce698e49057541|||SPCX|||Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'
+2026-12-09T15:30:56+00:00|||PASS|||d5ab916aeb8349fde6b869276497cd7a|||MU|||Micron’s Buyback Window Opens Today: Why a Wall of Cash Could Put a Floor Under the Stock
+2026-12-09T15:31:04+00:00|||SENT|||b355795fc86fe0a44cb7ca9b7d6bb83d|||ONDS|||Ondas completes acquisition of Aran Defense, issues shares to finalize deal|||Ondas 完成收購 Aran Defense，發行股票以完成交易
+2026-12-09T15:31:46+00:00|||PASS|||f503ede58412b1239ecb80d0131f943f|||AMZN|||Amazon Could Burn $152B, but Remains TD Cowen’s Top Pick - Amazon.com (NASDAQ:AMZN)
+2026-12-09T15:31:51+00:00|||PASS|||94fb0f5e5eaaed651ecffaf9f5aac10d|||TSLA|||Tesla: The Lower It Goes, The More A SpaceX Merger Makes Sense (Rating Upgrade)
+2026-12-09T15:31:51+00:00|||PASS|||0bf9e857ee756073414009c9e27c4db0|||TSLA|||No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says
+2026-12-09T15:31:55+00:00|||PASS|||666e9b0f28e4cd5c3ba7bf2db896c7e1|||AMD|||AMD Investors Have Opportunity to Join Advanced Micro Devices, Inc. Fraud Investigation with SBS Law
+2026-12-09T15:31:59+00:00|||PASS|||9d21ee225c83e5cbc6880555cd556ea3|||ARM|||No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says
+2026-12-09T15:32:03+00:00|||PASS|||727cfc3fde9e96046d4b7f1766d06629|||TSM|||Taiwan Semiconductor Short Interest Rises After Q3 Results
+2026-12-09T15:33:06+00:00|||PASS|||2e9e7ce718963e3ae56cc38fa89da970|||IFNNY|||Infineon Launches Power Module for Electric Trucks
+2026-12-09T15:33:16+00:00|||PASS|||d29b1c3aabb44dfb17323a71a6082376|||ORCL|||Gear Up for Oracle (ORCL) Q2 Earnings: Wall Street Estimates for Key Metrics
+2026-12-09T15:33:58+00:00|||PASS|||7c8529f8bf5daa85c6cfd0ccc4fe0ae6|||SPCX|||Tesla: The Lower It Goes, The More A SpaceX Merger Makes Sense (Rating Upgrade)
+2026-12-09T15:34:00+00:00|||PASS|||269c3912050d9288b1c55158938d7982|||SPCX|||No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says
+2026-12-09T15:34:48+00:00|||PASS|||8a1c5916e5f2b84c38426afe049da498|||COIN|||Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes
+2026-12-09T15:34:49+00:00|||PASS|||41413c6d473a5c1792e8b6169e9ab1ad|||COIN|||Brian Armstrong’s Coinbase Stake Has Lost $4.6 Billion Since Last December. His Votes Slipped Below Half
+2026-12-09T15:34:58+00:00|||PASS|||78be05702802e5a1ac3d607bafc6a962|||MOH|||Molina Healthcare Announces Partnership with Alzheimer’s Association Supporting Walk to End Alzheimer's Events Across the Country
