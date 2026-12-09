@@ -1153,3 +1153,7 @@
 2026-12-09T10:32:07+00:00|||PASS|||8e21a7481f0ded485b79e76336816aa8|||AMD|||AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system
 2026-12-09T10:32:32+00:00|||SENT|||e9c5ebc3787f061942b95bb485652e3e|||SKHY|||SK Hynix shelves sale of stake in China packaging plant|||SK Hynix 擱置出售中國封裝廠持股
 2026-12-09T10:33:23+00:00|||PASS|||21bf9a0bc414d09a7555644333b65bb2|||ORCL|||Oracle’s $17 Billion Contract Bump Tees Up Scrutiny for Ellison
+2026-12-09T11:31:25+00:00|||PASS|||ae0548a30f32654b748927553800d78b|||AAPL|||Apple outage hits App Store, Apple Music, Apple TV, more
+2026-12-09T11:31:27+00:00|||PASS|||e44d7329b5d2bd967f75b02b0c7d6794|||TSLA|||Zohran Mamdani Fires Back at Elon Musk’s Tesla Over $48 Million Federal Tax Bill on $12.5 Billion Income
+2026-12-09T11:33:52+00:00|||SENT|||94268e7b8e8b830d6e0c826b20ffc37f|||VSAT|||UAE’s Space42 and Viasat launch Equatys, award $2.6bn contract for direct-to-phone satellites|||阿聯酋 Space42 與 Viasat 推出 Equatys，並授予 $2.6bn 直連手機衛星合約
+2026-12-09T11:34:22+00:00|||PASS|||ba9cd27119d21b3dd074bdfe436eedae|||DUK|||Joaquim Boumtje Boumtje dazzles for No. 6 Duke at 7-foot-2 and 17 years old in MSG debut
