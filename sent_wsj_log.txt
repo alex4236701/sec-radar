@@ -1,18 +1,3 @@
-2026-12-02T15:45:34+00:00|||JUNK|||1df5d972da518c12d1d739ded6a3a290|||||||||Treasury Yields Rise as U.S. Job Creation Accelerates|||
-2026-12-02T15:45:34+00:00|||JUNK|||7133c7ce77659092fa16c2265f447624|||||||||Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up|||
-2026-12-02T15:45:34+00:00|||JUNK|||9b152bc0cdaa5fd25c5802b16624d88f|||||||||U.S. Natural Gas Futures Extend Gains|||
-2026-12-02T15:45:34+00:00|||JUNK|||4f22b2713d10436e759bce9d40ead8b6|||||||||Opinion | Warren Buffett Spread the Wealth|||
-2026-12-02T15:45:34+00:00|||PASS|||feab60ccbfd5ece405592ddeeaae5fb6|||3||||||Chinese Shares Lifted as Beijing Signals More Market Support|||北京釋出更多市場支持訊號，中國股市走強
-2026-12-02T15:45:34+00:00|||PASS|||c89b2659e4d8a19e6bbc0b6f994cfa9e|||1-2|||GOOGL|||The Morning Risk Report: Google's AI School Push Faces Backlash|||
-2026-12-02T15:45:34+00:00|||PASS|||70af05a083def987b932e1aaeac99dd0|||1-2||||||Not Even Two-Thirds of America's Newborns Are Getting the Hepatitis B Shot|||
-2026-12-02T15:45:34+00:00|||DUP|||a25df22c86fc89e59a05f5a989b19afd|||4|||NVDA|||Nvidia's General Counsel Briefs Lawmakers on Chip-Smuggling Allegations|||輝達法務長向議員說明晶片走私指控
-2026-12-02T15:45:34+00:00|||DUP|||d8f47e36ae5d536f0a8b9bf9122872a2|||3|||NVDA|||Nvidia's General Counsel Briefs Lawmakers on Chip Smuggling Allegations|||輝達法務長向議員說明晶片走私指控
-2026-12-02T15:45:34+00:00|||PASS|||f509621406c42d3fcaf14275cc6241f4|||1-2||||||NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders|||
-2026-12-02T15:45:34+00:00|||PASS|||3e01e439d039d58b1bbec2f7ecea3c12|||1-2||||||Apartment Owners Grapple With 'Negative Leverage'|||
-2026-12-02T15:45:34+00:00|||PASS|||d95a68c6c3920f4611822df1e9c8aa50|||1-2||||||The Lessons Jamie Dimon and Other Business Titans Took From Warren Buffett|||
-2026-12-02T15:45:34+00:00|||PASS|||8b35cb41ac4691ed18a6fc1a100e2a32|||3||||||Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation|||賽峰洽談以約 40 億美元估值收購夜視設備商 Theon
-2026-12-02T15:45:34+00:00|||PASS|||093ce0660f9141b24f86138bb0fc0027|||1-2||||||Cracker Barrel Bumps Up Outlook, Sees Strategy Paying Off After Failed Rebrand|||
-2026-12-02T15:45:34+00:00|||PASS|||3f12524fe96066dff3713b64899cee01|||3||||||ECB's Lane Says Financial Tightening May Ease Need For Rate Rises|||歐洲央行 Lane：金融緊縮可能減少升息必要
 2026-12-02T16:45:40+00:00|||JUNK|||566e44cd41b1fbd61881ce6499c968e0|||||||||U.S. Crude Oil Stockpiles Extend Build to Four Weeks|||
 2026-12-02T16:45:40+00:00|||PASS|||3a72ba5feec88b1a167b636f9dc20e34|||3||||||XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships|||小鵬汽車尋求透過 Robotaxi 合作夥伴將自動駕駛技術變現
 2026-12-02T16:45:40+00:00|||PASS|||9aa6162dc3c380820bf49b0e5d107281|||3||||||Dallas Mavericks and City Agree to a New $3.2 Billion Downtown Arena Deal|||達拉斯獨行俠與市府達成 32 億美元新市中心球館協議
@@ -800,3 +785,15 @@
 2026-12-09T14:45:31+00:00|||PASS|||75376bbac75e4a4af44db4fd5c01f019|||1-2||||||Yes, a Smart Home Can Be Worth the Grief|||
 2026-12-09T14:45:31+00:00|||PASS|||f3ef6b21f2e2475cbc720ff6615ca7d1|||3||||||Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay|||阿波羅任命佐托為資產管理執行長，並全面改革高階主管薪酬
 2026-12-09T14:45:31+00:00|||PASS|||987807517e10745c74dea66e9b2addb7|||1-2||||||The AI Backlash Builds|||
+2026-12-09T15:45:48+00:00|||JUNK|||2c42e31f983dbee82cf60bf426e0a7b4|||||||||Fed Meeting Today: Investors Await Rate Decision, With Focus on 2027 Path|||
+2026-12-09T15:45:48+00:00|||JUNK|||a45f3b593722eaa4e79f468189c64597|||||||||Stocks Up Slightly as Tech Names Slip Ahead of Rate Decision|||
+2026-12-09T15:45:48+00:00|||JUNK|||f4594cff066250c08880a6fc9bdca83b|||||||||Natural Gas Higher Even With Weaker Fundamentals|||
+2026-12-09T15:45:48+00:00|||JUNK|||9210b99876f20483cad6b9e3ab285ac9|||||||||Opinion | Will Gazans Reject Hamas?|||
+2026-12-09T15:45:48+00:00|||JUNK|||2e9ba7885a76460a6b77393c18d243e6|||||||||Opinion | 'Trust, but Verify' Should Apply to Azerbaijan|||
+2026-12-09T15:45:48+00:00|||JUNK|||e025ef1c5eddc682e8544dae55abbabd|||||||||Opinion | Closing the Racial Gap in Accredited Investing|||
+2026-12-09T15:45:48+00:00|||JUNK|||5982fb78fd541299643578da0e72677e|||||||||Crude Oil Extends Trend Higher|||
+2026-12-09T15:45:48+00:00|||PASS|||c873af8a06de9c9fc5014fbdd2f7fd35|||1-2||||||AI Has Put Tech on the Defensive|||
+2026-12-09T15:45:48+00:00|||DUP|||df268e5970335f15ccf0b1b76e2f7a3e|||4||||||Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent|||梅爾羅斯工業考慮接受私募基金Advent 114.4億美元收購提議
+2026-12-09T15:45:48+00:00|||PASS|||40e893604d5ebdded941471bb711e137|||1-2||||||Landlords' Debt Woes Claim a Banking Victim|||
+2026-12-09T15:45:48+00:00|||PASS|||afcd9308b444c86a7397039e74618145|||3||||||Homes sales in November plunged to their lowest level since 2010|||11月成屋銷售暴跌至2010年以來最低
+2026-12-09T15:45:48+00:00|||PASS|||4971ff3f0dd464a26f9ebfba97b1f554|||3||||||Trump's Calls For Rate Cuts Could Have Limited Impact on Dollar|||川普喊降息對美元影響可能有限

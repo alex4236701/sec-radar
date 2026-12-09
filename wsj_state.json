@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-09",
- "pending": []
+ "pending": [
+  {
+   "fp": "65f960ccc5675038a384b0a07eb0a903",
+   "title": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+   "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-09T14:57:00+00:00",
+   "summary": "The denial from Alice Huang’s former company comes a day after federal officials charged Shuwei Shao with contravening U.S. export-control laws.",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 4,
+    "score": 4,
+    "dup": false,
+    "category": "政策",
+    "direction": "利空",
+    "zh": "Megaspeed否認授權中國主管將輝達晶片轉運至中國",
+    "why": "出口管制案出現公司說法，輝達晶片外流風險與監管壓力持續。",
+    "impact": "輝達及AI晶片族群面臨出口管制壓力",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }
