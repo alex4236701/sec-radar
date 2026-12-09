@@ -1,13 +1,3 @@
-2026-12-02T22:45:30+00:00|||JUNK|||8dbb0179c5e608fe89c214000530f649|||||||||Opinion | Warren Buffet Made an Investor of Me|||
-2026-12-02T22:45:30+00:00|||JUNK|||df89539ab23c0668a2b6d341cb266472|||||||||Opinion | Party Schisms, Left and Right|||
-2026-12-02T22:45:30+00:00|||PASS|||8d9fe3a3c0e14e6dd7089100d045b304|||1-2||||||'Melania' Director Taps Trump Ties for New Series|||
-2026-12-02T22:45:30+00:00|||DUP|||f003c5046e2e75e3672bb2137d9202f8|||3|||CRM|||Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results|||Salesforce股價下滑，強勢美元將拖累業績
-2026-12-02T22:45:30+00:00|||PASS|||63a43e0f1c7993caacba2a785e67bca0|||1-2||||||Highway Closures and Virtual School: Trump's G-20 Summit to Lock Down South Florida|||
-2026-12-02T22:45:30+00:00|||PASS|||732dd11fdf50cfe7f3ce40f735906fa2|||1-2||||||Flock Safety Lays Off 28% of Its Staff|||
-2026-12-02T22:45:30+00:00|||PASS|||7e376aace3914a332105e436b80d884e|||1-2||||||Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future|||
-2026-12-02T22:45:30+00:00|||PASS|||934697e99e6d0ac3d3c349f8574fa1e9|||1-2||||||Tampa Bay Buccaneers Co-Owner Pays $68 Million for Palm Beach Home|||
-2026-12-02T22:45:30+00:00|||DUP|||d5bdac1c2b5e84bc0a183d35998cda1f|||3|||NVDA|||Lutnick's Nvidia Briefing Plan Draws Fire|||盧特尼克的輝達閉門簡報計畫遭批評
-2026-12-02T22:45:30+00:00|||NEWSDUP|||c242d44e6994d371d2a663e3ef0f9119|||4|||CRM|||Salesforce Lifts Guidance, Logs Higher Revenue as AI Product Adoption Accelerates|||Salesforce上調財測，AI產品採用加速帶動營收成長
 2026-12-02T23:45:41+00:00|||JUNK|||b5be70764a00f868ec31523d59991a3b|||||||||Energy & Utilities Roundup: Market Talk|||
 2026-12-02T23:45:41+00:00|||JUNK|||78deed9ea67da096d5916e5349b0ca2a|||||||||Financial Services Roundup: Market Talk|||
 2026-12-02T23:45:41+00:00|||PASS|||bb0c8ff77645a417da659d69770daba4|||1-2||||||Companies With Wide Moats Are the Holy Grail of Investing|||
@@ -798,3 +788,10 @@
 2026-12-09T21:42:55+00:00|||PASS|||189529f6c0f6fcba21b160e4a93ba857|||3||||||Adobe Reports Higher Profit in First Release Under New CEO|||Adobe 新任執行長上任後首份財報：獲利與營收雙雙成長
 2026-12-09T21:42:55+00:00|||PASS|||c787d6c66458162c135615f4ae2e4c0c|||1-2||||||Vail Resorts Loss Widens as Management Hopes for Demand Resurgence|||
 2026-12-09T21:45:31+00:00|||PASS|||f509621406c42d3fcaf14275cc6241f4|||3||||||NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders|||北約對如何反制俄羅斯混合攻擊意見分歧，戰火逐漸逼近其邊界
+2026-12-09T22:45:29+00:00|||JUNK|||71a3065b95013344473169f1affe08f9|||||||||Opinion | Iran's Regime Isn't Dead, but Neither Is It 'Resilient'|||
+2026-12-09T22:45:29+00:00|||JUNK|||50c493e22e56ac4bc1edabfd8f74b516|||||||||Opinion | AI Will Help Your Doctor Sort His Faxes|||
+2026-12-09T22:45:29+00:00|||JUNK|||d635b1079cc4d0e60d6d797ea60a7a0d|||||||||Opinion | Spain's Tax Turnaround Opportunity|||
+2026-12-09T22:45:29+00:00|||DUP|||e172a5591b82a23cc6c3712df64df0bf|||4||||||U.S. Stocks Flat After Fed Hikes Rates, Hints at More '27 Increases|||聯準會升息並暗示2027年還會再升，美股收平
+2026-12-09T22:45:29+00:00|||PASS|||7263b99b1625ec69087681b9a977dbc7|||1-2||||||China's Censors Tackle Billionaire Romance and Other 'Vulgar' Microdrama Tropes|||
+2026-12-09T22:45:29+00:00|||DUP|||24feebd29b47cffbe510c62e50063901|||4||||||Fed's Hawkish Message Sends Stocks on Roller-Coaster Ride|||聯準會鷹派訊號讓股市大幅震盪
+2026-12-09T22:45:29+00:00|||PASS|||749fa15861ee52ff6265276deabc02f7|||1-2||||||The WSJ Dollar Index Falls 0.10% to 99.33|||
