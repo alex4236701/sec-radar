@@ -1,17 +1,3 @@
-2026-12-02T10:45:31+00:00|||JUNK|||d6f0bed203102abf61d3f38234c6ed93|||||||||Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects|||
-2026-12-02T10:45:31+00:00|||JUNK|||47a8df2c88b2771799c645cbf7b41d50|||||||||Copper Rises as Risk Appetite Improves After November Declines|||
-2026-12-02T10:45:31+00:00|||JUNK|||624d45798e078028005d3341051377b7|||||||||Euro Could Fall Further Due to Absence of Positive Catalyst|||
-2026-12-02T10:45:31+00:00|||JUNK|||4971a3bca37932662f3388eae9902b28|||||||||Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony|||
-2026-12-02T10:45:31+00:00|||JUNK|||038cc29d9808509a8f137c555433b38e|||||||||U.S. Stocks Mixed as Huang Relief Rally Fades|||
-2026-12-02T10:45:31+00:00|||JUNK|||f62e651d6465baa8b4c7ac24774114ca|||||||||Dollar Jumps to Multimonth High|||
-2026-12-02T10:45:31+00:00|||PASS|||38f9fba00ca9dc7400d4e96d284ca8fc|||3||||||Italian Regulator Approves Intesa's Takeover of Monte dei Paschi With Conditions|||義大利監管機關有條件批准 Intesa 收購 Monte dei Paschi
-2026-12-02T10:45:31+00:00|||DUP|||54bb91f9fe08ff7162e9e9ee2d51f038|||4||||||Oil Rises on Middle East Attacks; Surplus Expectations May Limit Gains|||中東攻擊推升油價，布蘭特原油站上每桶 95 美元
-2026-12-02T10:45:31+00:00|||PASS|||df1b44a693aacaabdc54ac2ee59576f8|||1-2||||||Berkeley Shares Hit 10-Year Low After Warning on Tough Market Conditions|||
-2026-12-02T10:45:31+00:00|||PASS|||13c69a608b283d050bad1b1f4bea4947|||3||||||Eurozone Unemployment Rises Unexpectedly|||歐元區 10 月失業率意外上升
-2026-12-02T10:45:31+00:00|||PASS|||451e76e29e43430c6d02619b8cdff0aa|||1-2||||||Bipartisan Energy Bill Has Many Winners|||
-2026-12-02T10:45:31+00:00|||PASS|||81ed6946b2cb2f54335ad86825c121bc|||1-2||||||How Warren Buffett's Annual Meeting Turned Into the Woodstock of Capitalism|||
-2026-12-02T10:45:31+00:00|||PASS|||12d35ff5188cfbcfce9ffa24b9f85b9c|||1-2||||||Target Studied What Shoppers Want From Its Stores. The Answer: More Legos.|||
-2026-12-02T10:45:31+00:00|||PASS|||11d6013fbbfa8414d0415d985d8fedcd|||1-2||||||How to Pay for College: Sell Ad Space on the Walls of Your Family's Home|||
 2026-12-02T11:45:35+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
 2026-12-02T11:45:35+00:00|||PASS|||83c9b4a7bafb650530fa95ab9aa9abb2|||1-2||||||One of Warren Buffett's Lasting Lessons|||
 2026-12-02T11:45:35+00:00|||PASS|||1aacfd8a68f74a43732bcdaf5017d585|||1-2||||||How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter|||
@@ -807,3 +793,13 @@
 2026-12-09T09:45:36+00:00|||PASS|||cb503edc544f61819b70cca08610178b|||1-2||||||Gold Little Changed, With All Eyes on Fed Guidance|||
 2026-12-09T09:45:36+00:00|||DUP|||20d588adf2cd3dc755cad85221ffb4ad|||3||||||Nexans Shares Fall After $4.4 Billion Deal to Buy Cable Maker Viakable|||Nexans宣布44億美元收購Viakable後股價下跌
 2026-12-09T09:45:36+00:00|||SENT|||b80cd53d0bc9242a542032cc099dfcf1|||4||||||Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push|||三星以145億美元收購Modexus，加碼AI基礎建設
+2026-12-09T10:45:27+00:00|||JUNK|||6a8e8a8e0c9a061e77f098eadaaf43d0|||||||||Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision|||
+2026-12-09T10:45:27+00:00|||PASS|||e2575c9f522249e8932fd78efa2e83df|||1-2||||||Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues|||
+2026-12-09T10:45:27+00:00|||PASS|||b4d1c59ccef9c7865c80b6290c349284|||1-2||||||Euro Could Strengthen After Fed Rate Decision|||
+2026-12-09T10:45:27+00:00|||PASS|||6d978a17e18551e2c6300c42628b8330|||3||||||Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports|||油價小幅波動，波斯灣航運風險與出口韌性並存
+2026-12-09T10:45:27+00:00|||PASS|||58dd353c8fcbf5492cdcf2ee7225fefd|||3||||||Melrose Industries Gets $11.44 Billion Takeover Offer From Advent|||Melrose 工業獲 Advent 領軍財團 114.4 億美元收購要約
+2026-12-09T10:45:27+00:00|||PASS|||b9d100fdfabaa8bbdbcc569e9394fcd4|||3||||||China's Economic Activity Remained Subdued in November|||中國 11 月經濟活動依舊疲弱
+2026-12-09T10:45:27+00:00|||DUP|||a202f19d5c71c98be9e76772c47cc04a|||3|||AAPL|||Apple Challenges EU's $2 Billion Antitrust Fine|||蘋果就歐盟 20 億美元反壟斷罰款提出上訴
+2026-12-09T10:45:27+00:00|||PASS|||2327d21aaa67043f374aec64766a83b5|||1-2||||||Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal|||
+2026-12-09T10:45:27+00:00|||PASS|||8cbbccb0fbb3be2e85e378eb2f78346d|||1-2||||||Spare Tires Are Disappearing From Cars. Too Bad Drivers Don't Know It.|||
+2026-12-09T10:45:27+00:00|||PASS|||5031de7e7976959b8fa961eb54c7755a|||1-2||||||SEB Appoints Jonas Ahlstrom as CEO|||

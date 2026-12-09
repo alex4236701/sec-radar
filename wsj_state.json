@@ -1,4 +1,28 @@
 {
  "heartbeat": "2026-12-09",
- "pending": []
+ "pending": [
+  {
+   "fp": "e17ed841ffa64967b7ef050c21f18539",
+   "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus",
+   "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+   "time": "2026-12-09T09:56:00+00:00",
+   "summary": "Stock futures fell ahead of a busy day in markets that will include the Federal Reserve’s policy decision and Nvidia’s anticipated filing of a delayed quarterly report.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "市場",
+    "direction": "利空",
+    "zh": "股指期貨下滑，市場聚焦輝達財報文件與聯準會決議",
+    "why": "聯準會決議與輝達延遲提交季報同日登場，市場情緒偏謹慎。",
+    "impact": "大盤、科技股、NVDA",
+    "tickers": []
+   }
+  }
+ ]
 }
