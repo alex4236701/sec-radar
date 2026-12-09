@@ -14,5 +14,13 @@
   "text": "10-Q 季報",
   "ticker": "AVAV",
   "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/avav-20261031x10q.htm"
+ },
+ {
+  "date": "2026-12-09",
+  "form": "4",
+  "holding": false,
+  "text": "Form 4 員工／高管持股計畫統一買進（非主動買進）：30 份申報，合計 1,671 股，約 $117,204，均價 $70.14",
+  "ticker": "TSM",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000868/xslF345X06/wk-form4_1796816341.xml"
  }
 ]
