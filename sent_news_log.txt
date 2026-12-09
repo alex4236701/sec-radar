@@ -1211,3 +1211,13 @@
 2026-12-09T16:34:16+00:00|||SENT|||7d81936f028d0a4f7fddcef46e9b2576|||SPCX|||SpaceX Just Named This Industrial Stock in Plans for a $24 Billion AI Data Center|||SpaceX 剛點名這檔工業股，參與其 $24 billion AI 資料中心計畫
 2026-12-09T16:34:38+00:00|||PASS|||625a444a2dbc1469944ddc28a6290c8b|||CMI|||Jack Clayton’s debut century lifts Australia to 294-6, Cummins faces boos in 1st cricket test
 2026-12-09T16:35:12+00:00|||PASS|||9e2d42cdd29d864bd88511e2526e497b|||HUM|||Humana Rallies 64.4% YTD: Is It Too Late to Buy the Stock Now?
+2026-12-09T17:30:57+00:00|||PASS|||7aadeb68f7576c9ab4e1f97ddabd6e9e|||MU|||Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more
+2026-12-09T17:30:58+00:00|||PASS|||d757740f699dd869f1088d1048772fd7|||MU|||Micron shares jump 10% as CHIPS Act ban on share buybacks expires
+2026-12-09T17:31:06+00:00|||PASS|||a16e8de36af6eb52c405f9d59a645e6d|||ONDS|||Ondas (ONDS) Following Its Acquisition Push And What That Means For Valuation
+2026-12-09T17:31:31+00:00|||PASS|||d354c3e82f8739e07f55d3237e60e7a9|||RRX|||Regal Rexnord’s Unit Sales Plan Endorsed by Activist Jana
+2026-12-09T17:31:38+00:00|||PASS|||82b531760782386063e4a93418ab17f6|||AMZN|||Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
+2026-12-09T17:31:41+00:00|||PASS|||66ca0c777b5a37fe0da20834dfe0863e|||META|||Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
+2026-12-09T17:31:43+00:00|||PASS|||da07b8e4eed287d2236d2fbf32ec2a36|||AAPL|||NET Stock Falls In Overnight Trade: Apple Services Report Disruption, Outage Rumors Swirl — But Cloudflare Says No Widespread Outage
+2026-12-09T17:33:05+00:00|||PASS|||10d6ed755dfd3c8d622a3207877da046|||HPE|||HPE at Barclays tech conference: networking surge lifts outlook
+2026-12-09T17:33:32+00:00|||PASS|||1de6144a34321a68d6f904ec2c08f782|||NET|||How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach
+2026-12-09T17:33:32+00:00|||PASS|||4eefd5f61a21a8b93e280b2e48495864|||NET|||NET Stock Falls In Overnight Trade: Apple Services Report Disruption, Outage Rumors Swirl — But Cloudflare Says No Widespread Outage
