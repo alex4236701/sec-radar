@@ -1662,3 +1662,5 @@
 0001213900-26-127885|||2026-12-09|||SENT|||ONDS|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1646188/000121390026127885/ea0314774-8k_ondas.htm
 0001959173-26-008696|||2026-12-09|||DIGEST|||SNOW|||144 Form 144 內部人預告賣股：Kleinerman Christian（高階主管），2,729 股（佔總股數 0.001%），約 $815,971，依 12/26/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1640147/000195917326008696/xsl144X01/primary_doc.xml
 0001959173-26-008698|||2026-12-09|||DIGEST|||CRCL|||144 Form 144 內部人預告賣股：Horowitz Bradley（董事），463 股（佔總股數 0.000%），約 $23,150，依 09/08/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1876042/000195917326008698/xsl144X01/primary_doc.xml
+0001976408-26-001040|||2026-12-09|||SKIP|||TSEM|||4
+0001959173-26-008699|||2026-12-09|||DIGEST|||CRCL|||144 Form 144 內部人預告賣股：Chandhok Nikhil（高階主管），22,000 股（佔總股數 0.009%），約 $1.10M，依 08/17/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1876042/000195917326008699/xsl144X01/primary_doc.xml
