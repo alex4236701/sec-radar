@@ -1168,3 +1168,9 @@
 2026-12-09T01:32:57+00:00|||PASS|||7697086ba7fa04f1cb210d830f3c45a0|||LITE|||Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off
 2026-12-09T02:31:39+00:00|||SENT|||86944ccb66183711aae0e53e61800425|||ASML|||US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress|||美國對 Nvidia 晶片與 ASML 設備的出口限制預料將通過國會
 2026-12-09T02:33:59+00:00|||PASS|||931809f6d7b070c7d173355a9bd3d703|||CMI|||Cummins executive Bonnie Fetch acquires $16,459 in stock
+2026-12-09T03:31:25+00:00|||PASS|||1889965e61ede41f2d1af1b33f978cd6|||AAPL|||Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips
+2026-12-09T03:31:27+00:00|||PASS|||3cbf933cb51cabba3342ef0bb6d55ef5|||TSLA|||Cathie Wood Buys Tesla Stock After SpaceX Merger Talks Collapse — Ark Sells Nvidia, Adds AMD Shares
+2026-12-09T03:31:30+00:00|||PASS|||dc0a717f18b3ea6d236471631760f449|||AMD|||Cathie Wood Buys Tesla Stock After SpaceX Merger Talks Collapse — Ark Sells Nvidia, Adds AMD Shares
+2026-12-09T03:33:20+00:00|||SENT|||e8ea00fb871abe2f79e25521075b79b6|||SNOW|||Snowflake (SNOW) Appoints Brad Floering As CFO After Brian Robins Departure|||Snowflake (SNOW) 在 Brian Robins 離任後任命 Brad Floering 為財務長
+2026-12-09T03:33:34+00:00|||PASS|||1f4687f3c9607fbb36cea1cb7a83ec2b|||NET|||Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips
+2026-12-09T03:33:55+00:00|||PASS|||ce9b778632ff1d7ee325dc57b1a65199|||SPCX|||Cathie Wood Buys Tesla Stock After SpaceX Merger Talks Collapse — Ark Sells Nvidia, Adds AMD Shares
