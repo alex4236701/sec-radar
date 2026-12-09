@@ -1,9 +1,3 @@
-2026-12-02T04:45:32+00:00|||PASS|||0d639ff96ca472972c44c17b90ce85a7|||1-2||||||South African Reserve Bank Maintains Main Repo Rate at 7.25%|||
-2026-12-02T04:45:32+00:00|||PASS|||17181db2f95c86adb108a56c7f017143|||3||||||Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India|||新加坡航空與塔塔將投資逾30億美元於陷困的印度航空
-2026-12-02T04:45:32+00:00|||PASS|||26e187f34de2a497d9c375f8bcb458ae|||3||||||Gold Expected to Average $4,600 in 2027, UBS Says|||瑞銀預期2027年金價平均4600美元
-2026-12-02T04:45:32+00:00|||PASS|||09b018356734cc7548fffbcc813cd80e|||1-2||||||The AI Boom Looks Alive and Well in Asia|||
-2026-12-02T04:45:32+00:00|||SENT|||d2294f5e39099058a27a62225ff3f75c|||4||||||Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets|||日圓貶破160，干預與升息預期升溫
-2026-12-02T04:45:32+00:00|||SENT|||24fc6a5610c2cbe5e86e813f44f947f9|||4||||||Yen Crumbles Past 160, Putting Markets on Intervention Watch|||日圓崩貶破160，市場提防干預
 2026-12-02T05:45:34+00:00|||JUNK|||13867bf57e28ab250e248a20a796310e|||||||||Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip|||
 2026-12-02T05:45:34+00:00|||PASS|||c495e93550b05c5d14d9b92b6c65dd53|||1-2||||||Warren Buffett's Advice for Living a Financially Savvy Life|||
 2026-12-02T05:45:34+00:00|||PASS|||2574ef28bdd8f6f79e094c5b19b6f8d8|||3|||NVDA|||Asian Equities Off Their Highs After Nvidia CEO's Testimony|||黃仁勳國會作證後，亞股自高點回落
@@ -814,3 +808,7 @@
 2026-12-09T03:45:39+00:00|||PASS|||e1ef7edac6c5216d5d0a9fbb87e1a397|||1-2||||||The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts|||
 2026-12-09T03:45:39+00:00|||PASS|||e38b7f33c2fb56b2201edf6e073a4e3d|||3||||||Accenture Didn't Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.|||埃森哲迅速開除美洲區執行長，其近1,400萬美元股權作廢
 2026-12-09T03:45:39+00:00|||SENT|||a09be8b94cdb713d3ca17fa755c47a84|||4||||||OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models|||OpenAI與Anthropic受威脅：業界大舉轉用廉價中國AI模型
+2026-12-09T04:45:29+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
+2026-12-09T04:45:29+00:00|||PASS|||2a824bdb0a3fe842d0d97acb3a3510bb|||3||||||China's Inflationary Momentum Fades as Domestic Demand Stays Subdued|||中國通膨動能減弱，內需持續疲弱
+2026-12-09T04:45:29+00:00|||SENT|||e43b5d85b7abe2abd92f05e4a838573e|||4||||||Houthis Strike Landmark Skyscraper in Riyadh, Wounding 13|||青年運動武裝攻擊利雅德地標摩天大樓，造成13人受傷
+2026-12-09T04:45:29+00:00|||SENT|||92d633063fa30c848b767f69ccc528e3|||4||||||Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply|||力拓砸29億美元押注，強化美國銅供應
