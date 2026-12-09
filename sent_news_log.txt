@@ -1239,3 +1239,13 @@
 2026-12-09T19:33:30+00:00|||PASS|||7c90eede81c851482f84444e63008311|||DELL|||Dell at Barclays 24th annual global technology conference: ai boom lifts outlook
 2026-12-09T19:33:42+00:00|||PASS|||95fa12e3aba77d75f4b8f72a147a2ee4|||ORCL|||Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem
 2026-12-09T19:34:24+00:00|||PASS|||47bcb695eb881a6ff3c8a57740d88320|||SPCX|||Watch Samsung to Buy Modexus, SpaceX-Tesla Merger Nixed
+2026-12-09T20:31:20+00:00|||PASS|||96c152f781904494ef9ad82cf0a0756b|||HON|||Honeywell Aerospace Inc. (HONA) Was Sold After Its Spin-Off: What Could Hold Back Its Growth?
+2026-12-09T20:32:23+00:00|||PASS|||b6c1b71397d8ef1208a6ae3b3bc00b63|||MRVL|||Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage (NASDAQ:LITE)
+2026-12-09T20:33:11+00:00|||PASS|||9cf40fbe504ff10b41b89a2e0065cf97|||LITE|||Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage (NASDAQ:LITE)
+2026-12-09T20:33:15+00:00|||PASS|||1cf38a7526e37abb5beae46f400020d6|||CSCO|||Cisco at barclays tech conference: ai, security and margins lift outlook
+2026-12-09T20:33:34+00:00|||SENT|||707ad1f7feb795d8ac2d9b487c651605|||DELL|||Dell Has a $5.8 Billion IREN Order as Bloomberg Sees Neoclouds “Taper Off Sharply”|||Dell 手握 $5.8 Billion 的 IREN 訂單，Bloomberg 認為 Neocloud 將「急遽放緩」
+2026-12-09T20:34:04+00:00|||PASS|||017d93765b47da176270bcc770e06445|||NET|||Outage reports hit Cloudflare as bitcoin fans troll the company
+2026-12-09T20:34:10+00:00|||SENT|||1140ca1a8b3366ac597d52be96ccfe9b|||NET|||How a crypto parody of Cloudflare's CEO spiraled into breach rumors and a 6% dip|||一則加密貨幣惡搞 Cloudflare 執行長的內容，如何演變成資料外洩傳聞並造成股價下跌 6%
+2026-12-09T20:34:29+00:00|||PASS|||4ef0c82de098dfe9990eeba637677daf|||AVAV|||A 60-Year-Old Who Bought 1,000 AeroVironment Shares at $63 Just Watched It Soar 30% on a Record $2 Billion Backlog. Here’s How Much His Gain Has Grown
+2026-12-09T20:34:40+00:00|||PASS|||9b9c60a5047a2c28955524e0d1adeb06|||VSAT|||Equatys buys 160 direct-to-device satellites from Viasat for $2.6 billion
+2026-12-09T20:35:29+00:00|||PASS|||e2ffcefbdad569fb2da9ec9aa8b55e02|||ABBV|||Viking Therapeutics gains amid AbbVie takeover speculation
