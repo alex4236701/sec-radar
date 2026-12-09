@@ -1,9 +1,3 @@
-2026-12-02T18:45:34+00:00|||JUNK|||cdc03272399437ee13abbe283784cfad|||||||||Opinion | True Conservatism on Both Sides of the Pond|||
-2026-12-02T18:45:34+00:00|||JUNK|||dd52516f31d51831401e1735fe376c04|||||||||Opinion | Is Hanukkah a Holiday for All Jews—or Some?|||
-2026-12-02T18:45:34+00:00|||PASS|||9124a0a4fdc4a8f1fba7daa6d3494293|||3||||||See How Exxon Is Revamping Its Biggest Refinery to Make More Diesel|||艾克森美孚改造最大煉油廠以增產柴油
-2026-12-02T18:45:34+00:00|||PASS|||f3baeb84597dc0f68a115f1b338b1efc|||1-2||||||U.K.-Based Crypto Market Maker Wins New York License in 24/7 Trading Push|||
-2026-12-02T18:45:34+00:00|||PASS|||d9b883cf94ae4d67101d6c072e055629|||3||||||Kalshi Ordered to Pause Offering Sports Betting to New York State Users Under 21|||Kalshi被勒令暫停向紐約州21歲以下用戶提供體育博彩
-2026-12-02T18:45:34+00:00|||PASS|||b484f3cc9c2a1e62272562ac7b06f186|||1-2||||||How Russia Is Trying to Split Kyiv by Targeting Its Bridges|||
 2026-12-02T19:45:36+00:00|||JUNK|||97f8b86cd8b15404520602e03ab6b5ac|||||||||Gold Futures Settle Higher Looking for a Floor|||
 2026-12-02T19:45:36+00:00|||JUNK|||50e6c471b11e505b97a9c2fc18165955|||||||||Opinion | Schumer's Hollow Victory|||
 2026-12-02T19:45:36+00:00|||PASS|||9a889ac6a57a1fe14e9abd873b8c6926|||1-2||||||'Warren Will Call You': How Our WSJ Reporters Got to Know Buffett Over Decades|||
@@ -791,3 +785,5 @@
 2026-12-09T17:45:29+00:00|||PASS|||724f9e6aaece7d0b67bd4e46243b5b09|||3|||AMZN|||Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head|||紐約市長曼達尼與亞馬遜就配送規範對決升溫
 2026-12-09T17:45:29+00:00|||PASS|||f7c44420ef16fb48dc11a1e721669c5b|||1-2||||||Major U.S. Stock Indexes Down Ahead of Fed Decision|||
 2026-12-09T17:45:29+00:00|||SENT|||553a4449e201833b0bf1d05dbbbc0f13|||4|||META|||Meta Faces U.K. Antitrust Investigation Over AI Agents|||Meta 因 AI 代理人遭英國展開反壟斷調查
+2026-12-09T18:45:47+00:00|||PASS|||d2abe0cbaeb3c1f00289c33ec9b716f8|||3||||||Oil Little Changed Amid Gulf Shipping Risks and Rising Stocks|||波斯灣油輪遭襲持續，但美國原油庫存增加，油價持平
+2026-12-09T18:45:47+00:00|||PASS|||dcf654bf5d09c4fd2abd3e9800793994|||1-2||||||She's a Top Contender to Lead the U.N., but Is Dogged by Sudan Allegations|||
