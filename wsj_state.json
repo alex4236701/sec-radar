@@ -2,26 +2,28 @@
  "heartbeat": "2026-12-09",
  "pending": [
   {
-   "fp": "e17ed841ffa64967b7ef050c21f18539",
-   "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus",
-   "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
-   "time": "2026-12-09T09:56:00+00:00",
-   "summary": "Stock futures fell ahead of a busy day in markets that will include the Federal Reserve’s policy decision and Nvidia’s anticipated filing of a delayed quarterly report.",
-   "section": "市場",
+   "fp": "3cef81bc5943900a3edf77cc2109778a",
+   "title": "How Nvidia CEO Jensen Huang and His Top Lawyer Differed in Their Testimony",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnQwQ0pYNng2RkNMNkVCZ3YxbnV4TUpMaWhyeENsbnIwd092Qm1zLUt6RFlVUkYwdXpULWF3b2dYdHhUV3ZjRVlXQXk3cUJ4LWFlWnBfM09HQXlUZTQyVWFJUUp5M3ZxUVRjNWpzSkdlVEY2akdmTUtrM2xnbXp0RXRQSk9iNkdNU0tUY21oQ0pGX2FON2ZaNGtndzJienlMQXlLLWIwMnQ3enRO?oc=5",
+   "time": "2026-12-09T10:56:14+00:00",
+   "summary": "",
+   "section": "政治",
    "exclusive": false,
    "tracked": [
     "NVDA"
    ],
    "ai": {
-    "id": 3,
+    "id": 2,
     "score": 4,
     "dup": false,
-    "category": "市場",
+    "category": "公司",
     "direction": "利空",
-    "zh": "股指期貨下滑，市場聚焦輝達財報文件與聯準會決議",
-    "why": "聯準會決議與輝達延遲提交季報同日登場，市場情緒偏謹慎。",
-    "impact": "大盤、科技股、NVDA",
-    "tickers": []
+    "zh": "輝達執行長黃仁勳與首席法律顧問的證詞出現分歧",
+    "why": "證詞不一致加深輝達在訴訟與SEC文件問題上的法律風險",
+    "impact": "輝達及AI晶片供應鏈",
+    "tickers": [
+     "NVDA"
+    ]
    }
   }
  ]

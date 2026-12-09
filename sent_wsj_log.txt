@@ -1,13 +1,3 @@
-2026-12-02T11:45:35+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
-2026-12-02T11:45:35+00:00|||PASS|||83c9b4a7bafb650530fa95ab9aa9abb2|||1-2||||||One of Warren Buffett's Lasting Lessons|||
-2026-12-02T11:45:35+00:00|||PASS|||1aacfd8a68f74a43732bcdaf5017d585|||1-2||||||How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter|||
-2026-12-02T11:45:35+00:00|||PASS|||fd8ef2101feb3d757fbe5f89eb2c019e|||3||||||Eurozone Jobless Rate Hits 6.6%, Adding to Signs of Economic Strain|||歐元區失業率意外升至6.6%，經濟壓力浮現
-2026-12-02T11:45:35+00:00|||PASS|||70a3dfaef17ee838499ac5f61ad73907|||1-2||||||Gucci-Parent Kering Aims to Double Jewelry Revenue by 2030|||
-2026-12-02T11:45:35+00:00|||PASS|||fd0f7bcc562610db6f2a1f5e38fa7480|||3||||||S&P Revises Outlook on France's Credit Rating to Negative From Stable|||標普將法國信用評等展望由穩定下調為負面
-2026-12-02T11:45:35+00:00|||PASS|||fa09347a0e2d51b5d45c628c1d245081|||1-2||||||Warren Buffett's Words of Investing Wisdom|||
-2026-12-02T11:45:35+00:00|||PASS|||53f631a235a3ab4d5ba4be2e9c13221f|||3||||||Safran in Talks to Buy Night-Vision System Maker Theon|||賽峰洽談收購夜視裝置製造商Theon
-2026-12-02T11:45:35+00:00|||PASS|||51aa10cc8ab3d3ac2b55a5f78003c2ed|||3||||||U.S. Businesses Warned About Heightened Risks of China Investments|||美國警告企業赴中國投資風險升高
-2026-12-02T11:45:35+00:00|||SENT|||e4bedd02428f3efd06881f7d3b53789a|||4|||NVDA|||Nasdaq Futures Weaken as Investors Parse Nvidia CEO's Testimony|||黃仁勳證詞削弱 AI 交易回升力道，那斯達克期貨轉弱
 2026-12-02T11:58:51+00:00|||JUNK|||61729da2407dd188dc8da486419e8525|||||||||Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook|||
 2026-12-02T11:58:51+00:00|||PASS|||af7a35d2e4d14482d89ea118c1cef099|||3||||||Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion|||獨家：奈及利亞IPO募資20億美元後，丹格特煉油廠將考慮國際上市
 2026-12-02T11:58:51+00:00|||PASS|||50a4ccfe5a4c72d6e3947b5b4b361478|||3||||||Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision|||加拿大豐業銀行季度獲利成長，信貸損失準備金減少
@@ -803,3 +793,14 @@
 2026-12-09T10:45:27+00:00|||PASS|||2327d21aaa67043f374aec64766a83b5|||1-2||||||Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal|||
 2026-12-09T10:45:27+00:00|||PASS|||8cbbccb0fbb3be2e85e378eb2f78346d|||1-2||||||Spare Tires Are Disappearing From Cars. Too Bad Drivers Don't Know It.|||
 2026-12-09T10:45:27+00:00|||PASS|||5031de7e7976959b8fa961eb54c7755a|||1-2||||||SEB Appoints Jonas Ahlstrom as CEO|||
+2026-12-09T11:45:31+00:00|||PASS|||1e4655fe96678862057098dd1e3e58cf|||3||||||TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs|||TUI調高獲利展望，股價大漲，儘管燃油成本上升
+2026-12-09T11:45:31+00:00|||PASS|||f909f0a2da64f108eede2aab3f76d31d|||1-2||||||An Invasive Weed Is Choking Lake Austin and Costing Homeowners Thousands|||
+2026-12-09T11:45:31+00:00|||PASS|||b75dce3b9e2b0fd26cba360cedcdf0be|||3|||ORCL|||How Oracle's Leadership Triumvirate Shares Power|||甲骨文三位高層如何分掌權力
+2026-12-09T11:45:31+00:00|||PASS|||f11333c600f09687e1c671a67e7094bb|||3||||||Sterling Torn Between Fed, BOE Rate-Hike Bets|||英鎊在聯準會與英國央行升息預期之間拉扯
+2026-12-09T11:45:31+00:00|||PASS|||badaeb53e7b4af6bfb2ffb46a1419fdc|||1-2||||||This Successful Index Is Due for Another Run|||
+2026-12-09T11:45:31+00:00|||PASS|||6e8afcff91e71dba749f3470c68981e7|||1-2||||||Seeking Clues in the Projections of Central-Bank Officials|||
+2026-12-09T11:45:31+00:00|||DUP|||1a4f0e99b32f6492da5c9fda39eb7f93|||4||||||Trump Presses Fed to Lower Rates in Email to Board|||川普透過電子郵件向聯準會理事會施壓要求降息
+2026-12-09T11:45:31+00:00|||SENT|||e17ed841ffa64967b7ef050c21f18539|||4|||NVDA|||Stock Futures Slide With Nvidia Filing, Fed in Focus|||股指期貨下滑，市場聚焦輝達財報文件與聯準會決議
+2026-12-09T11:45:31+00:00|||SENT|||5a3189af5551c339299a73782261e950|||4||||||Elizabeth Warren's Next Target: AI Companies|||華倫將成為參議院銀行委員會主席，提出最完整的AI監管政策，矛頭指向AI公司
+2026-12-09T11:45:31+00:00|||SENT|||0e932a1dd88321acffda501a25d5b070|||4||||||Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse|||投資人拋售最熱門的AI股，賣壓持續擴大
+2026-12-09T11:45:31+00:00|||SENT|||a63ab23be35eca34083a76c44af010c9|||5||||||A top aide to President Trump emailed the Federal Reserve's board of governors with a message from the president calling for lower interest rates ahead of this week's policy meeting|||川普高層助理寄信給聯準會理事會，轉達總統要求降息的訊息，時間就在本週政策會議前
