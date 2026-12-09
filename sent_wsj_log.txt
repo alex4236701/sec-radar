@@ -810,3 +810,4 @@
 2026-12-09T04:45:29+00:00|||SENT|||92d633063fa30c848b767f69ccc528e3|||4||||||Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply|||力拓砸29億美元押注，強化美國銅供應
 2026-12-09T05:45:38+00:00|||DUP|||2fcbbb5f2e374f70a5e82962f12a6e74|||3||||||Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13|||青年運動武裝攻擊沙烏地利雅德地標摩天大樓，13 人受傷
 2026-12-09T05:45:38+00:00|||SENT|||2b629ff144679e241798674a699a47ae|||4||||||Morgan Stanley Trims Oil Forecasts on Expected Surplus|||摩根士丹利下調油價預測，預期供過於求
+2026-12-09T06:08:06+00:00|||SENT|||42372fd336d1194432be44019583908a|||5||||||Warren Buffett, the 'Oracle of Omaha,' Dies at 96|||「奧馬哈先知」華倫·巴菲特辭世，享壽96歲
