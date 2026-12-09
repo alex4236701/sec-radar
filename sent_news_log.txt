@@ -1157,3 +1157,12 @@
 2026-12-09T11:31:27+00:00|||PASS|||e44d7329b5d2bd967f75b02b0c7d6794|||TSLA|||Zohran Mamdani Fires Back at Elon Musk’s Tesla Over $48 Million Federal Tax Bill on $12.5 Billion Income
 2026-12-09T11:33:52+00:00|||SENT|||94268e7b8e8b830d6e0c826b20ffc37f|||VSAT|||UAE’s Space42 and Viasat launch Equatys, award $2.6bn contract for direct-to-phone satellites|||阿聯酋 Space42 與 Viasat 推出 Equatys，並授予 $2.6bn 直連手機衛星合約
 2026-12-09T11:34:22+00:00|||PASS|||ba9cd27119d21b3dd074bdfe436eedae|||DUK|||Joaquim Boumtje Boumtje dazzles for No. 6 Duke at 7-foot-2 and 17 years old in MSG debut
+2026-12-09T12:30:47+00:00|||PASS|||d5c384fcf0bac92bb371a9408d83e1fc|||MU|||‘Nobody Believes It’: Micron's Potential $130 Billion 'Rarely Seen' Buyback Could Drive 80% Stock Upside
+2026-12-09T12:31:17+00:00|||PASS|||0f02d1c64d18e578acb6f4fef8dbf4cc|||META|||Six Flags finally answers: Are Meta glasses banned at Texas parks?
+2026-12-09T12:31:21+00:00|||PASS|||12e46ea5445d9bacd6f775ce326087b5|||META|||Meta's California teen lawsuit leaves one costly rule standing
+2026-12-09T12:31:24+00:00|||PASS|||8e767fc1eca44cd6319bd307f8b6ce15|||TSLA|||Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'
+2026-12-09T12:31:29+00:00|||PASS|||37079b4a33348f0e847da984ed32ca12|||NVDA|||Indictments and U.S. intelligence investigation pressure Nvidia as it rushes to meet 10-Q deadline
+2026-12-09T12:32:16+00:00|||PASS|||abe8ce9fa9c645ee1d02bd2567357416|||ASML|||ASML warns US export curbs on China will hit the wider chip industry
+2026-12-09T12:33:05+00:00|||PASS|||8e1c3d47c50e9b760c93ca382477bd2a|||HPE|||Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries
+2026-12-09T12:33:50+00:00|||PASS|||483bd2bb7ce6c50ec6b943e7b00abd3c|||SPCX|||Tesla Stock: With No SpaceX Merger, Tesla Faces 'Immense Future Cash Burn'
+2026-12-09T12:34:23+00:00|||SENT|||c60354f3b55ebdaba01b9e4bae9c43b8|||CEG|||Constellation names Daniel Eggers president and COO By Investing.com|||Constellation 任命 Daniel Eggers 為總裁兼營運長
