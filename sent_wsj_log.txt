@@ -1,8 +1,3 @@
-2026-12-02T23:45:41+00:00|||JUNK|||b5be70764a00f868ec31523d59991a3b|||||||||Energy & Utilities Roundup: Market Talk|||
-2026-12-02T23:45:41+00:00|||JUNK|||78deed9ea67da096d5916e5349b0ca2a|||||||||Financial Services Roundup: Market Talk|||
-2026-12-02T23:45:41+00:00|||PASS|||bb0c8ff77645a417da659d69770daba4|||1-2||||||Companies With Wide Moats Are the Holy Grail of Investing|||
-2026-12-02T23:45:41+00:00|||PASS|||21924fb4042f44ba67a76e2cce4d0abd|||3||||||American Eagle Shares Fall After Third-Quarter Results Miss Expectations|||American Eagle 第三季財報不如預期，股價下跌
-2026-12-02T23:45:41+00:00|||PASS|||b60db08799862805800312488e6b55be|||3||||||Cleveland-Cliffs CEO Goncalves to Be Succeeded by Son, Become Executive Chairman|||Cleveland-Cliffs 執行長 Goncalves 將由兒子接任，轉任執行董事長
 2026-12-03T00:45:41+00:00|||JUNK|||62933a2951ef01f4eafd9bdf4d3cd2f0|||||||||Media|||
 2026-12-03T00:45:41+00:00|||JUNK|||078c3b555f543dd628cced997076ba65|||||||||Opinion | Warren Buffett Made an Investor of Me|||
 2026-12-03T00:45:41+00:00|||PASS|||2614ee42d938a291e1d5099e30f91ecf|||1-2||||||Silicon Valley Suburb Bows to California's Housing Push|||
@@ -795,3 +790,12 @@
 2026-12-09T22:45:29+00:00|||PASS|||7263b99b1625ec69087681b9a977dbc7|||1-2||||||China's Censors Tackle Billionaire Romance and Other 'Vulgar' Microdrama Tropes|||
 2026-12-09T22:45:29+00:00|||DUP|||24feebd29b47cffbe510c62e50063901|||4||||||Fed's Hawkish Message Sends Stocks on Roller-Coaster Ride|||聯準會鷹派訊號讓股市大幅震盪
 2026-12-09T22:45:29+00:00|||PASS|||749fa15861ee52ff6265276deabc02f7|||1-2||||||The WSJ Dollar Index Falls 0.10% to 99.33|||
+2026-12-09T23:45:39+00:00|||JUNK|||c3739023df7286eaf3863561b981511f|||||||||Opinion | It's True: Canada Needs to Beef Up Its Military|||
+2026-12-09T23:45:39+00:00|||PASS|||8d9fe3a3c0e14e6dd7089100d045b304|||1-2||||||'Melania' Director Taps Trump Ties for New Series|||
+2026-12-09T23:45:39+00:00|||DUP|||024eb8e82029850511d4f1a01d00316e|||3||||||Fed Signals a Longer Inflation Fight With Another Rate Hike|||聯準會再度升息，暗示通膨戰將持續更久
+2026-12-09T23:45:39+00:00|||DUP|||c81399c15d1c60778f8d47dd81be6152|||3||||||The Fed signaled a longer inflation fight with another rate hike, and the American Bar Association was stripped of its authority to accredit law schools. Read more in today's What's News newsletter:|||聯準會升息暗示通膨戰拉長；美國律師協會喪失法學院認證權
+2026-12-09T23:45:39+00:00|||PASS|||47bf50bbb2d33e4ccef95813c7729251|||1-2||||||Five Takeaways From Marco Rubio's Marathon End-of-Year Briefing|||
+2026-12-09T23:45:39+00:00|||PASS|||749e4dbe990589fccea750b751528969|||3||||||The Houthis Are Destabilizing the Middle East. Who Are They?|||葉門青年運動日益大膽攻擊沙烏地，使美國對伊朗的對抗更複雜
+2026-12-09T23:45:39+00:00|||NEWSDUP|||d8f696cc835d7477b9729f00224d6162|||4|||AVGO|||Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue|||博通獲200億美元庫藏股授權，AI需求推升營收
+2026-12-09T23:45:39+00:00|||SENT|||95aad404873f60a8f713f835ca3e72b0|||4|||NVDA|||Nvidia Files Its Delayed Quarterly Financial Report|||輝達提交延遲的季度財報
+2026-12-09T23:45:39+00:00|||SENT|||4d740b941d76ed29625bd59dce01f5a9|||5|||NVDA|||Nvidia Cuts Jensen Huang's Pay to $1, Gives Retention Bonuses to Other Executives|||輝達將黃仁勳薪酬降至1美元，並發放高階主管留任獎金
