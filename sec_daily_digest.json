@@ -22,5 +22,13 @@
   "text": "Form 4 員工／高管持股計畫統一買進（非主動買進）：30 份申報，合計 1,671 股，約 $117,204，均價 $70.14",
   "ticker": "TSM",
   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000868/xslF345X06/wk-form4_1796816341.xml"
+ },
+ {
+  "date": "2026-12-09",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Kleinerman Christian（高階主管），2,729 股（佔總股數 0.001%），約 $815,971，依 12/26/2025 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008696/xsl144X01/primary_doc.xml"
  }
 ]
