@@ -1,13 +1,3 @@
-2026-12-03T22:45:33+00:00|||JUNK|||7fa80106fc028176edaad7ff56a417a8|||||||||Opinion | A Cousin's Gift Saves My Brother's Life|||
-2026-12-03T22:45:33+00:00|||JUNK|||3975c48d7b2716291c894f94c98f34b5|||||||||Opinion | Antisemitism Moves to Thailand|||
-2026-12-03T22:45:33+00:00|||JUNK|||734bb01bb89323e8bacceebc9b33cf4d|||||||||Opinion | Europe's Right-Wing Wave Finally Washes Over Spain|||
-2026-12-03T22:45:33+00:00|||PASS|||b968215602d71bce451c779e550ceff9|||1-2||||||Treasury Yields Stable Ahead of Payrolls|||
-2026-12-03T22:45:33+00:00|||PASS|||c0cf4dad2c7d6666224e08b659710796|||1-2||||||See the Overhaul Coming to Your Kid's Lunch Tray Under Trump's New Plan|||
-2026-12-03T22:45:33+00:00|||PASS|||c94a2652291f842bd6066ca20cd50684|||3||||||AI Is Threatening to Swallow the Crypto Trade|||AI 威脅正在吞噬加密貨幣交易
-2026-12-03T22:45:33+00:00|||PASS|||0defcab33d2dcd63fcbb1cd8894a51a7|||1-2||||||Far Behind in the Space Race, Europe Just Boosted Its Rocket Production|||
-2026-12-03T22:45:33+00:00|||PASS|||f920143c1164844944bb5b763489965b|||3||||||Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal|||Smith & Wesson 因訂單大增與收購 Savage Arms 上調全年銷售預期
-2026-12-03T22:45:33+00:00|||DUP|||e3b9e92fcddc91d9747d5a340c9a5aa1|||4|||NVDA|||Nvidia's Huang Grilled Over Affair and Leadership in Bruising Senate Hearing|||輝達黃仁勳在參議院聽證會上就婚外情與領導問題遭嚴詞質詢
-2026-12-03T22:45:33+00:00|||PASS|||e76bdc8ba207e37c7c183f983ab66a5d|||1-2||||||Ulta Beauty Inks Partnership Deal with NFL|||
 2026-12-03T23:45:29+00:00|||JUNK|||31081eda8cac7f4912fcf4889812f766|||||||||Opinion | Jensen Huang's Capitol Hill Crucible|||
 2026-12-03T23:45:29+00:00|||JUNK|||e5759a49b9467afe7494915d59b4cfd5|||||||||Opinion | Jensen Huang Deserves the Hook|||
 2026-12-03T23:45:29+00:00|||DUP|||f9926e4b4d03f9833cb4f3666544ad99|||3||||||Dollar Strongest in 19 Months|||美元走強，創19個月新高
@@ -768,3 +758,14 @@
 2026-12-10T21:45:33+00:00|||PASS|||ce8a49dd892b2f2edbdfee69b8d7edbc|||1-2||||||The Man Who Unseated Israel's Longest-Serving Leader|||
 2026-12-10T21:45:33+00:00|||PASS|||cbe929dc54a0ad0d1450833d1e44d6fb|||3||||||Costco Higher Profit Driven by U.S. Sales Growth|||好市多財報獲利成長，美國同店銷售增12%
 2026-12-10T21:45:33+00:00|||SENT|||6209ff0025d8f05beefb4ca88b771564|||4||||||Wall Street Fears Markets' Rally Will Be Collateral Damage in Fed Inflation Fight|||華爾街擔憂：聯準會抗通膨恐讓股市漲勢成附帶損害
+2026-12-10T22:45:39+00:00|||JUNK|||78deed9ea67da096d5916e5349b0ca2a|||||||||Financial Services Roundup: Market Talk|||
+2026-12-10T22:45:39+00:00|||JUNK|||a296c3fd55cd706f192e1bbcc2834b76|||||||||Opinion | China's WTO Accession Was Good for America|||
+2026-12-10T22:45:39+00:00|||JUNK|||e76054cc5b08b07f31d8b84665ccca8e|||||||||Opinion | Post-Quantum Cryptography—Now|||
+2026-12-10T22:45:39+00:00|||JUNK|||1fec33368bed49d505d23233d5233a2b|||||||||Opinion | An Old-Fashioned Christmas With the Kinks|||
+2026-12-10T22:45:39+00:00|||JUNK|||2a5ed300e5c2f1c488762dd0f9f9316e|||||||||Opinion | Hasan Akbar Awaits His Execution Date|||
+2026-12-10T22:45:39+00:00|||PASS|||e7833bd0b5fe4dfa0620941e029c9859|||1-2||||||Canada Plans a New Foreign-Spy Unit, Seeking More Autonomy|||
+2026-12-10T22:45:39+00:00|||DUP|||9b5dbdc6ee9354750e7c5334f126b91e|||3||||||Wall Street Fears Market Rally Will Be Collateral Damage in Fed's Inflation Fight|||華爾街擔憂股市漲勢將成為聯準會抗通膨的附帶損害
+2026-12-10T22:45:39+00:00|||PASS|||69fca2c0e621188b65916f7b25bec2c9|||3||||||Everyone's Wearing Birkenstocks. So Why Have Its Shares Plunged 23%?|||人人都穿勃肯鞋，為何股價卻重挫23%？
+2026-12-10T22:45:39+00:00|||DUP|||3f16eb2657512cdaf1f1a26cc97c7809|||3||||||Investors Worried the Fed's Inflation Fight May Spoil Wall Street's Party|||投資人擔心聯準會抗通膨之舉恐破壞華爾街的慶功行情
+2026-12-10T22:45:39+00:00|||PASS|||0870d3cf057c1927bfaea62f4c604dd6|||1-2||||||Australian Government Cuts Spending to Help Curb Inflation Risks|||
+2026-12-10T22:45:39+00:00|||SENT|||c0f75619712c2802f82b417ad10ebcb6|||4|||NVDA|||Nscale's Data-Center Pause Sparks AI Selloff|||Nscale暫停資料中心工程，引爆AI類股拋售
