@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-10
-@@AI|||2026-12-10|||0
+@@AI|||2026-12-10|||1
 0001062993-26-005841|||2026-11-10|||SENT|||UUUU|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1385849/000106299326005841/form8k.htm
 0001950047-26-010899|||2026-11-10|||SENT|||MU|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/723125/000195004726010899/xsl144X01/primary_doc.xml
 0001628280-26-072269|||2026-11-10|||SKIP|||AMKR|||4
@@ -1664,3 +1664,4 @@
 0001628280-26-078259|||2026-12-10|||DIGEST|||RBRK|||144 Form 144 內部人預告賣股：Lightspeed General Partner IX, LP（關係人），6,845 股（佔總股數 0.004%），約 $753,977|||https://www.sec.gov/Archives/edgar/data/1943896/000162828026078259/xsl144X01/primary_doc.xml
 0001628280-26-078258|||2026-12-10|||DIGEST|||RBRK|||144 Form 144 內部人預告賣股：Lightspeed Management Company, LLC（關係人），3,283 股（佔總股數 0.002%），約 $361,622|||https://www.sec.gov/Archives/edgar/data/1943896/000162828026078258/xsl144X01/primary_doc.xml
 0002019143-26-000027|||2026-12-10|||SKIP|||RBRK|||4
+0001046179-26-000870|||2026-12-10|||SENT|||TSM|||留意｜【外國公司重大公告 6-K】|||https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm
