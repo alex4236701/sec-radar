@@ -1,14 +1,3 @@
-2026-12-03T11:45:31+00:00|||JUNK|||9aea98c8b19344771061559fd559525d|||||||||Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto|||
-2026-12-03T11:45:31+00:00|||PASS|||c36dd376b94a4afa683872f3b2038b61|||3||||||AI Boom Continues to Drive Asia's Factory Activity, But Confidence Weakens|||AI熱潮持續推動亞洲工廠活動，但信心轉弱
-2026-12-03T11:45:31+00:00|||PASS|||34925ae8bcb1c0d37c215234f6643be6|||3||||||Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year|||比亞迪匈牙利廠明年投產，規劃年產30萬輛
-2026-12-03T11:45:31+00:00|||PASS|||43ae3aeda0b60d0e0d0c0de7003c4bca|||1-2||||||Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage|||
-2026-12-03T11:45:31+00:00|||PASS|||6b3ada32b47b39f90aaec1ea745e2ea1|||1-2||||||CEOs Are Getting Older. Does it Matter?|||
-2026-12-03T11:45:31+00:00|||PASS|||870c90c6a07aa56e1464c68c9fc56a36|||3|||META|||EU Says Meta Might Be Breaching Digital Services Act Over Scam Ad Risks|||歐盟指Meta可能因詐騙廣告風險違反數位服務法
-2026-12-03T11:45:31+00:00|||PASS|||d302ca588537f74ac5cc1904eee7cbe1|||1-2||||||Greenspan and Buffett Embodied Peak Human|||
-2026-12-03T11:45:31+00:00|||PASS|||2feb472c2808252b3c3ef30309a845ed|||1-2||||||The Importance of Buffett's Philosophy|||
-2026-12-03T11:45:31+00:00|||PASS|||27addf1eb7457ce79a935d10ca0dcc6d|||3||||||Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built|||好時以28億美元收購蛋白棒品牌Built
-2026-12-03T11:45:31+00:00|||PASS|||e06b83d8824efe292e255669bd174afd|||1-2||||||A Budget Crisis Looms. Babies to the Rescue?|||
-2026-12-03T11:45:31+00:00|||SENT|||7c44fdbfa5e3132f6dc09368615bf56c|||4||||||U.S. Employer Layoff Plans Surged in November, Challenger Says|||挑戰者報告：11月美國雇主裁員計畫激增至75,321人，創2022年以來同月新高
 2026-12-03T12:45:32+00:00|||JUNK|||11dba6362c45af403e8d979da0fb5b8d|||||||||Dollar Likely Nearing Peak But Further Gains Possible|||
 2026-12-03T12:45:32+00:00|||JUNK|||fd7a4f68ce399f88d69213255c2cfa90|||||||||These Apps Feed the Hunger for Human Connection Through Dining, Not Dating|||
 2026-12-03T12:45:32+00:00|||JUNK|||501a539af814c1489a532c44421da1d5|||||||||Dollar General Sales Rise as Company Lays Out 2027 Growth Plan|||
@@ -789,3 +778,11 @@
 2026-12-10T10:45:33+00:00|||DUP|||04954523fa9de50b138bfe3a54c56d7b|||3||||||Dollar Firms as Fed Hikes Rates, Signals Further Tightening|||聯準會升息並暗示續緊，美元走強
 2026-12-10T10:45:33+00:00|||PASS|||05a275bd70443b68474797135d338b21|||1-2||||||AI Selloff Creates Opportunity in Uranium Stocks|||
 2026-12-10T10:45:33+00:00|||PASS|||afa665bd3a9e96197d45ef023e100662|||1-2||||||After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing|||
+2026-12-10T11:45:33+00:00|||PASS|||f51eb93eac1571cae299f176b879b48f|||3||||||Kevin Warsh's press conference this week was his sharpest yet as Fed chairman. Read more in today's WSJ Economics newsletter:|||華許本週記者會是他出任聯準會主席以來最強硬的一次
+2026-12-10T11:45:33+00:00|||DUP|||61bb935c79e9c958cb70ea504896f97e|||3||||||Kevin Warsh Opens Up About the Economy|||華許談對經濟的看法
+2026-12-10T11:45:33+00:00|||PASS|||d179a61185e3d04edbb6db43c8509a7b|||1-2||||||Why Dan Schulman Says Playing to Win Is More Than a Slogan|||
+2026-12-10T11:45:33+00:00|||PASS|||86abfddd7934d1420d3fe589ac77fda1|||1-2||||||What a Longshot Trump Impeachment Vote Revealed About Democrats' Splits|||
+2026-12-10T11:45:33+00:00|||PASS|||7204b0340ee97685b9a38e505ce95240|||3||||||The Fed's New Headache: Cooling a Boom Without Triggering a Bust|||聯準會的新難題：如何在不引發衰退的前提下為過熱經濟降溫
+2026-12-10T11:45:33+00:00|||PASS|||837046728eeee49562b371974d339f69|||3||||||Nestlé Data Breached in Cyberattack|||雀巢遭網路攻擊，員工、消費者與合作夥伴資料外洩
+2026-12-10T11:45:33+00:00|||DUP|||406dff075ba469595cbe760053429639|||3||||||Nestle Data Breached in Cyberattack|||雀巢遭網路攻擊，資料外洩
+2026-12-10T11:45:33+00:00|||PASS|||e36a896f56bd4d3a8977f08e7b65e079|||1-2||||||'Tis the Season to Scoop Up Losing Stocks|||
