@@ -1,13 +1,3 @@
-2026-12-03T02:45:30+00:00|||JUNK|||a8b0c0c5c017c5ed6bd07012ad54f67d|||||||||Lutnick's Nvidia Briefing Plan Draws Fire | What's News for Dec. 2|||
-2026-12-03T02:45:30+00:00|||JUNK|||830c169b1ddc6c7d6f872ec4248df4e4|||||||||Asian Stocks Rise as Tech Rally Resumes|||
-2026-12-03T02:45:30+00:00|||PASS|||e894748e20366cb8accd3d614f44e729|||1||||||An Aspen Home Designed by the Architect Behind Neverland Ranch Asks $65 Million|||出自 Neverland 莊園建築師之手的亞斯本豪宅開價 6500 萬美元
-2026-12-03T02:45:30+00:00|||PASS|||e43e46ba2c2814cf37bebff9a6067a54|||1-2||||||The Elite Soldiers Chasing Mexico's Most Dangerous Cartel Kingpins|||
-2026-12-03T02:45:30+00:00|||PASS|||76565e470b8713812f60c19ac4019ab1|||1-2||||||Treasury Yields Remain Elevated as Labor Data Comes In|||
-2026-12-03T02:45:30+00:00|||PASS|||15442decc5be0d11922dc8fbc9bab4c3|||1-2||||||Who Is—and Who Isn't—Getting the Biggest Piece of the Booming Economy|||
-2026-12-03T02:45:30+00:00|||PASS|||aa4cb146760e4d16d60adb62bf1ad74e|||3|||META|||She Brought Meta and Trump Together—Just in Time for the Democratic Onslaught|||她促成 Meta 與川普合流，卻正好撞上對 AI 戒慎的國會
-2026-12-03T02:45:30+00:00|||PASS|||6d26aca497c950bb80309924be4431fa|||1-2||||||America's economic pie keeps growing. But workers are getting the slimmest slice of it in their paychecks in nearly a century.|||
-2026-12-03T02:45:30+00:00|||PASS|||94ca23ba234d01efe676d9ed58b36acc|||1-2||||||Long-Term JGB Yields Rise as AI Stocks Gain|||
-2026-12-03T02:45:30+00:00|||SENT|||7146e95513ec90d86045ff1ad602c44c|||4||||||Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop|||川普政府對全國地面停飛事件背後的承包商加大施壓
 2026-12-03T03:45:28+00:00|||DUP|||6344488658879b69d36fe1eefb3988ff|||4|||NVDA|||Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing|||聽證會前一天，黃仁勳突然現身輝達大會；法務長向眾議員的說法與黃仁勳不同，引發誠信質疑
 2026-12-03T03:45:28+00:00|||PASS|||bb9b5c86c9809dfdeff66e0c4f9d99da|||3|||NVDA|||Rubio Sounded Alarms on Nvidia, but Trump and Huang Persisted|||盧比歐曾對輝達示警，但川普與黃仁勳仍堅持原路線
 2026-12-03T03:45:28+00:00|||PASS|||7b935cb9453910be666beeadd9dab37e|||1-2||||||European Leaders See New Dangers in U.S.-Owned Social-Media Companies|||
@@ -801,3 +791,12 @@
 2026-12-10T01:45:31+00:00|||PASS|||6ac069c05342f4f06bd70431e3171ac8|||1-2||||||Ukraine's Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons|||
 2026-12-10T01:45:31+00:00|||DUP|||ff90371bb81e89543f8972d2e7458021|||4|||NVDA|||Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges|||輝達將黃仁勳薪酬降至1美元，並揭露新的法律挑戰
 2026-12-10T01:45:31+00:00|||PASS|||6883cdf7d39e53eb62d635f5312d1fda|||3||||||Too Early to Bet Against the Dollar|||現在押注美元走弱還太早
+2026-12-10T02:45:28+00:00|||JUNK|||d0f62bddd7b31258474624e861eed2ce|||||||||Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions|||
+2026-12-10T02:45:28+00:00|||JUNK|||0c9decae0c50098ea6cc1a34122861bb|||||||||Asian Stock Markets Rise Post-Fed as AI Gains|||
+2026-12-10T02:45:28+00:00|||PASS|||0454df2c8b28697d6a55fdc8a8269060|||1-2||||||Sen. Bill Cassidy Has No Regrets for Trying to Remove Trump|||
+2026-12-10T02:45:28+00:00|||PASS|||d0eca7ca2843cd513c4d2efa960815a1|||1-2||||||A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus|||
+2026-12-10T02:45:28+00:00|||PASS|||01737548e94d164379d32b8977ba5bf2|||3||||||JetBlue Was an Industry Darling. Now It Has Hit Financial Turbulence.|||捷藍航空由業界寵兒陷入財務亂流，債務與高油價拖累
+2026-12-10T02:45:28+00:00|||PASS|||d429054dad6ca39a3f346dba8c6b529c|||1-2||||||The Role Your Brain Plays in Chronic Back Pain|||
+2026-12-10T02:45:28+00:00|||DUP|||a70b0eaf75d0de527f870ea8faed3513|||5||||||The Federal Reserve signaled on Wednesday that it will need to raise interest rates more than it expected to cool a booming economy while betting it can avoid causing much pain in the job market|||聯準會暗示為降溫過熱經濟，升息幅度將超出預期
+2026-12-10T02:45:28+00:00|||PASS|||8e42a95acb696e653397c5101eb97d81|||1-2||||||The Fed Bets It Can Slow the Boom Without Breaking It|||
+2026-12-10T02:45:28+00:00|||SENT|||1dab4a8047a9fcc953f20962068da19e|||4||||||House Votes to Prevent Shutdown as Senate Stalls Out on Megabill|||眾議院通過法案避免政府關門，參議院對大型法案陷入僵局
