@@ -1246,3 +1246,8 @@
 2026-12-10T15:34:53+00:00|||PASS|||88c11c0255801ca04f0ea1d4a4537ba1|||CEG|||Oil services firm Constellation agrees merger with Foresea, eyeing US listing
 2026-12-10T15:44:46+00:00|||PASS|||ee0a693dc99c284613120084927e40ee|||MU|||Micron Stocks Rise 3.9% as CHIPS Act Limits Lift on $35.16 Billion Buyback
 2026-12-10T15:46:40+00:00|||PASS|||3af5d69fb5f204762e24d35ef9fc79d1|||IBM|||IBM Finally Puts a Price Tag on Its Quantum Computing Opportunity. It’s $30 Billion.
+2026-12-10T16:30:55+00:00|||PASS|||804d3780164cd7c7bb40c1750b9be5cd|||MU|||Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I’m Buying
+2026-12-10T16:31:07+00:00|||PASS|||22d178a5eaee61c3d9dcf496a3d49d59|||VSH|||Vishay Intertechnology Extends Voltage Ratings for GA….31G Automotive MLCC Soldering Series Up to 3 kV
+2026-12-10T16:31:46+00:00|||PASS|||0874569c66b1fe1e92bd911d256efd45|||GEV|||GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.
+2026-12-10T16:32:32+00:00|||PASS|||71a21ebd8b7063fbb37482e03a3af6e3|||AMZN|||Amazon.com (AMZN) Backs $10 Billion Raise To Speed 120 Satellite Launches
+2026-12-10T16:35:13+00:00|||PASS|||35d1bea7f6846fe2e28057f78d74aa2f|||QNT|||Quantinuum’s $14.6 Billion Price Tag On $29 Million Sales
