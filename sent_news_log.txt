@@ -1225,3 +1225,7 @@
 2026-12-10T08:32:45+00:00|||PASS|||17f4a1336251fdbf7d9d6a5db93cde03|||TSM|||TSMC November Sales Jumps 64%, But Stock Keeps Sliding
 2026-12-10T08:32:56+00:00|||SENT|||76757f68b45813e011f52a1470ee2dba|||SKHY|||Taiwan weighs chip export curbs, raising risks for Samsung, SK Hynix|||台灣考慮實施晶片出口限制，Samsung、SK Hynix 風險升高
 2026-12-10T08:34:29+00:00|||SENT|||dd646e7c783d6b60a78f8efadf687e32|||SPCX|||Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% L|||Elon Musk 的 SpaceX 公布 $164 billion 超級電腦擴建計畫，承諾創造 7,000 個工作並最高達 40% 的 L…（標題被截斷）
+2026-12-10T09:31:35+00:00|||PASS|||0bb848eb7bf8db572f747a8b2cf670a2|||MSFT|||BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson
+2026-12-10T09:31:45+00:00|||SENT|||d93f7540a84735ef856560df6c6286d6|||META|||Meta loses court fight in data spat with EU antitrust regulators By Reuters|||Meta 在與歐盟反壟斷監管機構的資料爭議中敗訴 By Reuters
+2026-12-10T09:33:28+00:00|||SENT|||934b5801b2c29db6a9217417fd79cc44|||NET|||Cloudflare CFO Dismisses Breach Rumors, Highlights OpenAI Project and Developer Growth|||Cloudflare 財務長駁斥資料外洩傳聞，強調 OpenAI 專案與開發者成長
+2026-12-10T09:33:55+00:00|||PASS|||8c0813308456f841dcc15e7ab8454053|||PL|||Planet Labs earnings test whether the stock's 39% slide went too far
