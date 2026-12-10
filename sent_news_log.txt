@@ -1260,3 +1260,8 @@
 2026-12-10T22:31:44+00:00|||PASS|||6fc7672f534d1558177098e19b2fd96f|||META|||Watch Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans
 2026-12-10T22:32:18+00:00|||SENT|||70b38541729ed7435f607714064419cf|||TSLA|||SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.|||SpaceX 與 Tesla 剛取消合併。為何我現在不會買這兩檔股票
 2026-12-10T22:34:05+00:00|||SENT|||990dd99bdbe21c6ba747de3277821984|||SPCX|||Apollo CEO Marc Rowan: SpaceX Asked for $40 Billion and Got $44 Billion|||Apollo 執行長 Marc Rowan：SpaceX 要求 $40 Billion，結果拿到 $44 Billion
+2026-12-10T23:31:06+00:00|||PASS|||76ac2f538e9ed84f9ebbff3d8d33877c|||FCEL|||FuelCell Energy Inc. stock falls Thursday, underperforms market
+2026-12-10T23:31:21+00:00|||PASS|||b505d334d3019793071ed8da0f59c887|||NVDA|||Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return
+2026-12-10T23:31:29+00:00|||SENT|||26a257ee15974914d2404ae7786de548|||NVDA|||Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee|||Nvidia 執行長 Huang 在向 House Intelligence Committee 提交的聲明中闡述全面出口管制
+2026-12-10T23:31:47+00:00|||PASS|||a43437048cf1c2e02dc29c09892e3a8f|||INTC|||Lutnick, Intel CEO Defend Trump’s Deal to Take $11 Billion Stake
+2026-12-10T23:34:28+00:00|||SENT|||3f79b180b57f1bc1ace6af6f0a96d5c2|||NRG|||NRG Energy (NRG) Discloses Customer Data Breach While Operations Remain Unaffected|||NRG Energy (NRG) 揭露客戶資料外洩，營運未受影響
