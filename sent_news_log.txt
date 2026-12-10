@@ -1221,3 +1221,12 @@
 2026-12-10T13:33:02+00:00|||PASS|||b2808f2335078682401d9032ba79c582|||CRWV|||CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project
 2026-12-10T13:33:04+00:00|||PASS|||9762b5f4e356410556c853ca38a40aa0|||NBIS|||CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project
 2026-12-10T13:34:50+00:00|||PASS|||b014da205279126e79b7dd5b1ec6ed20|||ABBV|||Google DeepMind veteran’s Latent Labs unveils new drug design model, signs AbbVie partnership
+2026-12-10T14:30:54+00:00|||PASS|||278e1117ecc21912852821b295af2f21|||GOOGL|||Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans
+2026-12-10T14:31:32+00:00|||PASS|||95403cb7e6160edc9fb843949066854f|||MSFT|||Microsoft’s 33-year-old Copilot chief says building AI takes people who are ‘1,000% all in’—and the 60,000-person buyout gave everyone else a way out
+2026-12-10T14:31:36+00:00|||PASS|||e351ae8a6a9c61acf4806168182b845f|||META|||Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans
+2026-12-10T14:33:18+00:00|||SENT|||07fa2a43314f2c11e4fbc88346a99a75|||LITE|||Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies|||Marvell Technology 預期 AI 成長持續到 2028 年，並為 $11 Billion 的 Lumentum 交易綜效辯護
+2026-12-10T14:33:40+00:00|||PASS|||bc726a9090035db7bc5c0cdecdeb3cb3|||ORCL|||Oracle: $288Bn In Additional Lease Commitments Have Been Priced Into The Risk Premium
+2026-12-10T14:34:00+00:00|||PASS|||dfb2125bdae2840c4c6259a5342cf931|||OKTA|||Exclusive: Speakeasy introduces ‘Okta for agents’ to manage identities
+2026-12-10T14:34:31+00:00|||PASS|||8e046d29080b2fcd14e327c25cc7568f|||VELO|||Velo3D Unveils Flow 8.0, Assure 4.0 and New Print Software to Help Aerospace, Defense and Energy Teams Run Fleets of Metal Printers
+2026-12-10T14:35:01+00:00|||PASS|||165aaf2fe00bc777405b85fa839b29ed|||CEG|||Offshore drillers Constellation and Foresea agree to merge
+2026-12-10T14:35:42+00:00|||SENT|||75fa82165d094ae2a4994ba246e7ca63|||HUM|||Humana rises as earnings outlook beats expectations, targets $42 in 2028 By Investing.com|||Humana 上漲，獲利展望優於預期，2028 年目標 $42

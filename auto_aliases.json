@@ -205,6 +205,15 @@
     "official_name": "ELI LILLY &",
     "strict": false
   },
+  "MA": {
+    "created": "2026-12-10",
+    "cs_names": [],
+    "names": [
+      "Mastercard"
+    ],
+    "official_name": "Mastercard",
+    "strict": false
+  },
   "MOH": {
     "created": "2026-11-01",
     "cs_names": [],
@@ -279,6 +288,24 @@
     "official_name": "REPUBLIC SERVICES",
     "strict": false
   },
+  "RSKD": {
+    "created": "2026-12-10",
+    "cs_names": [],
+    "names": [
+      "Riskified"
+    ],
+    "official_name": "RISKIFIED",
+    "strict": false
+  },
+  "SHOP": {
+    "created": "2026-12-10",
+    "cs_names": [],
+    "names": [
+      "Shopify"
+    ],
+    "official_name": "SHOPIFY",
+    "strict": false
+  },
   "SOLS": {
     "created": "2026-11-09",
     "cs_names": [
@@ -330,6 +357,16 @@
     ],
     "official_name": "UNITEDHEALTH",
     "strict": true
+  },
+  "V": {
+    "created": "2026-12-10",
+    "cs_names": [],
+    "names": [
+      "Visa",
+      "Visa Inc"
+    ],
+    "official_name": "VISA INC.",
+    "strict": false
   },
   "VST": {
     "created": "2026-11-09",
