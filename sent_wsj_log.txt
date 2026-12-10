@@ -1,14 +1,3 @@
-2026-12-03T14:45:32+00:00|||JUNK|||6f2bfaed2314f9523c78a172e276e0a9|||||||||Oil Prices Fall 2% on Surplus Prospects, U.S. Crude Inventories Build|||
-2026-12-03T14:45:32+00:00|||PASS|||b85d4bbafed17df2080cfbc4d4330028|||1-2||||||TD Bank Dividend Lifted as Quarterly Earnings Climb|||
-2026-12-03T14:45:32+00:00|||PASS|||338e6e345ea459dd07a358e9479cf795|||3||||||U.S. Jobless Claims Unexpectedly Keep Falling|||美國初領失業救濟金人數意外續降至18.1萬人
-2026-12-03T14:45:32+00:00|||PASS|||204b2efc9d7459262aab881ae97a9103|||3||||||Victoria's Secret Shutting Down Adore Me Business to Focus on Core Brands|||維多利亞的祕密關閉Adore Me業務，並上調全年營收財測
-2026-12-03T14:45:32+00:00|||PASS|||7ec1d10f59f932c5f6dc8ba7ecccc586|||1-2||||||A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean|||
-2026-12-03T14:45:32+00:00|||PASS|||240fae41eac0bd97d2e6e33af6bdf92b|||3||||||Cyber Startup Method Raises $140 Million to Secure Critical Services|||資安新創Method完成1.4億美元募資，估值達14億美元
-2026-12-03T14:45:32+00:00|||PASS|||772351c00c5dd78ec4384769fd510234|||1-2||||||Everyone Wants Big Tech to Pay Its Electric Bill|||
-2026-12-03T14:45:32+00:00|||PASS|||353b2ac74940a9739232e45e13136b68|||3||||||Hershey's $2.8 Billion Bet on Built Expands Its Functional Snacking Push|||好時以28億美元收購Built，擴大機能性零食布局
-2026-12-03T14:45:32+00:00|||PASS|||b999efe87333f47c0595debe6d9e025d|||1-2||||||Mistral Targets Automotive Sector With New AI Crash-Prediction Model|||
-2026-12-03T14:45:32+00:00|||PASS|||781c2d821f94ffb981abcda8f7bbeff7|||1-2||||||Dollar's Correlation to Risk Appetite Looks Volatile|||
-2026-12-03T14:45:32+00:00|||SENT|||b89337b4c9baf8697a34e4fc1dab9b7b|||4||||||UniCredit Seeks Potential No-Confidence Vote on Commerzbank Management Board|||裕信銀行尋求對德國商業銀行管理董事會提出不信任投票
 2026-12-03T15:18:44+00:00|||JUNK|||58561b85a5bc093f1dc2c3f972bb615c|||||||||Stocks Fall as Bitcoin Tumbles on Fears AI Could Crack Crypto|||
 2026-12-03T15:18:44+00:00|||JUNK|||718589c57aab831f2e36da7c3d0912f6|||||||||Oil Slips as Risk-Off Mood Grips Markets|||
 2026-12-03T15:18:44+00:00|||JUNK|||f6dd9d377aff1e3c12c95bb67ba5d45c|||||||||Natural Gas Lower on Mild December Weather Outlook|||
@@ -782,3 +771,14 @@
 2026-12-10T13:45:32+00:00|||PASS|||e6d6d00c79f4c22cbabcf57659a5a856|||3||||||Bausch Health Submits Bid to Buy Vanda Pharmaceuticals|||Bausch Health 提議以每股7美元收購 Vanda Pharmaceuticals
 2026-12-10T13:45:32+00:00|||PASS|||cf2b7431f63e7e5d848f85e9ad654067|||1-2||||||Consumer prices were up 3.7% in November from a year earlier, the Labor Department said Thursday|||
 2026-12-10T13:45:32+00:00|||SENT|||35da326c7c8a06b5b67658c941f4d844|||4||||||Inflation Was 3.7% in November, Helped by Falling Gas Prices|||11月通膨率為3.7%，汽油價格下跌帶來助益
+2026-12-10T14:45:40+00:00|||JUNK|||7a8bddb682eac574eba5d31d6b808675|||||||||Stock Market Today: Dow Drops at Open After November Inflation Remains High|||
+2026-12-10T14:45:40+00:00|||JUNK|||4c71d742bac6f4f565974c230df781b0|||||||||Gold Turns Lower Following Cooler CPI|||
+2026-12-10T14:45:40+00:00|||PASS|||2897e31d0b271d2eb254bf027851f173|||1-2||||||Dollar Struggles For Direction After U.S. Inflation Data|||
+2026-12-10T14:45:40+00:00|||PASS|||6844f8fa70ccc03131bd240d9d70ddcd|||1-2||||||Treasury Yields Choppy Following Unsurprising U.S. Inflation Data|||
+2026-12-10T14:45:40+00:00|||PASS|||bb81cc4a79ddf6af3640df881e732a6b|||3||||||U.S. Jobless Claims Rise but Remain Low|||美國初領失業救濟金人數升至19.3萬人，仍處低檔
+2026-12-10T14:45:40+00:00|||PASS|||9527fa67e8002841b93fe6279b078f9d|||1-2||||||A White Christmas Is the Last Thing Europe Needs|||
+2026-12-10T14:45:40+00:00|||PASS|||77bbbad6b82d16b33478f9e3dc207fdc|||1-2|||UNH|||UnitedHealth Bets on AI to Reshape Litigation|||
+2026-12-10T14:45:40+00:00|||PASS|||377ca3ab943b2088214658d9e7428498|||3||||||Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants|||雀巢資料外洩，成為近期企業巨頭遭網路攻擊的最新案例
+2026-12-10T14:45:40+00:00|||PASS|||2d0b1757c6a8227fa4e227b1097b0de1|||1-2||||||How Top Leaders Keep Corporate Strategy From Becoming Just a T-Shirt|||
+2026-12-10T14:45:40+00:00|||PASS|||5bbbdecd948d411e96a4844794522b6d|||1-2||||||Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed's Hawkish Shift, CPI Data|||
+2026-12-10T14:45:40+00:00|||SENT|||a25e756f66fc0e24f9c0302fea18e0ab|||4||||||Putin Uses Fake Call to Justify Adding Weapons on NATO's Border|||普丁以所謂假電話為由，在北約邊境增加武器部署
