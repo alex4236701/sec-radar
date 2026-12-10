@@ -1215,3 +1215,9 @@
 2026-12-10T12:34:32+00:00|||PASS|||96bf70a935dcc0b8aa697f907ad5e8cc|||SPCX|||Elon Musk’s SpaceX-Tesla Merger Runs Into $1 Trillion Wall as Adam Jonas Flags 2028 Election Risk
 2026-12-10T12:35:30+00:00|||PASS|||0f8594bebe4f8f457f73706b55f74395|||ABBV|||VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful
 2026-12-10T12:35:32+00:00|||PASS|||b434ac68ac4fc5c9bcbc6efc70e3a2e3|||MOH|||Molina Healthcare of Massachusetts Renews Partnership with Southcoast Health Network
+2026-12-10T13:31:49+00:00|||PASS|||14d2ba96032b3b694801e739f7b9d722|||NVDA|||Nvidia-backed Nscale halts work on Anthropic data center over funding crunch
+2026-12-10T13:32:10+00:00|||PASS|||6f56b73e01a557a9a9f9e98ee09aff36|||ASML|||[News] U.S. NDAA Heads for House Vote, Eyes 18-Month Blackwell Ban on China and Tighter Curbs on ASML
+2026-12-10T13:33:00+00:00|||PASS|||ca3347b534cb0ea8ac2d77a159c6c819|||ORCL|||CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project
+2026-12-10T13:33:02+00:00|||PASS|||b2808f2335078682401d9032ba79c582|||CRWV|||CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project
+2026-12-10T13:33:04+00:00|||PASS|||9762b5f4e356410556c853ca38a40aa0|||NBIS|||CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project
+2026-12-10T13:34:50+00:00|||PASS|||b014da205279126e79b7dd5b1ec6ed20|||ABBV|||Google DeepMind veteran’s Latent Labs unveils new drug design model, signs AbbVie partnership
