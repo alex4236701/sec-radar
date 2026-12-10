@@ -1,13 +1,3 @@
-2026-12-03T16:45:34+00:00|||JUNK|||5698d3b568051f02d5ec2c3e757bbfc6|||||||||Stock Market Today: Bitcoin Slides on Worries AI Could Crack Crypto|||
-2026-12-03T16:45:34+00:00|||JUNK|||23fa3b1690509ac97e90d25efa064d9e|||||||||Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage | The 10-Point for Dec. 3|||
-2026-12-03T16:45:34+00:00|||JUNK|||f938b24ba18ae794a4280c8a1dc17812|||||||||Entrepreneurship|||
-2026-12-03T16:45:34+00:00|||JUNK|||b45dfe2adf9005b1dd63ac7a872afe3f|||||||||Opinion | Use AI to Fix Vulnerabilities|||
-2026-12-03T16:45:34+00:00|||JUNK|||316e4ee8c1eb1f0834b3ef8794ae4af4|||||||||Opinion | Marco Rubio's Indispensable Role in Foreign Policy|||
-2026-12-03T16:45:34+00:00|||PASS|||0973dd3f7379d665b56edfff07d61b82|||3||||||Oil Mixed Amid Middle East Attacks, U.S. Inventory Build|||中東遇襲加上美國庫存增加，油價漲跌互見
-2026-12-03T16:45:34+00:00|||PASS|||2c62d6d69f4cc26c86eab04609d481d1|||1-2||||||Canada Services PMI Weakens to 47.7 in November, a Sixth Month Running in Contraction|||
-2026-12-03T16:45:34+00:00|||PASS|||a6b95c26901559ae2e78114ce4868fe5|||1-2||||||What CEOs Can Learn From Aaron Rodgers's Messy Steelers Exit|||
-2026-12-03T16:45:34+00:00|||PASS|||9b517a3f2f981324b302fd489994207d|||1-2||||||Natural Gas Storage Thins by 24 Bcf|||
-2026-12-03T16:45:34+00:00|||SENT|||3ada65230bc6fa72f3a6bc2060c042ef|||4||||||Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook|||美國財長貝森特與日本財長片山討論日圓前景
 2026-12-03T17:45:31+00:00|||JUNK|||921b74c417a01aa3bf89fb6c5dda2244|||||||||U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto|||
 2026-12-03T17:45:31+00:00|||JUNK|||59a8bdef2330ea205422587d1fd94722|||||||||Opinion | AI Will Make Medical Bills Even Higher|||
 2026-12-03T17:45:31+00:00|||JUNK|||a88059eb63aaa46dfea21776d2d5cbb8|||||||||Opinion | A Strategy for Rebuilding Gaza|||
@@ -778,3 +768,15 @@
 2026-12-10T15:45:38+00:00|||PASS|||24c2b2f75864b395cb35ff118d93cd47|||1-2||||||See JPMorgan's Proposed Pyramid-Shaped London Skyscraper|||
 2026-12-10T15:45:38+00:00|||PASS|||dad46d5a422ddf0d4f095044b9ab327e|||1-2||||||See the Designs for JPMorgan's Pyramid-Shaped London Skyscraper|||
 2026-12-10T15:45:38+00:00|||SENT|||4b5f018d9c27dec566c2a54e0b5993e5|||4||||||The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent|||聯準會在罕見異議下將定案銀行資本新規
+2026-12-10T16:45:34+00:00|||JUNK|||fb30b6ecc47d8f280350b5de703186ef|||||||||Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data|||
+2026-12-10T16:45:34+00:00|||PASS|||73743233893bd284bc79f00e7751319c|||3|||NVDA|||Time to Scoop Up Losing Stocks|||是時候撿拾下跌的股票了？另談輝達的壓哨表現
+2026-12-10T16:45:34+00:00|||PASS|||86a133a2659877681940ef79c6d60a0c|||3||||||Novo Nordisk, NIH to Study GLP-1 Drug as Treatment for Long Covid|||諾和諾德與美國國衛院合作研究以GLP-1藥物治療長新冠
+2026-12-10T16:45:34+00:00|||PASS|||b193a101ad967077d00912c72bbfc950|||1-2||||||EIA Reports 23 Bcf Draw of Natural Gas for Week Ended Dec. 4|||
+2026-12-10T16:45:34+00:00|||PASS|||cda0604903788e63e2145520870ad1ac|||1-2||||||Colombia Hunts for Suspects in Drone Attack on President|||
+2026-12-10T16:45:34+00:00|||DUP|||c684efe7996832c92a7cf36bbd875697|||4||||||Treasury Yield Curve Flattens as Markets Brace for Fed Hikes|||市場預期聯準會續升息，公債殖利率曲線趨平
+2026-12-10T16:45:34+00:00|||PASS|||bcd8f750bed4478b3db5d36232c0afcc|||1-2||||||The Long and Messy Quest to Make a Spoon That Mimics the Taste of Salt|||
+2026-12-10T16:45:34+00:00|||PASS|||9230e677b22dda58630d063c747d9444|||1-2||||||Dollarama Lifts Same-Store-Sales View as Budget-Tight Shoppers Seek Value|||
+2026-12-10T16:45:34+00:00|||DUP|||cd725292651f20b03641f94213522012|||4||||||Putin Says Russia Is Adding Weapons to NATO's Border as He Rattles Nuclear Saber|||普丁稱在北約邊界增設武器，並放出核武威嚇
+2026-12-10T16:45:34+00:00|||PASS|||b416cc2b5d757003f2dcd468e82398cd|||3||||||Vanda Rebuffs Bausch Health's $454 Million Buyout Bid, Adopts Rights Plan|||Vanda拒絕Bausch Health每股7美元、4.54億美元的收購提議，並啟動股東權利計畫
+2026-12-10T16:45:34+00:00|||SENT|||d31e7d20ebd5d54d68291c0644fb36de|||4||||||Ubisoft Shares Jump After Tencent Pledges Over $450 Million for Assassin's Creed Maker|||騰訊承諾投入逾4.5億美元，育碧股價跳升
+2026-12-10T16:45:34+00:00|||SENT|||69a8487a317489f99c615321fc894d08|||4||||||Deflated Thune Drops Megabill Plan, Easing Path to Avoiding Shutdown|||圖恩放棄大型法案計畫，政府關門風險下降
