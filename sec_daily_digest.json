@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "date": "2026-12-09",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Lightspeed SPV I-B, LLC（關係人），306 股（佔總股數 0.000%），約 $33,706",
+  "ticker": "RBRK",
+  "url": "https://www.sec.gov/Archives/edgar/data/1943896/000162828026078261/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-09",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Lightspeed SPV I-C, LLC（關係人），265 股（佔總股數 0.000%），約 $29,190",
+  "ticker": "RBRK",
+  "url": "https://www.sec.gov/Archives/edgar/data/1943896/000162828026078260/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-09",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Lightspeed General Partner IX, LP（關係人），6,845 股（佔總股數 0.004%），約 $753,977",
+  "ticker": "RBRK",
+  "url": "https://www.sec.gov/Archives/edgar/data/1943896/000162828026078259/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-09",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Lightspeed Management Company, LLC（關係人），3,283 股（佔總股數 0.002%），約 $361,622",
+  "ticker": "RBRK",
+  "url": "https://www.sec.gov/Archives/edgar/data/1943896/000162828026078258/xsl144X01/primary_doc.xml"
+ }
+]
