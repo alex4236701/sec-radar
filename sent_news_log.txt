@@ -1212,3 +1212,6 @@
 2026-12-10T03:32:06+00:00|||PASS|||0335426b66a7c399bde4f62d92796580|||NVDA|||Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls
 2026-12-10T04:31:42+00:00|||PASS|||f785bb34ddbb317aec2a4033e9d9d88d|||AMD|||AMD acquires Robotec.ai to expand physical AI and robotics simulation
 2026-12-10T05:31:52+00:00|||PASS|||323f672a052377a04291e2218521f5dd|||NVDA|||Nvidia’s delayed 10-Q: probes, potential fines, Jensen Huang’s pay cut
+2026-12-10T06:31:55+00:00|||SENT|||f3dc61088619cae6d04ebcec12d13ce0|||TSM|||TSMC’s November revenue jumps 63.5% y/y on AI demand By Reuters|||TSMC 11 月營收年增 63.5%，受 AI 需求推動 (路透)
+2026-12-10T06:31:57+00:00|||PASS|||64309193e11f930918ff8171fe72a421|||TSM|||TSMC’s November sales jump as AI chip demand stays strong
+2026-12-10T06:33:17+00:00|||PASS|||e9f8b8eedd67bc6c6fe4372d62eb04f0|||CRWV|||CoreWeave’s $9.5 Billion Financing Deal Changes the Equation for Investors
