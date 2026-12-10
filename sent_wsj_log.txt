@@ -1,5 +1,3 @@
-2026-12-03T06:45:29+00:00|||PASS|||f88f3d2f1af54af85c13f0287737b6ff|||3||||||Asia Stocks Get Tech Boost But Gains Look Fragile|||亞股受科技股提振走高，但漲勢顯得脆弱
-2026-12-03T06:45:29+00:00|||SENT|||4f679d42506143b63deb59d92c9b1cc7|||4||||||Australia Orders LNG Exporters Reserve Some Gas to Plug Shortages at Home|||澳洲下令液化天然氣出口商保留部分氣源，以填補國內供應缺口
 2026-12-03T07:45:30+00:00|||JUNK|||fce3c67b8b190c93ba07f9957f0dc102|||||||||European Stock Indexes Higher as Industrials, Banks Gain|||
 2026-12-03T07:45:30+00:00|||PASS|||77e34b034fbe95af328bf0fbe91dce8e|||3||||||Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced|||晶片商意法半導體將收購光子學公司PICadvanced
 2026-12-03T07:45:30+00:00|||SENT|||070f063d78a021447868ef2ee0adc1d9|||4||||||Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon|||賽峰同意以40億美元收購夜視鏡製造商Theon
@@ -794,3 +792,4 @@
 2026-12-10T03:45:32+00:00|||PASS|||abb4b9a055ea773e5b0093d2cfe90784|||3||||||Nomura Sees Kospi at 7500-8000 by 1H 2027, Views 10000 as Bull Case|||野村看南韓 Kospi 2027 上半年上看 7500 至 8000 點
 2026-12-10T04:45:29+00:00|||PASS|||81dc8b57fe8c832417a81f62481a3c8b|||3||||||Honda Motor Names New Chief|||本田宣布新執行長人選
 2026-12-10T04:45:29+00:00|||SENT|||c7002c8d4fafda3381b9899c3a210589|||4|||NVDA|||Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls|||中國科技業者設法在美國取得輝達晶片以規避出口管制
+2026-12-10T06:45:39+00:00|||SENT|||4ff0d5de95d39030a8f59963446f1868|||4|||AMZN|||Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business|||曼達尼與紐約市議會就法案達成共識，恐顛覆亞馬遜配送業務

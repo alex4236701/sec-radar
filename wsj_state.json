@@ -2,27 +2,27 @@
  "heartbeat": "2026-12-10",
  "pending": [
   {
-   "fp": "4ff0d5de95d39030a8f59963446f1868",
-   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
-   "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-10T04:56:00+00:00",
-   "summary": "The mayor said the legislation, which is headed for a final vote next week, “will send a message to the entire country.”",
-   "section": "商業",
+   "fp": "ba756b9b64c9ce494348a27c98932ff2",
+   "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup",
+   "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=rss_Technology",
+   "time": "2026-12-10T06:20:00+00:00",
+   "summary": "The U.K. company paused work on a massive West Virginia project and earlier called off a planned software startup acquisition.",
+   "section": "科技",
    "exclusive": false,
    "tracked": [
-    "AMZN"
+    "NVDA"
    ],
    "ai": {
     "id": 1,
     "score": 4,
     "dup": false,
-    "category": "政策",
+    "category": "產業",
     "direction": "利空",
-    "zh": "曼達尼與紐約市議會就法案達成共識，恐顛覆亞馬遜配送業務",
-    "why": "紐約市法案下週最終表決，可能增加亞馬遜配送成本並引發他州跟進。",
-    "impact": "承壓：AMZN、電商與配送業者",
+    "zh": "輝達投資的 Nscale 因融資卡關，暫停 Anthropic 資料中心工程",
+    "why": "AI 基礎建設融資出現斷鏈，恐壓抑資料中心與晶片的需求預期。",
+    "impact": "承壓：NVDA、AI 基礎建設與資料中心供應鏈",
     "tickers": [
-     "AMZN"
+     "NVDA"
     ]
    }
   }
