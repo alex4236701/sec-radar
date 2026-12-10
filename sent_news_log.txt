@@ -1,15 +1,4 @@
 @@HEARTBEAT|||2026-12-10|||2026-10-21T13:41:10+00:00
-2026-11-26T09:52:18+00:00|||PASS|||9e44bee68bbe4a9fda2782b42af49b86|||MU|||Micron Technology (MU) Products Are Exempt From New US Tariffs
-2026-11-26T09:52:45+00:00|||PASS|||a12a80215c0fdfbec2a5e90d244d7b73|||FCEL|||FuelCell Energy Inc. stock rises Wednesday, outperforms market
-2026-11-26T09:52:54+00:00|||PASS|||43982219a28f3c5de5f23ae59edb4aad|||MSFT|||Microsoft Launches ‘Code Red’ After 24-Hour Outage, Wants Critical Fixes Deployed Worldwide in Just 1 Hou
-2026-11-26T09:52:58+00:00|||PASS|||b7bbf7f4842d284a00e326a9f7574fdf|||META|||Meta battles political storm in India as Congress party sues, stages protests
-2026-11-26T09:53:02+00:00|||PASS|||de346f0b6d286f60d5a504a138411b76|||TSLA|||Is Space Exploration Technologies (SPCX) Cheap As Tesla Merger Talks Raise Valuation Questions?
-2026-11-26T09:53:10+00:00|||PASS|||555e175fa498b3dff522b0ddf72e3c69|||INTC|||Intel’s Next-Gen Razor Lake-AX Chip Smiles For The Camera, Features A Massive Multi-Tile Die With Four On-Package LPDDR5X Memory Sites
-2026-11-26T09:53:14+00:00|||SENT|||f1e1b8b208abf392f021efb1c27824a3|||INTC|||Intel lawsuit details Trump's push for US$8.9 billion stake|||Intel 訴訟詳述 Trump 推動取得 US$8.9 billion 持股
-2026-11-26T09:53:22+00:00|||PASS|||748fd44f8fe7527ad162371676008c65|||SKHY|||Huawei Teases Next-Gen AI Memory Chip to Take On Samsung, Hynix
-2026-11-26T09:53:29+00:00|||PASS|||6558863811601ccb224b0286cbbfbbf2|||ASML|||ASML CEO Warns Total Chip Export Ban Will Backfire And Push China To Triple Down On Domestic Rivals, “Don’t Completely Frustrate A Country”
-2026-11-26T09:54:07+00:00|||PASS|||14a6b94a1a66ed0788c7a7872d7d22f7|||DELL|||Dell's $132 Billion AI Backlog Can't Stop a Share Slide
-2026-11-26T09:54:50+00:00|||PASS|||66202194a32c3745d353513fc9f4d0ac|||SPCX|||Musk makes $18 billion SpaceX stock pledge for every kid in America
 2026-11-26T11:23:46+00:00|||PASS|||886be623a01e09544995201fd70f4281|||TSLA|||In-depth: Shanghai party chief probe tests playbook that landed SMIC and Tesla
 2026-11-26T11:23:57+00:00|||PASS|||e1732556c477855658948ccd73b7477f|||TSM|||TSMC’s $22.6 billion Texas plan wouldn’t make 2nm-or-better chips until 2031
 2026-11-26T11:24:26+00:00|||PASS|||38a981666e9798ca549afb01d3157fc3|||CRDO|||Down 28% in a Month, Credo Reports Dec. 1 as MaxLinear Predicts “Multiple AEC Vendors.” Time to Buy?
@@ -1229,3 +1218,4 @@
 2026-12-10T09:31:45+00:00|||SENT|||d93f7540a84735ef856560df6c6286d6|||META|||Meta loses court fight in data spat with EU antitrust regulators By Reuters|||Meta 在與歐盟反壟斷監管機構的資料爭議中敗訴 By Reuters
 2026-12-10T09:33:28+00:00|||SENT|||934b5801b2c29db6a9217417fd79cc44|||NET|||Cloudflare CFO Dismisses Breach Rumors, Highlights OpenAI Project and Developer Growth|||Cloudflare 財務長駁斥資料外洩傳聞，強調 OpenAI 專案與開發者成長
 2026-12-10T09:33:55+00:00|||PASS|||8c0813308456f841dcc15e7ab8454053|||PL|||Planet Labs earnings test whether the stock's 39% slide went too far
+2026-12-10T10:31:18+00:00|||PASS|||a1b2e5b7137fa48b61bb01c07d902c08|||MSFT|||Hackers Breach 1,579 Servers Within 36 Hours of Microsoft Security Patch
