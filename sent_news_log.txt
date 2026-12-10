@@ -1222,3 +1222,7 @@
 2026-12-09T23:33:28+00:00|||PASS|||b48a1f539595e91acc36bc955882d7e8|||HPE|||HPE at Barclays tech conference: networking surge lifts outlook By Investing.com
 2026-12-10T00:31:31+00:00|||PASS|||2c959d730ee4c1da98c3fddf55970893|||META|||More Australian Kids on Instagram, Tiktok After Social Media Ban
 2026-12-10T00:33:12+00:00|||PASS|||bafe519494b07e184fbeda98fe0de403|||CRM|||Braze revenue grows 24% as Salesforce takeover offer puts focus on deal completion, UBS says
+2026-12-10T01:31:00+00:00|||PASS|||596e230955d5473f3b3b40767cd1102e|||MU|||Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move
+2026-12-10T01:32:31+00:00|||PASS|||76c42a49f6cfcdbd835d6b7ea181c398|||KLAC|||KLA expects to outgrow a US$200 billion equipment market in 2027 as its service business strains to staff new fabs
+2026-12-10T01:33:00+00:00|||PASS|||840d2bfbcacf15fb251ab3d055daa089|||POWI|||Power Integrations Launches First Compact, Plug-and-Play Gate Driver for High-Voltage Railway Applications
+2026-12-10T01:34:43+00:00|||PASS|||465fd941eb1afe0e945db34192180818|||ABBV|||VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation
