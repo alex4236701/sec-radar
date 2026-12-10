@@ -1,15 +1,3 @@
-2026-12-03T15:18:44+00:00|||JUNK|||58561b85a5bc093f1dc2c3f972bb615c|||||||||Stocks Fall as Bitcoin Tumbles on Fears AI Could Crack Crypto|||
-2026-12-03T15:18:44+00:00|||JUNK|||718589c57aab831f2e36da7c3d0912f6|||||||||Oil Slips as Risk-Off Mood Grips Markets|||
-2026-12-03T15:18:44+00:00|||JUNK|||f6dd9d377aff1e3c12c95bb67ba5d45c|||||||||Natural Gas Lower on Mild December Weather Outlook|||
-2026-12-03T15:18:44+00:00|||PASS|||cccc3679a19cf98b96aae957478c1e9d|||3||||||Hezbollah Protests Spark Violence in Standoff With Lebanon|||真主黨示威引發暴力，與黎巴嫩政府對峙升溫
-2026-12-03T15:18:44+00:00|||PASS|||7c891a3e22c9cbe4f15ddaab2a75bb0c|||1-2||||||Hezbollah Protests Spark Violence in Standoff With Lebanese Government|||
-2026-12-03T15:18:44+00:00|||PASS|||98d9a2840ba5e70782574ec7ece725a7|||1-2||||||How Companies Can Manage Encryption Instability|||
-2026-12-03T15:18:44+00:00|||PASS|||486f26e5c83ba843a703f14913e82e16|||1-2||||||Syrian Navy Head Dies in Incident at Saudi Military Base|||
-2026-12-03T15:18:44+00:00|||SENT|||8921a7e5750b6ff5816dc9ccdd1832a4|||4||||||Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments|||Capital Power 同意以98億美元被阿波羅與加拿大退休基金收購
-2026-12-03T15:45:40+00:00|||PASS|||fe1881061820ebedf7292f2089a735d0|||1-2||||||Canada Services PMI Weakens in November, Sixth Month Running in Contraction|||
-2026-12-03T15:45:40+00:00|||PASS|||c7a566104e4f1043b6e4ead9bf127894|||3||||||Precious Metals Pick Up Off of Recent Lows|||貴金屬自近期低點反彈
-2026-12-03T15:45:40+00:00|||PASS|||f205991b4315f19456c390e4422fa143|||3||||||U.S. Services-Sector Activity Expands Again in November|||美國11月服務業活動再度擴張
-2026-12-03T15:45:40+00:00|||PASS|||2106b759a046d4aab49d51124d0976fe|||3||||||Hormel Struggles to Capitalize on Protein Craze|||荷美爾Q4轉盈但難乘蛋白質熱潮
 2026-12-03T16:45:34+00:00|||JUNK|||5698d3b568051f02d5ec2c3e757bbfc6|||||||||Stock Market Today: Bitcoin Slides on Worries AI Could Crack Crypto|||
 2026-12-03T16:45:34+00:00|||JUNK|||23fa3b1690509ac97e90d25efa064d9e|||||||||Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage | The 10-Point for Dec. 3|||
 2026-12-03T16:45:34+00:00|||JUNK|||f938b24ba18ae794a4280c8a1dc17812|||||||||Entrepreneurship|||
@@ -782,3 +770,11 @@
 2026-12-10T14:45:40+00:00|||PASS|||2d0b1757c6a8227fa4e227b1097b0de1|||1-2||||||How Top Leaders Keep Corporate Strategy From Becoming Just a T-Shirt|||
 2026-12-10T14:45:40+00:00|||PASS|||5bbbdecd948d411e96a4844794522b6d|||1-2||||||Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed's Hawkish Shift, CPI Data|||
 2026-12-10T14:45:40+00:00|||SENT|||a25e756f66fc0e24f9c0302fea18e0ab|||4||||||Putin Uses Fake Call to Justify Adding Weapons on NATO's Border|||普丁以所謂假電話為由，在北約邊境增加武器部署
+2026-12-10T15:45:38+00:00|||JUNK|||b780cfde4673843820058d34ef97134c|||||||||Stock Market Today: Stocks Slide After November Inflation Cements Expectations of Fed Hikes|||
+2026-12-10T15:45:38+00:00|||JUNK|||3dcc1ce3ca7c2a463580b8933af50062|||||||||Dollar Rises to 21-Month High on Rate-Rise Prospects|||
+2026-12-10T15:45:38+00:00|||JUNK|||6ddfe901a66ca78e01a35d977ac05190|||||||||Natural Gas Jumps to Nearly $4/mmBtu|||
+2026-12-10T15:45:38+00:00|||PASS|||c6554e7e4749a3c3cc2e30774cb1547b|||3||||||Harley-Davidson Electric Motorcycle Spinoff LiveWire Files for Bankruptcy|||哈雷機車分拆的電動機車公司 LiveWire 申請破產
+2026-12-10T15:45:38+00:00|||PASS|||2e72ee1787519898c472c56041082f2b|||3||||||Empire Pulls Profit Outlook Amid Economic Volatility, Tariff Risks|||Empire 因經濟波動與關稅風險撤回獲利預期
+2026-12-10T15:45:38+00:00|||PASS|||24c2b2f75864b395cb35ff118d93cd47|||1-2||||||See JPMorgan's Proposed Pyramid-Shaped London Skyscraper|||
+2026-12-10T15:45:38+00:00|||PASS|||dad46d5a422ddf0d4f095044b9ab327e|||1-2||||||See the Designs for JPMorgan's Pyramid-Shaped London Skyscraper|||
+2026-12-10T15:45:38+00:00|||SENT|||4b5f018d9c27dec566c2a54e0b5993e5|||4||||||The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent|||聯準會在罕見異議下將定案銀行資本新規
