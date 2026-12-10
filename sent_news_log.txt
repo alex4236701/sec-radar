@@ -1258,3 +1258,12 @@
 2026-12-10T18:30:53+00:00|||PASS|||a8a391d1619f533aab3b2ba1a6b4f809|||MU|||Melius: Micron Could Buy Back 15% of Its Value in a Year. The Ban Lifted Dec. 9
 2026-12-10T18:32:15+00:00|||PASS|||0078c5efa2b24f7eefc72bee17c65bca|||INTC|||Canada To Launch Foreign Intel Service, Carney Says
 2026-12-10T18:33:01+00:00|||PASS|||549d42f2b212616e517000c69cd7a88f|||TXN|||SEALSQ stock jumps on Texas Instruments deal worth up to $50 million
+2026-12-10T19:31:16+00:00|||SENT|||0b77b28894b2b8cf3ba8d82530f3f65d|||AVGO|||Broadcom Stocks Jump 6.52% After AI Chip Sales Surge 245% to $22.3 Billion|||Broadcom 股價在 AI 晶片銷售暴增 245% 至 $22.3 Billion 後上漲 6.52%
+2026-12-10T19:32:03+00:00|||PASS|||cd3c313c0f36ce44c984b8cf44fdc4b1|||TSLA|||Analysis: Tesla's failed SpaceX merger leaves Musk facing the China question
+2026-12-10T19:32:04+00:00|||PASS|||9f5553089c3bc4bc392e7a8e876b70e3|||TSLA|||Morgan Stanley’s Adam Jonas Says SpaceX May Need a $1 Trillion Lead Over Tesla to Revive Merger Talks. Here’s What It Means for a 60-Year-Old With $100,000 in SpaceX
+2026-12-10T19:32:07+00:00|||PASS|||57079eee2e5f788be4cc7f91aa80c89d|||TSLA|||As Tesla and SpaceX Scrap Merger Plans, This Is How You Should Play TSLA Stock
+2026-12-10T19:33:18+00:00|||PASS|||a4684d18685fda02728542177892db8a|||CRM|||Salesforce Bets on Hybrid AI Pricing as It Targets $63 Billion in Revenue
+2026-12-10T19:33:51+00:00|||SENT|||3e86860364cd112ff9f710ab5990e207|||FEIM|||Frequency Electronics, Inc. Announces Second Quarter Of Fiscal Year 2027 Financial Results|||Frequency Electronics, Inc. 公布 2027 財年第二季財務業績
+2026-12-10T19:33:55+00:00|||PASS|||abd44e967552878ef0b9ef63d9d6ce9c|||SPCX|||Morgan Stanley’s Adam Jonas Says SpaceX May Need a $1 Trillion Lead Over Tesla to Revive Merger Talks. Here’s What It Means for a 60-Year-Old With $100,000 in SpaceX
+2026-12-10T19:33:56+00:00|||PASS|||1b4fcc77e5d3a75870084d7118265d6e|||SPCX|||SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition — residents boo approval after nearly 10-hour hearing, which saw concerns raised over water, power, and wildlife
+2026-12-10T19:34:51+00:00|||PASS|||65190dd80c615c2f20c41fbc26216d7f|||ABBV|||VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie
