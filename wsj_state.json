@@ -1,4 +1,53 @@
 {
  "heartbeat": "2026-12-10",
- "pending": []
+ "pending": [
+  {
+   "fp": "c0f75619712c2802f82b417ad10ebcb6",
+   "title": "Nscale's Data-Center Pause Sparks AI Selloff",
+   "url": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
+   "time": "2026-12-10T21:21:00+00:00",
+   "summary": "Plus, inflation eases and stocks fall.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "產業",
+    "direction": "利空",
+    "zh": "Nscale暫停資料中心工程，引爆AI類股拋售",
+    "why": "AI基礎建設融資受阻，引發市場對AI投資熱潮的疑慮並帶動賣壓。",
+    "impact": "受影響：NVDA、AI基礎建設與資料中心相關股",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  },
+  {
+   "fp": "36343eca3669aa23c590432506461eba",
+   "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
+   "url": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33?mod=rss_markets_main",
+   "time": "2026-12-10T21:31:00+00:00",
+   "summary": "U.S. stocks slid as stubborn consumer inflation and the continuing Nvidia crisis exacerbated worries about the debt-fueled artificial-intelligence boom.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 4,
+    "score": 4,
+    "dup": false,
+    "category": "市場",
+    "direction": "利空",
+    "zh": "通膨居高不下、輝達風波與AI融資疑慮，美股下滑",
+    "why": "頑固通膨加上輝達危機，加深市場對舉債推動AI熱潮的擔憂。",
+    "impact": "大盤、NVDA與AI相關科技股",
+    "tickers": []
+   }
+  }
+ ]
 }

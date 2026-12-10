@@ -1,10 +1,3 @@
-2026-12-03T21:45:29+00:00|||JUNK|||4e47d6a4d325837de3e80d5de55de457|||||||||Natural Gas Gains 3% After Storage Report|||
-2026-12-03T21:45:29+00:00|||JUNK|||118f7598f4da780c10bedeb1097d5250|||||||||U.S. Stocks Mixed After Nvidia CEO's Senate Testimony|||
-2026-12-03T21:45:29+00:00|||PASS|||3c61c28f3719f3305b05fe72236d2fa0|||1-2||||||How Red Lobster's Marketing Boss Parlayed an Agency Gig Into the CMO Job|||
-2026-12-03T21:45:29+00:00|||PASS|||23e3efccad8a5c62ad5a2ceb1320d7e8|||3||||||Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream|||Wealthfront 推動節稅多空策略走向大眾化
-2026-12-03T21:45:29+00:00|||DUP|||26b096c691d8c7ab7a5ab938f128e083|||4|||NVDA|||Jensen Huang Faces Tough Questions|||黃仁勳面臨尖銳質詢
-2026-12-03T21:45:29+00:00|||SENT|||298e0a087c16c7d43bb978420c6d5966|||5|||NVDA|||The Six Key Takeaways From Jensen Huang's Capitol Hill Grilling|||黃仁勳國會山莊聽證六大重點：三小時作證難說服參議員輝達重視國安
-2026-12-03T21:45:29+00:00|||SENT|||6a12e86d1cb0e3099cab9f651f355b25|||4||||||Ulta Beauty Lifts Full-Year Outlook on Strong Demand|||Ulta Beauty 因需求強勁上調全年財測
 2026-12-03T22:45:33+00:00|||JUNK|||7fa80106fc028176edaad7ff56a417a8|||||||||Opinion | A Cousin's Gift Saves My Brother's Life|||
 2026-12-03T22:45:33+00:00|||JUNK|||3975c48d7b2716291c894f94c98f34b5|||||||||Opinion | Antisemitism Moves to Thailand|||
 2026-12-03T22:45:33+00:00|||JUNK|||734bb01bb89323e8bacceebc9b33cf4d|||||||||Opinion | Europe's Right-Wing Wave Finally Washes Over Spain|||
@@ -772,3 +765,6 @@
 2026-12-10T20:45:42+00:00|||PASS|||e0bee3b56737789658e7b2e797b804c2|||3||||||Focus on January Weather Lifts Natural Gas|||聚焦一月天候，天然氣期貨大漲8.9%
 2026-12-10T20:45:42+00:00|||SENT|||80e751814fba595d1b15618bb69dc935|||4|||NVDA|||Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal|||輝達因黃愛麗醜聞全面改革海外業務
 2026-12-10T20:45:42+00:00|||SENT|||81e92b2d115c2b84d3a630bb87012b4d|||4||||||Israeli Lawmakers Vote to Oust Netanyahu From Power|||以色列國會議員投票罷免總理納坦雅胡
+2026-12-10T21:45:33+00:00|||PASS|||ce8a49dd892b2f2edbdfee69b8d7edbc|||1-2||||||The Man Who Unseated Israel's Longest-Serving Leader|||
+2026-12-10T21:45:33+00:00|||PASS|||cbe929dc54a0ad0d1450833d1e44d6fb|||3||||||Costco Higher Profit Driven by U.S. Sales Growth|||好市多財報獲利成長，美國同店銷售增12%
+2026-12-10T21:45:33+00:00|||SENT|||6209ff0025d8f05beefb4ca88b771564|||4||||||Wall Street Fears Markets' Rally Will Be Collateral Damage in Fed Inflation Fight|||華爾街擔憂：聯準會抗通膨恐讓股市漲勢成附帶損害
