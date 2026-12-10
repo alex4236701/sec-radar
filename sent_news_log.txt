@@ -1227,3 +1227,6 @@
 2026-12-10T01:33:00+00:00|||PASS|||840d2bfbcacf15fb251ab3d055daa089|||POWI|||Power Integrations Launches First Compact, Plug-and-Play Gate Driver for High-Voltage Railway Applications
 2026-12-10T01:34:43+00:00|||PASS|||465fd941eb1afe0e945db34192180818|||ABBV|||VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation
 2026-12-10T02:32:22+00:00|||PASS|||5800127888d4beec30882011f9cb1268|||META|||Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp
+2026-12-10T03:24:26+00:00|||PASS|||57ea528cbea34f61c10f4e498f2064d9|||META|||Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp
+2026-12-10T03:24:27+00:00|||PASS|||df454a743c0a97b54ca7654c6c94e73c|||META|||Floyd Mayweather Instagram account ‘hacked’ with posts on financial concerns
+2026-12-10T03:25:32+00:00|||PASS|||371e1975921b621253c87b5b450e7542|||HPE|||HPE says networking revenue will catch up with orders in second half as component lead times bite
