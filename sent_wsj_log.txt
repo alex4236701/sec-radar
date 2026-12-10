@@ -793,3 +793,4 @@
 2026-12-10T09:45:33+00:00|||PASS|||598b7b00c5da222bdee2356979684e40|||3||||||Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed's Hawkish Shift|||聯準會轉鷹後，美債殖利率反轉走高，歐元區殖利率卻下滑
 2026-12-10T09:45:33+00:00|||PASS|||cd67ca2c969b615f8e0240f270f7fdf7|||1-2||||||Swiss Franc Falls After SNB Holds Rates Steady|||
 2026-12-10T09:45:33+00:00|||PASS|||1dda026217c78aaa8f917f48fed7a7a9|||3||||||Oil Remains in Tight Range as Growing Supply Outweighs Escalating Mideast Attacks|||油價維持窄幅震盪，明年供給增加抵銷中東油輪遇襲的影響
+2026-12-10T09:58:17+00:00|||PASS|||1d780b45efcd099fee6ddcd51ab99c11|||3||||||French Broadcasters TF1, M6 Shares Climb on Plan to Revive Tie-Up|||法國電視台TF1與M6擬重啟合併，股價上揚
