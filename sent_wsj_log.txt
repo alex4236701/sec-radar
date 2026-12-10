@@ -1,13 +1,3 @@
-2026-12-03T10:45:31+00:00|||JUNK|||70a57294701dae1f1b1f8e3ae4e3a24c|||||||||Telecom Industry - Latest News and Analysis|||
-2026-12-03T10:45:31+00:00|||JUNK|||4819651eb09ef81ae3433dda864dd8ad|||||||||Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades|||
-2026-12-03T10:45:31+00:00|||JUNK|||eac4d7006cf86eb75e28743771a677fd|||||||||Stock Futures Mixed as Investors Await Huang Testimony|||
-2026-12-03T10:45:31+00:00|||JUNK|||41b20de67b1de72565ec576f86135f39|||||||||Stock Market Today: Stock Futures Edge Lower as AI Rally Pauses|||
-2026-12-03T10:45:31+00:00|||PASS|||82e1b3d3e8ee4135df73d45a9d363569|||1-2||||||Eurozone Bond Yields Fall, 10-Year French-German Spread Briefly Hits Two-Month Low|||
-2026-12-03T10:45:31+00:00|||DUP|||97fb68764166f619d11a8bc4774c86e8|||3||||||Bitcoin Sinks to Two-Year Low as Cryptography Fears Grow|||比特幣跌至兩年低點，加密技術安全疑慮升溫
-2026-12-03T10:45:31+00:00|||DUP|||9fc2213dcbbbdfe3ce23b12daf5177ca|||3||||||Investor Caution, U.S. Rate-Rise Bets Drag Bitcoin Lower|||投資人保守加上美國升息預期，比特幣續創兩年新低
-2026-12-03T10:45:31+00:00|||PASS|||36c5a42d76650feb5b61e30e6f7ffc40|||3||||||Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.|||全民健保尚遠，但醫療保險業眼前面臨更急迫的壓力
-2026-12-03T10:45:31+00:00|||PASS|||b6cd5c1dc37e2bb086c0c9fe485869d2|||1-2||||||The CFO Who Restored AT&T's Credibility on Wall Street|||
-2026-12-03T10:45:31+00:00|||PASS|||e0eb61780cdb5fbe26d691d035d5f75b|||1-2||||||Meet the 'Super Boomers' Who Are Chasing Extreme Pursuits In Retirement|||
 2026-12-03T11:45:31+00:00|||JUNK|||9aea98c8b19344771061559fd559525d|||||||||Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto|||
 2026-12-03T11:45:31+00:00|||PASS|||c36dd376b94a4afa683872f3b2038b61|||3||||||AI Boom Continues to Drive Asia's Factory Activity, But Confidence Weakens|||AI熱潮持續推動亞洲工廠活動，但信心轉弱
 2026-12-03T11:45:31+00:00|||PASS|||34925ae8bcb1c0d37c215234f6643be6|||3||||||Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year|||比亞迪匈牙利廠明年投產，規劃年產30萬輛
@@ -794,3 +784,8 @@
 2026-12-10T09:45:33+00:00|||PASS|||cd67ca2c969b615f8e0240f270f7fdf7|||1-2||||||Swiss Franc Falls After SNB Holds Rates Steady|||
 2026-12-10T09:45:33+00:00|||PASS|||1dda026217c78aaa8f917f48fed7a7a9|||3||||||Oil Remains in Tight Range as Growing Supply Outweighs Escalating Mideast Attacks|||油價維持窄幅震盪，明年供給增加抵銷中東油輪遇襲的影響
 2026-12-10T09:58:17+00:00|||PASS|||1d780b45efcd099fee6ddcd51ab99c11|||3||||||French Broadcasters TF1, M6 Shares Climb on Plan to Revive Tie-Up|||法國電視台TF1與M6擬重啟合併，股價上揚
+2026-12-10T10:45:33+00:00|||JUNK|||2fb20547ddb53b54d4d13bb142cdd8df|||||||||Stock Market Today: Stock Futures Fall After Data-Center Firm Flags Financing Holdup|||
+2026-12-10T10:45:33+00:00|||DUP|||634e78b5082c77e58c22b105148726c0|||3||||||Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment|||AI疑慮加上聯準會鷹派，美股期貨下滑
+2026-12-10T10:45:33+00:00|||DUP|||04954523fa9de50b138bfe3a54c56d7b|||3||||||Dollar Firms as Fed Hikes Rates, Signals Further Tightening|||聯準會升息並暗示續緊，美元走強
+2026-12-10T10:45:33+00:00|||PASS|||05a275bd70443b68474797135d338b21|||1-2||||||AI Selloff Creates Opportunity in Uranium Stocks|||
+2026-12-10T10:45:33+00:00|||PASS|||afa665bd3a9e96197d45ef023e100662|||1-2||||||After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing|||
