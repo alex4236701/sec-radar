@@ -1,28 +1,4 @@
 {
  "heartbeat": "2026-12-11",
- "pending": [
-  {
-   "fp": "36343eca3669aa23c590432506461eba",
-   "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
-   "url": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33?mod=rss_markets_main",
-   "time": "2026-12-10T21:31:00+00:00",
-   "summary": "U.S. stocks slid as stubborn consumer inflation and the continuing Nvidia crisis exacerbated worries about the debt-fueled artificial-intelligence boom.",
-   "section": "市場",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 4,
-    "score": 4,
-    "dup": false,
-    "category": "市場",
-    "direction": "利空",
-    "zh": "通膨居高不下、輝達風波與AI融資疑慮，美股下滑",
-    "why": "頑固通膨加上輝達危機，加深市場對舉債推動AI熱潮的擔憂。",
-    "impact": "大盤、NVDA與AI相關科技股",
-    "tickers": []
-   }
-  }
- ]
+ "pending": []
 }
