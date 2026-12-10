@@ -1,9 +1,3 @@
-2026-12-03T09:45:36+00:00|||JUNK|||245be78fd4f5bb46d86821a6268a7120|||||||||Gold Futures Hold Steady Ahead of U.S. Data|||
-2026-12-03T09:45:36+00:00|||DUP|||7e24058464238b10929c185bad8bf00f|||3||||||NSA, Tech Giants Urge Immediate Action Over Encryption Threat|||NSA 與科技巨頭呼籲立即因應加密威脅
-2026-12-03T09:45:36+00:00|||PASS|||14ea701623cd32cd0c863f564d8dc0a9|||3||||||Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand|||意法半導體將收購光子晶片專家 PICadvanced 以因應 AI 需求
-2026-12-03T09:45:36+00:00|||PASS|||2979c14c88fb4ae710f591f29492644b|||1-2||||||WSJ Dollar Index Rises 2.01% This Month to 99.03|||
-2026-12-03T09:45:36+00:00|||PASS|||a662c01d1acb229fde987a49960e317d|||3||||||Dollar Hits 21-Month High But Could Struggle to Sustain Rally|||美元指數升至 21 個月高點，但漲勢恐難持續
-2026-12-03T09:45:36+00:00|||SENT|||2b809d79ab4d005f3e7ab126d988c34a|||4||||||Bitcoin Sinks Below $56,000 as Cryptography Fears Grow|||密碼學疑慮升溫，比特幣跌破 5.6 萬美元
 2026-12-03T10:45:31+00:00|||JUNK|||70a57294701dae1f1b1f8e3ae4e3a24c|||||||||Telecom Industry - Latest News and Analysis|||
 2026-12-03T10:45:31+00:00|||JUNK|||4819651eb09ef81ae3433dda864dd8ad|||||||||Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades|||
 2026-12-03T10:45:31+00:00|||JUNK|||eac4d7006cf86eb75e28743771a677fd|||||||||Stock Futures Mixed as Investors Await Huang Testimony|||
@@ -796,3 +790,6 @@
 2026-12-10T08:45:32+00:00|||PASS|||6863f9205657752caca36292e7b396ab|||1-2||||||European TTF Gas Rises But LNG Supply Concerns Ease|||
 2026-12-10T08:45:32+00:00|||PASS|||c9a5667e72f18f7f95860ccfff8eb364|||1-2||||||European Indexes Fall as Tech, Bank Stocks Weaken|||
 2026-12-10T08:45:32+00:00|||PASS|||e7cb6657d9df74b725e935eb0b78e3e6|||1-2||||||U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark|||
+2026-12-10T09:45:33+00:00|||PASS|||598b7b00c5da222bdee2356979684e40|||3||||||Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed's Hawkish Shift|||聯準會轉鷹後，美債殖利率反轉走高，歐元區殖利率卻下滑
+2026-12-10T09:45:33+00:00|||PASS|||cd67ca2c969b615f8e0240f270f7fdf7|||1-2||||||Swiss Franc Falls After SNB Holds Rates Steady|||
+2026-12-10T09:45:33+00:00|||PASS|||1dda026217c78aaa8f917f48fed7a7a9|||3||||||Oil Remains in Tight Range as Growing Supply Outweighs Escalating Mideast Attacks|||油價維持窄幅震盪，明年供給增加抵銷中東油輪遇襲的影響
