@@ -1267,3 +1267,5 @@
 2026-12-10T19:33:55+00:00|||PASS|||abd44e967552878ef0b9ef63d9d6ce9c|||SPCX|||Morgan Stanley’s Adam Jonas Says SpaceX May Need a $1 Trillion Lead Over Tesla to Revive Merger Talks. Here’s What It Means for a 60-Year-Old With $100,000 in SpaceX
 2026-12-10T19:33:56+00:00|||PASS|||1b4fcc77e5d3a75870084d7118265d6e|||SPCX|||SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition — residents boo approval after nearly 10-hour hearing, which saw concerns raised over water, power, and wildlife
 2026-12-10T19:34:51+00:00|||PASS|||65190dd80c615c2f20c41fbc26216d7f|||ABBV|||VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie
+2026-12-10T20:32:51+00:00|||PASS|||a0808566dc7683712c0409c872f937be|||DELL|||Michael Dell’s Stake in Dell Has Lost $62 Billion Since September. He Had Already Halved His Class C Shares
+2026-12-10T20:33:04+00:00|||PASS|||66d4e8a5dab3af3ca4399e2b0d2dc914|||SNOW|||AICG Launches DLH.io with dbdeux the Managed dbt Platform, on Snowflake Marketplace
