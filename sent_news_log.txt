@@ -1,20 +1,4 @@
-@@HEARTBEAT|||2026-12-10|||2026-10-21T13:41:10+00:00
-2026-11-26T21:45:32+00:00|||SENT|||6e680af3fe4b58c20929234c075ef645|||WULF|||TeraWulf (WULF) CEO Sets 1 GW Muskie Leasing Terms To Avoid Dilution|||TeraWulf (WULF) 執行長訂出 1 GW Muskie 租賃條件以避免稀釋
-2026-11-26T21:45:35+00:00|||PASS|||c60d21cd01e31fac5776a4e1bbc979b1|||WULF|||Anthropic Signed a $19 Billion Lease. Is TeraWulf (WULF) Ready?
-2026-11-26T21:46:02+00:00|||PASS|||84541d89a77338d97d0926490c2965f6|||CAT|||Caterpillar's $78 Billion Backlog, Explained
-2026-11-26T21:46:10+00:00|||PASS|||2c42bce4850c6423fb17c12090dc180e|||MSFT|||Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems
-2026-11-26T21:46:16+00:00|||SENT|||2c6574ca674c620cc367e00105867031|||MSFT|||Microsoft hits ‘Code Red’ after global outage shakes its cloud empire|||Microsoft 在全球當機震撼其雲端帝國後進入「Code Red」
-2026-11-26T21:46:21+00:00|||PASS|||c96871b705a46c34301e3ef2f857aa0a|||AAPL|||If You Invest $1,000 in Apple Today, Here’s What It Could Be Worth by 2029
-2026-11-26T21:46:50+00:00|||PASS|||909d00c0de2c2bb066f0b5c8e5ad1fdc|||INTC|||Intel, company behind $28 billion Ohio plant, is sued by shareholders
-2026-11-26T21:46:58+00:00|||SENT|||d8b66250ab221078e982b29cbbd2029c|||TSM|||TSMC Considers New $22.6B Semiconductor Plant Close To Musk's Terafab|||TSMC 考慮在 Musk 的 Terafab 附近興建新的 $22.6B 半導體廠
-2026-11-26T21:47:14+00:00|||PASS|||b546b1eaaee60bc90ff956864d52eb7c|||LRCX|||Lam Research Short Interest Climbs After Q1 Earnings
-2026-11-26T21:47:31+00:00|||PASS|||d8317957fc03acc05666fa9d2af732d9|||CRDO|||Credo Technology Ahead of Q2 Earnings: How to Approach the Stock Now?
-2026-11-26T21:47:50+00:00|||PASS|||8bb1030f49ad9f17bb1ecc76c896c401|||DELL|||Dell Is No Longer the Company You Originally Bought. Is That a Reason to Buy More Stock in 2027?
-2026-11-26T21:48:02+00:00|||PASS|||2f4ed56e83c8fc3115ac2cf038925ae2|||PLTR|||Polish defence ministry to sign agreement with Palantir on Friday
-2026-11-26T21:48:06+00:00|||PASS|||db14b9418db4ce5d36c55c86f02f6fbb|||CRM|||Wall Street's Insights Into Key Metrics Ahead of Salesforce (CRM) Q3 Earnings
-2026-11-26T21:48:08+00:00|||PASS|||9076e58880b438b78985f6a422506d17|||SNOW|||Exploring Analyst Estimates for Snowflake (SNOW) Q3 Earnings, Beyond Revenue and EPS
-2026-11-26T21:48:17+00:00|||PASS|||bdc1acfb70b527bba5da2c209f5fb1a5|||PANW|||Palo Alto Networks (PANW) Hit With Fraud Lawsuit After $4.5 Billion AI Deal
-2026-11-26T21:49:21+00:00|||PASS|||a72eac9541715fbabb3c34c5877846bf|||NEE|||Backlash over AI power costs threatens $67bn NextEra-Dominion deal
+@@HEARTBEAT|||2026-12-11|||2026-10-21T13:41:10+00:00
 2026-11-27T04:21:26+00:00|||SENT|||4143f335c13b0e620af85c65c3218ebe|||MU|||Micron (MU) Has Secured $32 Billion in Customer Commitments. Here’s Why That Matters|||Micron (MU) 已取得 $32 billion 客戶承諾，這點為何重要
 2026-11-27T04:21:51+00:00|||PASS|||99c46b439f8e34cbf7d9fd22d68cbd1e|||ECL|||Water and Wastewater Treatment Equipment - Global Strategic Business Report: Capitalize on the US$81.7 Billion 2030 Market as Veolia, Xylem, Ecolab, and Toray Reshape Competition
 2026-11-27T04:21:58+00:00|||PASS|||37dccdbc227664289581d976b87081ff|||AMZN|||Amazon tried to kill Musk’s plan for 1 million AI satellites. The FCC chair scolded it and gave SpaceX the green light
@@ -1272,3 +1256,7 @@
 2026-12-10T21:32:35+00:00|||PASS|||0a107b5a03d77827f2ea050dff1a0b5b|||SKHY|||NASDAQ: SKHY Investigation Alert: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
 2026-12-10T21:34:08+00:00|||SENT|||335a3c12c2fd459df86368398e39fd04|||PL|||Satellite Firm Planet Labs Plunges After Trimming Sales Outlook|||衛星公司 Planet Labs 下修銷售展望後股價重挫
 2026-12-10T21:35:13+00:00|||PASS|||be65be26ec97a381dc9a6daf32742786|||RSG|||FC Dallas acquire Da’vian Kimbrough from Sacramento Republic FC
+2026-12-10T22:30:48+00:00|||PASS|||b181860ffdd77deee349d9ad34c7fafc|||GOOGL|||Watch Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans
+2026-12-10T22:31:44+00:00|||PASS|||6fc7672f534d1558177098e19b2fd96f|||META|||Watch Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans
+2026-12-10T22:32:18+00:00|||SENT|||70b38541729ed7435f607714064419cf|||TSLA|||SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.|||SpaceX 與 Tesla 剛取消合併。為何我現在不會買這兩檔股票
+2026-12-10T22:34:05+00:00|||SENT|||990dd99bdbe21c6ba747de3277821984|||SPCX|||Apollo CEO Marc Rowan: SpaceX Asked for $40 Billion and Got $44 Billion|||Apollo 執行長 Marc Rowan：SpaceX 要求 $40 Billion，結果拿到 $44 Billion
