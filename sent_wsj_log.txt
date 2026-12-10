@@ -1,9 +1,3 @@
-2026-12-03T00:45:41+00:00|||JUNK|||62933a2951ef01f4eafd9bdf4d3cd2f0|||||||||Media|||
-2026-12-03T00:45:41+00:00|||JUNK|||078c3b555f543dd628cced997076ba65|||||||||Opinion | Warren Buffett Made an Investor of Me|||
-2026-12-03T00:45:41+00:00|||PASS|||2614ee42d938a291e1d5099e30f91ecf|||1-2||||||Silicon Valley Suburb Bows to California's Housing Push|||
-2026-12-03T00:45:41+00:00|||PASS|||e431bd1a72c8ec9f4707716c5cc48421|||1-2||||||The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley|||
-2026-12-03T00:45:41+00:00|||PASS|||1fab09f2ad4506b9e521fbc098c0a0da|||1-2||||||Nikkei Rises 0.3%, Led by AI-Related Stocks|||
-2026-12-03T00:45:41+00:00|||SENT|||93c1942280662e16ef0b2acb196322bc|||4|||NVDA|||Lutnick Signals He Is Ready to Testify Publicly About Nvidia After Backlash|||盧特尼克在輿論反彈後表示願意公開就輝達議題作證
 2026-12-03T01:45:30+00:00|||JUNK|||0108435335b66da5bd19b7d6e9746f7b|||||||||Oil Gains Amid Rising Middle East Tensions|||
 2026-12-03T01:45:30+00:00|||JUNK|||d1916c76417de7be5c1cb1ac9f93b667|||||||||Gold Stays Under Pressure From Firm Dollar, Higher Oil|||
 2026-12-03T01:45:30+00:00|||DUP|||0b8456eb3b7c6d91bd22014f511fbf93|||3|||NVDA|||Lutnick Says He Is Ready to Testify Publicly About Nvidia After Backlash|||盧特尼克表示願在遭反彈後就輝達議題公開作證
@@ -799,3 +793,11 @@
 2026-12-09T23:45:39+00:00|||NEWSDUP|||d8f696cc835d7477b9729f00224d6162|||4|||AVGO|||Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue|||博通獲200億美元庫藏股授權，AI需求推升營收
 2026-12-09T23:45:39+00:00|||SENT|||95aad404873f60a8f713f835ca3e72b0|||4|||NVDA|||Nvidia Files Its Delayed Quarterly Financial Report|||輝達提交延遲的季度財報
 2026-12-09T23:45:39+00:00|||SENT|||4d740b941d76ed29625bd59dce01f5a9|||5|||NVDA|||Nvidia Cuts Jensen Huang's Pay to $1, Gives Retention Bonuses to Other Executives|||輝達將黃仁勳薪酬降至1美元，並發放高階主管留任獎金
+2026-12-10T00:45:28+00:00|||JUNK|||b5be70764a00f868ec31523d59991a3b|||||||||Energy & Utilities Roundup: Market Talk|||
+2026-12-10T00:45:28+00:00|||JUNK|||a3fddc7fab5ef7f8eea2751556776495|||||||||Asian Markets Rise as AI Sentiment Stabilizes|||
+2026-12-10T00:45:28+00:00|||DUP|||8fe37588fb7329385c26f3a4e1913bfc|||3||||||The Signature Warren Buffett Bets That Made Him the 'Oracle of Omaha'|||造就「奧馬哈先知」之名的巴菲特標誌性投資
+2026-12-10T00:45:28+00:00|||PASS|||4a7acdd55ab09c2a2ec52bed866fe8f5|||3||||||Brazil's Central Bank Keeps Rates Steady|||巴西央行維持利率不變，Selic 基準利率仍為 13.75%
+2026-12-10T00:45:28+00:00|||PASS|||fe3afdf7bbd3e22cae0d8c9a6330d164|||1-2||||||Exclusive | Retiring GOP Senator Warns of 'Hollowing Out' of Pentagon Under Pete Hegseth|||
+2026-12-10T00:45:28+00:00|||PASS|||c6f962ecec10b0b39290d334fc5929b5|||1-2||||||GOP Sen. Bill Cassidy Has No Regrets for Trying to Remove Trump|||
+2026-12-10T00:45:28+00:00|||PASS|||92a01e4b372556220114c12be429d83c|||1-2||||||Cesar Chavez Accused of Sexual Misconduct Involving Children|||
+2026-12-10T00:45:28+00:00|||SENT|||0f05a48a8a2d8008307217adf503dada|||4||||||Treasury Yield Curve Flashes Recession Warning|||美國公債殖利率曲線發出衰退警訊
