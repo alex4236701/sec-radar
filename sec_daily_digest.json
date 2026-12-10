@@ -38,5 +38,37 @@
   "text": "Form 144 內部人預告賣股：SUN ANTHONY（董事），26,000 股（佔總股數 0.016%），約 $1.25M",
   "ticker": "CGNX",
   "url": "https://www.sec.gov/Archives/edgar/data/851205/000119972326000008/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-10",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Ramaswamy Sridhar（高階主管、董事），1,000 股（佔總股數 0.000%），約 $291,461，依 09/10/2026 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008733/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-10",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JONATHAN JAMES ADDISON（高階主管），16,624 股（佔總股數 0.010%），約 $3.47M，依 09/10/2026 採用的 10b5-1 售股計畫",
+  "ticker": "OKTA",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/000195004726012117/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-10",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "PL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm"
+ },
+ {
+  "date": "2026-12-10",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JOHN W RAYMOND（董事），2,406 股（佔總股數 0.001%），約 $77,401，依 03/19/2026 採用的 10b5-1 售股計畫",
+  "ticker": "IONQ",
+  "url": "https://www.sec.gov/Archives/edgar/data/1824920/000195004726012122/xsl144X01/primary_doc.xml"
  }
 ]
