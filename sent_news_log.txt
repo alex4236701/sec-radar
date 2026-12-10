@@ -1,25 +1,4 @@
 @@HEARTBEAT|||2026-12-10|||2026-10-21T13:41:10+00:00
-2026-11-26T04:14:14+00:00|||SENT|||4f9f81e844b05c497f27fcd83d8fb2ed|||COHR|||Coherent (COHR) Authorizes A $2.0b Buyback, Is The 47% Undervaluation Case Intact?|||Coherent (COHR) 批准 $2.0b 回購，47% 低估值論點仍然成立嗎？
-2026-11-26T04:14:21+00:00|||PASS|||b18369e36d623b3578beebe727da94ba|||CAT|||Caterpillar Inc. stock outperforms competitors despite losses on the day
-2026-11-26T04:14:28+00:00|||PASS|||1fb24b7afed84eb3ecc2c9c86c0aba4e|||RDW|||Does Redwire (RDW) Change Its Growth Outlook With New Contract And CTO?
-2026-11-26T04:14:33+00:00|||PASS|||9443089620b939b2c23743de11f4e8f6|||AMZN|||Amazon loses its latest attempt to get out of handling more recall notices
-2026-11-26T04:14:38+00:00|||PASS|||10431888fdbc8cb2b2d0e22516332739|||TSLA|||If SpaceX and Tesla Merge Next Year, Here's What a $5,000 Investment in the Combined Company Could Be Worth by the End of 2028
-2026-11-26T04:14:39+00:00|||PASS|||c744742b97b07ed4cfcbd2ac559eaafe|||TSLA|||Tesla: The Potential Merger Is Now Doing All The Work (NASDAQ:TSLA)
-2026-11-26T04:14:40+00:00|||PASS|||bafb8512a2459949ddb4a7de9f7a3d9f|||TSLA|||Tesla Sinks 5%, Sandisk Down 13% as AI Selloff Deepens and EU Stalls FSD Approval
-2026-11-26T04:14:43+00:00|||PASS|||2b9312c4337cd16123e0fa4413748a7e|||NVDA|||NVDA Stock Alert: Nvidia CEO Jensen Huang Rejects Calls for Succession Plan
-2026-11-26T04:14:48+00:00|||SENT|||e52c709378af2aec2613f824a1e62ac1|||NVDA|||Trump Floats an Intel-Style Nvidia Stake. 10% Would Cost the Government $375 Billion|||特朗普提出類似Intel的Nvidia持股方案，政府取得10%股權將耗資$375 Billion
-2026-11-26T04:15:02+00:00|||PASS|||d12732b734f9438dfb6c34d78f2e3d9e|||SNDK|||Large-Cap Stocks: The Biggest Earnings Winners Grind Dell, Sandisk Into The Dust
-2026-11-26T04:15:03+00:00|||PASS|||f41f4b24e8814b6f75ed6ce3f8963f3f|||SNDK|||Micron, Sandisk lead technology stocks with attractive valuations after Q3 earnings (VGT:NYSEARCA)
-2026-11-26T04:15:23+00:00|||SENT|||ba545fe54852a25c9584259279a8eb3a|||TER|||Teradyne Unveils Air-to-Fiber Test Solutions for AI Infrastructure|||Teradyne 發表面向 AI 基礎設施的 Air-to-Fiber 測試方案
-2026-11-26T04:15:48+00:00|||PASS|||53ce6ecb076637f908ed64d43b344e7b|||ADI|||ADI Global Distribution Inc. Investigation Continues:
-2026-11-26T04:15:50+00:00|||PASS|||7c4b1a113003f583a730eef538923a43|||DELL|||Large-Cap Stocks: The Biggest Earnings Winners Grind Dell, Sandisk Into The Dust
-2026-11-26T04:16:11+00:00|||SENT|||0e0543e0bf7efea886129a539dea2e8f|||PANW|||Palo Alto Networks falls after former exec sues, alleging accounting fraud (PANW:NASDAQ)|||Palo Alto Networks 因前高層提告、指控會計詐欺而下跌
-2026-11-26T04:16:38+00:00|||PASS|||ad44875bfa988c14b1bc36689511422c|||SPCX|||Cathie Wood Buys More SpaceX Amid Tesla Merger Talks — Ron Baron Says SpaceX Could Make $50B A Year From One Data Center
-2026-11-26T04:16:39+00:00|||PASS|||cb624a81e79d90b8c691e7e66e44b7f5|||SPCX|||If SpaceX and Tesla Merge Next Year, Here's What a $5,000 Investment in the Combined Company Could Be Worth by the End of 2028
-2026-11-26T04:16:39+00:00|||PASS|||4393cf93ded039ca53b91b00650f6d63|||SPCX|||Is Space Exploration Technologies (SPCX) Cheap As Tesla Merger Talks Raise Valuation Questions?
-2026-11-26T04:16:40+00:00|||PASS|||0e43076b24a0b2c32f4b3d59ad92553f|||SPCX|||SpaceX Gets Approval to Launch One Million Satellites for Orbital Data Centers
-2026-11-26T04:16:41+00:00|||PASS|||711e5d9339ea8065de3d86effb1c5039|||SPCX|||Tesla and SpaceX stocks sink as merger concerns mount
-2026-11-26T04:17:09+00:00|||SENT|||14ffce11b9077e7ac1ff2fc86ada7d26|||CEG|||LS Power Completes Acquisition of 4.4 GW Natural Gas Generation Assets from Constellation|||LS Power 完成收購 Constellation 的 4.4 GW 天然氣發電資產
 2026-11-26T09:52:18+00:00|||PASS|||9e44bee68bbe4a9fda2782b42af49b86|||MU|||Micron Technology (MU) Products Are Exempt From New US Tariffs
 2026-11-26T09:52:45+00:00|||PASS|||a12a80215c0fdfbec2a5e90d244d7b73|||FCEL|||FuelCell Energy Inc. stock rises Wednesday, outperforms market
 2026-11-26T09:52:54+00:00|||PASS|||43982219a28f3c5de5f23ae59edb4aad|||MSFT|||Microsoft Launches ‘Code Red’ After 24-Hour Outage, Wants Critical Fixes Deployed Worldwide in Just 1 Hou
@@ -1231,3 +1210,4 @@
 2026-12-10T03:24:27+00:00|||PASS|||df454a743c0a97b54ca7654c6c94e73c|||META|||Floyd Mayweather Instagram account ‘hacked’ with posts on financial concerns
 2026-12-10T03:25:32+00:00|||PASS|||371e1975921b621253c87b5b450e7542|||HPE|||HPE says networking revenue will catch up with orders in second half as component lead times bite
 2026-12-10T03:32:06+00:00|||PASS|||0335426b66a7c399bde4f62d92796580|||NVDA|||Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls
+2026-12-10T04:31:42+00:00|||PASS|||f785bb34ddbb317aec2a4033e9d9d88d|||AMD|||AMD acquires Robotec.ai to expand physical AI and robotics simulation
