@@ -1,9 +1,3 @@
-2026-12-03T03:45:28+00:00|||DUP|||6344488658879b69d36fe1eefb3988ff|||4|||NVDA|||Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing|||聽證會前一天，黃仁勳突然現身輝達大會；法務長向眾議員的說法與黃仁勳不同，引發誠信質疑
-2026-12-03T03:45:28+00:00|||PASS|||bb9b5c86c9809dfdeff66e0c4f9d99da|||3|||NVDA|||Rubio Sounded Alarms on Nvidia, but Trump and Huang Persisted|||盧比歐曾對輝達示警，但川普與黃仁勳仍堅持原路線
-2026-12-03T03:45:28+00:00|||PASS|||7b935cb9453910be666beeadd9dab37e|||1-2||||||European Leaders See New Dangers in U.S.-Owned Social-Media Companies|||
-2026-12-03T03:45:28+00:00|||PASS|||b847358110be03be0fe58b923a942521|||1-2||||||Vance Embraces Economic Populism as Solution to GOP's Political Woes|||
-2026-12-03T03:45:28+00:00|||DUP|||839aa098afa71527d843326904ee0504|||4|||NVDA|||Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill|||輝達證詞交鋒第二天：議員稱法務長說法與黃仁勳互相矛盾
-2026-12-03T03:45:28+00:00|||SENT|||f66330b25b6ab4ba7af8fff01ec6975f|||4||||||NSA Urges Immediate Cryptographic Upgrade, Citing AI and Quantum Advances|||國安局籲立即升級加密技術，指AI與量子運算進展帶來威脅
 2026-12-03T04:45:30+00:00|||JUNK|||7c5d75a8dea35297bec5f11643c4388b|||||||||Treasury, Eurozone Bond Yields Rise|||
 2026-12-03T04:45:30+00:00|||DUP|||d2431702d0094a2f33ed7ae797f122f7|||3|||NVDA|||U.S. Stocks Mixed as Nvidia, AI Rout Continues|||美股漲跌互見，輝達與AI類股賣壓持續
 2026-12-03T04:45:30+00:00|||DUP|||77efd61a83de1ca6fcdd6fa788b6d8d9|||3||||||Yen Treads Water as Markets Eye Possible Katayama-Bessent Call|||日圓持穩，市場關注片山與貝森特可能通話
@@ -800,3 +794,7 @@
 2026-12-10T02:45:28+00:00|||DUP|||a70b0eaf75d0de527f870ea8faed3513|||5||||||The Federal Reserve signaled on Wednesday that it will need to raise interest rates more than it expected to cool a booming economy while betting it can avoid causing much pain in the job market|||聯準會暗示為降溫過熱經濟，升息幅度將超出預期
 2026-12-10T02:45:28+00:00|||PASS|||8e42a95acb696e653397c5101eb97d81|||1-2||||||The Fed Bets It Can Slow the Boom Without Breaking It|||
 2026-12-10T02:45:28+00:00|||SENT|||1dab4a8047a9fcc953f20962068da19e|||4||||||House Votes to Prevent Shutdown as Senate Stalls Out on Megabill|||眾議院通過法案避免政府關門，參議院對大型法案陷入僵局
+2026-12-10T03:45:32+00:00|||JUNK|||fbf5b234b76fa6694674c740c82956b0|||||||||Gold Prices Fall Amid Inflation Concerns|||
+2026-12-10T03:45:32+00:00|||PASS|||3794fd72494ebe96098123570d0a6664|||3||||||Saudi Arabia's Powerful Prince Stays in Shadows as Houthi Attacks Escalate|||胡塞武裝攻擊升級，沙烏地王儲保持低調不表態
+2026-12-10T03:45:32+00:00|||PASS|||e088dc340440baa8ea4359354e1eb3ab|||3||||||BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings|||日本央行恐不為短期日圓波動升息，一月升息仍有可能
+2026-12-10T03:45:32+00:00|||PASS|||abb4b9a055ea773e5b0093d2cfe90784|||3||||||Nomura Sees Kospi at 7500-8000 by 1H 2027, Views 10000 as Bull Case|||野村看南韓 Kospi 2027 上半年上看 7500 至 8000 點
