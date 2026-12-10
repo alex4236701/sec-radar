@@ -1244,3 +1244,5 @@
 2026-12-10T15:34:26+00:00|||PASS|||d33dafe531a74d2347c2d39939be5d1b|||PL|||Planet Labs climbs 7% ahead of Q3 results, with revenue estimates revised lower (PL:NYSE)
 2026-12-10T15:34:32+00:00|||PASS|||6fcbfbbee7ca44ea12a5bf3bc28cda4c|||USAR|||USA Rare Earth Sinks 13% in a Week as the Pentagon Reportedly Plans Waivers on Chinese Minerals. Time to Buy?
 2026-12-10T15:34:53+00:00|||PASS|||88c11c0255801ca04f0ea1d4a4537ba1|||CEG|||Oil services firm Constellation agrees merger with Foresea, eyeing US listing
+2026-12-10T15:44:46+00:00|||PASS|||ee0a693dc99c284613120084927e40ee|||MU|||Micron Stocks Rise 3.9% as CHIPS Act Limits Lift on $35.16 Billion Buyback
+2026-12-10T15:46:40+00:00|||PASS|||3af5d69fb5f204762e24d35ef9fc79d1|||IBM|||IBM Finally Puts a Price Tag on Its Quantum Computing Opportunity. It’s $30 Billion.
