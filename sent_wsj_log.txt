@@ -1,4 +1,3 @@
-2026-12-03T05:45:30+00:00|||SENT|||614ca5baf5fc6029ddde62faaa8c9ec5|||4||||||BHP, Lundin Approve $8.7 Billion Copper Project in Argentina|||必和必拓與Lundin批准阿根廷87億美元銅礦專案
 2026-12-03T06:45:29+00:00|||PASS|||f88f3d2f1af54af85c13f0287737b6ff|||3||||||Asia Stocks Get Tech Boost But Gains Look Fragile|||亞股受科技股提振走高，但漲勢顯得脆弱
 2026-12-03T06:45:29+00:00|||SENT|||4f679d42506143b63deb59d92c9b1cc7|||4||||||Australia Orders LNG Exporters Reserve Some Gas to Plug Shortages at Home|||澳洲下令液化天然氣出口商保留部分氣源，以填補國內供應缺口
 2026-12-03T07:45:30+00:00|||JUNK|||fce3c67b8b190c93ba07f9957f0dc102|||||||||European Stock Indexes Higher as Industrials, Banks Gain|||

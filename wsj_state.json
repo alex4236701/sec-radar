@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-10",
- "pending": []
+ "pending": [
+  {
+   "fp": "4ff0d5de95d39030a8f59963446f1868",
+   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+   "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-10T04:56:00+00:00",
+   "summary": "The mayor said the legislation, which is headed for a final vote next week, “will send a message to the entire country.”",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "AMZN"
+   ],
+   "ai": {
+    "id": 1,
+    "score": 4,
+    "dup": false,
+    "category": "政策",
+    "direction": "利空",
+    "zh": "曼達尼與紐約市議會就法案達成共識，恐顛覆亞馬遜配送業務",
+    "why": "紐約市法案下週最終表決，可能增加亞馬遜配送成本並引發他州跟進。",
+    "impact": "承壓：AMZN、電商與配送業者",
+    "tickers": [
+     "AMZN"
+    ]
+   }
+  }
+ ]
 }
