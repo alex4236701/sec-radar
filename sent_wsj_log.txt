@@ -1,8 +1,3 @@
-2026-12-03T01:45:30+00:00|||JUNK|||0108435335b66da5bd19b7d6e9746f7b|||||||||Oil Gains Amid Rising Middle East Tensions|||
-2026-12-03T01:45:30+00:00|||JUNK|||d1916c76417de7be5c1cb1ac9f93b667|||||||||Gold Stays Under Pressure From Firm Dollar, Higher Oil|||
-2026-12-03T01:45:30+00:00|||DUP|||0b8456eb3b7c6d91bd22014f511fbf93|||3|||NVDA|||Lutnick Says He Is Ready to Testify Publicly About Nvidia After Backlash|||盧特尼克表示願在遭反彈後就輝達議題公開作證
-2026-12-03T01:45:30+00:00|||PASS|||bdab9d0180d0005fe63c1104cfb0ab02|||3||||||Intervention Trigger Not Yet in Sight for Yen|||日圓干預觸發點尚未出現
-2026-12-03T01:45:30+00:00|||PASS|||3290bcd5f4aefa2acacc474d0544c927|||3||||||AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday|||AI 密碼學突破引發比特幣末日論擔憂
 2026-12-03T02:45:30+00:00|||JUNK|||a8b0c0c5c017c5ed6bd07012ad54f67d|||||||||Lutnick's Nvidia Briefing Plan Draws Fire | What's News for Dec. 2|||
 2026-12-03T02:45:30+00:00|||JUNK|||830c169b1ddc6c7d6f872ec4248df4e4|||||||||Asian Stocks Rise as Tech Rally Resumes|||
 2026-12-03T02:45:30+00:00|||PASS|||e894748e20366cb8accd3d614f44e729|||1||||||An Aspen Home Designed by the Architect Behind Neverland Ranch Asks $65 Million|||出自 Neverland 莊園建築師之手的亞斯本豪宅開價 6500 萬美元
@@ -801,3 +796,8 @@
 2026-12-10T00:45:28+00:00|||PASS|||c6f962ecec10b0b39290d334fc5929b5|||1-2||||||GOP Sen. Bill Cassidy Has No Regrets for Trying to Remove Trump|||
 2026-12-10T00:45:28+00:00|||PASS|||92a01e4b372556220114c12be429d83c|||1-2||||||Cesar Chavez Accused of Sexual Misconduct Involving Children|||
 2026-12-10T00:45:28+00:00|||SENT|||0f05a48a8a2d8008307217adf503dada|||4||||||Treasury Yield Curve Flashes Recession Warning|||美國公債殖利率曲線發出衰退警訊
+2026-12-10T01:45:31+00:00|||JUNK|||875f48417b0063d10d97289ee64ecb86|||||||||Treasury Yields Gain As U.S. Equities Rally|||
+2026-12-10T01:45:31+00:00|||PASS|||2bf101d5a804bc2918923463e2bacaa6|||3||||||Nikkei Rises 1.4%, Led by Chip Stocks|||日經指數上漲1.4%，晶片股領軍
+2026-12-10T01:45:31+00:00|||PASS|||6ac069c05342f4f06bd70431e3171ac8|||1-2||||||Ukraine's Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons|||
+2026-12-10T01:45:31+00:00|||DUP|||ff90371bb81e89543f8972d2e7458021|||4|||NVDA|||Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges|||輝達將黃仁勳薪酬降至1美元，並揭露新的法律挑戰
+2026-12-10T01:45:31+00:00|||PASS|||6883cdf7d39e53eb62d635f5312d1fda|||3||||||Too Early to Bet Against the Dollar|||現在押注美元走弱還太早
