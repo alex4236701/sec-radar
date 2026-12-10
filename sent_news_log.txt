@@ -1251,3 +1251,7 @@
 2026-12-10T16:31:46+00:00|||PASS|||0874569c66b1fe1e92bd911d256efd45|||GEV|||GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.
 2026-12-10T16:32:32+00:00|||PASS|||71a21ebd8b7063fbb37482e03a3af6e3|||AMZN|||Amazon.com (AMZN) Backs $10 Billion Raise To Speed 120 Satellite Launches
 2026-12-10T16:35:13+00:00|||PASS|||35d1bea7f6846fe2e28057f78d74aa2f|||QNT|||Quantinuum’s $14.6 Billion Price Tag On $29 Million Sales
+2026-12-10T17:31:50+00:00|||PASS|||b0914ca5d7be5f31b5a7ae3236f49daf|||GEV|||GE Vernova (GEV) Upgraded to Buy: What Does It Mean for the Stock?
+2026-12-10T17:32:03+00:00|||PASS|||2084056015f4af8a8f5cfd1a9d45a8be|||TSLA|||SpaceX Tried to Buy Tesla. If They Try Again, It Should Be the Other Way Around.
+2026-12-10T17:32:10+00:00|||SENT|||6daccbb782c5a9c80c2068ddd0d3b7ef|||NVDA|||Nvidia’s Private Investments Jumped From $8 Billion to $62 Billion in a Year|||Nvidia 的私人投資在一年內從 $8 Billion 躍升至 $62 Billion
+2026-12-10T17:34:10+00:00|||PASS|||729f59a3165057529e582274f47a7667|||SPCX|||SpaceX Tried to Buy Tesla. If They Try Again, It Should Be the Other Way Around.
