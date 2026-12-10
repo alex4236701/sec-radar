@@ -30,5 +30,13 @@
   "text": "Form 144 內部人預告賣股：Lightspeed Management Company, LLC（關係人），3,283 股（佔總股數 0.002%），約 $361,622",
   "ticker": "RBRK",
   "url": "https://www.sec.gov/Archives/edgar/data/1943896/000162828026078258/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-10",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：SUN ANTHONY（董事），26,000 股（佔總股數 0.016%），約 $1.25M",
+  "ticker": "CGNX",
+  "url": "https://www.sec.gov/Archives/edgar/data/851205/000119972326000008/xsl144X01/primary_doc.xml"
  }
 ]

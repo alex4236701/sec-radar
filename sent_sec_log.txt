@@ -1675,3 +1675,6 @@
 0001899771-26-000010|||2026-12-10|||SKIP|||RSKD|||4
 0001950047-26-012073|||2026-12-10|||SENT|||RSKD|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1851112/000195004726012073/xsl144X01/primary_doc.xml
 0001976408-26-001018|||2026-12-10|||SENT|||RSKD|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1851112/000197640826001018/xsl144X01/primary_doc.xml
+0001193125-26-492736|||2026-12-10|||SKIP|||TTMI|||4
+0001949846-26-000719|||2026-12-10|||SENT|||UMAC|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1956955/000194984626000719/xsl144X01/primary_doc.xml
+0001199723-26-000008|||2026-12-10|||DIGEST|||CGNX|||144 Form 144 內部人預告賣股：SUN ANTHONY（董事），26,000 股（佔總股數 0.016%），約 $1.25M|||https://www.sec.gov/Archives/edgar/data/851205/000119972326000008/xsl144X01/primary_doc.xml
