@@ -1230,3 +1230,17 @@
 2026-12-10T14:34:31+00:00|||PASS|||8e046d29080b2fcd14e327c25cc7568f|||VELO|||Velo3D Unveils Flow 8.0, Assure 4.0 and New Print Software to Help Aerospace, Defense and Energy Teams Run Fleets of Metal Printers
 2026-12-10T14:35:01+00:00|||PASS|||165aaf2fe00bc777405b85fa839b29ed|||CEG|||Offshore drillers Constellation and Foresea agree to merge
 2026-12-10T14:35:42+00:00|||SENT|||75fa82165d094ae2a4994ba246e7ca63|||HUM|||Humana rises as earnings outlook beats expectations, targets $42 in 2028 By Investing.com|||Humana 上漲，獲利展望優於預期，2028 年目標 $42
+2026-12-10T15:31:42+00:00|||SENT|||d36c76565b5f1d4f7c49203df96921a4|||META|||Meta’s Deal Is “Up to $27 Billion” Over 5 Years, Says a Nebius Executive. Bigger Than Microsoft’s|||Nebius 高層表示，Meta 的交易五年內「最高 $27 Billion」，規模大於 Microsoft 的
+2026-12-10T15:31:45+00:00|||PASS|||337aad0cbe09c35c0164ab490ed15d1e|||AAPL|||Apple Short Interest Climbs After Q4 Earnings
+2026-12-10T15:31:54+00:00|||SENT|||b8a52b6005141d7e4a9cae537d00d6f4|||NVDA|||Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen|||Nvidia 執行長黃仁勳將重返國會山莊，AI 晶片銷售調查持續擴大
+2026-12-10T15:32:04+00:00|||PASS|||06afe9a6d07feb79c095ccbd11002989|||INTC|||Verizon debuts Intel's Granite Rapids for 5G with Samsung
+2026-12-10T15:32:36+00:00|||PASS|||8c1973fbf4f0c8664dfa5d6065f288d8|||ASML|||ASML warns US China export curbs
+2026-12-10T15:32:38+00:00|||PASS|||a00ebae1cd4f8b6b7fc5beacd01409a8|||AMAT|||Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?
+2026-12-10T15:33:13+00:00|||PASS|||edfc389d3ceba5c781b8c919ff8213b8|||IFNNY|||Carborundum Universal to invest $141 million in silicon carbide wafer plant with Infineon
+2026-12-10T15:33:41+00:00|||SENT|||9002504700b8f21dde1e9f3e01f5f478|||IBM|||IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade|||IBM 展示其量子業務規模；預估十年內年營收潛力達 $30 Billion
+2026-12-10T15:34:01+00:00|||PASS|||773c49830a311392d72a647fe13ee1b4|||BB|||Why Investors Should Be Bullish Ahead Of BlackBerry’s Q3 Earnings (NYSE:BB)
+2026-12-10T15:34:20+00:00|||SENT|||051cd2592ed71a7ba3e09cd399f361f1|||SPCX|||SpaceX Denies Using Grain To Buy T-Mobile’s Airwaves — Calls AT&T’s Claim A ‘Laughable Conspiracy Theory’|||SpaceX 否認利用 Grain 購買 T-Mobile 的頻譜，稱 AT&T 的指控是「可笑的陰謀論」
+2026-12-10T15:34:25+00:00|||PASS|||2e9cf75cdaf9f1472d1b48f93b158e75|||PL|||Planet Labs Stock Surges Ahead of Q3 Earnings: What You Should Know
+2026-12-10T15:34:26+00:00|||PASS|||d33dafe531a74d2347c2d39939be5d1b|||PL|||Planet Labs climbs 7% ahead of Q3 results, with revenue estimates revised lower (PL:NYSE)
+2026-12-10T15:34:32+00:00|||PASS|||6fcbfbbee7ca44ea12a5bf3bc28cda4c|||USAR|||USA Rare Earth Sinks 13% in a Week as the Pentagon Reportedly Plans Waivers on Chinese Minerals. Time to Buy?
+2026-12-10T15:34:53+00:00|||PASS|||88c11c0255801ca04f0ea1d4a4537ba1|||CEG|||Oil services firm Constellation agrees merger with Foresea, eyeing US listing
