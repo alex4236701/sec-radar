@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-10",
- "pending": [
-  {
-   "fp": "c7002c8d4fafda3381b9899c3a210589",
-   "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
-   "url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=rss_Technology",
-   "time": "2026-12-10T03:00:00+00:00",
-   "summary": "Chinese tech-company executive Lydia Zhang said she spent a week in Silicon Valley in late November trying to figure out whether the idea would work.",
-   "section": "科技",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 1,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "利空",
-    "zh": "中國科技業者設法在美國取得輝達晶片以規避出口管制",
-    "why": "中國業者在矽谷尋找繞過出口管制的管道，輝達恐面臨更嚴格監管與合規風險。",
-    "impact": "輝達（NVDA）、AI 晶片供應鏈",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

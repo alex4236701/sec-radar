@@ -1,8 +1,3 @@
-2026-12-03T04:45:30+00:00|||JUNK|||7c5d75a8dea35297bec5f11643c4388b|||||||||Treasury, Eurozone Bond Yields Rise|||
-2026-12-03T04:45:30+00:00|||DUP|||d2431702d0094a2f33ed7ae797f122f7|||3|||NVDA|||U.S. Stocks Mixed as Nvidia, AI Rout Continues|||美股漲跌互見，輝達與AI類股賣壓持續
-2026-12-03T04:45:30+00:00|||DUP|||77efd61a83de1ca6fcdd6fa788b6d8d9|||3||||||Yen Treads Water as Markets Eye Possible Katayama-Bessent Call|||日圓持穩，市場關注片山與貝森特可能通話
-2026-12-03T04:45:30+00:00|||PASS|||f81c1adafa2482a52294de4fb526421a|||1-2||||||How John Kennedy Became the Senate's Most Feared Questioner|||
-2026-12-03T04:45:30+00:00|||PASS|||53aba16243865b6e984a26478cc4ca2c|||1-2||||||Appeals Court Allows Firing-Squad Execution of Fort Hood Shooter|||
 2026-12-03T05:45:30+00:00|||SENT|||614ca5baf5fc6029ddde62faaa8c9ec5|||4||||||BHP, Lundin Approve $8.7 Billion Copper Project in Argentina|||必和必拓與Lundin批准阿根廷87億美元銅礦專案
 2026-12-03T06:45:29+00:00|||PASS|||f88f3d2f1af54af85c13f0287737b6ff|||3||||||Asia Stocks Get Tech Boost But Gains Look Fragile|||亞股受科技股提振走高，但漲勢顯得脆弱
 2026-12-03T06:45:29+00:00|||SENT|||4f679d42506143b63deb59d92c9b1cc7|||4||||||Australia Orders LNG Exporters Reserve Some Gas to Plug Shortages at Home|||澳洲下令液化天然氣出口商保留部分氣源，以填補國內供應缺口
@@ -798,3 +793,5 @@
 2026-12-10T03:45:32+00:00|||PASS|||3794fd72494ebe96098123570d0a6664|||3||||||Saudi Arabia's Powerful Prince Stays in Shadows as Houthi Attacks Escalate|||胡塞武裝攻擊升級，沙烏地王儲保持低調不表態
 2026-12-10T03:45:32+00:00|||PASS|||e088dc340440baa8ea4359354e1eb3ab|||3||||||BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings|||日本央行恐不為短期日圓波動升息，一月升息仍有可能
 2026-12-10T03:45:32+00:00|||PASS|||abb4b9a055ea773e5b0093d2cfe90784|||3||||||Nomura Sees Kospi at 7500-8000 by 1H 2027, Views 10000 as Bull Case|||野村看南韓 Kospi 2027 上半年上看 7500 至 8000 點
+2026-12-10T04:45:29+00:00|||PASS|||81dc8b57fe8c832417a81f62481a3c8b|||3||||||Honda Motor Names New Chief|||本田宣布新執行長人選
+2026-12-10T04:45:29+00:00|||SENT|||c7002c8d4fafda3381b9899c3a210589|||4|||NVDA|||Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls|||中國科技業者設法在美國取得輝達晶片以規避出口管制
