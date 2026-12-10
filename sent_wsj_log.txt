@@ -1,15 +1,3 @@
-2026-12-03T17:45:31+00:00|||JUNK|||921b74c417a01aa3bf89fb6c5dda2244|||||||||U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto|||
-2026-12-03T17:45:31+00:00|||JUNK|||59a8bdef2330ea205422587d1fd94722|||||||||Opinion | AI Will Make Medical Bills Even Higher|||
-2026-12-03T17:45:31+00:00|||JUNK|||a88059eb63aaa46dfea21776d2d5cbb8|||||||||Opinion | A Strategy for Rebuilding Gaza|||
-2026-12-03T17:45:31+00:00|||DUP|||83fa82220ad5f2984b2ef0d9d208665a|||3||||||UniCredit Pushes for No-Confidence Votes on Commerzbank Executives|||裕信銀行推動對德國商業銀行管理層提出不信任投票
-2026-12-03T17:45:31+00:00|||PASS|||184826fe5d771a0a6a68c12afdc03c03|||1-2||||||EU Losses From 2026's Extreme Summer Weather Top $120 Billion, Study Says|||
-2026-12-03T17:45:31+00:00|||PASS|||3ec3703e5658ef7b3f67385a1a9f6b6a|||1-2||||||Canada's Carney Reveals Climate Plan Focused on Clean-Energy Incentives|||
-2026-12-03T17:45:31+00:00|||PASS|||f11b1fbc3a78b67d131390672ea840f2|||3||||||DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks|||DeepSeek 可能限制最強模型不再開源，理由是網路攻擊等風險
-2026-12-03T17:45:31+00:00|||PASS|||1679240d03aec4e3f8b484529d95757d|||1-2||||||Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base|||
-2026-12-03T17:45:31+00:00|||PASS|||68f35af6c888a67ea142a260a6986934|||3||||||Gold Climbs Amid Crypto Selloff|||加密貨幣重挫引發避險買盤，金價上漲逾 2%
-2026-12-03T17:45:31+00:00|||PASS|||beae0562d62957ddd0cb1b7546cc4901|||3||||||Rubio Told NATO Officials Russia Isn't Serious About Peace in Ukraine|||盧比歐向北約官員表示俄羅斯無意認真談和
-2026-12-03T17:45:31+00:00|||SENT|||db897608e9443f462e08a89f928ec1bb|||4||||||Biogen's Litifilimab Hits Goals in Phase 3 Cutaneous Lupus Erythematosus Study|||渤健 litifilimab 治療皮膚紅斑性狼瘡三期試驗達主要與所有次要終點
-2026-12-03T17:45:31+00:00|||SENT|||459cdb365019496558255922ba6d9b29|||4||||||Customs Cracks Down at the Border, Rattling U.S. Importers|||美國海關加強邊境查核，進口商成本與行政負擔增加
 2026-12-03T18:45:31+00:00|||DUP|||cf7d126de5a32b398c4384387672a27a|||3|||META|||EU Warns Meta Platforms Over Facebook, Instagram Scam Ads|||歐盟就臉書、Instagram 詐騙廣告向 Meta 發出警告
 2026-12-03T18:45:31+00:00|||PASS|||6bfa1a22c7dd3bbc0f38a4c8ab07a1d2|||1-2||||||Why the Oscars Are Taking a $60-Million Pay Cut to Go to YouTube|||
 2026-12-03T18:45:31+00:00|||PASS|||5f712adea8db5b0e3ec7a8abc4ffb6e8|||3||||||Moscow Threatens the West Over a Call the U.K. and France Say Didn't Happen|||莫斯科因英法稱不存在的通話向西方放話威脅
@@ -780,3 +768,7 @@
 2026-12-10T16:45:34+00:00|||PASS|||b416cc2b5d757003f2dcd468e82398cd|||3||||||Vanda Rebuffs Bausch Health's $454 Million Buyout Bid, Adopts Rights Plan|||Vanda拒絕Bausch Health每股7美元、4.54億美元的收購提議，並啟動股東權利計畫
 2026-12-10T16:45:34+00:00|||SENT|||d31e7d20ebd5d54d68291c0644fb36de|||4||||||Ubisoft Shares Jump After Tencent Pledges Over $450 Million for Assassin's Creed Maker|||騰訊承諾投入逾4.5億美元，育碧股價跳升
 2026-12-10T16:45:34+00:00|||SENT|||69a8487a317489f99c615321fc894d08|||4||||||Deflated Thune Drops Megabill Plan, Easing Path to Avoiding Shutdown|||圖恩放棄大型法案計畫，政府關門風險下降
+2026-12-10T17:45:37+00:00|||PASS|||81467df35437b144432b8bfdcf1f0c81|||1-2||||||Time to Scoop Up Losing Stocks | Markets A.M. for Dec. 10|||
+2026-12-10T17:45:37+00:00|||DUP|||213d86778e70229c1b6b144b1dad62e1|||3||||||Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike|||通膨與聯準會升息衝擊，美債殖利率曲線趨於平坦
+2026-12-10T17:45:37+00:00|||PASS|||87bb009d436b37aeb6430a35cf945bd2|||1-2||||||Kim Jong Un's Invisible Army: How North Korea Hacks the World|||
+2026-12-10T17:45:37+00:00|||DUP|||7e0488899844994364e8b152db2b0f7b|||4||||||The Fed Finalizes Bank Capital Rules Over Rare Dissent|||聯準會在罕見異議下定案銀行資本規則
