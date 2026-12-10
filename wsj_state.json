@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-10",
- "pending": []
+ "pending": [
+  {
+   "fp": "0d477587ca0ae10a4f894f193569ed04",
+   "title": "Ciena Raises Outlook as AI-Networking Demand Outpaces Supply",
+   "url": "https://www.wsj.com/business/ciena-raises-outlook-as-ai-networking-demand-outpaces-supply-d82a8105?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-10T17:44:00+00:00",
+   "summary": "The company now expects revenue of $8.4 billion to $8.8 billion in fiscal 2027 as it continues to benefit from accelerating demand for network infrastructure.",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "CIEN"
+   ],
+   "ai": {
+    "id": 2,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利多",
+    "zh": "Ciena 上調財測，AI 網路需求供不應求",
+    "why": "預期2027會計年度營收達84至88億美元，顯示AI網路基礎建設需求持續加速。",
+    "impact": "受惠：CIEN、光通訊與網通設備股",
+    "tickers": [
+     "CIEN"
+    ]
+   }
+  }
+ ]
 }
