@@ -1220,3 +1220,8 @@
 2026-12-10T07:32:11+00:00|||PASS|||f7205452885bfbc30fbb51074347d673|||TSM|||TSMC’s November sales jump 64% as AI chip demand remains strong (TSM:NYSE)
 2026-12-10T07:32:29+00:00|||SENT|||e846b5f5accfce5ac3d365ccda38a331|||SKHY|||China weighs NAND tech export curbs that could hit Samsung, SK Hynix|||中國評估 NAND 技術出口限制，可能衝擊 Samsung、SK Hynix
 2026-12-10T07:33:22+00:00|||PASS|||303f5ea7de785abc897efcac384c030e|||CRWV|||CoreWeave Stocks Rise 4.5% as $3 Billion Jane Street Deal Closes and Canaccord Starts at Buy
+2026-12-10T08:30:49+00:00|||PASS|||584241be4e79a04aa6845b4f526699fa|||UCTT|||Ultra Clean Holdings (UCTT) Stock May Be Trading At A Premium To Earnings
+2026-12-10T08:31:32+00:00|||PASS|||8cff2231c1c70bc479fae909670ceb55|||NVDA|||Nvidia Reveals Possible Violations of US Export Controls in 10-Q Filings
+2026-12-10T08:32:45+00:00|||PASS|||17f4a1336251fdbf7d9d6a5db93cde03|||TSM|||TSMC November Sales Jumps 64%, But Stock Keeps Sliding
+2026-12-10T08:32:56+00:00|||SENT|||76757f68b45813e011f52a1470ee2dba|||SKHY|||Taiwan weighs chip export curbs, raising risks for Samsung, SK Hynix|||台灣考慮實施晶片出口限制，Samsung、SK Hynix 風險升高
+2026-12-10T08:34:29+00:00|||SENT|||dd646e7c783d6b60a78f8efadf687e32|||SPCX|||Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% L|||Elon Musk 的 SpaceX 公布 $164 billion 超級電腦擴建計畫，承諾創造 7,000 個工作並最高達 40% 的 L…（標題被截斷）
