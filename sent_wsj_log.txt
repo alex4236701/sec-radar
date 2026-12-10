@@ -1,14 +1,3 @@
-2026-12-03T12:45:32+00:00|||JUNK|||11dba6362c45af403e8d979da0fb5b8d|||||||||Dollar Likely Nearing Peak But Further Gains Possible|||
-2026-12-03T12:45:32+00:00|||JUNK|||fd7a4f68ce399f88d69213255c2cfa90|||||||||These Apps Feed the Hunger for Human Connection Through Dining, Not Dating|||
-2026-12-03T12:45:32+00:00|||JUNK|||501a539af814c1489a532c44421da1d5|||||||||Dollar General Sales Rise as Company Lays Out 2027 Growth Plan|||
-2026-12-03T12:45:32+00:00|||PASS|||bd2176b2dc0960d37b6a5b4f7189e116|||3||||||Hormel Revenue Declines on Lower Commodity Meat Sales|||荷美爾因大宗肉品銷售下滑，營收衰退
-2026-12-03T12:45:32+00:00|||PASS|||9fa401c5b2cf76e241710e42eb5330a8|||1-2||||||How an Independent Book Publisher Uses Romantasy to Take On the Industry Heavyweights|||
-2026-12-03T12:45:32+00:00|||PASS|||f7d87d9beba31cd6f59490710530a8cb|||1-2||||||The Unexpected Afterlife of EV Batteries|||
-2026-12-03T12:45:32+00:00|||PASS|||8a1e4f609c01d40db214db611530a68e|||1-2||||||How Pascal Desroches Helped Reshape AT&T and Regain Its Credibility on Wall Street|||
-2026-12-03T12:45:32+00:00|||PASS|||ad125421dd134651ca2434385a1d8203|||3||||||Kroger Trims Sales Expectations on Sluggish Third-Quarter Growth|||克羅格因第三季成長疲弱，下調全年銷售預期
-2026-12-03T12:45:32+00:00|||PASS|||0db462fa429027a22bbe284c5d65ef76|||3||||||Victoria's Secret to Sunset 'Adore Me' Brand, Lifts Outlook as Loss Narrows|||維多利亞的秘密再度上調全年展望、虧損收窄，將結束Adore Me品牌
-2026-12-03T12:45:32+00:00|||DUP|||11723e1fce7ed765447bfb7261f82b80|||3|||NVDA|||The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings|||晨間風險報告：國會想藉黃仁勳聽證會主導輝達敘事
-2026-12-03T12:45:32+00:00|||SENT|||7df64bc6ba746c7f6897022272669b62|||4||||||Exxon Dials Up Diesel Production|||艾克森美孚提高柴油產量；伊朗在荷莫茲海峽擴大攻擊拖船
 2026-12-03T13:45:32+00:00|||JUNK|||16f79d5d9f4471614e34d02b58116aa5|||||||||Paris Hilton's Next Act: Building Her Own Hotel Empire|||
 2026-12-03T13:45:32+00:00|||JUNK|||3522f10a73504bf8ef605070a27ba513|||||||||Stock Futures Fall as Investors Focus on Huang Testimony, Cryptography Concerns|||
 2026-12-03T13:45:32+00:00|||PASS|||05b442447fc42303144d1c1a11981902|||3||||||Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong|||加拿大皇家銀行財報獲利成長並調高股息，資本維持穩健
@@ -786,3 +775,13 @@
 2026-12-10T11:45:33+00:00|||PASS|||837046728eeee49562b371974d339f69|||3||||||Nestlé Data Breached in Cyberattack|||雀巢遭網路攻擊，員工、消費者與合作夥伴資料外洩
 2026-12-10T11:45:33+00:00|||DUP|||406dff075ba469595cbe760053429639|||3||||||Nestle Data Breached in Cyberattack|||雀巢遭網路攻擊，資料外洩
 2026-12-10T11:45:33+00:00|||PASS|||e36a896f56bd4d3a8977f08e7b65e079|||1-2||||||'Tis the Season to Scoop Up Losing Stocks|||
+2026-12-10T12:45:41+00:00|||JUNK|||7ad0a38f2842f167ae7d3ef665fd7f9d|||||||||The Fed's New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10|||
+2026-12-10T12:45:41+00:00|||DUP|||653887608a0b679fcd736979cb429492|||3|||NVDA|||Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup|||輝達投資的 Nscale 因融資卡關，暫停為 Anthropic 興建的資料中心工程
+2026-12-10T12:45:41+00:00|||DUP|||604d1125d12ce7aa340420163a4b96d4|||3||||||Fed Attempts to Slow Inflation Without Upsetting the Job Market|||聯準會試圖在不傷及就業市場下壓低通膨
+2026-12-10T12:45:41+00:00|||DUP|||e95cc6e00ba586134c80da0e87c286b6|||3|||NVDA|||Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus|||輝達提交延遲的 10-Q，並發給財務長 1,500 萬美元留任獎金
+2026-12-10T12:45:41+00:00|||PASS|||c775a69ff376d9812d7feadabf166256|||1-2||||||Natalie Harp Returns to Center Stage in Trump's Fed Drama|||
+2026-12-10T12:45:41+00:00|||DUP|||4cb6c47430dabb8736f9c0e2b4e10ac3|||3|||AMZN|||New York Advances Bill to Regulate Amazon Deliveries|||紐約推進規範亞馬遜配送業務的法案
+2026-12-10T12:45:41+00:00|||PASS|||f0dda270b5ec6567636302d7124bd566|||1-2||||||LiveWire Files for Bankruptcy After Going Concern Warning|||
+2026-12-10T12:45:41+00:00|||PASS|||73dbf8d4f288aee65ef57e7576afe6a2|||3||||||The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI|||華倫將監管矛頭對準大型 AI 公司
+2026-12-10T12:45:41+00:00|||PASS|||0b0d5eb98e8815cc8942643a29fd0e77|||1-2||||||Dollarama Lifts Full-Year Canadian Outlook as Profit, Sales Rise|||
+2026-12-10T12:45:41+00:00|||SENT|||37448d5914c87d1f615c10e7fb8d960b|||4||||||Bristol Myers to Buy Halia Therapeutics for $1.8 Billion|||必治妥施貴寶以 18 億美元收購 Halia Therapeutics
