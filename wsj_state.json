@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-10",
- "pending": [
-  {
-   "fp": "80e751814fba595d1b15618bb69dc935",
-   "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
-   "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-10T18:46:50+00:00",
-   "summary": "Jensen Huang is set to tell a House committee that Nvidia is changing how it supplies products to large customers overseas.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 2,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "留意",
-    "zh": "輝達因黃愛麗醜聞全面改革海外業務",
-    "why": "黃仁勳將向眾議院委員會說明改變對海外大客戶的供貨方式，晶片走私調查持續擴大。",
-    "impact": "NVDA；晶片與AI供應鏈",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

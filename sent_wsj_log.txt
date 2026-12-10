@@ -1,8 +1,3 @@
-2026-12-03T20:45:40+00:00|||JUNK|||2c408a03ce9e8ed07db0da56f2e823ec|||||||||Crude Oil Settles Lower on Supply View|||
-2026-12-03T20:45:40+00:00|||PASS|||cb097fd1a268e6ff0cbd8dbcba828213|||1-2||||||Senate Committee Heaps Pressure on Swiss Banking Giant UBS Over Nazi Accounts|||
-2026-12-03T20:45:40+00:00|||PASS|||ad34a4813453eaa50b04455af91a15e8|||3||||||What Happens to U.S. Economy if AI Boom Goes Bust?|||若 AI 熱潮破滅，美國經濟會怎樣？
-2026-12-03T20:45:40+00:00|||SENT|||0f4c6b3ee0fe0a7ed74e1257f4c5ced2|||4||||||Treasury Yields Stabilize at High Levels|||公債殖利率在高檔穩住，市場等待11月就業報告與下週聯準會決策
-2026-12-03T20:45:40+00:00|||SENT|||963a47bc1ded3b1dc64158ceec8b51b3|||4||||||What the Bipartisan Permitting Overhaul Means for the Energy Economy|||兩黨許可審查改革法案過關，對能源經濟意味什麼
 2026-12-03T21:45:29+00:00|||JUNK|||4e47d6a4d325837de3e80d5de55de457|||||||||Natural Gas Gains 3% After Storage Report|||
 2026-12-03T21:45:29+00:00|||JUNK|||118f7598f4da780c10bedeb1097d5250|||||||||U.S. Stocks Mixed After Nvidia CEO's Senate Testimony|||
 2026-12-03T21:45:29+00:00|||PASS|||3c61c28f3719f3305b05fe72236d2fa0|||1-2||||||How Red Lobster's Marketing Boss Parlayed an Agency Gig Into the CMO Job|||
@@ -773,3 +768,7 @@
 2026-12-10T19:45:33+00:00|||PASS|||e85ba56b2b6f6ca91067859cc4b65c99|||3||||||Comex Gold Settles 1.43% Lower at $3722.20|||Comex黃金收跌1.43%至每盎司3722.20美元
 2026-12-10T19:45:33+00:00|||PASS|||b79d785f75670b85849bfa7e09135905|||1-2||||||Hollywood Presses Lawmakers for Federal Film Tax Credit|||
 2026-12-10T19:45:33+00:00|||NEWSDUP|||0d477587ca0ae10a4f894f193569ed04|||4|||CIEN|||Ciena Raises Outlook as AI-Networking Demand Outpaces Supply|||Ciena 上調財測，AI 網路需求供不應求
+2026-12-10T20:45:42+00:00|||PASS|||15890e8e7c480d0ab00912ce0ae33890|||3||||||Crude Oil Prices Expected to Ease in 2027|||原油價格預期2027年走緩，市場預期聯準會一月再升息
+2026-12-10T20:45:42+00:00|||PASS|||e0bee3b56737789658e7b2e797b804c2|||3||||||Focus on January Weather Lifts Natural Gas|||聚焦一月天候，天然氣期貨大漲8.9%
+2026-12-10T20:45:42+00:00|||SENT|||80e751814fba595d1b15618bb69dc935|||4|||NVDA|||Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal|||輝達因黃愛麗醜聞全面改革海外業務
+2026-12-10T20:45:42+00:00|||SENT|||81e92b2d115c2b84d3a630bb87012b4d|||4||||||Israeli Lawmakers Vote to Oust Netanyahu From Power|||以色列國會議員投票罷免總理納坦雅胡
