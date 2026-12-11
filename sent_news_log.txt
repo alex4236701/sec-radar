@@ -1265,3 +1265,10 @@
 2026-12-10T23:31:29+00:00|||SENT|||26a257ee15974914d2404ae7786de548|||NVDA|||Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee|||Nvidia 執行長 Huang 在向 House Intelligence Committee 提交的聲明中闡述全面出口管制
 2026-12-10T23:31:47+00:00|||PASS|||a43437048cf1c2e02dc29c09892e3a8f|||INTC|||Lutnick, Intel CEO Defend Trump’s Deal to Take $11 Billion Stake
 2026-12-10T23:34:28+00:00|||SENT|||3f79b180b57f1bc1ace6af6f0a96d5c2|||NRG|||NRG Energy (NRG) Discloses Customer Data Breach While Operations Remain Unaffected|||NRG Energy (NRG) 揭露客戶資料外洩，營運未受影響
+2026-12-11T00:32:16+00:00|||PASS|||1c609bdaa4e2dcdb421f974d14be237f|||TSLA|||Can Musk Earn $1T From Tesla Without a SpaceX Merger? - Tesla (NASDAQ:TSLA)
+2026-12-11T00:32:19+00:00|||PASS|||c942fed05215276d71464e66dcbd894a|||NVDA|||Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low
+2026-12-11T00:32:25+00:00|||PASS|||2bdd6de3dc82d86ed747b0e8f176d8d9|||ARM|||Acorn Computers co-founder Chris Curry ushered in the Arm processor
+2026-12-11T00:33:42+00:00|||PASS|||608a94ae61ac1bfe647832124685f7f9|||PLTR|||Thinking Machines Lab Strikes AI Partnership With Palantir
+2026-12-11T00:34:08+00:00|||PASS|||4688ab7fbf6447e996e59b9d50b7ec8b|||NET|||Their CEO Was ‘Worried’ About Bitcoin: Changpeng Zhao Mocks Cloudflare CEO as Major Outage Disrupts Internet Services
+2026-12-11T00:34:19+00:00|||PASS|||17ee936638bed8431d07555571386458|||RBRK|||Rubrik director Ravi Mhatre reports $424,556 stock sale By Investing.com
+2026-12-11T00:34:55+00:00|||PASS|||23985ee656eaab91c0a96c7e2d196058|||SPCX|||Can Musk Earn $1T From Tesla Without a SpaceX Merger? - Tesla (NASDAQ:TSLA)
