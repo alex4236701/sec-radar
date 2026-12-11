@@ -1317,3 +1317,11 @@
 2026-12-11T17:31:29+00:00|||PASS|||46ce5ea8fe73fb47a850b25dfd55369c|||AAPL|||Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027
 2026-12-11T18:31:56+00:00|||PASS|||db2fcfbc1e0f3f25fff1fc00bb3df1a7|||MSFT|||Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed
 2026-12-11T18:31:58+00:00|||PASS|||518f24b036bfe637ea40eb659ee5b18e|||AMZN|||Amazon Could Be a Big Winner as AI Cloud Rivals Face $515B Spending Cut, Says Investor Joseph Carlson
+2026-12-11T19:30:50+00:00|||PASS|||29bf52991225a2a82fd12f27ddd622f5|||MU|||Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck
+2026-12-11T19:31:28+00:00|||PASS|||a245ed2dcce19ce050bb03f382768dc9|||AMZN|||Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
+2026-12-11T19:32:20+00:00|||PASS|||c31dd567bdd60913216eed6033cc8e71|||ARM|||Computing legend Chris Curry passes away at 80 — British co-founder of Acorn Computers whose engineers would go on to develop the Arm architecture
+2026-12-11T19:32:24+00:00|||PASS|||9c4d126203e27d66e94d81bdcf7b236e|||TSM|||TSMC's $64B CapEx Bet: Growth Catalyst or Margin Risk?
+2026-12-11T19:33:10+00:00|||PASS|||3cb8997103149dce60f9ac4e7a956912|||CSCO|||Cisco Quietly Acquires AI Security Startup Crimson Ray in Fourth Deal Of 2026
+2026-12-11T19:33:26+00:00|||PASS|||acf4d141269773d0f3d4c57ba7a8539a|||ORCL|||Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck
+2026-12-11T19:33:29+00:00|||PASS|||36e10be9df53dcd89e47eadf552312f3|||NBIS|||Nebius Group N.V. Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Nebius Group N.V. (NBIS)
+2026-12-11T19:35:17+00:00|||PASS|||0f61049afe32c528545900dcf6578a56|||V|||Visa Just Posted Record Revenue. Here’s What $1,000 Invested 10 Years Ago Is Worth Today
