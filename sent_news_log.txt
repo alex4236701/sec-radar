@@ -1282,3 +1282,5 @@
 2026-12-11T05:33:26+00:00|||PASS|||40ed64d7d0e82651300746e561bccf5c|||SPCX|||Elon Musk Could Announce Tesla-SpaceX Merger By December: Report
 2026-12-11T06:32:03+00:00|||PASS|||7cda1940498d00d1a5c5db6bcc5cd706|||TSM|||Why Taiwan stocks fell 5% today as MediaTek and TSMC slid despite record sales
 2026-12-11T06:34:44+00:00|||PASS|||0cb92854b748cc986d442bd0cf8334cd|||ABBV|||VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan
+2026-12-11T08:31:54+00:00|||PASS|||60e268278651c433c70a10714ebf2e5f|||MSFT|||In Next 60 Days AI-Related Cyberattack Could Hit Critical Infrastructure, Microsoft's Brad Smith Warns: '
+2026-12-11T08:32:16+00:00|||SENT|||32d4542a08474c8a2d836e3dce717884|||NVDA|||Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap|||今日股市：Nasdaq 下跌；Nvidia 在 CEO 離任後下挫，財報即將公布
