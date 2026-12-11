@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-11",
- "pending": []
+ "pending": [
+  {
+   "fp": "a49dee4e183d4a4a4bdc0e16a0f107ba",
+   "title": "The Meta Executive Who Has to Make Zuckerberg's Huge AI Bets Add Up",
+   "url": "https://www.wsj.com/tech/susan-li-meta-8737f02e?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-11T17:19:00+00:00",
+   "summary": "Susan Li spent years building up the company’s free cash flow reserves. Now she’s facing a different balance sheet.",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "META"
+   ],
+   "ai": {
+    "id": 11,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "留意",
+    "zh": "Meta 財務長要讓祖克柏的鉅額 AI 押注算得過來",
+    "why": "Meta 自由現金流面臨 AI 巨額資本支出壓力，攸關 AI 投資能否獲利",
+    "impact": "META 及 AI 基礎建設供應鏈",
+    "tickers": [
+     "META"
+    ]
+   }
+  }
+ ]
 }

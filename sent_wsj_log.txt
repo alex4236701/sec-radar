@@ -1,13 +1,3 @@
-2026-12-04T17:45:29+00:00|||JUNK|||84ac76a2a682fdb5216235d71e578186|||||||||Hollywood Tapped Warren Buffett Whenever It Needed an Approachable Money Man|||
-2026-12-04T17:45:29+00:00|||JUNK|||e860651f5b1817a6818d0e0de2d512b8|||||||||U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide|||
-2026-12-04T17:45:29+00:00|||PASS|||3926decd28f889bea9718f844b726f9d|||1-2||||||These Parents Are 'Harry Potter' Fanatics—and an Embarrassment to Their Kids|||
-2026-12-04T17:45:29+00:00|||PASS|||c0382820c4cee289eca34a677008e93e|||1-2||||||These Parents Love 'Harry Potter.' Their Kids Think It's Lame.|||
-2026-12-04T17:45:29+00:00|||PASS|||d0610db15f50e9f70c565f88fd93d4cb|||3||||||Wave-Powered Buoys Aim to Move Data Centers Out to Sea|||海浪發電浮標構想，欲把資料中心搬到海上
-2026-12-04T17:45:29+00:00|||PASS|||9428bc7f7b974cfe5dfaad16a930bacf|||3||||||How One Walmart Executive Changed Card Fees Everywhere|||沃爾瑪高階主管如何改變全球信用卡手續費談判格局
-2026-12-04T17:45:29+00:00|||PASS|||13aa4c0d1e48c9eff43dc0cea756f816|||1-2||||||'Like the Walking Dead': Life After Iran's Bloody Crackdown|||
-2026-12-04T17:45:29+00:00|||PASS|||13832ec32db58089aa882cf2e79b485b|||3||||||Gold Futures Turn Positive as U.S. Jobs Data Hit Dollar, Yields|||美國就業數據意外疲弱，美元與殖利率走低，金價期貨翻升
-2026-12-04T17:45:29+00:00|||SENT|||369c239ef35f57e0efa4c1cfa1c3d1ce|||4||||||NYSE and Nasdaq Are About to Open Overnight. It's Only the Beginning.|||紐約證交所與那斯達克即將開通夜間交易時段，12月6日晚間起上路
-2026-12-04T17:45:29+00:00|||SENT|||31ba338b65a728a973db00a4e5bdad92|||4||||||Bitcoin Continues Slide on Mounting Encryption-Security Concerns|||加密貨幣加密安全疑慮升溫，比特幣續跌，創28個月新低
 2026-12-04T18:21:48+00:00|||PASS|||05a650cade27b2793b07fdd209a8b4be|||1-2||||||World Economic Forum Selects Christine Lagarde as Next Chair|||
 2026-12-04T18:21:48+00:00|||PASS|||680aff7be5e13c0b26e42fec9f8325e8|||1-2||||||I Tried to Beat My 'Super Age.' It Was a Reality Check.|||
 2026-12-04T18:21:48+00:00|||PASS|||93f20a21b0facf36eaf807724201deba|||1-2||||||Low-Flying Aircraft Enters Cuban Airspace, Drops Leaflets Calling for Freedom|||
@@ -792,3 +782,13 @@
 2026-12-11T16:45:40+00:00|||JUNK|||7d65cdb979f9537961c38d5c93e4a319|||||||||George Michael Rules Christmas. Don't Forget He Also Ruled Pop.|||
 2026-12-11T16:45:40+00:00|||PASS|||8921a7e5750b6ff5816dc9ccdd1832a4|||3||||||Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments|||Capital Power 同意被 Apollo 與 CPP Investments 以 98 億美元收購
 2026-12-11T16:45:40+00:00|||PASS|||9042d924d919e177b489e23dc3b6e300|||1-2||||||Appeals Court Won't Allow Pentagon Censure of Sen. Mark Kelly|||
+2026-12-11T17:45:36+00:00|||PASS|||f11b1fbc3a78b67d131390672ea840f2|||3||||||DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks|||DeepSeek 因遭受網路攻擊，恐限制最強大模型的開放
+2026-12-11T17:45:36+00:00|||PASS|||1a6a28016221863d7ae41bf0bd41960c|||3||||||Freedom Holding Charged With Defrauding Investors Through Brokerage Firm|||Freedom Holding 遭控透過券商業務詐欺投資人
+2026-12-11T17:45:36+00:00|||PASS|||a2ebd1f49e3ec672116681b3076e36f8|||3||||||Caught Between Trump and China, Japan Sets Big Uplift in Defense Spending|||夾在川普與中國之間，日本宣布大幅提高國防支出
+2026-12-11T17:45:36+00:00|||PASS|||e147be81831a9b5015687684be36fd33|||1-2||||||Caught Between Trump and China, Japan to Boost Defense Spending|||
+2026-12-11T17:45:36+00:00|||PASS|||f5d507c3ee7e292e8e72cc55e8af6100|||1-2||||||Netanyahu Confronts a Perilous Legal and Political Path as He Leaves Top Office|||
+2026-12-11T17:45:36+00:00|||PASS|||2bb220b470625c7aab88b7a694af0343|||1-2||||||Maxed Out Your Health Deductible? Here Are Seven Things to Do Before the Year Ends|||
+2026-12-11T17:45:36+00:00|||PASS|||860843b62fd754f3cb2cc9d1841fff4e|||1-2||||||Who are the "everywhere millionaires"? Watch Princeton economist Owen Zidar explain how people earning millions from mundane, private businesses are transforming the U.S. economy|||
+2026-12-11T17:45:36+00:00|||PASS|||72e2301d06bfd8403e226bb9cbce49a0|||1-2||||||How Boring Millionaires Have Transformed the U.S. Economy|||
+2026-12-11T17:45:36+00:00|||PASS|||b6c50c59081fa121a7c63d2115feac43|||1-2||||||Appeals Court Won't Allow Pentagon to Punish Sen. Mark Kelly Over Video|||
+2026-12-11T17:45:36+00:00|||PASS|||ace7f15fa9eac541ce57a4bf35ac14cc|||3||||||Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs|||迪士尼想續約基梅爾一年，但要求大砍成本
