@@ -1272,3 +1272,9 @@
 2026-12-11T00:34:08+00:00|||PASS|||4688ab7fbf6447e996e59b9d50b7ec8b|||NET|||Their CEO Was ‘Worried’ About Bitcoin: Changpeng Zhao Mocks Cloudflare CEO as Major Outage Disrupts Internet Services
 2026-12-11T00:34:19+00:00|||PASS|||17ee936638bed8431d07555571386458|||RBRK|||Rubrik director Ravi Mhatre reports $424,556 stock sale By Investing.com
 2026-12-11T00:34:55+00:00|||PASS|||23985ee656eaab91c0a96c7e2d196058|||SPCX|||Can Musk Earn $1T From Tesla Without a SpaceX Merger? - Tesla (NASDAQ:TSLA)
+2026-12-11T01:30:52+00:00|||PASS|||75ca2ae83864a724413dad9ffb2798c9|||ONDS|||Ondas Sential stock had a tough year, but its CEO touts its big revenue jump
+2026-12-11T01:31:27+00:00|||PASS|||db8e21af65e82e185f0936e62fc95ca5|||CIEN|||Ciena Corporation Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Ciena Corporation (CIEN)
+2026-12-11T01:31:51+00:00|||PASS|||482048d2f5fb39e3ee059a13afa04ba1|||AAPL|||Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.
+2026-12-11T01:31:53+00:00|||PASS|||1ec95e22b6ac6ff4d4233ef731e49120|||TSLA|||Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’
+2026-12-11T01:32:00+00:00|||PASS|||dad2756a30184f5b7db87014ea9d3ee9|||QCOM|||I've tested a pile of Snapdragon laptops this year, and Windows on Arm is finally what I'd tell a normal person to buy
+2026-12-11T01:33:46+00:00|||PASS|||7fbab6807fcf58467f354ec83f3cd9c1|||SPCX|||Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’
