@@ -1304,3 +1304,8 @@
 2026-12-11T14:31:50+00:00|||PASS|||8c008c4344965fb8d07f6295151ec2b3|||INTC|||Intel Stock And Two AI Chip Names Facing Export Control Pressure
 2026-12-11T14:33:23+00:00|||PASS|||dd70f0af11ae2f426400498db3859425|||NET|||Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday
 2026-12-11T14:33:46+00:00|||PASS|||df73112cf9341a85861ba0aef59ce937|||SPCX|||Forget SpaceX: Tesla Energy Wins From Colossus 3’s Potential $4 Billion Megapack Order
+2026-12-11T15:30:50+00:00|||PASS|||0e817dcdbea380c089af85e48551fc92|||MU|||‘Nobody Believes It’: Micron's Potential $130 Billion 'Rarely Seen' Buyback Could Drive 80% Stock Upside in 2 Years, Analyst Says
+2026-12-11T15:33:04+00:00|||PASS|||9d14b58097b565e72d7ec5c4b3586be2|||PANW|||Palo Alto Networks: Prisma AIRS 3.0 | 10 Hottest New Cybersecurity Products Launched In 2026
+2026-12-11T15:33:13+00:00|||PASS|||36561a319f3e30f5b152bbd4ff2c6d06|||NET|||Jefferies upgrades ’AI winner’ Cloudflare to Buy By Investing.com
+2026-12-11T15:33:41+00:00|||SENT|||aa38b60abaa71b264a72cd537d5cd1f7|||RKLB|||Rocket Lab urges FCC to approve Iridium deal, details satellite upgrade plans|||Rocket Lab 敦促 FCC 核准 Iridium 交易，並說明衛星升級計畫
+2026-12-11T15:34:38+00:00|||SENT|||b45e799766849b0f342e483b8e306aba|||ABBV|||International Biotechnology Trust’s Apogee agrees to AbbVie buyout|||International Biotechnology Trust 持有的 Apogee 同意被 AbbVie 收購
