@@ -2,27 +2,27 @@
  "heartbeat": "2026-12-11",
  "pending": [
   {
-   "fp": "a49dee4e183d4a4a4bdc0e16a0f107ba",
-   "title": "The Meta Executive Who Has to Make Zuckerberg's Huge AI Bets Add Up",
-   "url": "https://www.wsj.com/tech/susan-li-meta-8737f02e?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-11T17:19:00+00:00",
-   "summary": "Susan Li spent years building up the company’s free cash flow reserves. Now she’s facing a different balance sheet.",
-   "section": "商業",
+   "fp": "5440eba65287573227b71cf40641877e",
+   "title": "Lutnick Slams Bessent to Senators Ahead of Nvidia Hearing Next Week",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHRxaFFObTJwTUdLMzJKSDBqUDRZYnBBa1dHbUF2ODlaMm1qZ2t5dWhhUnZGX21MOXVFS2RQQXNSdk5oZ2JZQWZrY2Rycm5uc3lkUU5MNGU3MlctZjJBc0RtcVk5ckVLRDFqeGJFYjVsbEZ1eHZkR3A4alFoMFFFWHB6YXJSQW1PZ2ZmZHd2bll3ODBhMFBITzJNakhjeHZWTXJOMVZXVVlzUG1JTV85VWp1NGFPbkdFZXB0eWF2bTM?oc=5",
+   "time": "2026-12-11T18:18:00+00:00",
+   "summary": "",
+   "section": "政治",
    "exclusive": false,
    "tracked": [
-    "META"
+    "NVDA"
    ],
    "ai": {
-    "id": 11,
+    "id": 7,
     "score": 4,
     "dup": false,
-    "category": "公司",
+    "category": "政策",
     "direction": "留意",
-    "zh": "Meta 財務長要讓祖克柏的鉅額 AI 押注算得過來",
-    "why": "Meta 自由現金流面臨 AI 巨額資本支出壓力，攸關 AI 投資能否獲利",
-    "impact": "META 及 AI 基礎建設供應鏈",
+    "zh": "盧特尼克在參議員面前批評貝森特，輝達聽證下週登場",
+    "why": "財政部長與商務部長公開不和，輝達出口管制聽證前政策方向更不明朗",
+    "impact": "輝達、AI 晶片出口政策",
     "tickers": [
-     "META"
+     "NVDA"
     ]
    }
   }
