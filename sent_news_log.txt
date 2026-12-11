@@ -1309,3 +1309,7 @@
 2026-12-11T15:33:13+00:00|||PASS|||36561a319f3e30f5b152bbd4ff2c6d06|||NET|||Jefferies upgrades ’AI winner’ Cloudflare to Buy By Investing.com
 2026-12-11T15:33:41+00:00|||SENT|||aa38b60abaa71b264a72cd537d5cd1f7|||RKLB|||Rocket Lab urges FCC to approve Iridium deal, details satellite upgrade plans|||Rocket Lab 敦促 FCC 核准 Iridium 交易，並說明衛星升級計畫
 2026-12-11T15:34:38+00:00|||SENT|||b45e799766849b0f342e483b8e306aba|||ABBV|||International Biotechnology Trust’s Apogee agrees to AbbVie buyout|||International Biotechnology Trust 持有的 Apogee 同意被 AbbVie 收購
+2026-12-11T16:31:04+00:00|||SENT|||50a1910cc95a6a27699effa46b15035b|||VSH|||Vishay Intertechnology to form semiconductor joint venture with Kaynes Technology in India|||Vishay Intertechnology 將與 Kaynes Technology 在印度成立半導體合資公司
+2026-12-11T16:32:10+00:00|||PASS|||b6685fb4fa749178cf7a0d1141ced33b|||TSLA|||‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart
+2026-12-11T16:33:17+00:00|||PASS|||66ab71361d34cfda3ee3390ab8cc4695|||DELL|||Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA’s Testimony and a Taiwan Export Probe
+2026-12-11T16:34:03+00:00|||PASS|||b7cbd6e3efcb4d2a3e2791211d92dc28|||SPCX|||SpaceX-inspired heat pump startup raises $320M to cool data centers
