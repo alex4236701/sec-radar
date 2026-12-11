@@ -1,8 +1,3 @@
-2026-12-04T00:45:50+00:00|||JUNK|||c5c34ac5efb64f88735bf2b02b8c24a3|||||||||Gold Drops Amid Interest-Rate Headwinds|||
-2026-12-04T00:45:50+00:00|||JUNK|||95a4b14bfda160b10ca19b7b272843e7|||||||||Asian Stocks Rally Need Fundamentals Beyond Buybacks, Support Measures|||
-2026-12-04T00:45:50+00:00|||PASS|||367364f9a32886fc9c964bb59f404491|||3||||||See the Drone 'Hellscape' That Taiwan Hopes Will Stop China|||台灣押注無人機「地獄景象」防線，用空中、水下與水面無人機嚇阻中國
-2026-12-04T00:45:50+00:00|||PASS|||9633c312a35fdd1457bcf64355ecefbc|||1-2||||||San Francisco Sellers Are Underpricing Their Homes to Spark Bidding Wars|||
-2026-12-04T00:45:50+00:00|||PASS|||e8ac37a900bc5701dca89c8f9ad589d0|||1-2||||||Nikkei Rises 0.2%, Led by Chip Stocks|||
 2026-12-04T01:45:32+00:00|||PASS|||3175319d636c6b52c112afe51583398e|||1-2||||||Investors Seek Shelter in Housing Stocks|||
 2026-12-04T01:45:32+00:00|||PASS|||9efed42bb5ad55cfb26714f840e22223|||3||||||Yen's Danger Zone Seen at 162-163 Per Dollar|||日圓危險區間落在每美元162至163日圓
 2026-12-04T01:45:32+00:00|||PASS|||f568b2f3a6a27d990c54cba0a255dbb1|||1-2||||||The Gas Station Trap Near the Airport Is Drawing Crackdowns|||
@@ -775,3 +770,8 @@
 2026-12-10T23:45:33+00:00|||SENT|||36343eca3669aa23c590432506461eba|||4|||NVDA|||U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears|||通膨居高不下、輝達風波與AI融資疑慮，美股下滑
 2026-12-10T23:45:33+00:00|||SENT|||f9d23de2230034a6a58a28e10d1f6b1a|||5||||||U.S. Stocks Tumble on Fears Fed Might Break Bull Market|||美股重挫，市場擔心聯準會升息過頭終結牛市
 2026-12-10T23:45:33+00:00|||SENT|||5c12f4174dd907979f9487fb7ed85041|||4||||||Birkenstock's CEO Said the Shoe-Maker Is Too Popular. Its Shares Tanked 20%.|||勃肯鞋執行長稱品牌太受歡迎，股價重挫20%
+2026-12-11T00:45:35+00:00|||JUNK|||e1e88aa2879a535b41f2692e7b1d65f6|||||||||Opinion | AI's 'Three Mile Island' Is Coming in 2027|||
+2026-12-11T00:45:35+00:00|||PASS|||3be425f8e1d95141e2ea1603aa2bea04|||1-2||||||Can't Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt|||
+2026-12-11T00:45:35+00:00|||PASS|||ce91ac07ef7b4f3777d93b58df7f9144|||3||||||BAE Systems to Service U.K. Typhoon Fleet Under New $5 Billion Contract|||BAE 系統取得英國颱風戰機機隊維修新合約，價值 50 億美元
+2026-12-11T00:45:35+00:00|||SENT|||9de23fa93ec7a84148b929d76a34f76d|||4||||||Fintech Company Plaid Plans Long-Awaited IPO Next Year|||金融科技公司 Plaid 計劃明年進行期待已久的 IPO，估值可能達 150 億美元以上
+2026-12-11T00:45:35+00:00|||SENT|||ab54afc142caec7aeb4683eae71e3d0f|||4||||||Nikkei Falls 3.3%, Dragged by Chip-Related Stocks|||日經指數下跌 3.3%，晶片相關股拖累
