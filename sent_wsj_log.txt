@@ -1,7 +1,3 @@
-2026-12-04T23:45:30+00:00|||JUNK|||7bf3dcf0321522541771b099ce66bfca|||||||||Working Out the Ideal Time to Retire Ignites a Reader Debate|||
-2026-12-04T23:45:30+00:00|||JUNK|||3382a83fbcf115944393b1a2261394f1|||||||||Opinion | Congress Can Make a Deal on Tariffs|||
-2026-12-04T23:45:30+00:00|||SENT|||a03423b3d252e5585de3ce33cf991add|||5|||NVDA|||Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls|||輝達因內部控制存在重大缺失，延後提交季報
-2026-12-04T23:45:30+00:00|||SENT|||f7ae3cdf7ba5ba809ed578a87bd2fa52|||4||||||F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat|||F-16 戰機在伊朗附近墜毀，飛行員由無人艇救起
 2026-12-05T00:45:31+00:00|||JUNK|||ba4956e046b87288380895b158e7805d|||||||||Treasury Yields Rise for Week Despite Jobs-Related Decline|||
 2026-12-05T00:45:31+00:00|||PASS|||0f5731ab98dd57b7d4835de0d4f95fbe|||1-2||||||The Business Coaches Who Help Startups Go Bust With Dignity|||
 2026-12-05T01:21:39+00:00|||JUNK|||1104f3dcde8e1f10d407acd9be42483c|||||||||The Literary World Is in Denial About AI|||
@@ -799,3 +795,6 @@
 2026-12-11T22:45:31+00:00|||JUNK|||89a618b148dc6c96724f0ea28ce2fb4c|||||||||Opinion | The Permitting Law Upgrades Older Resources|||
 2026-12-11T22:45:31+00:00|||PASS|||39f7d3638777f02f97cb8cfee0f967a4|||3||||||The Senate Is Still Trying to Avoid a Government Shutdown|||參議院仍在設法避免政府關門
 2026-12-11T22:45:31+00:00|||NEWSDUP|||27ba574a182b43bb86f5446596e9f5e8|||4|||LLY|||Eli Lilly's GLP-1 Pill Wins Approval for Type 2 Diabetes|||禮來口服GLP-1藥丸獲准用於第二型糖尿病
+2026-12-11T23:45:37+00:00|||PASS|||7654192c71068f8a7c8c02aa94b75990|||3||||||Wall Street's AI Revival Is Running on Fumes|||華爾街的AI行情後繼無力
+2026-12-11T23:45:37+00:00|||PASS|||eb5bc47875327b5dd100aaa1e9132140|||1-2||||||The WSJ Dollar Index Rises 0.46% This Week to 99.96|||
+2026-12-11T23:45:37+00:00|||PASS|||489529ac31d8be23abe745e5de811bc8|||3||||||Senate Back on Track to Pass Bill Averting Shutdown|||參議院重回軌道，將通過避免政府關門的法案

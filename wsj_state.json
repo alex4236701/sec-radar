@@ -1,4 +1,32 @@
 {
  "heartbeat": "2026-12-12",
- "pending": []
+ "pending": [
+  {
+   "fp": "08aa5e3630941cbf231e62b4300ce032",
+   "title": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology",
+   "time": "2026-12-11T23:30:00+00:00",
+   "summary": "Executives acknowledged poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with the launch of a new model.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "MSFT",
+    "NVDA"
+   ],
+   "ai": {
+    "id": 4,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "OpenAI財務顯示新模型發表對其成長至關重要",
+    "why": "GPT-6.2 Astra反應不佳，成長押注新模型，AI需求前景生變",
+    "impact": "受影響：微軟、輝達、AI基礎建設相關股",
+    "tickers": [
+     "MSFT",
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }
