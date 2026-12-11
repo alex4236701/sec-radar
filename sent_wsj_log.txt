@@ -1,9 +1,3 @@
-2026-12-04T02:45:29+00:00|||PASS|||3a74f1ed306250aba7015471c56706e5|||1-2||||||The 48 Hours When Iran's Future Hung in the Balance|||
-2026-12-04T02:45:29+00:00|||PASS|||5a8cb6cc531328aad03de79fec1c26c9|||3||||||Impact of Any Yen Intervention Could Be Short-Lived|||任何日圓干預的影響恐怕只是短暫
-2026-12-04T02:45:29+00:00|||PASS|||096fc21a88a3db330e4a2c8b3eb951ba|||1-2||||||Trump's Iron Grip on the GOP Is Weakening on Capitol Hill|||
-2026-12-04T02:45:29+00:00|||PASS|||888c37b79c9d4589ffc04ea95d8c3a82|||3||||||Oil Muted as Positive Supply Signs Vie With War Risks|||油價波動收斂：供給充裕訊號對上中東戰爭風險
-2026-12-04T02:45:29+00:00|||PASS|||bcfa766f5c98cd8e7d7d92d7a6f733d0|||3||||||Buffett Kept Activists at Bay. Now Berkshire's Board Is Bracing for New Threats.|||巴菲特擋住的激進股東，波克夏董事會現在要防新威脅
-2026-12-04T02:45:29+00:00|||SENT|||c8989c8e2bb7cbbfce18bc9b4fde5c56|||4||||||OpenAI Trails Internal Targets in Year-End Push to Increase Revenue|||OpenAI 年底衝刺營收落後內部目標
 2026-12-04T03:45:30+00:00|||JUNK|||028ffed00f9109dbeb9f6d06f4b56d03|||||||||Asian Stocks Fall as Investors Weigh Nvidia Testimony|||
 2026-12-04T03:45:30+00:00|||PASS|||0338aaeb92cdfa5b599b636c5569d641|||3||||||Reversing Yen Weakness Hinges on Japan's Own Policy Moves|||日圓貶勢要翻轉，取決於日本自身政策動作
 2026-12-04T03:45:30+00:00|||PASS|||2515fa135e4b9d62ff4a57565657e849|||1-2||||||JGB Yields Rise Ahead of U.S. Jobs Data|||
@@ -776,3 +770,11 @@
 2026-12-11T01:45:29+00:00|||PASS|||25f4e0ca8ab569949e542c674daec792|||1-2||||||Behind the Risky World of 'Looksmaxxing' Is a 20-Year-Old Facing Criminal Charges|||
 2026-12-11T01:45:29+00:00|||PASS|||fb5fd04975d52cf858fbdf64f1e7f017|||1-2||||||Exclusive | The Bitter Feud Among Top Trump Appointees That Gripped Mike Waltz's U.N. Outpost|||
 2026-12-11T01:45:29+00:00|||SENT|||1caf02f89e5e2b13d58d13a6fe060ca4|||4||||||Japan Might Tap Fed Facility to Defend Yen|||日本可能動用聯準會FIMA附買回機制護日圓
+2026-12-11T02:45:32+00:00|||JUNK|||247896fd52ee3e07073f487bbd805857|||||||||Gold Falls on Further Rate Hike Expectations|||
+2026-12-11T02:45:32+00:00|||JUNK|||ed83f5b7dc03981e4dbd82b057a935c5|||||||||'Timberlake' Revisits Pop Star Drama as Music Documentaries Boom|||
+2026-12-11T02:45:32+00:00|||JUNK|||cf49f4aba80ecab4587f2a7770211639|||||||||Oil Declines; Robust Supply Expectations Likely Offset Mideast Conflict|||
+2026-12-11T02:45:32+00:00|||PASS|||18dc6c91f1847546955a714797225646|||1-2||||||Is This America's Worst Gig? $900 to Catch 40,000 Chickens a Week|||
+2026-12-11T02:45:32+00:00|||PASS|||63c9870414f9f63eca509ac5fc32dfa7|||3|||AMZN|||Mamdani Fired the Opening Salvo in Confronting Amazon. Others Are Set to Follow.|||曼達尼對亞馬遜開第一槍，其他進步派領袖預計跟進
+2026-12-11T02:45:32+00:00|||DUP|||409af9ad3776a941e99fa97a8d882dc7|||3||||||Asian Markets Slide as Tech Selloff, Fed Concerns Weigh|||科技股賣壓與聯準會疑慮拖累，亞洲股市下滑
+2026-12-11T02:45:32+00:00|||PASS|||3c2731bc0a31240e16b0674a73a4bb9b|||3||||||Yen Hovers Above 161 as Katayama Reiterates FX Stance|||日圓在161附近盤整，財務大臣片山重申將適時干預
+2026-12-11T02:45:32+00:00|||SENT|||70011caa18264625d33a77cf6499fa65|||4||||||The Warning Signs Flashing Red About America's Unprecedented Bet on AI|||警訊閃紅：美國史無前例的AI押注出現壓力跡象
