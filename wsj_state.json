@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-11",
- "pending": []
+ "pending": [
+  {
+   "fp": "b0ddde42e7806dccd9d19dc1380dacf0",
+   "title": "What Past CEO Scandals Say About Nvidia's Future",
+   "url": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
+   "time": "2026-12-11T10:30:00+00:00",
+   "summary": "History suggests that corporate governance changes are paramount to successful recovery.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 5,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "留意",
+    "zh": "過往執行長醜聞對輝達未來的啟示",
+    "why": "歷史顯示公司治理改革是復原關鍵，攸關輝達後續走勢。",
+    "impact": "輝達及AI晶片供應鏈",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }

@@ -1,10 +1,3 @@
-2026-12-04T10:45:34+00:00|||JUNK|||fe4f1143b34c385602ab3cd67b22df37|||||||||Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report|||
-2026-12-04T10:45:34+00:00|||JUNK|||1b34fd7e349c4dad8fbe193e7e5b1f3a|||||||||Stock Market Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Jobs Report|||
-2026-12-04T10:45:34+00:00|||PASS|||3dadbf9c7d840bc461dd777efa76767a|||1-2||||||Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says|||
-2026-12-04T10:45:34+00:00|||PASS|||8de31ba5c81aa1b614f2fdf23156b2d7|||3||||||Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD|||經合組織：AI熱潮擴散，明年全球經濟將加速成長
-2026-12-04T10:45:34+00:00|||PASS|||897dd3319fa2916dace03e417d837549|||1-2||||||Eurozone Retail Sales Rise Despite Cost-Of-Living Concerns|||
-2026-12-04T10:45:34+00:00|||PASS|||8facf15ff04416edf8ba6ce26b767f24|||3||||||Blockbuster IPOs Threaten to Flood the Market With Stock|||大型IPO接連登場，恐以大量新股供給衝擊市場
-2026-12-04T10:45:34+00:00|||PASS|||6097857e4f9be7955c2fc7a93c85072d|||1-2||||||They Are 'Harry Potter' Fanatics—and a Complete Embarrassment to Their Kids|||
 2026-12-04T11:45:29+00:00|||DUP|||b771aec0251c79dce3b13e96ba98c4dc|||4|||NVDA|||Nvidia's Board Has Put Itself in the Worst of All Worlds|||輝達董事會把自己推入最糟處境
 2026-12-04T11:45:29+00:00|||PASS|||20cd537619c9742ffa79eeabddf0673f|||1-2||||||The Booming Economy Doesn't Benefit All Americans|||
 2026-12-04T11:45:29+00:00|||PASS|||c54daecdff8621cd29d909366b8fc9c2|||1-2||||||Potato Chips Are Trouncing Microchips. Don't Overpay.|||
@@ -786,3 +779,9 @@
 2026-12-11T09:45:33+00:00|||PASS|||3ada65230bc6fa72f3a6bc2060c042ef|||3||||||Treasury's Bessent, Japan Finance Minister Katayama Discuss Yen Outlook|||美國財長貝森特與日本財務大臣片山討論日圓前景
 2026-12-11T09:45:33+00:00|||PASS|||c9034904355aff3aff3ec0833aa54726|||1-2||||||Nasdaq Futures Down as Stock Market Selloff Set to Continue|||
 2026-12-11T09:45:33+00:00|||PASS|||c78283d43d878ec1e07f82dd8e924344|||1-2||||||Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff|||
+2026-12-11T10:45:33+00:00|||JUNK|||ed1f6039a901d4539352e8a731853f3d|||||||||Stock Market News Today: Broad Selloff Reverberates Around the World|||
+2026-12-11T10:45:33+00:00|||PASS|||b070248c3b3d5d43e7ad21d558e2a865|||3||||||German 10-Year Bund Yield Slips to Four-Month Low Amid Stock Selloff|||股市下挫之際，德國10年期公債殖利率跌至四個月低點
+2026-12-11T10:45:33+00:00|||PASS|||204b2efc9d7459262aab881ae97a9103|||1-2||||||Victoria's Secret Shutting Down Adore Me Business to Focus on Core Brands|||
+2026-12-11T10:45:33+00:00|||PASS|||001efa141ce24f96c527d6860e7943d3|||1-2||||||A DJ in the Bathtub, Champagne in the Sink: My Night at the 'Bathroom Ball'|||
+2026-12-11T10:45:33+00:00|||PASS|||5931afefe91048c36ad3613d7e653cb2|||3||||||Dollar Appears Overbought But Hard to Pick Peak|||美元看似超買，但高點難判斷
+2026-12-11T10:45:33+00:00|||PASS|||8b573ba71043b95c191cbe7318d27eb4|||1-2||||||Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise|||
