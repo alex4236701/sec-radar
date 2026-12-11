@@ -1299,3 +1299,8 @@
 2026-12-11T13:34:18+00:00|||PASS|||5e7a69307825149f572479e198b04bd3|||RKLB|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
 2026-12-11T13:34:22+00:00|||PASS|||4588e465480b40da3e4124144ece9416|||VSAT|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
 2026-12-11T13:35:05+00:00|||PASS|||7b2bf3754fde3d58609332f19b57ca44|||LLY|||Niroda debuts with $195M to rival Vertex and Lilly in non-opioid pain space
+2026-12-11T14:31:25+00:00|||PASS|||89d368c6ee479b60997a64743e26180c|||AMZN|||How Amazon Could Benefit From Rivals’ $515B AI Spending Cut - Amazon.com (NASDAQ:AMZN)
+2026-12-11T14:31:47+00:00|||PASS|||2e08663eae1d72c63eeea629c5c3bbb6|||INTC|||Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
+2026-12-11T14:31:50+00:00|||PASS|||8c008c4344965fb8d07f6295151ec2b3|||INTC|||Intel Stock And Two AI Chip Names Facing Export Control Pressure
+2026-12-11T14:33:23+00:00|||PASS|||dd70f0af11ae2f426400498db3859425|||NET|||Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday
+2026-12-11T14:33:46+00:00|||PASS|||df73112cf9341a85861ba0aef59ce937|||SPCX|||Forget SpaceX: Tesla Energy Wins From Colossus 3’s Potential $4 Billion Megapack Order
