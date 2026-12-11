@@ -1,30 +1,4 @@
 {
- "heartbeat": "2026-12-11",
- "pending": [
-  {
-   "fp": "27ba574a182b43bb86f5446596e9f5e8",
-   "title": "Eli Lilly's GLP-1 Pill Wins Approval for Type 2 Diabetes",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU1iMFJYdTRDZC1iLWNwNlhuWVNGV0FuOEhtS2w5LVlOeW1WWEVRMVVtaWZmZUJ5a2ZsQjhOZGM2U1lsOUF4anJXNG16aUo1YTNIUlBfZzUxdngxVUdSUDVPOU15NlNJSlJHa0E2amNrWVpIU1ZIdTNpbVR3dHd5N1lLRVdkQUU1emRZbk5qRGJoR1E0aElVV295SzVoVm8?oc=5",
-   "time": "2026-12-11T21:08:00+00:00",
-   "summary": "",
-   "section": "健康醫藥",
-   "exclusive": false,
-   "tracked": [
-    "LLY"
-   ],
-   "ai": {
-    "id": 3,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利多",
-    "zh": "禮來口服GLP-1藥丸獲准用於第二型糖尿病",
-    "why": "口服減重／糖尿病藥獲批，打開更大市場，對禮來營收成長是實質利多。",
-    "impact": "受惠：禮來；承壓：諾和諾德等注射型GLP-1競爭者",
-    "tickers": [
-     "LLY"
-    ]
-   }
-  }
- ]
+ "heartbeat": "2026-12-12",
+ "pending": []
 }
