@@ -1278,3 +1278,6 @@
 2026-12-11T10:33:46+00:00|||SENT|||e3496d8f920e1b48f226b297cdbd27eb|||VRNS|||Verition Urges Varonis Board to Reassess $49.75 Proofpoint Acquisition|||Verition 敦促 Varonis 董事會重新評估 $49.75 的 Proofpoint 收購案
 2026-12-11T10:34:14+00:00|||PASS|||90b0ebb6a501eedf48333482c786b7e5|||SPCX|||As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy
 2026-12-11T10:34:57+00:00|||PASS|||22d8992d99d8cbf41b85e155dc9d32f4|||COIN|||Nestlé Hackers Demand $80M in Bitcoin by Christmas — Four Times Ransom Coinbase Refused
+2026-12-11T11:32:28+00:00|||PASS|||63e1d1fc96c6dd118612f07e159af14a|||TSLA|||Tesla’s Driver-Assistance Technology Receives 52% Support in European Survey Ahead of Potential EU Approval Vote
+2026-12-11T11:32:50+00:00|||PASS|||e1c8bb194462d00381f69f20355598b1|||AMAT|||Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears
+2026-12-11T11:35:12+00:00|||PASS|||160625fe34c47c6885bd69167f9e829e|||V|||Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief
