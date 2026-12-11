@@ -1286,3 +1286,16 @@
 2026-12-11T12:33:23+00:00|||PASS|||6fb1fa6e5eb69928805bfb01420c57ba|||ORCL|||Buying Oracle? Watch Its Nearly $29 Billion Cash Gap
 2026-12-11T12:33:37+00:00|||PASS|||27f32076e72df46c1e4eee22e6215c93|||IBM|||IBM, AWS sign five-year strategic collaboration to help enterprises scale AI across APAC
 2026-12-11T12:34:08+00:00|||PASS|||5faa87a78abf859619de3b8514f173ed|||SPCX|||Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse
+2026-12-11T13:32:31+00:00|||PASS|||27d812936d43241eb5dc671af91bf0b5|||TSLA|||Tesla Trades at 164x Forward Earnings, SpaceX at 45x. No Wonder the Merger Died
+2026-12-11T13:32:31+00:00|||PASS|||8b4fd44d6190497053190a8447d4bd89|||TSLA|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
+2026-12-11T13:32:33+00:00|||PASS|||38ea727f9d5148ecfdfdead2cbc2cdae|||TSLA|||Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse
+2026-12-11T13:32:41+00:00|||PASS|||1f0443ee0a9bc2ce46a6bc63a4536141|||INTC|||Intel-Arc-Pro-B70-Xe2-Core-Architecture
+2026-12-11T13:32:42+00:00|||PASS|||6d3dfbde2644d4840af761d18bf397e7|||TSM|||Taiwan Semiconductor's November sales show AI spending continues, Wedbush says (TSM:NYSE)
+2026-12-11T13:33:34+00:00|||PASS|||ef11518cbfa221da74b1b6c7687e2302|||CRWV|||CoreWeave (CRWV) And The $45 Billion Data Center Pause Shaking AI Funding
+2026-12-11T13:33:52+00:00|||PASS|||a5f49101bed4a6d8f906fd0c7c3e7ff7|||OKTA|||Okta For AI Agents | 10 Hottest New Cybersecurity Products Launched In 2026
+2026-12-11T13:34:14+00:00|||PASS|||7feea85d8750d5aa806cd2dbd711e939|||SPCX|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
+2026-12-11T13:34:15+00:00|||PASS|||d51ca9c00a2e7fd7a0ff1e4a45bc727b|||SPCX|||Arizona Officials Approve SpaceX Data Center. Will It Consume Tesla's Megapack Output?
+2026-12-11T13:34:16+00:00|||PASS|||cd23ac7a4e958d8eb25e38406120428d|||SPCX|||SpaceX says Arizona county approves supercomputer campus
+2026-12-11T13:34:18+00:00|||PASS|||5e7a69307825149f572479e198b04bd3|||RKLB|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
+2026-12-11T13:34:22+00:00|||PASS|||4588e465480b40da3e4124144ece9416|||VSAT|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
+2026-12-11T13:35:05+00:00|||PASS|||7b2bf3754fde3d58609332f19b57ca44|||LLY|||Niroda debuts with $195M to rival Vertex and Lilly in non-opioid pain space
