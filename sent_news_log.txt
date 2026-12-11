@@ -1314,3 +1314,4 @@
 2026-12-11T16:33:17+00:00|||PASS|||66ab71361d34cfda3ee3390ab8cc4695|||DELL|||Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA’s Testimony and a Taiwan Export Probe
 2026-12-11T16:34:03+00:00|||PASS|||b7cbd6e3efcb4d2a3e2791211d92dc28|||SPCX|||SpaceX-inspired heat pump startup raises $320M to cool data centers
 2026-12-11T16:58:42+00:00|||SENT|||1c443e822f2be9b4abfdceb8dd54d391|||COIN|||Washington court says Coinbase staking is not a security, tosses $4 million state fine|||華盛頓法院裁定 Coinbase 質押服務不是證券，撤銷 $4 million 州政府罰款
+2026-12-11T17:31:29+00:00|||PASS|||46ce5ea8fe73fb47a850b25dfd55369c|||AAPL|||Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027
