@@ -1278,3 +1278,5 @@
 2026-12-11T04:31:47+00:00|||PASS|||f12cdde72721c99f763236ca582c99f9|||NVDA|||Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street
 2026-12-11T04:32:13+00:00|||PASS|||bc8c68b6e90ccfe3bf9cf17c09bf132b|||TSM|||TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks
 2026-12-11T04:34:05+00:00|||PASS|||6ad42592b08b3c88402360b3710622b2|||SPCX|||TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks
+2026-12-11T05:30:45+00:00|||PASS|||b754c0a83b27e3949abb00b0dbbd746c|||GOOGL|||'Broke This Promise': Google Engineer Quits After 14 Years Over Abandoned Pledge on AI Weapons Ban
+2026-12-11T05:33:26+00:00|||PASS|||40ed64d7d0e82651300746e561bccf5c|||SPCX|||Elon Musk Could Announce Tesla-SpaceX Merger By December: Report
