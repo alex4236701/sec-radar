@@ -1,6 +1,3 @@
-2026-12-04T21:45:29+00:00|||JUNK|||214325a86dc5cdb5003a4167f5ddaa4a|||||||||Oil Futures Extend Losses on Supply Outlook|||
-2026-12-04T21:45:29+00:00|||PASS|||f4e52ee45c32a5d14023dcf0f4c5d87d|||1-2||||||Retailers Want to Sell More Hanukkah Gifts. They Need to Stop Making Mistakes.|||
-2026-12-04T21:45:29+00:00|||SENT|||63eaa0a3b4681b97a07e3877d98a15b2|||4|||NVDA|||Nvidia Shares Lead Renewed Slide in Tech Shares|||輝達領跌，科技股再度走弱
 2026-12-04T22:45:30+00:00|||JUNK|||472716994d70196da7cc9ba5d700f471|||||||||Opinion | Putin Needs an Endgame. Let's Give Him One|||
 2026-12-04T22:45:30+00:00|||JUNK|||0e4054e043082bd715c6be78f8932ef1|||||||||Opinion | The Spanish Right Wins, and Francisco Franco Is Still Dead|||
 2026-12-04T22:45:30+00:00|||JUNK|||8cf5e650d0d6b7c09da8f1556b9aed90|||||||||Opinion | A Lesson in Digital Fool's Gold|||
@@ -804,3 +801,7 @@
 2026-12-11T21:24:22+00:00|||JUNK|||51ca63e28dc80393a276cd4c20a8e4e5|||||||||Opinion | Angels on the Tarmac at O'Hare|||
 2026-12-11T21:24:22+00:00|||PASS|||5a0cec36cf6ed0ea6244c877a5a52f58|||3||||||Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization|||川普將卡住沙烏地核能協議，要求沙國先與以色列關係正常化
 2026-12-11T21:24:22+00:00|||PASS|||ae0a1aa6f595e74cb3b9d987ff43a277|||3|||AMZN|||What Mamdani's Amazon Bill Means for America's Largest Company—and Its Customers|||曼達尼的亞馬遜法案：配送員保護法恐讓消費者買單
+2026-12-11T21:45:32+00:00|||JUNK|||02238cb6a32bbb995f93c88aa49474f2|||||||||U.S. Stocks Mixed as Major Indexes Slide for the Week|||
+2026-12-11T21:45:32+00:00|||JUNK|||f4e1f652cd971311d1d1c9426ce1b50e|||||||||Stocks Stabilize After Big Drop|||
+2026-12-11T21:45:32+00:00|||PASS|||b6a6d3b94e1ebe76cef958f320d056e9|||1-2||||||Treasury Yields Bounce Back Up as Stocks Recover|||
+2026-12-11T21:45:32+00:00|||NEWSDUP|||82c8155449c03e9f6f720f1ad7c7737d|||4|||MSFT,NVDA|||OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push|||OpenAI 在年底衝營收之際推出新模型 GPT-6.3 Astra
