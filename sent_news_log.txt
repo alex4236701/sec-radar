@@ -1,33 +1,4 @@
 @@HEARTBEAT|||2026-12-11|||2026-10-21T13:41:10+00:00
-2026-11-27T21:29:07+00:00|||SENT|||e6a2e7b8d9acf7df34d7506fd70a1602|||GOOGL|||Wallonia orders Google to stop work on a data centre building in Belgium|||Wallonia 下令 Google 停止比利時資料中心建築工程
-2026-11-27T21:29:14+00:00|||SENT|||1002e4cbebf53b5705dd5520344f926e|||GOOGL|||What Does Alphabet (GOOGL) Need To Prove After The Air Force Cloud Breach?|||空軍雲端遭入侵後，Alphabet (GOOGL) 需要證明什麼？
-2026-11-27T21:29:17+00:00|||PASS|||73264c2b730be53ab27e3ebb636cfa55|||GOOGL|||8 Days After a Takeover Driver Spun Into a Miami Waymo, a Police Cruiser Got Shoved Into Another One. Its Passenger Went to the Hospital
-2026-11-27T21:29:22+00:00|||PASS|||04e016eddd5cf210a0bc45047c20919c|||TTMI|||TTM (TTMI) Moves to Buy: Rationale Behind the Upgrade
-2026-11-27T21:29:24+00:00|||PASS|||c1e54a7ed4dbf80713e84a20dacbdd0f|||TTMI|||Dan Loeb's Third Point Dumps $533 Million Warner Bros. Stake - TTM Technologies (NASDAQ:TTMI), Sysco (NYS
-2026-11-27T21:29:40+00:00|||PASS|||0d2719ccda9919e7a3639032712666aa|||COHR|||Coherent Targets $250 Million in Quarterly PhotonLink Sales. Can Capacity Keep Up?
-2026-11-27T21:29:45+00:00|||PASS|||aa87237ad790f78713f7febe3c16fcce|||GEV|||GE Vernova’s Backlog Reached $197 Billion. Can It Turn Orders Into Earnings?
-2026-11-27T21:29:53+00:00|||PASS|||8ac6aba464039340e98a5121ca7d466f|||MSFT|||Microsoft After The Selloff: A 24x P/E With A $47 Billion Customer (NASDAQ:MSFT)
-2026-11-27T21:29:54+00:00|||PASS|||c5b814d03b79d08b6d91546f75db1d54|||MSFT|||Near-Equal ~$664B–$678B Backlogs: Why Oracle’s AI Concentration Risk Differs From Microsoft’s
-2026-11-27T21:29:57+00:00|||PASS|||3c4c4a67ac609a65d0d2e7a9be46d36c|||AMZN|||Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill?
-2026-11-27T21:30:00+00:00|||PASS|||efeda201756697a33e6ca40d03ea014d|||META|||Will Meta’s $17 Billion Settlement Actually Protect Teens? New Study Raises Doubts
-2026-11-27T21:30:04+00:00|||PASS|||a8266f314e7daa987f538ed30fae0c43|||AAPL|||Chile's antitrust authority seeks $80 million Apple fine over iOS
-2026-11-27T21:30:06+00:00|||PASS|||6cb276c5c7951e4a40cf6612f7233a50|||TSLA|||Tesla Needs Over $20 Billion In Operating Profit To Earn Its Share Price (NASDAQ:TSLA)
-2026-11-27T21:30:09+00:00|||PASS|||1107648959693af790bccbf12d89dc61|||TSLA|||Tesla Faces Crucial Dec. 15 EU Vote on Self-Driving Tech After Months of Regulatory Delays: Here’s What E
-2026-11-27T21:30:10+00:00|||PASS|||3d08ec6ac5907db395054c23b3378199|||NVDA|||Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back
-2026-11-27T21:30:12+00:00|||PASS|||697329f9ab6ceaaa2e481849ff56991e|||NVDA|||Nvidia halts sales to SE Asia, SpaceX surges on Musk's share promise
-2026-11-27T21:30:30+00:00|||SENT|||674e55b8e177dc44686b6ba224485ba5|||SKHY|||SK hynix doubles daily buyback orders as shares slide|||SK hynix 在股價下滑之際將每日庫藏股買進委託加倍
-2026-11-27T21:31:38+00:00|||PASS|||d13ce60a9c518cb3a9e742cc02003c9f|||ADI|||ADI Foundation and Hashed Global Management Limited Collaborate on Two-Way Market Access in the AMEA Region
-2026-11-27T21:31:51+00:00|||SENT|||8e9748a37c815452db68814dee2f5de2|||CRWV|||CoreWeave Eyes $4.5B Loan, but Bankruptcy Odds Rise to 21% on Prediction Markets|||CoreWeave 尋求 $4.5B 貸款，預測市場上的破產機率升至 21%
-2026-11-27T21:32:00+00:00|||PASS|||d71efbfd3847ef288db024e97a1bcfa3|||PLTR|||Poland Signs $300 Million Palantir Deal to Use AI for Defense
-2026-11-27T21:32:02+00:00|||PASS|||0649a40abc5c0d89bb79d5518fdc0308|||PLTR|||Poland signs contract with Palantir worth $300 mln over 5 years
-2026-11-27T21:32:06+00:00|||PASS|||a871a753795328aa2c5df6b1f6f83a3c|||CRM|||Salesforce, Snowflake, Four Security Software Leaders Headline Barrage Of Tech Earnings
-2026-11-27T21:32:08+00:00|||PASS|||f860d9371fe1e989a1c8fe6b364ae8e8|||SNOW|||Salesforce, Snowflake, Four Security Software Leaders Headline Barrage Of Tech Earnings
-2026-11-27T21:32:17+00:00|||PASS|||d5bf32188483be37ae211a1f1c54d47b|||ZS|||CrowdStrike: The $44B Zscaler Merger Unlocks An Agentic AI Powerhouse (NASDAQ:CRWD)
-2026-11-27T21:32:23+00:00|||PASS|||78eecd28ccea3dd2348e9be4dce51a09|||RBRK|||Next Week's Big Earnings: DG, RBRK, DOCU And More
-2026-11-27T21:32:44+00:00|||PASS|||992b3037581830722dc7523cbc23299e|||RKLB|||Rocket Lab sets Electron launch record with Synspective mission
-2026-11-27T21:33:10+00:00|||PASS|||d82c22d7397b6e82d81545e56fef1c0c|||CEG|||Form 8K Constellation Acquisition Corp I Class A For: 27 November
-2026-11-27T21:33:31+00:00|||PASS|||f1cf0f0efa996eaf1f782f6e4e662d66|||LLY|||Prediction: Eli Lilly’s $92 Billion Revenue Outlook Could Be Just the Beginning
-2026-11-27T21:33:45+00:00|||PASS|||c64173eddf6c64e674c39a7eb2db7a34|||WM|||Recycling Hack from an Expert That Will Change Your Waste Management
 2026-11-28T03:26:27+00:00|||PASS|||6cbce9cff0b74976f1419ce43d9a3ba0|||AMKR|||Amkor Technology (AMKR) Stock May Trade At A Discount To Its Earnings Power
 2026-11-28T03:26:49+00:00|||PASS|||81a83d0b077ea8dfc516c97c969ac9dc|||FCEL|||FuelCell Energy Inc. stock rises Friday, outperforms market
 2026-11-28T03:27:00+00:00|||PASS|||4b99c8fc23ab05c724201337b091044a|||META|||Meta whistleblower Wynn-Williams wants Britain's NDA ban to cover old deals
@@ -1329,3 +1300,11 @@
 2026-12-11T20:31:16+00:00|||PASS|||c07d311ad210a33f2034912fb71b77c0|||AAPL|||Today in Apple history: iPhone factory deaths spark Pegatron investigation
 2026-12-11T20:31:20+00:00|||PASS|||ec72033abd916a39254c92da4554d8cc|||NVDA|||Nvidia Stock Hits a 2026 Low as Nearly $2.8 Trillion Vanishes Since October
 2026-12-11T20:31:59+00:00|||PASS|||6265f5193059b88c4e3917cebd6c39ac|||WDC|||Harsh: Western Digital’s CFO Says Memory Makers Exploited the Shortage. So Where Does That Leave Micron and Sandisk?
+2026-12-11T21:31:26+00:00|||PASS|||621cc1080cb467cdce3216a2a430ec5f|||WOLF|||Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip
+2026-12-11T21:32:13+00:00|||PASS|||f1aba09d9de928f70bfa6a09bb976aef|||TSLA|||Watch Tesla Merger Deal Made No Sense for SpaceX: Chanos
+2026-12-11T21:32:15+00:00|||PASS|||ba774c8e61252d0e52e7df126ff2f9b3|||NVDA|||Nvidia faces $45 billion warning from AI boom
+2026-12-11T21:33:33+00:00|||PASS|||983a7a3916e1cb992fcbc592a5a95252|||NET|||Jefferies upgrades ’AI winner’ Cloudflare to Buy
+2026-12-11T21:33:55+00:00|||PASS|||67e426ce31a17a6643d29036f52f19f6|||SPCX|||Watch Tesla Merger Deal Made No Sense for SpaceX: Chanos
+2026-12-11T21:34:42+00:00|||PASS|||d794578c957892e0ad0572a24684cf3b|||HOOD|||Week’s Best: Robinhood Debuts New Service for Wealthy Investors
+2026-12-11T21:34:48+00:00|||SENT|||1fa1bbbb00fcac107b39103f6035d5ee|||LLY|||Eli Lilly’s GLP-1 Pill Wins Approval for Type 2 Diabetes|||Eli Lilly 的 GLP-1 口服藥獲准用於第二型糖尿病
+2026-12-11T21:35:01+00:00|||PASS|||ec8d271646b7aff44cd646451317a180|||CVS|||CVS Health marks one year of collaboration with Ronald McDonald House with holiday celebration for Dallas families
