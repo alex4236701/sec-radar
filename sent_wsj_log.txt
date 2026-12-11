@@ -1,13 +1,3 @@
-2026-12-04T13:45:30+00:00|||JUNK|||39f887211a67edc58bea878d51eaf230|||||||||Business Deals, Mergers and Acquisitions - Latest News and Analysis|||
-2026-12-04T13:45:30+00:00|||JUNK|||25fed85fbe77275d81ef858940b82d1b|||||||||Jobs Report Today: U.S. Lost 6,000 Jobs in November; OpenAI Slowdown Sparks Tech Slide|||
-2026-12-04T13:45:30+00:00|||JUNK|||7df72b0bc26ea59d7a52601cc04ac9b6|||||||||Stock Futures Mostly Lower as Tech Jitters Return|||
-2026-12-04T13:45:30+00:00|||PASS|||9398d29d19d2a7fc8a127f607c0647ef|||3|||ADI|||Analog Devices Profit, Revenue Rise but Forecast Is Mixed|||亞德諾半導體獲利營收成長，但財測好壞參半
-2026-12-04T13:45:30+00:00|||PASS|||41bbe7be413c520173921a5b448f15c3|||1-2||||||The Morning Risk Report: 'I Needed to Be More Careful,' Huang Tells Senators|||
-2026-12-04T13:45:30+00:00|||PASS|||653a20a0af13240ddb8e2cdfed1832eb|||3||||||DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack|||DoorDash 表示客戶資料遭 AI 輔助的網路攻擊外洩
-2026-12-04T13:45:30+00:00|||PASS|||a86b9962b0e95ad56c3896a67058d694|||1-2||||||Explosion at Russian Nuclear-Research Facility Kills Five|||
-2026-12-04T13:45:30+00:00|||PASS|||be2a52bd0d878c4ed7dee9572960c47a|||1-2||||||How to Give Travel-Themed Gifts Like the Pros|||
-2026-12-04T13:45:30+00:00|||PASS|||8044c326292808ec629046889796ef6d|||1-2||||||The U.S. lost 6,000 jobs in November, the Labor Department said, falling far short of expectations|||
-2026-12-04T13:45:30+00:00|||SENT|||400420967d13293e52eb548d2ea65873|||5||||||Job Market Stalled in November, With U.S. Losing 6,000 Jobs|||美國 11 月非農就業減少 6,000 人，遠低於預期
 2026-12-04T14:45:29+00:00|||JUNK|||521a1494ceda7e939da00952256de214|||||||||Stock Market Today: OpenAI Slowdown Sparks Tech Slide, Yields Slip After Jobs Report|||
 2026-12-04T14:45:29+00:00|||JUNK|||1b99ffb2df42689164f72851371b3020|||||||||Treasury Yields Fall as U.S. Sheds Jobs|||
 2026-12-04T14:45:29+00:00|||JUNK|||4d4104bb4ca1c3a881c06cbc5ae28ced|||||||||U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss|||
@@ -793,3 +783,13 @@
 2026-12-11T12:45:33+00:00|||DUP|||61c773b648d5f1537a42695723d783b6|||4|||IBM|||IBM Offers Investors a Business Case for Quantum Computing|||IBM向投資人說明量子運算的商業價值
 2026-12-11T12:45:33+00:00|||PASS|||8a4c250215ee4c63025535931bd037cf|||1-2|||AMZN|||New York's Challenge to Amazon May Serve as a Model for Other Cities|||
 2026-12-11T12:45:33+00:00|||DUP|||ae12392fc215912cf35c0d4476d6cfa5|||3|||NVDA|||The Morning Risk Report: Nvidia Reworks Overseas Business After Scandal|||晨間風險報告：輝達醜聞後重整海外業務
+2026-12-11T13:45:34+00:00|||JUNK|||b3dc765b2d76f7cf77856217012b9ce9|||||||||Stock Market Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout|||
+2026-12-11T13:45:34+00:00|||PASS|||898561eedfe9d6563d0557225c6bf7d3|||3||||||U.K. Economy Stalls Despite AI Momentum|||英國經濟停滯，儘管AI動能強勁
+2026-12-11T13:45:34+00:00|||PASS|||797cfd661025e35496855f1c27958405|||1-2||||||Elon Musk Building a 64-Foot Wall Around His Data Center to Stop the Noise|||
+2026-12-11T13:45:34+00:00|||PASS|||98d8fba029ff3c9b5f6c4aa8e8a2c8f0|||1-2||||||How a Giant Bathroom Became London's Most Coveted Holiday Invite|||
+2026-12-11T13:45:34+00:00|||PASS|||0bcba7aba4b8ff78722df5be7818fb1f|||3||||||Here's One Place Where Data Centers Are Lowering Residents' Electric Bills|||印第安納州資料中心計畫降低居民電費，川普政府視為全國範本
+2026-12-11T13:45:34+00:00|||PASS|||aa3d86fa437f1feacc0bd480f290fcf5|||3||||||Dollar's Strength Looks Stretched, Upcoming Fed Remarks Are Key|||美元強勢顯得過度延伸，聯準會談話成關鍵
+2026-12-11T13:45:34+00:00|||DUP|||edb9dcf42b43b88a3f0c921fb8955176|||3||||||Stock Futures Steady as Investors Catch Breath After Thursday Selloff|||美股期貨持平，投資人在週四重挫後喘息
+2026-12-11T13:45:34+00:00|||PASS|||73db7c46df848f72be81cea2e11e80b5|||1-2||||||The Travel Stats Frequent Fliers Would Love to Forget|||
+2026-12-11T13:45:34+00:00|||PASS|||ed26189d09e01c9295689a59040cae24|||1-2||||||Novo Nordisk Chair Steps Down from Role Overseeing Foundation|||
+2026-12-11T13:45:34+00:00|||PASS|||7ec1d10f59f932c5f6dc8ba7ecccc586|||3||||||Exclusive | A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean|||獨家：波浪發電資料中心將漂浮於太平洋
