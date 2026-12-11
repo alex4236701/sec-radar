@@ -1278,3 +1278,8 @@
 2026-12-11T01:31:53+00:00|||PASS|||1ec95e22b6ac6ff4d4233ef731e49120|||TSLA|||Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’
 2026-12-11T01:32:00+00:00|||PASS|||dad2756a30184f5b7db87014ea9d3ee9|||QCOM|||I've tested a pile of Snapdragon laptops this year, and Windows on Arm is finally what I'd tell a normal person to buy
 2026-12-11T01:33:46+00:00|||PASS|||7fbab6807fcf58467f354ec83f3cd9c1|||SPCX|||Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’
+2026-12-11T02:31:30+00:00|||PASS|||d6d3751b20cef39fb8390dd4e4e7a5af|||TSLA|||Musk's SpaceX And Tesla End Merger Talks
+2026-12-11T02:33:26+00:00|||PASS|||eaa2caf418640ac6b29cf68e5a4c8216|||RBRK|||Rubrik director Ravi Mhatre reports $424,556 stock sale
+2026-12-11T02:33:47+00:00|||PASS|||3f09995105eda7a909a49983859927aa|||SPCX|||Musk's SpaceX And Tesla End Merger Talks
+2026-12-11T02:34:14+00:00|||PASS|||e85bc233688204b820522651cefaf202|||ETN|||Biff Poggi, Ben Eaton Jr. call out college football’s $70M buyout culture, keyboard critics | BIFF
+2026-12-11T02:35:06+00:00|||PASS|||586c821dc8d69c1418f4524abfed022c|||CVS|||New CEO Appointment Could Be A Game Changer For CVS Group (LSE:CVSG)
