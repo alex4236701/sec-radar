@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "date": "2026-12-10",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Morris John Christopher（高階主管），319 股（佔總股數 0.000%），約 $167,342",
+  "ticker": "STX",
+  "url": "https://www.sec.gov/Archives/edgar/data/1137789/000198827126000017/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-10",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Romano Gianluca（高階主管），825 股（佔總股數 0.000%），約 $432,710",
+  "ticker": "STX",
+  "url": "https://www.sec.gov/Archives/edgar/data/1137789/000176465026000016/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-10",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：MOSLEY WILLIAM D（高階主管、董事），1,315 股（佔總股數 0.001%），約 $689,748",
+  "ticker": "STX",
+  "url": "https://www.sec.gov/Archives/edgar/data/1137789/000138839026000018/xsl144X01/primary_doc.xml"
+ }
+]
