@@ -1,7 +1,3 @@
-2026-12-04T11:45:29+00:00|||DUP|||b771aec0251c79dce3b13e96ba98c4dc|||4|||NVDA|||Nvidia's Board Has Put Itself in the Worst of All Worlds|||輝達董事會把自己推入最糟處境
-2026-12-04T11:45:29+00:00|||PASS|||20cd537619c9742ffa79eeabddf0673f|||1-2||||||The Booming Economy Doesn't Benefit All Americans|||
-2026-12-04T11:45:29+00:00|||PASS|||c54daecdff8621cd29d909366b8fc9c2|||1-2||||||Potato Chips Are Trouncing Microchips. Don't Overpay.|||
-2026-12-04T11:45:29+00:00|||DUP|||d3bd79afd5ecca14a42196e0aaf6ee95|||4|||NVDA|||Huang's Senate Hearing Was Bad. Lutnick's Might Be Worse.|||黃仁勳參議院聽證很糟，盧特尼克的可能更糟
 2026-12-04T12:45:39+00:00|||JUNK|||6b9ed192b523ed0916c0b057712575c6|||||||||The New Side-Hustle for College Football Stars: Airbnb Host|||
 2026-12-04T12:45:39+00:00|||JUNK|||548ea841dad1260493664acc6d4e5a2f|||||||||Dollar Could Rise Further if Fed Signals Back-To-Back Hikes|||
 2026-12-04T12:45:39+00:00|||PASS|||93fe40b8925ee935d65acd3dc370d348|||1-2||||||Seven Favorite Leadership Quotes From Warren Buffett|||
@@ -785,3 +781,13 @@
 2026-12-11T10:45:33+00:00|||PASS|||001efa141ce24f96c527d6860e7943d3|||1-2||||||A DJ in the Bathtub, Champagne in the Sink: My Night at the 'Bathroom Ball'|||
 2026-12-11T10:45:33+00:00|||PASS|||5931afefe91048c36ad3613d7e653cb2|||3||||||Dollar Appears Overbought But Hard to Pick Peak|||美元看似超買，但高點難判斷
 2026-12-11T10:45:33+00:00|||PASS|||8b573ba71043b95c191cbe7318d27eb4|||1-2||||||Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise|||
+2026-12-11T11:45:29+00:00|||PASS|||cb097fd1a268e6ff0cbd8dbcba828213|||1-2||||||Senate Committee Heaps Pressure on Swiss Banking Giant UBS Over Nazi Accounts|||
+2026-12-11T11:45:29+00:00|||PASS|||729adac58fe6b3dffbcaa49a9f241c8c|||1-2||||||The Art of 'Scaling Good Judgment'|||
+2026-12-11T11:45:29+00:00|||PASS|||1b28ec31e02caad9d9223ad8fd14a45d|||1-2||||||The Newest Social-Media Side Hustle: Attacking Big Brands in Undisclosed Ads|||
+2026-12-11T11:45:29+00:00|||PASS|||5b5a43b985024bee2909a7ba70fd43f2|||3||||||Dollar's Fortunes Could Abruptly Change Into Year End|||美元走勢可能在年底前突然轉向
+2026-12-11T11:45:29+00:00|||PASS|||7046a8760a9cad93e48c0c4bdf58a655|||3||||||Chinese Companies' Confidence in EU Declines, Business Group Says|||中企對歐盟信心下滑，七成認為商業環境更政治化
+2026-12-11T11:45:29+00:00|||PASS|||8053aa0e9add755167e8365520b38a9f|||3||||||Alarm Bells are Ringing in the AI Ecosystem|||AI 生態系警報響起
+2026-12-11T11:45:29+00:00|||PASS|||402176e8108ad370ad5233b6887479bc|||1-2||||||The CEO Is a Total Dork. That's Good.|||
+2026-12-11T11:45:29+00:00|||PASS|||03b996674419e73f1c4f6470620b3351|||1-2||||||Daily Use of AI For Work Is Limited, OECD Survey Finds|||
+2026-12-11T11:45:29+00:00|||SENT|||b0ddde42e7806dccd9d19dc1380dacf0|||4|||NVDA|||What Past CEO Scandals Say About Nvidia's Future|||過往執行長醜聞對輝達未來的啟示
+2026-12-11T11:45:29+00:00|||SENT|||fa33931d122226b950986d5c36b8df7a|||4||||||The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears|||AI 熱潮撞牆：利率上升、專案停擺與債務疑慮升溫
