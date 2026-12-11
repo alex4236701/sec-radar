@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-11|||2026-10-21T13:41:10+00:00
-2026-11-27T09:57:25+00:00|||PASS|||4587840cb41925883263af1c6ceb195f|||GEV|||GE Vernova (GEV) Faces a Delivery Test as Its Backlog Reaches $197 Billion
-2026-11-27T09:57:33+00:00|||PASS|||ba359268420c6f9d078118fa15a2dea0|||AMZN|||Amazon , Walmart Battle for $124 Billion Holiday Shopping Market
-2026-11-27T09:57:36+00:00|||PASS|||016aa9f542034121670fd86b196ac285|||META|||Japan's JERA in talks with Anthropic, Meta on AI data centers
-2026-11-27T09:57:37+00:00|||PASS|||d0af905b2b8772a90f7d58117782e2e0|||META|||Japan’s Jera in talks with Anthropic, Meta, Amazon on data centers- Nikkei
-2026-11-27T09:57:44+00:00|||SENT|||dd3f651b6c7497afd951d4be320deaed|||TSLA|||Tesla plans to acquire German manufacturing systems group EMAG|||Tesla 計劃收購德國製造系統集團 EMAG
-2026-11-27T09:57:47+00:00|||PASS|||4f9263d066398dc18c1f5989660e385e|||TSLA|||US Could Ban China-Linked Connected Cars as Bipartisan Push Gathers Steam: What It Means for Tesla, Ford and GM
-2026-11-27T09:57:54+00:00|||PASS|||cba8733db7981b2de0f6c50b43c14977|||INTC|||Intel Razor Lake-AX Targets Early 2028 Launch: MoP Chips With Up To 28 CPU, 32 GPU Cores & 96 GB Memory While MoB Expected To Scale Up To 52 Cores & 192 GB Memory
-2026-11-27T09:58:08+00:00|||SENT|||e05ad6abb06af33a637562bea2ad43d2|||ASML|||ASML Caught in US-China Chip Battle as Netherlands Vows to Resist Trump’s Proposed Export Curbs: ‘We Will|||ASML 捲入美中晶片戰，荷蘭誓言抵制川普提議的出口管制：「We Will」
-2026-11-27T09:59:36+00:00|||PASS|||caf9a3d9cf7379ba4aa0d4259c3edf91|||SPCX|||Elon Musk Pledges Annual SpaceX Share Giveaway to Every American Child After $18 Billion Trump Accounts D
-2026-11-27T10:00:19+00:00|||PASS|||c10e1dbaaed18a2252e5f70e3dadb54c|||CRCL|||Binance Lifts Withdrawal Suspension After Record $6.3 Billion Hack, but USDC Withdrawals Stay Paused
 2026-11-27T21:29:07+00:00|||SENT|||e6a2e7b8d9acf7df34d7506fd70a1602|||GOOGL|||Wallonia orders Google to stop work on a data centre building in Belgium|||Wallonia 下令 Google 停止比利時資料中心建築工程
 2026-11-27T21:29:14+00:00|||SENT|||1002e4cbebf53b5705dd5520344f926e|||GOOGL|||What Does Alphabet (GOOGL) Need To Prove After The Air Force Cloud Breach?|||空軍雲端遭入侵後，Alphabet (GOOGL) 需要證明什麼？
 2026-11-27T21:29:17+00:00|||PASS|||73264c2b730be53ab27e3ebb636cfa55|||GOOGL|||8 Days After a Takeover Driver Spun Into a Miami Waymo, a Police Cruiser Got Shoved Into Another One. Its Passenger Went to the Hospital
@@ -1284,3 +1274,7 @@
 2026-12-11T06:34:44+00:00|||PASS|||0cb92854b748cc986d442bd0cf8334cd|||ABBV|||VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan
 2026-12-11T08:31:54+00:00|||PASS|||60e268278651c433c70a10714ebf2e5f|||MSFT|||In Next 60 Days AI-Related Cyberattack Could Hit Critical Infrastructure, Microsoft's Brad Smith Warns: '
 2026-12-11T08:32:16+00:00|||SENT|||32d4542a08474c8a2d836e3dce717884|||NVDA|||Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap|||今日股市：Nasdaq 下跌；Nvidia 在 CEO 離任後下挫，財報即將公布
+2026-12-11T10:32:19+00:00|||PASS|||4e4738a88d20733c356e02b01b0ed0a3|||TSLA|||As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy
+2026-12-11T10:33:46+00:00|||SENT|||e3496d8f920e1b48f226b297cdbd27eb|||VRNS|||Verition Urges Varonis Board to Reassess $49.75 Proofpoint Acquisition|||Verition 敦促 Varonis 董事會重新評估 $49.75 的 Proofpoint 收購案
+2026-12-11T10:34:14+00:00|||PASS|||90b0ebb6a501eedf48333482c786b7e5|||SPCX|||As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy
+2026-12-11T10:34:57+00:00|||PASS|||22d8992d99d8cbf41b85e155dc9d32f4|||COIN|||Nestlé Hackers Demand $80M in Bitcoin by Christmas — Four Times Ransom Coinbase Refused
