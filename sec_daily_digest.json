@@ -22,5 +22,13 @@
   "text": "Form 144 內部人預告賣股：MOSLEY WILLIAM D（高階主管、董事），1,315 股（佔總股數 0.001%），約 $689,748",
   "ticker": "STX",
   "url": "https://www.sec.gov/Archives/edgar/data/1137789/000138839026000018/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "10-K",
+  "holding": true,
+  "text": "10-K 年報",
+  "ticker": "CIEN",
+  "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm"
  }
 ]
