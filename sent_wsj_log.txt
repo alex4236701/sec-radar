@@ -1,9 +1,3 @@
-2026-12-04T16:45:29+00:00|||JUNK|||7441d9501c46698917ae2b0a5d62d4ba|||||||||Opinion | Canada's Broken Healthcare System Isn't Worth Envying|||
-2026-12-04T16:45:29+00:00|||JUNK|||245142da15c15e86daa0234f8a8a17bb|||||||||Opinion | Warren Buffet's True Legacy|||
-2026-12-04T16:45:29+00:00|||PASS|||785c5a92edce20b656eb11d8b3e2b753|||3||||||U.S. Consumer Mood Continuing to Climb in December|||美國12月消費者信心持續攀升
-2026-12-04T16:45:29+00:00|||PASS|||a8de1d2266c7d8ae301ab18b5a6c14ad|||1-2||||||The Hidden Costs of America's Transactional Capitalism|||
-2026-12-04T16:45:29+00:00|||PASS|||9624315c6f2fb5db5e34d5ee87ba1a85|||1-2||||||Essay | The Hidden Costs of America's Transactional Capitalism|||
-2026-12-04T16:45:29+00:00|||SENT|||1a6a28016221863d7ae41bf0bd41960c|||4||||||Freedom Holding Charged With Defrauding Investors Through Brokerage Firm|||Freedom Holding 被控透過券商業務欺騙投資人
 2026-12-04T17:45:29+00:00|||JUNK|||84ac76a2a682fdb5216235d71e578186|||||||||Hollywood Tapped Warren Buffett Whenever It Needed an Approachable Money Man|||
 2026-12-04T17:45:29+00:00|||JUNK|||e860651f5b1817a6818d0e0de2d512b8|||||||||U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide|||
 2026-12-04T17:45:29+00:00|||PASS|||3926decd28f889bea9718f844b726f9d|||1-2||||||These Parents Are 'Harry Potter' Fanatics—and an Embarrassment to Their Kids|||
@@ -792,3 +786,9 @@
 2026-12-11T15:45:31+00:00|||PASS|||3856f1f9a98cefe6e642e58fd1775fb7|||3||||||Ukrainian Commander Among Four Killed by Car Bomb in Kyiv|||烏克蘭指揮官在基輔遭汽車炸彈炸死，共四人死亡
 2026-12-11T15:45:31+00:00|||PASS|||7981bdab0d9b18d619ac4e8921bdb174|||3||||||Natural Gas Pushes Over $4/mmBtu Ahead of January|||天然氣價格突破每百萬英熱單位 4 美元，市場看好一月寒流
 2026-12-11T15:45:31+00:00|||PASS|||5a32c5f885bf20f642c5f55928fe31c3|||1-2||||||Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil|||
+2026-12-11T16:45:40+00:00|||JUNK|||968165eac6dcbecd8362dc45965616cc|||||||||Stock Market Today: Stocks Rise After Thursday's Freakout|||
+2026-12-11T16:45:40+00:00|||JUNK|||aea16fe4396ecc6316a02c49f9d750a3|||||||||The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears | The 10-Point for Dec. 11|||
+2026-12-11T16:45:40+00:00|||JUNK|||06cef7438a956f67620846f3ff4e80cf|||||||||Nvidia Chip-Smuggling Case Widens as U.S. Charges Chinese Executive | What's News for Dec. 8|||
+2026-12-11T16:45:40+00:00|||JUNK|||7d65cdb979f9537961c38d5c93e4a319|||||||||George Michael Rules Christmas. Don't Forget He Also Ruled Pop.|||
+2026-12-11T16:45:40+00:00|||PASS|||8921a7e5750b6ff5816dc9ccdd1832a4|||3||||||Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments|||Capital Power 同意被 Apollo 與 CPP Investments 以 98 億美元收購
+2026-12-11T16:45:40+00:00|||PASS|||9042d924d919e177b489e23dc3b6e300|||1-2||||||Appeals Court Won't Allow Pentagon Censure of Sen. Mark Kelly|||
