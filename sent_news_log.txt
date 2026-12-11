@@ -1281,3 +1281,8 @@
 2026-12-11T11:32:28+00:00|||PASS|||63e1d1fc96c6dd118612f07e159af14a|||TSLA|||Tesla’s Driver-Assistance Technology Receives 52% Support in European Survey Ahead of Potential EU Approval Vote
 2026-12-11T11:32:50+00:00|||PASS|||e1c8bb194462d00381f69f20355598b1|||AMAT|||Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears
 2026-12-11T11:35:12+00:00|||PASS|||160625fe34c47c6885bd69167f9e829e|||V|||Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief
+2026-12-11T12:31:32+00:00|||PASS|||a1de9113429bbed6a203a3121a7f9fbb|||NVDA|||Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing
+2026-12-11T12:31:33+00:00|||PASS|||9ae21e6bd0c142498743063303e6d1b5|||NVDA|||Nvidia’s $952 Billion Rally Fades as Markets Turn
+2026-12-11T12:33:23+00:00|||PASS|||6fb1fa6e5eb69928805bfb01420c57ba|||ORCL|||Buying Oracle? Watch Its Nearly $29 Billion Cash Gap
+2026-12-11T12:33:37+00:00|||PASS|||27f32076e72df46c1e4eee22e6215c93|||IBM|||IBM, AWS sign five-year strategic collaboration to help enterprises scale AI across APAC
+2026-12-11T12:34:08+00:00|||PASS|||5faa87a78abf859619de3b8514f173ed|||SPCX|||Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse
