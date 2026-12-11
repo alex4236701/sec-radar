@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-11
-@@AI|||2026-12-11|||2
+@@AI|||2026-12-11|||3
 0001193125-26-455825|||2026-11-11|||SKIP|||OUST|||4
 0000886982-26-000634|||2026-11-11|||SENT|||WOLF|||例行｜【被動型大股東 13G】|||https://www.sec.gov/Archives/edgar/data/895419/000088698226000634/xslSCHEDULE_13G_X02/primary_doc.xml
 0000789019-26-000232|||2026-11-11|||SKIP|||MSFT|||4
@@ -1599,3 +1599,10 @@
 0001868275-26-000130|||2026-12-11|||SKIP|||CEG|||8-K/A
 0001959173-26-008740|||2026-12-11|||DIGEST|||SMTC|||144 Form 144 內部人預告賣股：Lin Mark（高階主管），939 股（佔總股數 0.001%），約 $94,576，依 06/29/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/88941/000195917326008740/xsl144X01/primary_doc.xml
 0001959173-26-008739|||2026-12-11|||DIGEST|||ADI|||144 Form 144 內部人預告賣股：ROCHE VINCENT（高階主管、董事），10,000 股（佔總股數 0.002%），約 $3.32M，依 12/03/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/6281/000195917326008739/xsl144X01/primary_doc.xml
+0001950047-26-012150|||2026-12-11|||DIGEST|||AMD|||144 Form 144 內部人預告賣股：PAUL DARREN GRASBY（高階主管），7,500 股（佔總股數 0.000%），約 $3.17M|||https://www.sec.gov/Archives/edgar/data/2488/000195004726012150/xsl144X01/primary_doc.xml
+0001709048-26-000272|||2026-12-11|||SKIP|||GFS|||4
+0001950047-26-012144|||2026-12-11|||DIGEST|||AEIS|||144 Form 144 內部人預告賣股：ELIZABETH K VONNE（高階主管），333 股（佔總股數 0.001%），約 $69,334，依 09/11/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/927003/000195004726012144/xsl144X01/primary_doc.xml
+0001959173-26-008751|||2026-12-11|||DIGEST|||DELL|||144 Form 144 內部人預告賣股：Sharp Richard Troy（高階主管），1,177 股（佔總股數 0.000%），約 $354,689|||https://www.sec.gov/Archives/edgar/data/1571996/000195917326008751/xsl144X01/primary_doc.xml
+0001950047-26-012148|||2026-12-11|||DIGEST|||CRWV|||144 Form 144 內部人預告賣股：NITIN AGRAWAL（高階主管），64,857 股（佔總股數 0.014%），約 $2.74M|||https://www.sec.gov/Archives/edgar/data/1769628/000195004726012148/xsl144X01/primary_doc.xml
+0001193125-26-494404|||2026-12-11|||SKIP|||ZETA|||4
+0001104659-26-136545|||2026-12-11|||SKIP|||WM|||8-K/A

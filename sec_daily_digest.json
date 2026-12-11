@@ -46,5 +46,37 @@
   "text": "Form 144 內部人預告賣股：ROCHE VINCENT（高階主管、董事），10,000 股（佔總股數 0.002%），約 $3.32M，依 12/03/2025 採用的 10b5-1 售股計畫",
   "ticker": "ADI",
   "url": "https://www.sec.gov/Archives/edgar/data/6281/000195917326008739/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：PAUL DARREN GRASBY（高階主管），7,500 股（佔總股數 0.000%），約 $3.17M",
+  "ticker": "AMD",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000195004726012150/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ELIZABETH K VONNE（高階主管），333 股（佔總股數 0.001%），約 $69,334，依 09/11/2026 採用的 10b5-1 售股計畫",
+  "ticker": "AEIS",
+  "url": "https://www.sec.gov/Archives/edgar/data/927003/000195004726012144/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Sharp Richard Troy（高階主管），1,177 股（佔總股數 0.000%），約 $354,689",
+  "ticker": "DELL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000195917326008751/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：NITIN AGRAWAL（高階主管），64,857 股（佔總股數 0.014%），約 $2.74M",
+  "ticker": "CRWV",
+  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726012148/xsl144X01/primary_doc.xml"
  }
 ]
