@@ -1,5 +1,3 @@
-2026-12-04T07:45:30+00:00|||JUNK|||75b4fb94247ab0a34ead989c387e34d6|||||||||U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited|||
-2026-12-04T07:45:30+00:00|||SENT|||f997bbc7c03c17f2683028fcec926ff3|||4||||||South Korean Stocks Slide, Triggering Trading Halts|||南韓股市重挫，觸發交易暫停機制
 2026-12-04T08:45:37+00:00|||JUNK|||5d325ea6d928eff12bcc8a4a19b9706b|||||||||Dollar Hits 21-Month High on Rate-Rise Bets Ahead of Jobs Data|||
 2026-12-04T08:45:37+00:00|||JUNK|||0d7c8d8b8e66e08ff5a80842b294a7d9|||||||||Bitcoin Falls on Mounting Encryption Security Concerns|||
 2026-12-04T08:45:37+00:00|||PASS|||b3d0b4db27db40e719c974f2d0ced052|||1-2||||||European Markets Open Mixed, FTSE 100 Continues Record Run|||
@@ -779,3 +777,8 @@
 2026-12-11T05:45:31+00:00|||SENT|||e725674d2e18e65ccecdf0291b12a167|||4||||||Trump Calls China's Xi Jinping as Friction Emerges Ahead of Meeting Week|||川普致電中國國家主席習近平，會晤週前雙方摩擦浮現
 2026-12-11T06:45:34+00:00|||DUP|||5e4d0942a25b8135d8003352e34e4a5a|||4||||||Trump Calls China's Xi Jinping as Friction Emerges Ahead of Meeting Next Week|||川普致電習近平，下週會晤前雙方出現摩擦
 2026-12-11T06:45:34+00:00|||PASS|||23ef5a17bc297b5adea22d005e1f2753|||3||||||Fitch Lifts Global Growth Outlook on AI Boom|||惠譽因AI熱潮上調全球經濟成長預期
+2026-12-11T07:45:32+00:00|||JUNK|||f8c994402e1155f74d449fe80bfbe578|||||||||Oil Futures Settles Mixed as Market Considers OPEC+ Decision|||
+2026-12-11T07:45:32+00:00|||PASS|||69f78242615e23987da948408b7957f0|||1-2||||||Fundamentals in Driving Seat for Dollar|||
+2026-12-11T07:45:32+00:00|||PASS|||6cdaceb4572c0351e37544d69d4beac5|||3||||||Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid|||雷奧納多董事會批准可能將Avio持股增至29.9%，同時競逐Iceye
+2026-12-11T07:45:32+00:00|||PASS|||cb61ff6f53e4070d82f30dc200293076|||1-2||||||Long-Dated U.S. Treasury Yields Hit Two-Week Low|||
+2026-12-11T07:45:32+00:00|||PASS|||fc44dd3d9c15b9d207354f76e6a1ed46|||3||||||U.K. Economy Stalled in October|||英國經濟10月陷入停滯
