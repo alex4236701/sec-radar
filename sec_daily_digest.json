@@ -78,5 +78,69 @@
   "text": "Form 144 內部人預告賣股：NITIN AGRAWAL（高階主管），64,857 股（佔總股數 0.014%），約 $2.74M",
   "ticker": "CRWV",
   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726012148/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "10-K",
+  "holding": false,
+  "text": "10-K 年報",
+  "ticker": "AMAT",
+  "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：MARK PATTERSON（高階主管），1,378 股（佔總股數 0.000%），約 $159,958，依 12/19/2025 採用的 10b5-1 售股計畫",
+  "ticker": "CSCO",
+  "url": "https://www.sec.gov/Archives/edgar/data/858877/000195004726012165/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JEETENDRA PATEL（高階主管），16,272 股（佔總股數 0.000%），約 $1.89M，依 12/19/2025 採用的 10b5-1 售股計畫",
+  "ticker": "CSCO",
+  "url": "https://www.sec.gov/Archives/edgar/data/858877/000195004726012164/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Ramaswamy Sridhar（高階主管、董事），1,000 股（佔總股數 0.000%），約 $267,877，依 09/10/2026 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008754/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Sean Walters（高階主管），12,212 股（佔總股數 0.004%），約 $2.13M，依 12/12/2025 採用的 10b5-1 售股計畫",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000195004726012169/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Lee Klarich（高階主管），50,000 股（佔總股數 0.006%），約 $21.99M",
+  "ticker": "PANW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1327567/000195824426000790/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Baiju Prafulkumar Bhatt Living Trust（董事），72,255 股（佔總股數 0.009%），約 $5.00M，依 11/13/2025 採用的 10b5-1 售股計畫",
+  "ticker": "HOOD",
+  "url": "https://www.sec.gov/Archives/edgar/data/1783879/000195004726012171/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JESSICA HERTZ（高階主管），10,000 股（佔總股數 0.001%），約 $1.61M",
+  "ticker": "SHOP",
+  "url": "https://www.sec.gov/Archives/edgar/data/1594805/000195004726012178/xsl144X01/primary_doc.xml"
  }
 ]
