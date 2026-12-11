@@ -1,7 +1,3 @@
-2026-12-04T08:45:37+00:00|||JUNK|||5d325ea6d928eff12bcc8a4a19b9706b|||||||||Dollar Hits 21-Month High on Rate-Rise Bets Ahead of Jobs Data|||
-2026-12-04T08:45:37+00:00|||JUNK|||0d7c8d8b8e66e08ff5a80842b294a7d9|||||||||Bitcoin Falls on Mounting Encryption Security Concerns|||
-2026-12-04T08:45:37+00:00|||PASS|||b3d0b4db27db40e719c974f2d0ced052|||1-2||||||European Markets Open Mixed, FTSE 100 Continues Record Run|||
-2026-12-04T08:45:37+00:00|||PASS|||b737159385f21149fce9e744f2dfc45d|||3||||||India Central Bank's Jumbo Rate Hike Means It's Serious About Inflation|||印度央行大幅升息，顯示抗通膨決心
 2026-12-04T09:45:29+00:00|||JUNK|||a955ae159497fa3afae9e4edbf9e1aae|||||||||Bitcoin Falls Further on Mounting Encryption Security Concerns|||
 2026-12-04T09:45:29+00:00|||JUNK|||1a3770ddca2d432514c8ab37adbe3666|||||||||Dollar Gains on Rate-Rise Bets, Weaker Risk Sentiment|||
 2026-12-04T09:45:29+00:00|||JUNK|||3654864d2e0fdc597856b0d0a9a79a84|||||||||Gold Futures Drop on Stronger Dollar, With Focus on U.S. Jobs Data|||
@@ -782,3 +778,9 @@
 2026-12-11T07:45:32+00:00|||PASS|||6cdaceb4572c0351e37544d69d4beac5|||3||||||Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid|||雷奧納多董事會批准可能將Avio持股增至29.9%，同時競逐Iceye
 2026-12-11T07:45:32+00:00|||PASS|||cb61ff6f53e4070d82f30dc200293076|||1-2||||||Long-Dated U.S. Treasury Yields Hit Two-Week Low|||
 2026-12-11T07:45:32+00:00|||PASS|||fc44dd3d9c15b9d207354f76e6a1ed46|||3||||||U.K. Economy Stalled in October|||英國經濟10月陷入停滯
+2026-12-11T08:45:30+00:00|||PASS|||ed3aee16d801eea6e765caeb490523da|||1-2||||||How Well Did You Follow the Stock Market This Year? Take Our Quiz|||
+2026-12-11T08:45:30+00:00|||PASS|||4fa5fbdaaca9959bdf2ab548835fa892|||1-2||||||Sterling Little Moved by U.K. GDP Data|||
+2026-12-11T08:45:30+00:00|||PASS|||46c5b739a93a898f90bbfa1eb2020b86|||1-2||||||Relief in 10-Year French-German Yield Spread Likely Short-Lived|||
+2026-12-11T08:45:30+00:00|||PASS|||cded2c14adc4cad766ca7894c58146c7|||3||||||European Indexes Fall Across Board After U.S. Stock Selloff|||美股重挫後，歐洲股市全面下跌
+2026-12-11T08:45:30+00:00|||PASS|||8fa0b200f6b30503d85b39c15cd462d8|||3||||||Stellantis Scraps Sale of Canada Plant After Reaching Deal With Government|||Stellantis與加拿大政府達成協議，取消出售布蘭普頓工廠
+2026-12-11T08:45:30+00:00|||SENT|||466f60addae46aa813ab30a2f5afd94c|||4||||||Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling|||聯準會升息衝擊風險資產，比特幣跌破4.7萬美元
