@@ -1,13 +1,3 @@
-2026-12-04T14:45:29+00:00|||JUNK|||521a1494ceda7e939da00952256de214|||||||||Stock Market Today: OpenAI Slowdown Sparks Tech Slide, Yields Slip After Jobs Report|||
-2026-12-04T14:45:29+00:00|||JUNK|||1b99ffb2df42689164f72851371b3020|||||||||Treasury Yields Fall as U.S. Sheds Jobs|||
-2026-12-04T14:45:29+00:00|||JUNK|||4d4104bb4ca1c3a881c06cbc5ae28ced|||||||||U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss|||
-2026-12-04T14:45:29+00:00|||JUNK|||d2cdddd9720d9954782e70a8bce7e915|||||||||Dollar Falls as Dismal Payrolls Weigh on Fed Outlook|||
-2026-12-04T14:45:29+00:00|||JUNK|||3b2a5329d580dfd57b52c1786ca45021|||||||||Oil Prices Fall More Than 2% as Supply Concerns Ease|||
-2026-12-04T14:45:29+00:00|||PASS|||acb1e7583ceb4853e8aa268908b576ae|||1-2||||||Canada Unemployment Rate Drops to 6.4% in November|||
-2026-12-04T14:45:29+00:00|||DUP|||8d8ba067aaf82a1f674e48324ebc8ca4|||3|||NVDA|||Trump Defends Nvidia's Jensen Huang After Rocky Senate Hearing|||參議院聽證會風波後，川普力挺輝達執行長黃仁勳
-2026-12-04T14:45:29+00:00|||PASS|||fe968c074b5d2478eaec524806566707|||3||||||Trump Invokes Reagan to Sell $1.5 Trillion Military Plan Stuck in Congress|||川普引用雷根為 1.5 兆美元軍事計畫造勢，國會卡關
-2026-12-04T14:45:29+00:00|||PASS|||9ce0e9baae2527217cbfe95567540121|||1-2||||||Gold Futures Curb Losses Following U.S. Jobs Report|||
-2026-12-04T14:45:29+00:00|||PASS|||2b562b418c29957ac9b1fad2d1c22ea9|||1-2||||||Career Lessons From Unlikely Ascents at Sol de Janeiro and Red Lobster|||
 2026-12-04T15:45:29+00:00|||JUNK|||ec39fb78c63ff6c29dcf772248f814b2|||||||||Gold Futures Rebound as Nvidia News Lifts Markets|||
 2026-12-04T15:45:29+00:00|||JUNK|||7c1c0d120962744972d37c6a50c1ff75|||||||||U.S. Natural Gas Futures Give Back Some Gains|||
 2026-12-04T15:45:29+00:00|||JUNK|||d33f68b90084710c23abed7084cb3ffb|||||||||Crude Futures Extend Losses As Oil Flows Continue|||
@@ -793,3 +783,10 @@
 2026-12-11T13:45:34+00:00|||PASS|||73db7c46df848f72be81cea2e11e80b5|||1-2||||||The Travel Stats Frequent Fliers Would Love to Forget|||
 2026-12-11T13:45:34+00:00|||PASS|||ed26189d09e01c9295689a59040cae24|||1-2||||||Novo Nordisk Chair Steps Down from Role Overseeing Foundation|||
 2026-12-11T13:45:34+00:00|||PASS|||7ec1d10f59f932c5f6dc8ba7ecccc586|||3||||||Exclusive | A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean|||獨家：波浪發電資料中心將漂浮於太平洋
+2026-12-11T14:45:31+00:00|||JUNK|||d03385f19fdf74d14bd4270b601b3f47|||||||||Stock Market Today: Stocks Stabilize After Thursday's Freakout|||
+2026-12-11T14:45:31+00:00|||PASS|||da50970b011931265a1e5cc5a5d0a3cc|||1-2||||||A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme|||
+2026-12-11T14:45:31+00:00|||PASS|||a1b690d72e77b2a33b9fb25efa1b1484|||3|||IBM|||Booz Allen Is Building a Coding Agent You Can Talk To|||博斯艾倫正在打造可用對話操作的程式開發AI代理
+2026-12-11T14:45:31+00:00|||PASS|||367364f9a32886fc9c964bb59f404491|||1-2||||||See the Drone 'Hellscape' That Taiwan Hopes Will Stop China|||
+2026-12-11T14:45:31+00:00|||PASS|||b3a15823a62036fbd246d9a417959ce5|||3||||||Everyday Creators Are Getting Paid to Link Household Brands to Serious Health Risks|||勃肯鞋計畫解決爆款波士頓厚底鞋的庫存過剩問題
+2026-12-11T14:45:31+00:00|||SENT|||0d2aa0d88048417043077c0f972465a4|||4||||||Volkswagen to Decide on New Audi Plant in U.S. Before Christmas|||福斯汽車將在聖誕節前決定是否在美國興建Audi新廠
+2026-12-11T14:45:31+00:00|||SENT|||f43018c8a0f2bd166d39ef12d94c3c05|||4||||||Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus|||下週外匯與債市焦點：英國、歐洲、日本央行密集宣布利率決策
