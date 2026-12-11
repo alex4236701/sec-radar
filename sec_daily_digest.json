@@ -30,5 +30,21 @@
   "text": "10-K 年報",
   "ticker": "CIEN",
   "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Lin Mark（高階主管），939 股（佔總股數 0.001%），約 $94,576，依 06/29/2026 採用的 10b5-1 售股計畫",
+  "ticker": "SMTC",
+  "url": "https://www.sec.gov/Archives/edgar/data/88941/000195917326008740/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-11",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ROCHE VINCENT（高階主管、董事），10,000 股（佔總股數 0.002%），約 $3.32M，依 12/03/2025 採用的 10b5-1 售股計畫",
+  "ticker": "ADI",
+  "url": "https://www.sec.gov/Archives/edgar/data/6281/000195917326008739/xsl144X01/primary_doc.xml"
  }
 ]
