@@ -1,4 +1,32 @@
 {
  "heartbeat": "2026-12-11",
- "pending": []
+ "pending": [
+  {
+   "fp": "82c8155449c03e9f6f720f1ad7c7737d",
+   "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
+   "url": "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology",
+   "time": "2026-12-11T20:20:00+00:00",
+   "summary": "The new model is OpenAI’s first that can directly perceive motion and sound, and is a stronger collaborator and communicator than its predecessors, the company said.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "MSFT",
+    "NVDA"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "留意",
+    "zh": "OpenAI 在年底衝營收之際推出新模型 GPT-6.3 Astra",
+    "why": "首款能直接感知動作與聲音的模型，加劇 AI 競爭，也牽動 AI 資金面的信心。",
+    "impact": "受惠：AI 軟體與雲端；承壓：競爭對手、微軟、輝達等 AI 鏈",
+    "tickers": [
+     "MSFT",
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }
