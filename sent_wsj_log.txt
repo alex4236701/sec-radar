@@ -799,3 +799,8 @@
 2026-12-11T20:45:30+00:00|||PASS|||2258dfe94393e415133d9dad8c896a14|||3||||||New Layoff Data Show Job Cuts Down 41% So Far This Year|||最新裁員數據顯示今年迄今裁員人數下降41%
 2026-12-11T20:45:30+00:00|||PASS|||b4fd0971f3ed2c389f092eabbf09f91e|||3||||||Treasury, Eurozone Bond Yields Bounce Back Up as Stocks Recover|||股市回穩，美國公債與歐元區公債殖利率反彈
 2026-12-11T20:45:30+00:00|||PASS|||ad6795e843a6239a13207b96cecc55d1|||1-2||||||A Stubborn Weed Is Lurking Beneath the Surface of Lake Austin|||
+2026-12-11T21:24:22+00:00|||JUNK|||aa8420c6fe6d1e2f1241d7185edc8ba6|||||||||Opinion | All Night in a Canadian Hospital|||
+2026-12-11T21:24:22+00:00|||JUNK|||155405e4284022d014f7bb1033fa3166|||||||||Opinion | California Proves Port Emission Controls Work|||
+2026-12-11T21:24:22+00:00|||JUNK|||51ca63e28dc80393a276cd4c20a8e4e5|||||||||Opinion | Angels on the Tarmac at O'Hare|||
+2026-12-11T21:24:22+00:00|||PASS|||5a0cec36cf6ed0ea6244c877a5a52f58|||3||||||Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization|||川普將卡住沙烏地核能協議，要求沙國先與以色列關係正常化
+2026-12-11T21:24:22+00:00|||PASS|||ae0a1aa6f595e74cb3b9d987ff43a277|||3|||AMZN|||What Mamdani's Amazon Bill Means for America's Largest Company—and Its Customers|||曼達尼的亞馬遜法案：配送員保護法恐讓消費者買單
