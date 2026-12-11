@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-11",
- "pending": [
-  {
-   "fp": "5440eba65287573227b71cf40641877e",
-   "title": "Lutnick Slams Bessent to Senators Ahead of Nvidia Hearing Next Week",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHRxaFFObTJwTUdLMzJKSDBqUDRZYnBBa1dHbUF2ODlaMm1qZ2t5dWhhUnZGX21MOXVFS2RQQXNSdk5oZ2JZQWZrY2Rycm5uc3lkUU5MNGU3MlctZjJBc0RtcVk5ckVLRDFqeGJFYjVsbEZ1eHZkR3A4alFoMFFFWHB6YXJSQW1PZ2ZmZHd2bll3ODBhMFBITzJNakhjeHZWTXJOMVZXVVlzUG1JTV85VWp1NGFPbkdFZXB0eWF2bTM?oc=5",
-   "time": "2026-12-11T18:18:00+00:00",
-   "summary": "",
-   "section": "政治",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 7,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "留意",
-    "zh": "盧特尼克在參議員面前批評貝森特，輝達聽證下週登場",
-    "why": "財政部長與商務部長公開不和，輝達出口管制聽證前政策方向更不明朗",
-    "impact": "輝達、AI 晶片出口政策",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
