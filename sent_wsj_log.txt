@@ -1,7 +1,3 @@
-2026-12-04T01:45:32+00:00|||PASS|||3175319d636c6b52c112afe51583398e|||1-2||||||Investors Seek Shelter in Housing Stocks|||
-2026-12-04T01:45:32+00:00|||PASS|||9efed42bb5ad55cfb26714f840e22223|||3||||||Yen's Danger Zone Seen at 162-163 Per Dollar|||日圓危險區間落在每美元162至163日圓
-2026-12-04T01:45:32+00:00|||PASS|||f568b2f3a6a27d990c54cba0a255dbb1|||1-2||||||The Gas Station Trap Near the Airport Is Drawing Crackdowns|||
-2026-12-04T01:45:32+00:00|||PASS|||c907dd6d6da39ca466a7830f161d89be|||3||||||Yen Faces Intervention Risk Between Fed and BOJ Decisions|||日圓面臨干預風險：聯準會與日本央行12月會議之間恐再出手
 2026-12-04T02:45:29+00:00|||PASS|||3a74f1ed306250aba7015471c56706e5|||1-2||||||The 48 Hours When Iran's Future Hung in the Balance|||
 2026-12-04T02:45:29+00:00|||PASS|||5a8cb6cc531328aad03de79fec1c26c9|||3||||||Impact of Any Yen Intervention Could Be Short-Lived|||任何日圓干預的影響恐怕只是短暫
 2026-12-04T02:45:29+00:00|||PASS|||096fc21a88a3db330e4a2c8b3eb951ba|||1-2||||||Trump's Iron Grip on the GOP Is Weakening on Capitol Hill|||
@@ -775,3 +771,8 @@
 2026-12-11T00:45:35+00:00|||PASS|||ce91ac07ef7b4f3777d93b58df7f9144|||3||||||BAE Systems to Service U.K. Typhoon Fleet Under New $5 Billion Contract|||BAE 系統取得英國颱風戰機機隊維修新合約，價值 50 億美元
 2026-12-11T00:45:35+00:00|||SENT|||9de23fa93ec7a84148b929d76a34f76d|||4||||||Fintech Company Plaid Plans Long-Awaited IPO Next Year|||金融科技公司 Plaid 計劃明年進行期待已久的 IPO，估值可能達 150 億美元以上
 2026-12-11T00:45:35+00:00|||SENT|||ab54afc142caec7aeb4683eae71e3d0f|||4||||||Nikkei Falls 3.3%, Dragged by Chip-Related Stocks|||日經指數下跌 3.3%，晶片相關股拖累
+2026-12-11T01:45:29+00:00|||PASS|||05b442447fc42303144d1c1a11981902|||3||||||Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong|||加拿大皇家銀行獲利成長並調高股息，資本維持穩健
+2026-12-11T01:45:29+00:00|||PASS|||5e63b6e8efdebda50148cedca526421d|||3||||||Long-Term JGB Yields Fall as Chip Stocks Drop|||日本長天期公債殖利率因晶片股下挫而下滑
+2026-12-11T01:45:29+00:00|||PASS|||25f4e0ca8ab569949e542c674daec792|||1-2||||||Behind the Risky World of 'Looksmaxxing' Is a 20-Year-Old Facing Criminal Charges|||
+2026-12-11T01:45:29+00:00|||PASS|||fb5fd04975d52cf858fbdf64f1e7f017|||1-2||||||Exclusive | The Bitter Feud Among Top Trump Appointees That Gripped Mike Waltz's U.N. Outpost|||
+2026-12-11T01:45:29+00:00|||SENT|||1caf02f89e5e2b13d58d13a6fe060ca4|||4||||||Japan Might Tap Fed Facility to Defend Yen|||日本可能動用聯準會FIMA附買回機制護日圓
