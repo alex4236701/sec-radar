@@ -1,9 +1,3 @@
-2026-12-04T12:45:39+00:00|||JUNK|||6b9ed192b523ed0916c0b057712575c6|||||||||The New Side-Hustle for College Football Stars: Airbnb Host|||
-2026-12-04T12:45:39+00:00|||JUNK|||548ea841dad1260493664acc6d4e5a2f|||||||||Dollar Could Rise Further if Fed Signals Back-To-Back Hikes|||
-2026-12-04T12:45:39+00:00|||PASS|||93fe40b8925ee935d65acd3dc370d348|||1-2||||||Seven Favorite Leadership Quotes From Warren Buffett|||
-2026-12-04T12:45:39+00:00|||PASS|||db1bbeb82ec6d4d9e9f3bd7202a0228e|||1-2||||||No Lights, No Camera, No Makeup: The Podcasters Sticking to Audio|||
-2026-12-04T12:45:39+00:00|||DUP|||86ca4d1b56d5336b3ddab28300103e27|||3||||||Small Importers Worry About Customs Crackdown|||小型進口商擔憂海關加強查緝
-2026-12-04T12:45:39+00:00|||DUP|||221c9503ffeb281a56949be6afcc1b6c|||3||||||PE Daily: Apollo, CPP Investments to Buy Capital Power for $9.8 Billion|||私募日報：Apollo與CPP投資局以98億美元收購Capital Power；貝恩資本以20.5億美元出售Harrington給Core & Main
 2026-12-04T13:45:30+00:00|||JUNK|||39f887211a67edc58bea878d51eaf230|||||||||Business Deals, Mergers and Acquisitions - Latest News and Analysis|||
 2026-12-04T13:45:30+00:00|||JUNK|||25fed85fbe77275d81ef858940b82d1b|||||||||Jobs Report Today: U.S. Lost 6,000 Jobs in November; OpenAI Slowdown Sparks Tech Slide|||
 2026-12-04T13:45:30+00:00|||JUNK|||7df72b0bc26ea59d7a52601cc04ac9b6|||||||||Stock Futures Mostly Lower as Tech Jitters Return|||
@@ -791,3 +785,11 @@
 2026-12-11T11:45:29+00:00|||PASS|||03b996674419e73f1c4f6470620b3351|||1-2||||||Daily Use of AI For Work Is Limited, OECD Survey Finds|||
 2026-12-11T11:45:29+00:00|||SENT|||b0ddde42e7806dccd9d19dc1380dacf0|||4|||NVDA|||What Past CEO Scandals Say About Nvidia's Future|||過往執行長醜聞對輝達未來的啟示
 2026-12-11T11:45:29+00:00|||SENT|||fa33931d122226b950986d5c36b8df7a|||4||||||The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears|||AI 熱潮撞牆：利率上升、專案停擺與債務疑慮升溫
+2026-12-11T12:45:33+00:00|||JUNK|||7a21094053c09c7c2d941b43bc403c1e|||||||||Stock Market News Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout|||
+2026-12-11T12:45:33+00:00|||PASS|||ef8d5da295ae26a39eb85e3869eeaceb|||1-2||||||I Went to London's Most Coveted Holiday Invite: a Party in a Giant Bathroom|||
+2026-12-11T12:45:33+00:00|||DUP|||ced5cd05d8fae172234e491285db0ef4|||3||||||Stock Market Selloff Seems Set to Continue|||股市賣壓恐將延續
+2026-12-11T12:45:33+00:00|||PASS|||69ec5ce02d8f3cf426bead41010cfa23|||1-2||||||Meta's Top Accountant Sees the CPA Brief Expanding (and More Jobs Coming)|||
+2026-12-11T12:45:33+00:00|||PASS|||3bc6a1a6e1a20c572baed8c31aba599c|||3||||||What Washington Can (And Can't) Do About a Tumbling Stock Market|||股市下跌時，華府能做什麼、不能做什麼
+2026-12-11T12:45:33+00:00|||DUP|||61c773b648d5f1537a42695723d783b6|||4|||IBM|||IBM Offers Investors a Business Case for Quantum Computing|||IBM向投資人說明量子運算的商業價值
+2026-12-11T12:45:33+00:00|||PASS|||8a4c250215ee4c63025535931bd037cf|||1-2|||AMZN|||New York's Challenge to Amazon May Serve as a Model for Other Cities|||
+2026-12-11T12:45:33+00:00|||DUP|||ae12392fc215912cf35c0d4476d6cfa5|||3|||NVDA|||The Morning Risk Report: Nvidia Reworks Overseas Business After Scandal|||晨間風險報告：輝達醜聞後重整海外業務
