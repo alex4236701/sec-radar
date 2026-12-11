@@ -1,9 +1,3 @@
-2026-12-04T15:45:29+00:00|||JUNK|||ec39fb78c63ff6c29dcf772248f814b2|||||||||Gold Futures Rebound as Nvidia News Lifts Markets|||
-2026-12-04T15:45:29+00:00|||JUNK|||7c1c0d120962744972d37c6a50c1ff75|||||||||U.S. Natural Gas Futures Give Back Some Gains|||
-2026-12-04T15:45:29+00:00|||JUNK|||d33f68b90084710c23abed7084cb3ffb|||||||||Crude Futures Extend Losses As Oil Flows Continue|||
-2026-12-04T15:45:29+00:00|||PASS|||687f50285b0edb63ecf5f614d6b50155|||3||||||Medtronic's Sales Growth Slows Despite Broad-Based Gains|||美敦力銷售成長放緩，儘管各業務普遍成長
-2026-12-04T15:45:29+00:00|||PASS|||023a6ae0ba9d5eae4fa02b2dd4c2202e|||3||||||Cognition's $3 Billion Fundraising Reflects 'Massive Market for Intelligence'|||Cognition 募資 30 億美元，反映智慧市場龐大需求
-2026-12-04T15:45:29+00:00|||SENT|||083af7a8a0a53a33d535419f507ad4ea|||5||||||Tech Stocks Slide After OpenAI Slowdown|||OpenAI 成長放緩，科技股下挫
 2026-12-04T16:45:29+00:00|||JUNK|||7441d9501c46698917ae2b0a5d62d4ba|||||||||Opinion | Canada's Broken Healthcare System Isn't Worth Envying|||
 2026-12-04T16:45:29+00:00|||JUNK|||245142da15c15e86daa0234f8a8a17bb|||||||||Opinion | Warren Buffet's True Legacy|||
 2026-12-04T16:45:29+00:00|||PASS|||785c5a92edce20b656eb11d8b3e2b753|||3||||||U.S. Consumer Mood Continuing to Climb in December|||美國12月消費者信心持續攀升
@@ -790,3 +784,11 @@
 2026-12-11T14:45:31+00:00|||PASS|||b3a15823a62036fbd246d9a417959ce5|||3||||||Everyday Creators Are Getting Paid to Link Household Brands to Serious Health Risks|||勃肯鞋計畫解決爆款波士頓厚底鞋的庫存過剩問題
 2026-12-11T14:45:31+00:00|||SENT|||0d2aa0d88048417043077c0f972465a4|||4||||||Volkswagen to Decide on New Audi Plant in U.S. Before Christmas|||福斯汽車將在聖誕節前決定是否在美國興建Audi新廠
 2026-12-11T14:45:31+00:00|||SENT|||f43018c8a0f2bd166d39ef12d94c3c05|||4||||||Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus|||下週外匯與債市焦點：英國、歐洲、日本央行密集宣布利率決策
+2026-12-11T15:45:31+00:00|||JUNK|||9fb1482f7da2e0ac6e8fc0c0c84e46f4|||||||||Oil Drops as Investors Pull Back on Risk Premium|||
+2026-12-11T15:45:31+00:00|||JUNK|||685ac822bad7718ace8a2a4f04db1529|||||||||The Rigged Fights at the Center of the UFC Fixing Scandal|||
+2026-12-11T15:45:31+00:00|||JUNK|||2271efa6c5f6361aaa5e152a65b98db9|||||||||Sterling Could Fall if BOE Refrains From Rate Hike|||
+2026-12-11T15:45:31+00:00|||PASS|||2979c14c88fb4ae710f591f29492644b|||1-2||||||WSJ Dollar Index Rises 2.01% This Month to 99.03|||
+2026-12-11T15:45:31+00:00|||DUP|||0f78298d047c79155befadc652db8307|||4|||NVDA|||Capitol Hill Now Has Trump Administration in Its Sights Over Nvidia|||國會山莊矛頭轉向川普政府，追查輝達晶片銷售
+2026-12-11T15:45:31+00:00|||PASS|||3856f1f9a98cefe6e642e58fd1775fb7|||3||||||Ukrainian Commander Among Four Killed by Car Bomb in Kyiv|||烏克蘭指揮官在基輔遭汽車炸彈炸死，共四人死亡
+2026-12-11T15:45:31+00:00|||PASS|||7981bdab0d9b18d619ac4e8921bdb174|||3||||||Natural Gas Pushes Over $4/mmBtu Ahead of January|||天然氣價格突破每百萬英熱單位 4 美元，市場看好一月寒流
+2026-12-11T15:45:31+00:00|||PASS|||5a32c5f885bf20f642c5f55928fe31c3|||1-2||||||Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil|||
