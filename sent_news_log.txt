@@ -1,13 +1,4 @@
 @@HEARTBEAT|||2026-12-12|||2026-10-21T13:41:10+00:00
-2026-11-28T03:26:27+00:00|||PASS|||6cbce9cff0b74976f1419ce43d9a3ba0|||AMKR|||Amkor Technology (AMKR) Stock May Trade At A Discount To Its Earnings Power
-2026-11-28T03:26:49+00:00|||PASS|||81a83d0b077ea8dfc516c97c969ac9dc|||FCEL|||FuelCell Energy Inc. stock rises Friday, outperforms market
-2026-11-28T03:27:00+00:00|||PASS|||4b99c8fc23ab05c724201337b091044a|||META|||Meta whistleblower Wynn-Williams wants Britain's NDA ban to cover old deals
-2026-11-28T03:27:05+00:00|||PASS|||3096400ea3539bed63a2da14030772da|||NVDA|||Opinion | Nvidia and Failing U.S. Export Controls
-2026-11-28T03:27:12+00:00|||SENT|||b0a439d03c14ab7a8a9796a3daaa2d64|||AMD|||AMD Shares Just Got Crushed on a Short Report. Why the Drop Is a Golden Buying Opportunity.|||AMD 股價因做空報告遭重挫，為何這波下跌是黃金買點
-2026-11-28T03:28:10+00:00|||SENT|||1860b73aa7a7a9363fa4fea418b430e6|||ADI|||Analog Devices Profit, Revenue Rise but Forecast Is Mixed|||Analog Devices 獲利與營收成長，但財測好壞參半
-2026-11-28T03:28:56+00:00|||PASS|||fb0a61fe760b3e03fcd5a49fdcb1c645|||SPCX|||SpaceX’s One Million Data Center Satellites Got FCC Approval, But Plans To Park Unneeded Satellites Around The Sun Are On Hold
-2026-11-28T03:28:57+00:00|||PASS|||7c2a256a6b6ad205362cd7764eb74b48|||SPCX|||Musk’s $18 billion SpaceX pledge could give shares to every U.S. child
-2026-11-28T03:29:24+00:00|||PASS|||eab4436637ad9b82569e26d61eec2be5|||CEG|||Constellation Acquisition draws $5,000 for extension of business combination deadline
 2026-11-28T08:14:38+00:00|||PASS|||8bc25b0c7ea42e6dd4a5f754e544429e|||TSLA|||Tesla Stock And Other Tariff Protected Manufacturers Investors Are Watching
 2026-11-28T08:14:45+00:00|||PASS|||347a2ce489debcd9a79a501e25e3279f|||QCOM|||Qualcomm CEO, CFO to get $65 million in stock rewards amid layoffs worldwide
 2026-11-28T17:04:17+00:00|||PASS|||29c159296f3e3360596301a4a47198f4|||AMZN|||Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others
@@ -1326,3 +1317,4 @@
 2026-12-12T02:31:41+00:00|||PASS|||c6f6afae1ff3473bc1362f0ccaefdf85|||TSLA|||Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside
 2026-12-12T02:31:41+00:00|||PASS|||a0e9559c856bab68e4564d92810e8f92|||TSLA|||SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best.
 2026-12-12T02:33:21+00:00|||PASS|||62a8fce6d66b75c79b15b41fa46aa881|||SPCX|||SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best.
+2026-12-12T03:33:07+00:00|||PASS|||3689988dd1f24a68521d34c162624fbf|||IBM|||IBM Says Quantum Could Be $30 Billion A Year. Watson Was Supposed To Be $10 Billion.
