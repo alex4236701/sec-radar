@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-12|||2026-10-21T13:41:10+00:00
-2026-11-28T08:14:38+00:00|||PASS|||8bc25b0c7ea42e6dd4a5f754e544429e|||TSLA|||Tesla Stock And Other Tariff Protected Manufacturers Investors Are Watching
-2026-11-28T08:14:45+00:00|||PASS|||347a2ce489debcd9a79a501e25e3279f|||QCOM|||Qualcomm CEO, CFO to get $65 million in stock rewards amid layoffs worldwide
 2026-11-28T17:04:17+00:00|||PASS|||29c159296f3e3360596301a4a47198f4|||AMZN|||Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others
 2026-11-28T17:04:23+00:00|||PASS|||b20fcfc4ee98bff0dd7bee15868d8e8c|||TSLA|||Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn
 2026-11-28T17:04:27+00:00|||PASS|||6e24ee97138f0a98e3960cc51a8eb56d|||NVDA|||Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang
@@ -1320,3 +1318,13 @@
 2026-12-12T03:33:07+00:00|||PASS|||3689988dd1f24a68521d34c162624fbf|||IBM|||IBM Says Quantum Could Be $30 Billion A Year. Watson Was Supposed To Be $10 Billion.
 2026-12-12T04:30:52+00:00|||PASS|||3a81e3888c18c57ca26f1c01bf9e89f2|||MU|||Micron Stocks Fall 3.97% Despite a $35.16 Billion Buyback Now in Force
 2026-12-12T04:31:33+00:00|||PASS|||d01d8caa7d05c8ff84ada3a066b4b72b|||TSLA|||Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate
+2026-12-12T11:30:51+00:00|||SENT|||d1693b60f3cd9ec092e1b7ca73b679c1|||MU|||Micron Stock Jumps Again. A $35 Billion Buyback Is Back in Play|||Micron 股價再度上漲，$35 billion 庫藏股計畫重回焦點
+2026-12-12T11:30:57+00:00|||SENT|||a91b439a32ec818726a41d269cb8e89d|||MU|||Micron’s 26 Supply Deals Brought “$32 Billion of Cash and Financial Commitments Upfront”, Says Its CEO. Tough to Walk Away From|||Micron 執行長：26 份供應協議預先帶來「$32 billion 的現金與財務承諾」，很難輕易抽身
+2026-12-12T11:32:30+00:00|||PASS|||a8bc809baee7ea028ab7d3987a3aebc1|||FCEL|||FuelCell Energy Inc. stock falls Friday, underperforms market
+2026-12-12T11:32:35+00:00|||PASS|||a3d0fed6e197dc33e075b67cf56c28c4|||ECL|||Ecolab Inc. stock outperforms competitors on strong trading day
+2026-12-12T11:32:45+00:00|||PASS|||8959d6467935bac6f3317a2ef24a1544|||TSLA|||After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed
+2026-12-12T11:32:46+00:00|||PASS|||7bf3cee9cf58a6f578d785a3345fc931|||TSLA|||Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform
+2026-12-12T11:32:48+00:00|||PASS|||8923359e72b33a10f3fb77cdc48c36e3|||NVDA|||Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China
+2026-12-12T11:33:59+00:00|||PASS|||9d4e9f6f4cbe5307e4882031e7d51b12|||IBM|||IBM quantum business $5 billion booked by decade
+2026-12-12T11:34:28+00:00|||PASS|||99f1545bf5de882f7c1f2a229e8c5366|||SPCX|||After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed
+2026-12-12T11:34:29+00:00|||PASS|||bc0a0363f13034b69b98aee1277d13b2|||SPCX|||Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform
