@@ -1,5 +1,5 @@
 @@VERSION|||2
-@@HEARTBEAT|||2026-12-12
+@@HEARTBEAT|||2026-12-13
 @@AI|||2026-12-12|||0
 0001950047-26-011002|||2026-11-12|||SENT|||MU|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/723125/000195004726011002/xsl144X01/primary_doc.xml
 0001950047-26-011000|||2026-11-12|||SENT|||MU|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/723125/000195004726011000/xsl144X01/primary_doc.xml
