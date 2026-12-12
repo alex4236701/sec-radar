@@ -1323,3 +1323,6 @@
 2026-12-12T00:31:58+00:00|||PASS|||b42fe2af47d04ce71d7fd99356c8d0b7|||META|||Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
 2026-12-12T00:32:59+00:00|||PASS|||ab45006094c804679104f831c0a2c209|||DELL|||Dell XPS 16 CE Device Manager
 2026-12-12T00:35:01+00:00|||PASS|||aca09a8b5f346524c548082a62035353|||DUK|||Jeremiah Smith Decision Recalls Syracuse’s Carmelo Anthony, Duke’s Cooper Flagg
+2026-12-12T02:31:41+00:00|||PASS|||c6f6afae1ff3473bc1362f0ccaefdf85|||TSLA|||Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside
+2026-12-12T02:31:41+00:00|||PASS|||a0e9559c856bab68e4564d92810e8f92|||TSLA|||SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best.
+2026-12-12T02:33:21+00:00|||PASS|||62a8fce6d66b75c79b15b41fa46aa881|||SPCX|||SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best.
