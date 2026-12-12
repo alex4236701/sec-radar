@@ -1,4 +1,3 @@
-2026-12-05T18:57:30+00:00|||PASS|||7c15221d392a9db65371a3a47c0ab3ad|||3||||||Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners|||巴基斯坦礦場遇武裝攻擊釀8死，含3名外籍人士
 2026-12-05T20:45:27+00:00|||PASS|||2b0b1bc501d318187a94ff9e4c067733|||3||||||The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow|||Ikon 滑雪通行證幕後掌門人：成長空間仍大
 2026-12-05T20:45:27+00:00|||PASS|||af1b36cacdf10c5d0ad67afdaa08bfbc|||1-2||||||A Handgun on His Hip, Colombia's New President Turns Drug War Into Theater|||
 2026-12-05T21:45:27+00:00|||PASS|||9b4a45210cd5b25a2cc5a265c474aa8c|||1-2||||||Newly Blue States Lay Plans to Curb Immigration Crackdown|||
@@ -793,3 +792,5 @@
 2026-12-12T13:45:35+00:00|||PASS|||6cac7c21a9b29b893616fa2df5a61ba8|||3||||||Blasts at Serbian Arms Plant Kill 11, Injure More Than 1,600|||塞爾維亞軍火廠爆炸已造成11人死亡、逾1,600人受傷
 2026-12-12T13:45:35+00:00|||SENT|||7708c0ef14c5d811676c27766f737cbc|||4||||||Bank of America Investors Privately Question CEO's Future|||美國銀行投資人私下質疑執行長的去留前景
 2026-12-12T17:45:29+00:00|||PASS|||1094771c85fd94ff40901cb27e4bbef7|||3||||||StubHub Rewrites the Rules for Customers Who Complain|||StubHub 修改客訴規則：仲裁改為收費、一年後截止且須保密
+2026-12-12T19:45:31+00:00|||JUNK|||f2b129e5b9ad7acfc5802c14242b52aa|||||||||The 83-Year-Old Nonna Whose Meatballs Are Delighting Millions|||
+2026-12-12T19:45:31+00:00|||PASS|||8b7ebf5548e26feb2d1734fa47359e8f|||1-2||||||To Replace a Granite Slab in D.C., the Trump Administration Says Talk to Congress|||
