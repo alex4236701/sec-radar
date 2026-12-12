@@ -1,4 +1,3 @@
-2026-12-05T12:45:28+00:00|||DUP|||7708c0ef14c5d811676c27766f737cbc|||4||||||Bank of America Investors Privately Question CEO's Future|||美國銀行投資人私下質疑執行長未來去留
 2026-12-05T13:45:27+00:00|||JUNK|||2f3aa3762a899877ee95a824536d91e7|||||||||Inside Paris Hilton's High-Tech Spa for Her New Luxury Hotels|||
 2026-12-05T13:45:27+00:00|||JUNK|||271e410fb50369f9688089330ea2c086|||||||||An Ode to Dancers Off Duty|||
 2026-12-05T13:45:27+00:00|||PASS|||16a51d56cd00f8c7bfcaf81c1eb334c8|||1-2||||||The Toll of Caring for Both Your Parents and Children|||
@@ -800,3 +799,4 @@
 2026-12-12T11:29:52+00:00|||PASS|||93b99d7ba05aed580d65c4a7f8801da4|||1-2||||||News Quiz for Dec. 12, 2026|||
 2026-12-12T11:29:52+00:00|||SENT|||f7ae3cdf7ba5ba809ed578a87bd2fa52|||4||||||Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat|||獨家：F-16 戰機在伊朗附近墜毀，飛行員由無人機艇救起
 2026-12-12T11:45:31+00:00|||PASS|||b737159385f21149fce9e744f2dfc45d|||3||||||India Central Bank's Jumbo Rate Hike Means It's Serious About Inflation|||印度央行大幅升息，顯示對抗通膨的決心
+2026-12-12T12:45:30+00:00|||PASS|||8573625222fef2a1dbb60d53b5d64a6e|||1-2||||||Vance Warns of 'Revolution' if GOP Rejects Populism|||
