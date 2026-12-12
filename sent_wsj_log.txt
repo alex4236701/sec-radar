@@ -798,3 +798,5 @@
 2026-12-12T10:45:36+00:00|||DUP|||0937c8bcf6cbaea2efb77c5fc50092af|||3|||SPCX,TSLA|||After SpaceX-Tesla Merger Talks Fail, Musk's Biggest Fans Are Feeling Betrayed|||SpaceX與特斯拉合併談判破局後，馬斯克的忠實粉絲感到被背叛
 2026-12-12T10:45:36+00:00|||PASS|||5869f13600626d6a23227a426ccf8a54|||3||||||Until inflation is beaten, the Federal Reserve will be a threat to economic growth, writes @greg_ip|||通膨未被擊敗前，聯準會將成為經濟成長的威脅
 2026-12-12T10:45:36+00:00|||PASS|||51c87be621dff6e615e2fa3bf98a5256|||3||||||Recession Risk Is Rising. Here's When to Worry.|||衰退風險升高：何時該開始擔心
+2026-12-12T11:29:52+00:00|||PASS|||93b99d7ba05aed580d65c4a7f8801da4|||1-2||||||News Quiz for Dec. 12, 2026|||
+2026-12-12T11:29:52+00:00|||SENT|||f7ae3cdf7ba5ba809ed578a87bd2fa52|||4||||||Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat|||獨家：F-16 戰機在伊朗附近墜毀，飛行員由無人機艇救起
