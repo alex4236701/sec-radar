@@ -1,4 +1,3 @@
-2026-12-05T01:21:39+00:00|||JUNK|||1104f3dcde8e1f10d407acd9be42483c|||||||||The Literary World Is in Denial About AI|||
 2026-12-05T02:45:27+00:00|||PASS|||dadff6b9078a882b2e43a2d8328ef77f|||1-2||||||House of the Week: An Atlanta Home Where Cars Are Part of the Decor|||
 2026-12-05T02:45:27+00:00|||PASS|||d57c93bb215442276e0f2fc2a000abb1|||1-2||||||Lessons From Years of Conversation With Warren Buffett|||
 2026-12-05T02:45:27+00:00|||PASS|||f02767df81114a8395d776eee15ebf03|||1-2|||NVDA|||Nvidia Should Not Be Too Big to Fail|||
@@ -800,3 +799,6 @@
 2026-12-12T00:45:34+00:00|||PASS|||2f4db8031f2b0eae8d6cab2259169ea1|||1-2||||||It Takes Five Seconds to RSVP. Why Has Everyone Stopped Doing It?|||
 2026-12-12T00:45:34+00:00|||PASS|||f6436a2700371e477a22f765b660f260|||1-2||||||Essay | It Takes Five Seconds to RSVP. Why Has Everyone Stopped Doing It?|||
 2026-12-12T00:45:34+00:00|||SENT|||08aa5e3630941cbf231e62b4300ce032|||4|||MSFT,NVDA|||OpenAI Financials Show Just How Much It Has Riding on New Model Launches|||OpenAI財務顯示新模型發表對其成長至關重要
+2026-12-12T01:45:32+00:00|||PASS|||351e7776d725b6e6229290515e5168e1|||1-2||||||Indian Prime Minister's Feted Canada Trip Represents a Dizzying Diplomatic Reset|||
+2026-12-12T01:45:32+00:00|||PASS|||e774d5842f52e3828f2944869db9b991|||3||||||Vail Is Hurtling Toward a Make-or-Break Winter|||韋爾滑雪度假村迎來決定成敗的關鍵冬季
+2026-12-12T01:45:32+00:00|||PASS|||a6171fee5bc6fb0b2d34e07e2df18679|||1-2||||||How Hegseth Misplayed His Hand in Bid to Land $1.5 Trillion Budget for Pentagon|||
