@@ -1,4 +1,3 @@
-2026-12-05T06:45:28+00:00|||JUNK|||7067712f380f53d2ee708ad71fcfbeb9|||||||||Treasury Yields Extend Fall After U.S. Data Flurry|||
 2026-12-05T08:45:28+00:00|||PASS|||2c151e6525ad7f9b92aa01933a924f6e|||1-2||||||Exclusive | Potential Palm Beach Teardown Fetches Full $75 Million Asking Price|||
 2026-12-05T09:45:36+00:00|||PASS|||02b9b316aea1ccb134e30deef9c3363a|||1-2||||||Two Economies, Two Cultures: Why Luxe-Lowbrow Mashups Are Everywhere|||
 2026-12-05T09:45:36+00:00|||PASS|||600af044c1f652f48e371adb1dfd8f55|||3||||||German Consumer Confidence Edges Up Despite Worries Over Economy, Inflation|||德國消費者信心小幅回升，仍擔憂經濟與通膨
@@ -799,3 +798,5 @@
 2026-12-12T03:45:33+00:00|||SENT|||1fee462be528ba51ed49b6fae7ecb5cb|||4|||NVDA|||Eight New Things We Learned From the Jensen Huang Testimony Transcript|||從黃仁勳證詞逐字稿中學到的八件新事
 2026-12-12T03:45:33+00:00|||SENT|||7a0e63edffb1f8cffdbb0cf906a02b52|||4||||||Europe Is On the Brink of War. Nobody Wants To Admit It.|||歐洲瀕臨戰爭邊緣，卻無人願意承認
 2026-12-12T04:45:30+00:00|||PASS|||3d6967c9b9232b2b351967e0bd20466e|||1-2||||||A Hollywood Murder, a Trust Fund and the Bitter Battle Over Defending Nick Reiner|||
+2026-12-12T06:45:31+00:00|||PASS|||4ed83e00e55a9c8a362a696db3d80944|||3||||||AI Build-Out Is Far-Reaching for U.S. Economy|||AI 基礎建設熱潮對美國經濟的影響層面極廣
+2026-12-12T06:45:31+00:00|||SENT|||5fdb091664c487870f339a20c8337062|||4|||NVDA|||SoftBank Sold Data-Center Startup Over Possible Alice Huang Link|||軟銀因疑似牽涉黃愛麗關聯，出售資料中心新創 SkyVault

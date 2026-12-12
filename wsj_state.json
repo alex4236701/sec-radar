@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-12",
- "pending": [
-  {
-   "fp": "5fdb091664c487870f339a20c8337062",
-   "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-   "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-12T04:39:00+00:00",
-   "summary": "Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank’s Masayoshi Son.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 2,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利空",
-    "zh": "軟銀因疑似牽涉黃愛麗關聯，出售資料中心新創 SkyVault",
-    "why": "輝達執行長黃仁勳曾向孫正義推薦該公司，涉及輝達治理與利益衝突疑慮。",
-    "impact": "輝達、軟銀集團；AI 基礎建設投資標的",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
