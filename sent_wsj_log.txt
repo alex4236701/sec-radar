@@ -1,9 +1,3 @@
-2026-12-05T02:45:27+00:00|||PASS|||dadff6b9078a882b2e43a2d8328ef77f|||1-2||||||House of the Week: An Atlanta Home Where Cars Are Part of the Decor|||
-2026-12-05T02:45:27+00:00|||PASS|||d57c93bb215442276e0f2fc2a000abb1|||1-2||||||Lessons From Years of Conversation With Warren Buffett|||
-2026-12-05T02:45:27+00:00|||PASS|||f02767df81114a8395d776eee15ebf03|||1-2|||NVDA|||Nvidia Should Not Be Too Big to Fail|||
-2026-12-05T02:45:27+00:00|||DUP|||1fee462be528ba51ed49b6fae7ecb5cb|||3|||NVDA|||Eight New Things We Learned From the Jensen Huang Testimony Transcript|||從黃仁勳聽證會逐字稿看到的八個新發現
-2026-12-05T02:45:27+00:00|||SENT|||9e2df29784fb21cef5af8f8981f8765b|||4|||NVDA|||The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump's Truce|||輝達醜聞助長對中強硬派，考驗川普的美中休戰
-2026-12-05T02:45:27+00:00|||SENT|||678e93382c551e53e42f481c71632957|||4||||||Bank of America Investors Privately Ask if It's Time for Brian Moynihan to Go|||美國銀行投資人私下詢問，是否該讓執行長莫尼漢下台
 2026-12-05T03:45:26+00:00|||JUNK|||c65996b5d020938b71302a58b5ca0fb2|||||||||Treasury Yield Curve Narrows in November|||
 2026-12-05T03:45:26+00:00|||PASS|||f193980e5b235f0640978513930959f6|||3||||||Inside Ford's Quest to Fix Its Terrible Quality Control Issues|||福特內部追查品管問題：致命召回凸顯2023年啟動的企業改革刻不容緩
 2026-12-05T03:45:26+00:00|||PASS|||8f37c86f8fff704549c0fff86e0679e1|||1-2||||||The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children|||
@@ -802,3 +796,6 @@
 2026-12-12T01:45:32+00:00|||PASS|||351e7776d725b6e6229290515e5168e1|||1-2||||||Indian Prime Minister's Feted Canada Trip Represents a Dizzying Diplomatic Reset|||
 2026-12-12T01:45:32+00:00|||PASS|||e774d5842f52e3828f2944869db9b991|||3||||||Vail Is Hurtling Toward a Make-or-Break Winter|||韋爾滑雪度假村迎來決定成敗的關鍵冬季
 2026-12-12T01:45:32+00:00|||PASS|||a6171fee5bc6fb0b2d34e07e2df18679|||1-2||||||How Hegseth Misplayed His Hand in Bid to Land $1.5 Trillion Budget for Pentagon|||
+2026-12-12T02:45:28+00:00|||PASS|||5e93be0da8f15c04fb2e1c5a6879281e|||1-2||||||House of the Week: A Private Jet Broker's Los Angeles Home|||
+2026-12-12T02:45:28+00:00|||PASS|||df5526db009c9927307c79094a5893d8|||1-2||||||Exclusive | Vance, in Interview, Warns of 'Revolution' if GOP Doesn't Embrace Populism|||
+2026-12-12T02:45:28+00:00|||PASS|||4ad182c0b9cda189c0b6cf17d1e7e92e|||3||||||Senate Passes Funding Bill to Avert Shutdown Ahead of Deadline|||參議院通過撥款法案，在期限前避免政府關門
