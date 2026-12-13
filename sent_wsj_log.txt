@@ -792,3 +792,4 @@
 2026-12-13T03:17:58+00:00|||PASS|||6f14e46b7ab95ab8ccdc1db5feff57f2|||1-2||||||The World's Hardest Math Class Has a Brutal New Problem—and AI Can't Solve It|||
 2026-12-13T03:17:58+00:00|||SENT|||ca923f963b87c729f3417b06bcb3802d|||4||||||Behind Xi's Purge of Shanghai Boss: Clashes Over AI Policy|||習近平整肅上海市委書記背後：AI 政策路線衝突
 2026-12-13T04:45:32+00:00|||PASS|||1f3718591669c718605151d63fd61225|||1-2||||||Democrats Finish With 260 House Seats After GOP Wins Final Races in Louisiana|||
+2026-12-13T09:45:33+00:00|||PASS|||3a72ba5feec88b1a167b636f9dc20e34|||3||||||XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships|||小鵬汽車尋求透過 Robotaxi 合作夥伴關係，將自動駕駛技術變現
