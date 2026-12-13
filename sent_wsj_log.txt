@@ -1,10 +1,3 @@
-2026-12-06T16:45:31+00:00|||JUNK|||e4b892908ae1370a127ed0b176f24029|||||||||Opinion | How the Fed's Regulators Failed at Silicon Valley Bank|||
-2026-12-06T16:45:31+00:00|||JUNK|||b9dfa97cf2878248b02897d096b66616|||||||||Opinion | Sweat Equity and Innovation Create Wealth|||
-2026-12-06T16:45:31+00:00|||JUNK|||dc68599232b4feaa1fb75ef9342b8f9d|||||||||Opinion | Jewish Sovereignty Is Important to Hanukkah|||
-2026-12-06T16:45:31+00:00|||PASS|||102e8afc3740e567597506bacccd153e|||1-2||||||The Canadian Brothers Ensnared in a Pharmaceutical Drug-Importation Sting|||
-2026-12-06T16:45:31+00:00|||DUP|||e1633aa040e27b91d9c7ca0c1d2e7116|||3|||NVDA|||Jensen Huang in the Hot Seat|||黃仁勳身陷風暴：另有OpenAI營收落後目標、加密技術出現破口
-2026-12-06T16:45:31+00:00|||PASS|||5a9be0a15e81295dbfd9d9bfdbffd0f6|||1-2||||||Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.|||
-2026-12-06T16:45:31+00:00|||PASS|||fc2cb341a69b15bc40530641e3ea4422|||1-2||||||Warren Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.|||
 2026-12-06T17:45:30+00:00|||PASS|||502e33cf455b056029a9ffcd730b1d74|||3||||||Senate Democratic Leader Chuck Schumer Won't Run in 2028|||參議院民主黨領袖舒默宣布不競選2028年連任
 2026-12-06T17:45:30+00:00|||PASS|||71dbfd19ca9fa85e2a2d2af78adce248|||1-2||||||Social Security's Tax Cap Is Juicy Target for Democrats|||
 2026-12-06T18:14:45+00:00|||PASS|||e8babe5a53a821456cfcef15f1a6685e|||3||||||Eager Latin America Is a World Away From the Data-Center Backlash|||拉丁美洲熱情擁抱資料中心，與美國的反彈聲浪截然不同
@@ -788,3 +781,4 @@
 2026-12-13T12:45:31+00:00|||PASS|||840d3b34fb447be7eb7bc66b940d3ce4|||1-2||||||Wall Street's Feared Investor Fights to Save His Crumbling Empire|||
 2026-12-13T13:45:28+00:00|||PASS|||33a1736f14e2ba29b33ebef212f614f1|||3||||||Violent Protest in Israel Signals Coming Challenge for New Government|||以色列爆發暴力示威，預告新政府將面臨挑戰
 2026-12-13T15:45:33+00:00|||PASS|||901f3a33b75d683042756357e8b21e4a|||3||||||Blasts at Serbian Arms Plant Kill 13, Injure More Than 1,700|||塞爾維亞軍火廠連環爆炸，13 人死亡、逾 1,700 人受傷
+2026-12-13T16:45:36+00:00|||PASS|||16e3cf0e727040ddae547c7947483673|||3||||||The Battle of New York|||紐約之戰：領先 AI 實驗室市占被中國廉價模型蠶食，美國 AI 押注現壓力跡象
