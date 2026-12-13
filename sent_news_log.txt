@@ -1338,3 +1338,4 @@
 2026-12-13T17:33:26+00:00|||PASS|||b56180b37eaa1eefcb6d34e67aefe4b4|||ORCL|||Oracle Nike Micron earnings week December 14
 2026-12-13T19:30:47+00:00|||PASS|||7f06d4acef2840a23de6bb579a323718|||GOOGL|||Chewy wants to build a $15 billion pet health business as Google searches for pet insurance explode
 2026-12-13T19:32:00+00:00|||PASS|||48a1d49aaff2a6217b0a4dbb3d938155|||INTC|||Intel Arrow Lake CPU Sales Surge By 579% In November, According To Amazon US Data, Marking One Of The Biggest Jumps In Intel Processor Sales
+2026-12-13T20:34:11+00:00|||PASS|||66fe715e464f863fc1909e5f6612636d|||CRCL|||Donald Trump's Inner Circle Shrinks: Senior White House Aides Exit Following Susie Wiles' Departure and Stephen Miller's Takeover
