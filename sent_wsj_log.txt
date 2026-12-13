@@ -790,3 +790,4 @@
 2026-12-13T12:45:31+00:00|||PASS|||789984a97eaf0a3633412b2f043d8399|||1-2||||||I Tried the Pricey Gear Promising a Good Night's Sleep|||
 2026-12-13T12:45:31+00:00|||PASS|||2540c6a7a2e10913253e5ca30ff1ba56|||1-2||||||They Wrapped Their Home in More Than 2,100 Square Feet of Decks and Porches|||
 2026-12-13T12:45:31+00:00|||PASS|||840d3b34fb447be7eb7bc66b940d3ce4|||1-2||||||Wall Street's Feared Investor Fights to Save His Crumbling Empire|||
+2026-12-13T13:45:28+00:00|||PASS|||33a1736f14e2ba29b33ebef212f614f1|||3||||||Violent Protest in Israel Signals Coming Challenge for New Government|||以色列爆發暴力示威，預告新政府將面臨挑戰
