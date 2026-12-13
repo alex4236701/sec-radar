@@ -1,7 +1,3 @@
-2026-12-06T12:45:33+00:00|||PASS|||90306e3a52689c26f7018251bd02b272|||1-2||||||Artificial Intelligence - Latest AI News and Analysis|||
-2026-12-06T12:45:33+00:00|||PASS|||c4a42f5919388412cf70a79942eeb449|||1-2||||||Experienced Workers Are Winning in America's AI Economy|||
-2026-12-06T12:45:33+00:00|||PASS|||a57e40c8c313500a079ef4ea58bdfbd9|||1-2|||AAPL|||I Tried to Review Apple's HomeView. I Ended Up in Smart-Home Hell.|||
-2026-12-06T12:45:33+00:00|||PASS|||577cf89eacfeed70be315a75b64a0f4c|||1-2||||||Schumer Won't Seek Re-Election in 2028 After Securing Majority Leader Role|||
 2026-12-06T14:45:30+00:00|||JUNK|||837383810a3247397f969a255be95764|||||||||Experienced Workers Are Winning in America's AI Economy | The 10-Point for Dec. 6|||
 2026-12-06T14:45:30+00:00|||PASS|||91a83057cf3b64ce4a74c319b5378f64|||1-2||||||A $32,000 Purple Powder Room Steals the Show Inside a Florida Vacation Home|||
 2026-12-06T14:45:30+00:00|||PASS|||4eafa58c9a60870480fb056b6a82a18d|||1-2||||||Schumer Retirement Puts AOC's Political Plans in Spotlight|||
@@ -791,3 +787,6 @@
 2026-12-13T10:45:33+00:00|||PASS|||022536a35cce64465c6fd39ebe5d358c|||3||||||One Company Has Cracked the Code to Selling Luxury Online|||有一家公司破解了線上賣奢侈品的密碼
 2026-12-13T10:45:33+00:00|||PASS|||bccbdf8b96306743e4fe30d17019d79e|||1-2||||||'Dunesday' Is Coming and Movie Theaters Are Preparing for an Invasion|||
 2026-12-13T10:45:33+00:00|||SENT|||34db6cab4073896740488bd826171b98|||4||||||Markets Are Freaking Out—and That's Fine With Kevin Warsh|||市場恐慌，華許（Kevin Warsh）不以為意：科技股重挫時聯準會理應保持冷靜
+2026-12-13T12:45:31+00:00|||PASS|||789984a97eaf0a3633412b2f043d8399|||1-2||||||I Tried the Pricey Gear Promising a Good Night's Sleep|||
+2026-12-13T12:45:31+00:00|||PASS|||2540c6a7a2e10913253e5ca30ff1ba56|||1-2||||||They Wrapped Their Home in More Than 2,100 Square Feet of Decks and Porches|||
+2026-12-13T12:45:31+00:00|||PASS|||840d3b34fb447be7eb7bc66b940d3ce4|||1-2||||||Wall Street's Feared Investor Fights to Save His Crumbling Empire|||
