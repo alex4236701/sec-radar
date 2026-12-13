@@ -1336,3 +1336,5 @@
 2026-12-13T17:33:17+00:00|||PASS|||25f265a4afefc0dea481a387e2189e16|||ORCL|||Futures Due After Ugly Week; Oracle, Micron Earnings Loom
 2026-12-13T17:33:23+00:00|||SENT|||9944cd2e50b06fadcbf25d17b6a6d073|||ORCL|||Oracle (ORCL) Chair Larry Ellison Testifies On Troubled $27 Billion VA Contract|||Oracle (ORCL) 董事長 Larry Ellison 就出問題的 $27 Billion VA 合約作證
 2026-12-13T17:33:26+00:00|||PASS|||b56180b37eaa1eefcb6d34e67aefe4b4|||ORCL|||Oracle Nike Micron earnings week December 14
+2026-12-13T19:30:47+00:00|||PASS|||7f06d4acef2840a23de6bb579a323718|||GOOGL|||Chewy wants to build a $15 billion pet health business as Google searches for pet insurance explode
+2026-12-13T19:32:00+00:00|||PASS|||48a1d49aaff2a6217b0a4dbb3d938155|||INTC|||Intel Arrow Lake CPU Sales Surge By 579% In November, According To Amazon US Data, Marking One Of The Biggest Jumps In Intel Processor Sales
