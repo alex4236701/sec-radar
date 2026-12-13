@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-13",
- "pending": [
-  {
-   "fp": "bcb03b97d8f0c0158ce2da3157da425d",
-   "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-   "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology",
-   "time": "2026-12-13T17:00:00+00:00",
-   "summary": "Congress’s only physics Ph.D. wants to track where the chips are, but Jensen Huang has resisted.",
-   "section": "科技",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 2,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "利空",
-    "zh": "一毫秒測試：國會議員設計以延遲測定追蹤輝達晶片是否流入中國",
-    "why": "國會推動以物理方法追蹤晶片位置，輝達執行長黃仁勳抵制，恐擴大出口管制。",
-    "impact": "受影響：輝達、AI晶片供應鏈；晶片出口管制趨嚴風險",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
