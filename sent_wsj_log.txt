@@ -1,9 +1,3 @@
-2026-12-06T20:45:30+00:00|||JUNK|||62ad1c6cb6db06184f0478ae2ceb76ff|||||||||Opinion | Congress Can Deliver Affordable Electricity|||
-2026-12-06T20:45:30+00:00|||JUNK|||3715d2c1c7bbd73090c4688de1cb4731|||||||||Opinion | Germany Reverts to Appeasing Moscow|||
-2026-12-06T20:45:30+00:00|||JUNK|||27d479b34ffe628fc6fb9bbe952757a7|||||||||Opinion | The Oracle Knew How to Pivot|||
-2026-12-06T20:45:30+00:00|||PASS|||159864251ae73c50da60dfd6c63023b3|||1-2||||||Democratic Governors Mingle—and Prepare to Battle in Presidential Primary|||
-2026-12-06T20:45:30+00:00|||PASS|||b86abbedfccacc31923c8573c78f12b9|||3||||||CIA Director Says Putin Doesn't Want Peace in Ukraine for Now, Despite Trump Hopes|||中情局局長：普丁暫時不想結束烏克蘭戰爭，與川普期待相左
-2026-12-06T20:45:30+00:00|||PASS|||ad0b28ca45bc7670d6bdd29565e84aa0|||3||||||Israeli Opposition Agrees to Form Government That Will Oust Netanyahu|||以色列在野黨同意組成政府，將推翻內唐亞胡
 2026-12-06T21:45:30+00:00|||JUNK|||67c9fa2a44d5e625b6771d6e955e22d0|||||||||Opinion | The Trump Crypto Crash|||
 2026-12-06T21:45:30+00:00|||JUNK|||76b2d9d381db065d1f59b7428e42dd3d|||||||||Opinion | A Race to the Bottom at the U.N.|||
 2026-12-06T22:45:40+00:00|||PASS|||596e833f4ccf2ce5f870a3c9e3aea27a|||3||||||U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz|||美方表示：荷莫茲海峽附近F-16遭友軍誤擊墜落
@@ -783,3 +777,7 @@
 2026-12-13T18:45:35+00:00|||JUNK|||141724a625f789f18957afc6dd33ec0b|||||||||Opinion | Long Lines for Medical Care|||
 2026-12-13T19:45:30+00:00|||JUNK|||18968e5dc68bd9d3bdb6c4bcb45e2015|||||||||Opinion | Can Artificial Intelligence Write Good Novels?|||
 2026-12-13T19:45:30+00:00|||PASS|||b1fc9cbc2c4d4f00c4f3568639613e32|||3||||||Australia's Economic Growth More Sluggish Than Expected|||澳洲經濟成長比預期更疲弱
+2026-12-13T20:45:40+00:00|||PASS|||f568b2f3a6a27d990c54cba0a255dbb1|||1-2||||||The Gas Station Trap Near the Airport Is Drawing Crackdowns|||
+2026-12-13T20:45:40+00:00|||PASS|||bc72017bf784a2de533d0ce068108451|||3||||||U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases|||美國威脅升級對中國旅遊警示，以換取中方釋放囚犯
+2026-12-13T20:45:40+00:00|||PASS|||a7b69c18a3bcd0f62b6aede44ea5cbff|||1-2||||||Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week|||
+2026-12-13T20:45:40+00:00|||SENT|||52258ac9bb1d1138ec75df9415cd9e19|||4||||||AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion|||阿斯特捷利康接近達成收購Rhythm，交易金額可能超過105億美元
