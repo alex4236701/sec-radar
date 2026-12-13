@@ -1337,3 +1337,9 @@
 2026-12-13T00:32:00+00:00|||PASS|||796126fafe70c742905c9a1c3ece4f92|||SKHY|||SKHY Investigation: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
 2026-12-13T00:33:23+00:00|||PASS|||9cc9e2b8c99fb6b9e870ddd364b51157|||NET|||Cloudflare’s President Sold $35 Million of Stock as Hack Rumors Hit
 2026-12-13T00:33:39+00:00|||PASS|||bb61014269750af7c0b07eccbfbe731c|||AVAV|||The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock
+2026-12-13T06:33:01+00:00|||PASS|||c26472acc80da99220560e55f1c4e7dd|||AMZN|||Amazon and Ebay ban AI Toys from their websites
+2026-12-13T06:33:05+00:00|||PASS|||50935d1b77a7fec0dd9cd6e2a42100f3|||META|||Meta To Ban Third-Party AI Agents From WhatsApp Business API
+2026-12-13T06:33:06+00:00|||PASS|||465c62a4f405883e1663ec7379aa5abd|||AAPL|||Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.
+2026-12-13T06:33:08+00:00|||PASS|||832653622340fe301d1f3ff4b268180d|||TSLA|||Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.
+2026-12-13T06:34:42+00:00|||PASS|||e802671490de5a16964384f6535721a6|||SPCX|||SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.
+2026-12-13T06:34:59+00:00|||PASS|||d8764ac6c238aedabc6e8aaaab42ba32|||BE|||SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.
