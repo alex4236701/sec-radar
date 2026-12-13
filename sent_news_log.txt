@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-13|||2026-10-21T13:41:10+00:00
-2026-11-29T17:03:46+00:00|||PASS|||fa78d77a202ee355a3e01097df32036f|||GOOGL|||Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan
-2026-11-29T17:04:13+00:00|||PASS|||42cce116392eea2e6211ce420911683c|||MSFT|||Microsoft: The CapEx Is Turning Into $196 Billion Of Cash From Operations
-2026-11-29T17:04:22+00:00|||SENT|||02131d3e31e2b0d3d7d6f5f848202ede|||AMZN|||US Air Force's Cloud One Platform Hacked - Amazon.com (NASDAQ:AMZN)|||美國空軍 Cloud One 平台遭駭 - Amazon.com (NASDAQ:AMZN)
-2026-11-29T17:04:23+00:00|||PASS|||db769209fd5d89605459618d2286a038|||AMZN|||Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan
-2026-11-29T17:04:26+00:00|||PASS|||3527a148212d579df73095673f731bd0|||META|||Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?
-2026-11-29T17:04:29+00:00|||PASS|||1eb79942b0124fe436f619c9c1d8fba9|||TSLA|||This Week in TSLA: Elon Musk Touts 'Superhuman' Vision, Robot Ambitions, a Potential SpaceX Merger and More
-2026-11-29T17:04:32+00:00|||PASS|||c9ee8903321a6704046ff4f1ad122320|||NVDA|||Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?
-2026-11-29T17:05:34+00:00|||PASS|||56bce54954e3cbb9881e5504bfd80a28|||CRM|||Salesforce Could Swing By $17.3 Billion After Earnings
-2026-11-29T17:05:35+00:00|||PASS|||686ad5a0897a25fadcda703521288485|||CRM|||Salesforce earnings will give a status check on how software stocks are coping with AI turmoil
-2026-11-29T17:06:14+00:00|||PASS|||84c79c37dd5c2a3f41d1049601ca1bca|||SPCX|||This Week in TSLA: Elon Musk Touts 'Superhuman' Vision, Robot Ambitions, a Potential SpaceX Merger and More
 2026-11-30T10:16:39+00:00|||PASS|||fc95a31439f6c855df6d230e2daa0d38|||UUUU|||MP, CRML, UUUU, USAR Stocks Rise Overnight: Retail Bets Thailand's Myanmar Chemical Ban Could Tighten Rare Earth Supply
 2026-11-30T10:17:12+00:00|||SENT|||af979bed4fb6dba43375d1a9007a1876|||MSFT|||Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions|||Microsoft (MSFT) 被捲入美國空軍 Cloud One 資安外洩疑雲
 2026-11-30T10:17:15+00:00|||PASS|||76ba16664d38a8e8492ab723fdf51885|||AMZN|||easyDNS data breach exposes customer personal info, AWS keys
@@ -1341,3 +1331,8 @@
 2026-12-13T16:33:33+00:00|||PASS|||8ce57938d988da91f4ad3072b75a398d|||IBM|||IBM says quantum computing could bring in $30 billion a year within a decade
 2026-12-13T16:34:02+00:00|||PASS|||d594df110bae2c5e66e70713aa36031a|||SPCX|||The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027.
 2026-12-13T16:34:49+00:00|||PASS|||e0ec74b8e30b6e78cca67dd08e3ff78c|||LLY|||If You Invest $5,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030
+2026-12-13T17:30:47+00:00|||PASS|||a90dc71c11db5d672bf4304f11cd36ee|||MU|||Futures Due After Ugly Week; Oracle, Micron Earnings Loom
+2026-12-13T17:30:47+00:00|||PASS|||e76af756fee55549b957c09fad71a293|||MU|||Oracle Nike Micron earnings week December 14
+2026-12-13T17:33:17+00:00|||PASS|||25f265a4afefc0dea481a387e2189e16|||ORCL|||Futures Due After Ugly Week; Oracle, Micron Earnings Loom
+2026-12-13T17:33:23+00:00|||SENT|||9944cd2e50b06fadcbf25d17b6a6d073|||ORCL|||Oracle (ORCL) Chair Larry Ellison Testifies On Troubled $27 Billion VA Contract|||Oracle (ORCL) 董事長 Larry Ellison 就出問題的 $27 Billion VA 合約作證
+2026-12-13T17:33:26+00:00|||PASS|||b56180b37eaa1eefcb6d34e67aefe4b4|||ORCL|||Oracle Nike Micron earnings week December 14
