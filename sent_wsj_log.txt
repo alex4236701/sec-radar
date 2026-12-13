@@ -1,4 +1,3 @@
-2026-12-06T22:45:40+00:00|||PASS|||596e833f4ccf2ce5f870a3c9e3aea27a|||3||||||U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz|||美方表示：荷莫茲海峽附近F-16遭友軍誤擊墜落
 2026-12-07T00:38:23+00:00|||PASS|||d14c7ac65dcecc08b0947135d664be2e|||3||||||Bitcoin's Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack|||比特幣支持者急於強化防禦，以因應AI驅動攻擊的疑慮
 2026-12-07T00:38:23+00:00|||PASS|||d41f63996bcd441ce0e1ea6af8f3c3f5|||3||||||A Wartime Middle East Is Learning the Limits of American Power|||戰時中東逐漸體認美國力量的極限
 2026-12-07T00:38:23+00:00|||PASS|||2d25bcdd09e2bbd7330920688635323f|||1-2||||||How Mike Waltz Fought His Way Back Into Trump's White House|||
@@ -784,3 +783,6 @@
 2026-12-13T21:45:32+00:00|||JUNK|||24598ef3813da3a89d7d90856b62822b|||||||||Opinion | Work Gives More Than Charity|||
 2026-12-13T21:45:32+00:00|||JUNK|||bd44c5afe98a37b48191afc153d33305|||||||||Opinion | Medicare for All Fails in Canada|||
 2026-12-13T21:45:32+00:00|||PASS|||64f3c08ec0a6223dd124d4c3484a0550|||3||||||Serbia Tightens Security at Arms Plants After Deadly Explosions|||塞爾維亞軍工廠爆炸後加強戒備，不排除是蓄意破壞
+2026-12-13T22:45:30+00:00|||JUNK|||555bf8344ca0caf09b42f55e185526d8|||||||||Health|||
+2026-12-13T22:45:30+00:00|||JUNK|||23feecfe55d534f9ddccf5ff3c54ba19|||||||||Opinion | Will NATO Intercept Putin's Missiles?|||
+2026-12-13T22:45:30+00:00|||PASS|||184826fe5d771a0a6a68c12afdc03c03|||1-2||||||EU Losses From 2026's Extreme Summer Weather Top $120 Billion, Study Says|||
