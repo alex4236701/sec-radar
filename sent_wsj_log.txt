@@ -1,5 +1,3 @@
-2026-12-06T01:15:02+00:00|||PASS|||67f6d344911bcd4104c8f00b263ef4b9|||1-2||||||The Hardest Financial Decision in Retirement Isn't Your Portfolio. It's Your House.|||
-2026-12-06T01:15:02+00:00|||PASS|||a6da27377a39245625f6d7b756617729|||1-2||||||How Stephen Miller Learned to Bend the Government Bureaucracy to His Will|||
 2026-12-06T02:45:26+00:00|||PASS|||9e0359493bceab04dd662437c06db56b|||3||||||Veteran Workers Are the Winners in America's AI Economy|||資深員工成美國AI經濟的贏家
 2026-12-06T03:45:30+00:00|||PASS|||e3f89a1e292e615b9cbe4c3c0f5d34ac|||1-2||||||Travel and Vacations - Latest News, Reviews and Recommendation|||
 2026-12-06T03:45:30+00:00|||PASS|||925b41ad68df6a4ff0ae15b9ccc97335|||3||||||In Poland, the Ukraine War Feels Closer Than Ever Before|||在波蘭，烏克蘭戰爭感覺比以往任何時候都更近
@@ -791,3 +789,5 @@
 2026-12-13T00:45:36+00:00|||PASS|||8913b1a0cfbafdf4f42745ccb3ded530|||1-2||||||These Two Women Are Driving Europe's Rightward Shift|||
 2026-12-13T00:45:36+00:00|||PASS|||823c642ad574ec7270cb6768cf8f6546|||3||||||Vance Urges AI Executives to Share Wealth With Workers|||范斯警告AI企業主管：須與勞工分享財富，否則面對選民怒火
 2026-12-13T00:45:36+00:00|||SENT|||999a628ebef929baae70a40d05aa1f91|||4||||||Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000|||價值股相對高成長股的領先幅度創2000年以來最大
+2026-12-13T01:45:29+00:00|||PASS|||7d813901cdf95da85af336d49b8d2676|||3||||||Vance Urges Executives to Share Wealth With Workers|||范斯對企業高層喊話：與員工分享財富，否則恐遭選民反撲
+2026-12-13T01:45:29+00:00|||PASS|||a6e4b80cb7a889ef444855abcdace8e0|||3||||||AI Fears Push Bitcoin's Rebels Into an Unlikely Alliance With Wall Street|||擔憂AI威脅，比特幣開發者與華爾街大型基金意外結盟
