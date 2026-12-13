@@ -1,6 +1,3 @@
-2026-12-06T10:45:30+00:00|||PASS|||a17594ff8558e471e50377ca4a52ac72|||3||||||The Market's Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive|||市場最愛的指標失準，股票仍然太貴
-2026-12-06T10:45:30+00:00|||PASS|||d63ae710af1a1e2534468e3da9b184cc|||3||||||Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.|||股票交易所本週末起整夜開放，交易員打算等到早上再動
-2026-12-06T10:45:30+00:00|||PASS|||b233bce24851765cb51b6a987f872224|||1-2||||||The Canadian Brothers Ensnared in a Pharma Drug-Importation Sting|||
 2026-12-06T11:45:30+00:00|||PASS|||493092a8fe55a5770d1d74d910aaad3d|||1-2||||||The Couple That Let Their Chatbot Plan Their Wedding|||
 2026-12-06T11:45:30+00:00|||SENT|||4868a321da9b6087d1c087261781282b|||4|||NVDA|||Why Jensen Huang's Affair Is Now an Accounting Nightmare for Nvidia|||黃仁勳的醜聞為何成為輝達的會計夢魘
 2026-12-06T12:45:33+00:00|||PASS|||90306e3a52689c26f7018251bd02b272|||1-2||||||Artificial Intelligence - Latest AI News and Analysis|||
@@ -793,3 +790,6 @@
 2026-12-13T03:17:58+00:00|||SENT|||ca923f963b87c729f3417b06bcb3802d|||4||||||Behind Xi's Purge of Shanghai Boss: Clashes Over AI Policy|||習近平整肅上海市委書記背後：AI 政策路線衝突
 2026-12-13T04:45:32+00:00|||PASS|||1f3718591669c718605151d63fd61225|||1-2||||||Democrats Finish With 260 House Seats After GOP Wins Final Races in Louisiana|||
 2026-12-13T09:45:33+00:00|||PASS|||3a72ba5feec88b1a167b636f9dc20e34|||3||||||XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships|||小鵬汽車尋求透過 Robotaxi 合作夥伴關係，將自動駕駛技術變現
+2026-12-13T10:45:33+00:00|||PASS|||022536a35cce64465c6fd39ebe5d358c|||3||||||One Company Has Cracked the Code to Selling Luxury Online|||有一家公司破解了線上賣奢侈品的密碼
+2026-12-13T10:45:33+00:00|||PASS|||bccbdf8b96306743e4fe30d17019d79e|||1-2||||||'Dunesday' Is Coming and Movie Theaters Are Preparing for an Invasion|||
+2026-12-13T10:45:33+00:00|||SENT|||34db6cab4073896740488bd826171b98|||4||||||Markets Are Freaking Out—and That's Fine With Kevin Warsh|||市場恐慌，華許（Kevin Warsh）不以為意：科技股重挫時聯準會理應保持冷靜
