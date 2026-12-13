@@ -1333,3 +1333,11 @@
 2026-12-13T13:32:44+00:00|||SENT|||418286388b926d8e0f20af31c71902b1|||KLAC|||KLA Sees Chip Equipment Market Topping $200 Billion in 2027, Expects to Outgrow It|||KLA 預期 2027 年晶片設備市場將突破 $200 Billion，並預期成長快於市場
 2026-12-13T13:33:22+00:00|||PASS|||ed247dec9f9b51766dc31fde6b2d8e68|||ORCL|||Oracle's Stock May See A Big Rally After It Reports Quarterly Results (NYSE:ORCL)
 2026-12-13T13:34:03+00:00|||SENT|||8b4fafad9599e75b75a38f3eefb22d6c|||SPCX|||Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% Lower Power Bills|||Elon Musk 的 SpaceX 公布 $164 Billion 超級電腦擴建計畫，承諾創造 7,000 個工作並降低最多 40% 電費
+2026-12-13T16:31:58+00:00|||SENT|||9782d20f1af9bbc4894efd9b639da3b1|||META|||Meta Platforms (META) Draws UK Antitrust Probe As Muse Rolls Across Services|||Meta Platforms (META) 遭英國反壟斷調查，Muse 於各項服務推出
+2026-12-13T16:32:04+00:00|||PASS|||342d245c31703dbcfe620b90ca5686e7|||TSLA|||The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027.
+2026-12-13T16:32:12+00:00|||SENT|||e2ed905a6a276a7f4d47be2038672c1d|||NVDA|||Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3|||已刪除的 GitHub 錯誤回報貼文顯示，百度疑用 6,144 張遭禁運的 Nvidia B300 GPU 訓練 AI 模型——偽裝成「B30Z」的叢集，晶片數量是 DeepSeek 訓練 V3 時的 3 倍
+2026-12-13T16:33:24+00:00|||PASS|||a246a5ff927f71270033938e9c5a6cf4|||NBIS|||Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims
+2026-12-13T16:33:33+00:00|||PASS|||f7336c52e3f5e6046df1f68eabdcabc6|||IBM|||IBM quantum computing $30 billion revenue forecast
+2026-12-13T16:33:33+00:00|||PASS|||8ce57938d988da91f4ad3072b75a398d|||IBM|||IBM says quantum computing could bring in $30 billion a year within a decade
+2026-12-13T16:34:02+00:00|||PASS|||d594df110bae2c5e66e70713aa36031a|||SPCX|||The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027.
+2026-12-13T16:34:49+00:00|||PASS|||e0ec74b8e30b6e78cca67dd08e3ff78c|||LLY|||If You Invest $5,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030
