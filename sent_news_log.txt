@@ -1467,3 +1467,7 @@
 2026-12-14T18:34:28+00:00|||SENT|||7fce583f36ffcd208bb2905733430d4e|||USAR|||USA Rare Earth shares sink after a $300 million stock sale priced 15% under Friday's close|||USA Rare Earth 股價下挫，$300 million 增發新股定價較週五收盤價低 15%
 2026-12-14T18:34:40+00:00|||PASS|||cf2c83a96eac694427a3891d3470638f|||TE|||T1 Energy Wants Tariff Relief to Fuel Its Texas Solar Ambitions
 2026-12-14T18:34:47+00:00|||SENT|||b9b7e7230841c4c5493c35494f3fe4bd|||ETN|||Dana Stockholders Approve Eaton Mobility Merger|||Dana 股東通過 Eaton Mobility 合併案
+2026-12-14T19:32:11+00:00|||PASS|||ac9cb65d6b3487d06c06212f7135987c|||AAPL|||Is Now a Good Time to Buy Apple (AAPL) Stock?
+2026-12-14T19:33:13+00:00|||PASS|||1d8530022c95a1df0f93b134cbe43290|||ORCL|||Oracle Q2 2027 earnings report capex
+2026-12-14T19:33:25+00:00|||PASS|||2ca4070e4e25499ed5c94cdcf76aa768|||IBM|||IBM Says Quantum Could Be a $30 Billion Business, and the NSA Just Gave It a Reason to Hurry
+2026-12-14T19:34:19+00:00|||PASS|||3f95713fcb744fde672ea655059cd630|||LIN|||Linde (LIN) Hydrogen Backlog Reaches $11 Billion As Contracted Demand Takes Center Stage
