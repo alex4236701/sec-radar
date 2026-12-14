@@ -1488,3 +1488,5 @@
 2026-12-14T22:33:49+00:00|||SENT|||9239a77399ff854fa12b8513781efefe|||NET|||Cloudflare signs $8.6 billion AI deal, raises revenue forecasts|||Cloudflare 簽下 $8.6 billion AI 合約，並上調營收預測
 2026-12-14T22:35:32+00:00|||SENT|||cc937a80edc2ea3816e380b44d28c340|||WM|||WM Announces Planned 9.3% Dividend Increase and $3 Billion Share Repurchase Authorization|||WM 宣布計畫將股息提高 9.3% 並授權 $3 Billion 庫藏股
 2026-12-14T22:35:37+00:00|||PASS|||52cf98ae06f7e6ed7cf2d55a300f1e87|||V|||EU backs visa ban for foreign personnel who served with Russian military
+2026-12-14T23:33:29+00:00|||PASS|||bfd855b4f56d755b0a11ca3ad073161f|||FTNT|||Fortinet Sees $25 Billion Industrial Security Opportunity as Critical Infrastructure Threats Grow
+2026-12-14T23:34:11+00:00|||PASS|||f89025515a4eeb900b135a98d0ac3f58|||TE|||T1 Energy Seeks Tariff Relief to Supercharge US Solar Manufacturing
