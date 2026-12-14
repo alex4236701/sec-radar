@@ -788,3 +788,9 @@
 2026-12-14T07:45:33+00:00|||PASS|||883d4286700d658091089bab3681ac68|||1-2||||||Japanese Shipping Companies Set to Benefit From High Energy Carrier Rates|||
 2026-12-14T07:45:33+00:00|||SENT|||07d0d9792dda467ba7613d891b0852eb|||4||||||U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes|||市場預期聯準會續升息，美國2年期與10年期公債殖利率差縮至兩年新低
 2026-12-14T07:45:33+00:00|||SENT|||fdfe61c21a69fc40734a9039c7c83e99|||4||||||ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance|||歐洲央行與英國央行本週預期跟進升息，但不會暗示2027年續升
+2026-12-14T08:16:52+00:00|||JUNK|||c4f8769336d7f0c340b1f6477e4a255a|||||||||Euro Unlikely to Sustain Gains on Upcoming ECB Decision|||
+2026-12-14T08:16:52+00:00|||JUNK|||4011278d9f320a16a1e5c5fe184bd641|||||||||Gold Slips on Rate-Hike Bets, With Focus on PPI Data|||
+2026-12-14T08:16:52+00:00|||DUP|||96a199077e5b163784bd86135a791eaf|||3|||MSFT|||Microsoft Suffers Second Major Outage in Four Weeks|||微軟四週內再度發生重大當機
+2026-12-14T08:16:52+00:00|||PASS|||d26f1cc226bf4bbcf842b7cac50e0246|||3||||||Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year|||力拓預期明年鐵礦砂與銅產量增加
+2026-12-14T08:16:52+00:00|||PASS|||ecc2c50597b49e1c6d6b2528e5da8d5d|||1-2||||||Carlsberg Launches IPO of India Business|||
+2026-12-14T08:16:52+00:00|||PASS|||469a115500cd0de30230e6440117c032|||1-2||||||European Gas Prices Fall on Easing Supply Fears|||
