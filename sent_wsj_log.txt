@@ -1,10 +1,3 @@
-2026-12-07T13:45:29+00:00|||JUNK|||c84b90108efda28b16a920947ff03dd6|||||||||Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns|||
-2026-12-07T13:45:29+00:00|||JUNK|||e7075ecf96f6fc1846a00a5a11622b55|||||||||U.S. Treasury, Eurozone Government Bond Yields Turn Lower|||
-2026-12-07T13:45:29+00:00|||JUNK|||46113c60fdb456fded40a0e6216c4767|||||||||Nasdaq Futures Fall as Nvidia, SpaceX Dominate First 23-Hour Trading Day|||
-2026-12-07T13:45:29+00:00|||PASS|||a9f93ef950227b4223591f512643ec18|||3||||||BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets|||英國央行與監管機構公布區塊鏈資產監管規劃，三年內建立代幣化規則
-2026-12-07T13:45:29+00:00|||DUP|||ae86e16be9f5c53c0e1c06ce2db841d6|||4|||LLY|||Eli Lilly Says Retatrutide Beats Zepbound in Phase 3 Study|||禮來宣布 retatrutide 在第三期試驗中減重效果勝過 Zepbound
-2026-12-07T13:45:29+00:00|||DUP|||3c2aae299ca9b16ea1bf8e25ecf5066e|||5|||SPCX,TSLA|||SpaceX, Tesla Call Off Talks to Execute Largest Merger in History|||SpaceX 與特斯拉終止合併談判，無法談攏價格與條件
-2026-12-07T13:45:29+00:00|||PASS|||936eb5551378d48a60b58b1e41d0dc84|||1-2||||||Technology Is Enabling an Always-On Economy|||
 2026-12-07T14:45:40+00:00|||JUNK|||ad924ed53993375331688a99afbc301d|||||||||Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist|||
 2026-12-07T14:45:40+00:00|||JUNK|||029dbbde453fd8d6e5139630af7ff986|||||||||Treasury Yields Slip Ahead of Fed Meeting|||
 2026-12-07T14:45:40+00:00|||PASS|||8336a824850a5a1a4a3e6e843b8e6db2|||1-2||||||New York Gov. Hochul Calls for Higher Taxes to Pay for Universal Child Care|||
@@ -789,3 +782,5 @@
 2026-12-14T12:45:42+00:00|||PASS|||6ce5615ca460a61ec99ac2dd7d5168b5|||3||||||The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space|||新創公司Antares搶進軍事基地與太空的小型核反應爐市場
 2026-12-14T12:45:42+00:00|||PASS|||2207ba9d4e2ef866c8a1261babafdef8|||1-2||||||Companies Race to Instill AI Mentors With 'Tribal Knowledge'|||
 2026-12-14T12:45:42+00:00|||SENT|||b86eadbbf7d48bad5591fbccad9a3f79|||4||||||Putin to Dial In to G-20 as Trump's Foreign Policy Faces a Huge Test|||普丁將連線參加G20，川普外交政策面臨重大考驗
+2026-12-14T13:45:41+00:00|||PASS|||a8f21530f961f7e3666f152c96340b3e|||3||||||Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing|||波音 777X 再遇挫折：GE9X 引擎修正方案未通過測試
+2026-12-14T13:45:41+00:00|||SENT|||6205f5a2ef1e769a0b91dba14a5dee39|||4||||||Bristol Myers, J&J Shares Down After Blood Thinner Fails in Late-Stage Stroke Study|||抗凝血藥在晚期中風試驗失敗，必治妥施貴寶與嬌生股價下跌
