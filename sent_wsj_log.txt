@@ -1,7 +1,3 @@
-2026-12-07T00:38:23+00:00|||PASS|||d14c7ac65dcecc08b0947135d664be2e|||3||||||Bitcoin's Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack|||比特幣支持者急於強化防禦，以因應AI驅動攻擊的疑慮
-2026-12-07T00:38:23+00:00|||PASS|||d41f63996bcd441ce0e1ea6af8f3c3f5|||3||||||A Wartime Middle East Is Learning the Limits of American Power|||戰時中東逐漸體認美國力量的極限
-2026-12-07T00:38:23+00:00|||PASS|||2d25bcdd09e2bbd7330920688635323f|||1-2||||||How Mike Waltz Fought His Way Back Into Trump's White House|||
-2026-12-07T00:38:23+00:00|||SENT|||17c6f7bcce01ae59884b9693587c80b2|||4||||||AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says|||WPP預測：AI推升2026年廣告成長至高於預期的11%
 2026-12-07T01:45:29+00:00|||JUNK|||fe28148c43e1a1288199089860483e99|||||||||Dollar's Further Gains Face a Higher Bar|||
 2026-12-07T01:45:29+00:00|||JUNK|||b601e266ae352deaaeb1c4ef0eb8353e|||||||||Gold Falls as Investors Assess Outlook for U.S. Monetary Policy|||
 2026-12-07T01:45:29+00:00|||PASS|||8fa4e75803f9b4aa1d6c33e38216c7bf|||1-2||||||Oil Flat; Risk-Off Tone Likely Weighing on Sentiment|||
@@ -786,3 +782,6 @@
 2026-12-13T22:45:30+00:00|||JUNK|||555bf8344ca0caf09b42f55e185526d8|||||||||Health|||
 2026-12-13T22:45:30+00:00|||JUNK|||23feecfe55d534f9ddccf5ff3c54ba19|||||||||Opinion | Will NATO Intercept Putin's Missiles?|||
 2026-12-13T22:45:30+00:00|||PASS|||184826fe5d771a0a6a68c12afdc03c03|||1-2||||||EU Losses From 2026's Extreme Summer Weather Top $120 Billion, Study Says|||
+2026-12-14T00:45:37+00:00|||JUNK|||238ff852a37eb4a86cc1bc8adc10eea7|||||||||Oil Futures Edge Higher on Likely Technical Recovery|||
+2026-12-14T00:45:37+00:00|||PASS|||1ee8596f2a42bb85990543caf2dd9f23|||3||||||BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion|||BP 同意出售英國北海業務，金額最高 36 億美元
+2026-12-14T00:45:37+00:00|||PASS|||d00ea21c82d13bd157f2b1ea4f6efe87|||1-2||||||Nikkei Rises 2.0%; Tech Stocks Advance|||
