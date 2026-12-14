@@ -1380,3 +1380,10 @@
 2026-12-14T10:32:39+00:00|||PASS|||1139836c9452ece4de76d8f5e6ffc813|||MSFT|||Microsoft says Azure services restored after global outage
 2026-12-14T10:32:43+00:00|||PASS|||0b73d6f5ba730896ce8a24a5cefc9564|||META|||Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India
 2026-12-14T10:32:48+00:00|||PASS|||55b1edd688a288f9501bf508a4a8ff04|||NVDA|||Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.
+2026-12-14T11:31:35+00:00|||PASS|||3596782a033746e785e395904697b650|||MSFT|||Microsoft Outage Affects Cloud Services, a Month After Major Disruption
+2026-12-14T11:31:37+00:00|||PASS|||8b3598197d9e57b3bf67d71b9830e2f3|||MSFT|||Microsoft Restores Azure Cloud Services Following Global Outage
+2026-12-14T11:31:49+00:00|||PASS|||da9b9f29f050567554080138572d7114|||META|||Meta Platforms Services Recover Following Global Outage Affecting Thousands of Users
+2026-12-14T11:31:53+00:00|||PASS|||861f7119e0b316b79f398cec3db466a0|||TSLA|||Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?
+2026-12-14T11:31:55+00:00|||PASS|||6c48f7e79782874633864ec5022d923d|||NVDA|||“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia
+2026-12-14T11:33:16+00:00|||PASS|||1b591c1c3d0ff38bada63c5d619cf68b|||ORCL|||Oracle Earnings: What to Watch in Q2 as AI Spending Pressures Cash Flow and Stock Price
+2026-12-14T11:34:57+00:00|||PASS|||9f0279e77f32cedf0d677d01ef218a47|||V|||Celebrity Entry Bans: What Kanye West's Australia Ban Teaches Travellers About Visa Rules
