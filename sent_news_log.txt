@@ -1441,3 +1441,8 @@
 2026-12-14T16:06:50+00:00|||PASS|||cd0659b264825e435582a19bd6db7297|||TSLA|||‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After SpaceX Merger Talks Collapsed
 2026-12-14T16:06:52+00:00|||PASS|||dda8d594e6deb2957f2396914cf3c514|||NVDA|||Nvidia invests $24 million in AI infrastructure unit of India's L&T
 2026-12-14T16:08:03+00:00|||PASS|||e4c4a0bc8b091c955ee8a166686a299a|||CRM|||Is Now The Right Time To Buy Salesforce Stock?
+2026-12-14T16:32:15+00:00|||SENT|||c4397d2b20b0cf2e7bb9a97c8c75bb45|||MRVL|||The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It Has to Close|||Marvell 執行長稱 Lumentum 合併將創造「$10 Billion 營業利益」，現在必須完成交割
+2026-12-14T16:33:33+00:00|||PASS|||89059bc1cadab239038ef61bdb64ec35|||HPE|||Puerto Rico Incentive Shaves $1.1 Billion From HPE’s Tax Bill
+2026-12-14T16:33:42+00:00|||PASS|||cbe00d69745812167280355eca5c8843|||NOW|||Is It Too Early To Buy ServiceNow Stock?
+2026-12-14T16:34:16+00:00|||PASS|||cfd5d13fd91936d3a66a2c0d1a952c6b|||SPCX|||EU states agree on new sanctions against Russia, target Moscow's answer to Starlink
+2026-12-14T16:35:22+00:00|||PASS|||7ed8eb1b9843925eca26d74e1b423c08|||V|||EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push
