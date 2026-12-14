@@ -1,7 +1,3 @@
-2026-12-07T16:45:32+00:00|||JUNK|||50f3ab7b417deebd885c68079279a1fb|||||||||Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End|||
-2026-12-07T16:45:32+00:00|||PASS|||14502f4ffa957a5d974ad8eb558bd7dd|||3||||||Energy Bill Divides Environmental and Industry Groups|||能源法案讓環保團體與產業團體意見分歧
-2026-12-07T16:45:32+00:00|||PASS|||8022bea8a5d6a8e831d6a83c64a23ab1|||1-2||||||Israeli Opposition Leader Gambles on a High-Stakes Vote to Oust Netanyahu|||
-2026-12-07T16:45:32+00:00|||SENT|||4c9edccff8382908fa0711fcb5a96ba9|||4||||||The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim|||1.8兆美元公寓貸款問題釀首起銀行倒閉：印第安納州一家近60億美元資產的銀行因公寓貸款曝險過高而倒閉
 2026-12-07T17:45:32+00:00|||JUNK|||d10d7390f8700196148078fa3bf96936|||||||||Opinion | Giving 10% Isn't a New Idea|||
 2026-12-07T17:45:32+00:00|||JUNK|||a1a19fe1cf34bed00795867afab34514|||||||||Opinion | Is It Reasonable to Hope for a Rebuilt Gaza?|||
 2026-12-07T18:45:30+00:00|||PASS|||b3be7e3f56a8fcf8294570a9040f1719|||3||||||California Lawmakers Seek to Embed Safety Auditors in AI Companies|||加州議員擬在AI公司內派駐安全稽核人員
@@ -783,3 +779,7 @@
 2026-12-14T15:45:34+00:00|||JUNK|||ed4a670d277326a2d06dd8489c64b6bd|||||||||Treasury Yields Fall as Investors Watch Fedspeak|||
 2026-12-14T15:45:34+00:00|||PASS|||33f86f2249e137eb7e2766a774a01dc2|||1-2||||||Euro Could Remain Weak Versus Dollar Due to Political Uncertainty|||
 2026-12-14T15:45:34+00:00|||SENT|||2675a22458ab880c5fc11cc8497e19be|||4||||||The Dutch Are Mad at the U.S. for Policing Their China Chip Interests|||荷蘭不滿美國插手管制其對中國的晶片利益
+2026-12-14T16:45:40+00:00|||JUNK|||c3b354ba01815746d8efefec51d554fb|||||||||Gold Extends Retreat as Rate Expectations, Dollar Weigh|||
+2026-12-14T16:45:40+00:00|||PASS|||5f5e4e6370cd6e1c4958b3549ef166de|||3||||||U.K. Accuses Russia of Cyberattack Against Energy Sector|||英國指控俄羅斯對能源部門發動網路攻擊
+2026-12-14T16:45:40+00:00|||PASS|||69dd1d34e7758fa60720bb64387080dc|||3||||||Apollo Global's Athene Says Customer Data Accessed in Hack|||阿波羅旗下Athene表示客戶資料遭駭客存取
+2026-12-14T16:45:40+00:00|||SENT|||139c5990756c85d88eba93a695147d6b|||4||||||The Fed Could Spoil a Surprisingly Decent Year for Stocks|||聯準會可能破壞今年出乎意料不錯的美股表現
