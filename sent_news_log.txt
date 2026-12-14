@@ -1365,3 +1365,5 @@
 2026-12-14T03:31:54+00:00|||SENT|||b4694063bb83762ba1b1ceeffdb309e6|||MSFT|||India's largest airline cancels hundreds of flights amid global Microsoft outage|||全球 Microsoft 當機，印度最大航空公司取消數百班航班
 2026-12-14T03:31:57+00:00|||PASS|||308531bd4b064f4f3f0ad3662917b438|||MSFT|||Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations
 2026-12-14T03:34:58+00:00|||SENT|||92e28779dc9ffbb4ec441970f1a8b416|||NEE|||Final arguments due in $67B Dominion-NextEra merger battle|||價值 $67B 的 Dominion-NextEra 合併爭奪戰，最終辯論即將登場
+2026-12-14T04:31:24+00:00|||PASS|||162339f62bccc5e6055524f50bcf5dc2|||MSFT|||Microsoft Azure Outage Disrupts Cloud Services Across Multiple Regions, India’s Largest Airline Scrambles
+2026-12-14T04:33:22+00:00|||PASS|||5b39b22690c32070ddbec163deac9977|||IBM|||IBM Targets $5 Billion Quantum Computing Backlog by 2030
