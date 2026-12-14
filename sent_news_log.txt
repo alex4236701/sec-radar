@@ -1476,3 +1476,10 @@
 2026-12-14T20:32:09+00:00|||PASS|||6ae704725981ca76154064f11bbfa143|||META|||December outages: From Principal Financial to Meta, a running list as AI hacking fears grow
 2026-12-14T20:33:05+00:00|||PASS|||2e28dd3867f89171d65462d80f0868a5|||CSCO|||Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades
 2026-12-14T20:33:21+00:00|||PASS|||4502eb51c776a3b8672d9e2a77e89deb|||ORCL|||Options traders see big moves for Oracle's earnings. Here are the trades
+2026-12-14T21:30:47+00:00|||PASS|||bcc5e815a629b1d22fa9afde4b81c1fc|||MU|||Options Action: Micron reports earnings Thursday
+2026-12-14T21:31:28+00:00|||PASS|||68ea724e5975473b7b65cc84dfa7f4be|||AAPL|||Apple’s messy compliance with Russia sanctions hits developers who left country
+2026-12-14T21:31:30+00:00|||PASS|||23298c362ca1b27403bfefc39f7cd0ed|||TSLA|||Musk: Owning a Car Will Be “a Choice.” JPMorgan’s $319 Billion Robotaxi Case Needs Tesla to Own the Cars
+2026-12-14T21:31:32+00:00|||PASS|||bab347cf4cfecc39879835181d47144a|||NVDA|||Perplexity raises at $35 billion valuation with participation from Nvidia
+2026-12-14T21:33:32+00:00|||SENT|||a730a8d70a37c2e4d541fccd4a9b09d9|||ORCL|||Oracle Tops Q2 Estimates as Cloud Revenue Jumps 80%|||Oracle 第二季財報優於預期，雲端營收年增 80%
+2026-12-14T21:34:03+00:00|||SENT|||aadc663cefe15754df7dae97e73b0162|||NET|||Cloudflare Signs $8.6 Billion Computing Deal With Major AI Lab|||Cloudflare 與大型 AI 實驗室簽下 $8.6 Billion 運算合約
+2026-12-14T21:35:23+00:00|||PASS|||b450bd3c65cbf55df5702e001031829f|||LLY|||Anderson University Receives $26 Million Grant From Lilly Endowment To Lead A Collaboration That Will Help Prepare Students For Careers In Cybersecurity
