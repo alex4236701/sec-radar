@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-14",
- "pending": []
+ "pending": [
+  {
+   "fp": "e14625700abc8bbdf3c6d0b7f1270fec",
+   "title": "Google Unveils Redesigned Personal Agent for Gemini",
+   "url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
+   "time": "2026-12-14T17:00:00+00:00",
+   "summary": "The agent gives Google an offering that more directly competes with Instinct, Meta’s Muse and OpenAI’s Dot.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "GOOGL"
+   ],
+   "ai": {
+    "id": 2,
+    "score": 3,
+    "dup": false,
+    "category": "公司",
+    "direction": "利多",
+    "zh": "Google 推出重新設計的 Gemini 個人智慧代理",
+    "why": "Google 在 AI 代理人領域直接與 Meta、OpenAI 的產品正面競爭。",
+    "impact": "Alphabet；競爭對手 Meta、OpenAI",
+    "tickers": [
+     "GOOGL"
+    ]
+   }
+  }
+ ]
 }

@@ -1,5 +1,3 @@
-2026-12-07T17:45:32+00:00|||JUNK|||d10d7390f8700196148078fa3bf96936|||||||||Opinion | Giving 10% Isn't a New Idea|||
-2026-12-07T17:45:32+00:00|||JUNK|||a1a19fe1cf34bed00795867afab34514|||||||||Opinion | Is It Reasonable to Hope for a Rebuilt Gaza?|||
 2026-12-07T18:45:30+00:00|||PASS|||b3be7e3f56a8fcf8294570a9040f1719|||3||||||California Lawmakers Seek to Embed Safety Auditors in AI Companies|||加州議員擬在AI公司內派駐安全稽核人員
 2026-12-07T18:45:30+00:00|||PASS|||a59c5e54d2f29795be20b9a18b51da66|||1-2||||||Why Shoppers Are Suddenly Flocking Back to Gap|||
 2026-12-07T18:45:30+00:00|||PASS|||ec432276f3ef1a633a6227acdf1316f3|||3||||||Congressional Democrats Ramp Up Scrutiny of Elon Musk and Data Centers|||國會民主黨加強審查馬斯克與資料中心
@@ -783,3 +781,6 @@
 2026-12-14T16:45:40+00:00|||PASS|||5f5e4e6370cd6e1c4958b3549ef166de|||3||||||U.K. Accuses Russia of Cyberattack Against Energy Sector|||英國指控俄羅斯對能源部門發動網路攻擊
 2026-12-14T16:45:40+00:00|||PASS|||69dd1d34e7758fa60720bb64387080dc|||3||||||Apollo Global's Athene Says Customer Data Accessed in Hack|||阿波羅旗下Athene表示客戶資料遭駭客存取
 2026-12-14T16:45:40+00:00|||SENT|||139c5990756c85d88eba93a695147d6b|||4||||||The Fed Could Spoil a Surprisingly Decent Year for Stocks|||聯準會可能破壞今年出乎意料不錯的美股表現
+2026-12-14T17:45:32+00:00|||JUNK|||dc147839cbc91d7c7671a082ac4a8c79|||||||||Stock Market Today: Dow Leads Stocks Lower|||
+2026-12-14T17:45:32+00:00|||JUNK|||ad0270fa6d909d7622b42b692b78285a|||||||||Dow Leads U.S. Stocks Lower|||
+2026-12-14T17:45:32+00:00|||PASS|||297b93c496b8dba94089e9e35c9b2b10|||3||||||Israel's New Government Moves Quickly to Break With Netanyahu|||以色列新政府迅速與前總理納坦雅胡切割
