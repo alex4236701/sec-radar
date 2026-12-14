@@ -1471,3 +1471,8 @@
 2026-12-14T19:33:13+00:00|||PASS|||1d8530022c95a1df0f93b134cbe43290|||ORCL|||Oracle Q2 2027 earnings report capex
 2026-12-14T19:33:25+00:00|||PASS|||2ca4070e4e25499ed5c94cdcf76aa768|||IBM|||IBM Says Quantum Could Be a $30 Billion Business, and the NSA Just Gave It a Reason to Hurry
 2026-12-14T19:34:19+00:00|||PASS|||3f95713fcb744fde672ea655059cd630|||LIN|||Linde (LIN) Hydrogen Backlog Reaches $11 Billion As Contracted Demand Takes Center Stage
+2026-12-14T20:32:04+00:00|||PASS|||af00d7a870897ba99dd4ffca5c4a56d3|||MSFT|||A month after declaring "Code Red," Microsoft suffers another outage
+2026-12-14T20:32:07+00:00|||PASS|||7ff75db047264a58835afa44a0f49919|||AMZN|||Amazon’s $360 Target Faces A $42 Billion Cash-Flow Test
+2026-12-14T20:32:09+00:00|||PASS|||6ae704725981ca76154064f11bbfa143|||META|||December outages: From Principal Financial to Meta, a running list as AI hacking fears grow
+2026-12-14T20:33:05+00:00|||PASS|||2e28dd3867f89171d65462d80f0868a5|||CSCO|||Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades
+2026-12-14T20:33:21+00:00|||PASS|||4502eb51c776a3b8672d9e2a77e89deb|||ORCL|||Options traders see big moves for Oracle's earnings. Here are the trades
