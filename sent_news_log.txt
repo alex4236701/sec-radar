@@ -1354,3 +1354,8 @@
 2026-12-14T00:00:08+00:00|||PASS|||98a4ddebd73bd2ab82502dfc1539cdf4|||ORCL|||Stock Futures Are Rising Ahead of Oracle, Micron Earnings
 2026-12-14T00:31:40+00:00|||PASS|||b6d7461a28a99c73657b3dde5bfda6d4|||MSFT|||Microsoft flags outage in Azure services By Investing.com
 2026-12-14T00:31:42+00:00|||PASS|||eeb12c39fbee245f6460f54e6643fd10|||MSFT|||Microsoft flags outage in Azure services
+2026-12-14T01:31:46+00:00|||PASS|||9b4adc58fe1753a054df9986986e7674|||MSFT|||India’s IndiGo Cancels Flights Amid Microsoft Services Outage
+2026-12-14T01:31:50+00:00|||PASS|||ebdd50e7d6f9309e58c4f8a5c30bcec1|||META|||An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose
+2026-12-14T01:31:54+00:00|||PASS|||684899cf1c11138a4eef98bbb6bb86a3|||NVDA|||An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose
+2026-12-14T01:33:21+00:00|||PASS|||9705eaf3b30124b130c446a0091d1c5c|||AKAM|||Akamai Technologies Eyes Up to $1.3 Billion in 2027 Cloud Revenue as AI Demand Grows
+2026-12-14T01:33:47+00:00|||SENT|||e3016417b75d2c8eeb333a44393527d8|||SPCX|||Cathie Wood Keeps Buying SpaceX Stock as Tesla Merger Collapses|||Cathie Wood 持續買進 SpaceX 股票，Tesla 合併案告吹
