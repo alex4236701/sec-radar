@@ -1,29 +1,4 @@
 @@HEARTBEAT|||2026-12-14|||2026-10-21T13:41:10+00:00
-2026-11-30T10:16:39+00:00|||PASS|||fc95a31439f6c855df6d230e2daa0d38|||UUUU|||MP, CRML, UUUU, USAR Stocks Rise Overnight: Retail Bets Thailand's Myanmar Chemical Ban Could Tighten Rare Earth Supply
-2026-11-30T10:17:12+00:00|||SENT|||af979bed4fb6dba43375d1a9007a1876|||MSFT|||Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions|||Microsoft (MSFT) 被捲入美國空軍 Cloud One 資安外洩疑雲
-2026-11-30T10:17:15+00:00|||PASS|||76ba16664d38a8e8492ab723fdf51885|||AMZN|||easyDNS data breach exposes customer personal info, AWS keys
-2026-11-30T10:17:16+00:00|||PASS|||552f77432be056d4137ef272aa403356|||AMZN|||Amazon vs. Walmart: Where Would You Invest $1,000 Today?
-2026-11-30T10:17:22+00:00|||SENT|||dd0672a2fb79439579a7c4fb623eaea2|||TSLA|||SpaceX and Tesla near all-stock merger deal, WSJ reports By Investing.com|||WSJ 報導：SpaceX 與 Tesla 接近達成全股票合併協議
-2026-11-30T10:17:30+00:00|||SENT|||625001ccffc1ef39cbe9fce52fd860cc|||TSLA|||Tesla Shareholders May Need 20% Premium In SpaceX Merger: Report - Tesla (NASDAQ:TSLA)|||報導：Tesla 股東在 SpaceX 合併中可能需要 20% 溢價
-2026-11-30T10:17:34+00:00|||PASS|||74e78c2bf4563f5f027bb6e41bf190ae|||NVDA|||Nvidia: Why Jensen's Return Isn't Even The Best Reason To Buy The Dip (NASDAQ:NVDA)
-2026-11-30T10:17:36+00:00|||PASS|||b11616c97dcc81eaa5c038ae7e782b14|||NVDA|||Gigabyte Says Banned NVIDIA Blackwell Server Found In Shanghai Data Center Was Shipped To A Malaysian Customer In December 2025
-2026-11-30T10:17:43+00:00|||PASS|||dfeef8c0e776233b4d28494046d58f96|||NVDA|||Nvidia supplier Ibiden bets $12.5bn on AI chip substrate capacity
-2026-11-30T10:17:48+00:00|||SENT|||25f59e121cc9c5da2eecc281afbe411a|||NVDA|||Nvidia’s Banned Blackwell AI Chips Reportedly Found at China Data Center Linked to Alice Huang — Gigabyte|||據報 Nvidia 遭禁的 Blackwell AI 晶片現身與 Alice Huang 有關的中國資料中心 — Gigabyte
-2026-11-30T10:17:51+00:00|||PASS|||13d40447f85917ef81d64ccc43725372|||NVDA|||Taiwan’s Gigabyte slides amid row over banned Nvidia AI chips in China
-2026-11-30T10:17:56+00:00|||PASS|||d5ebadfd58ec781d217d3c811f9f76f0|||NVDA|||Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer
-2026-11-30T10:17:56+00:00|||PASS|||46237b7a823fff2f9a43d9502d217653|||NVDA|||Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead
-2026-11-30T10:18:08+00:00|||SENT|||67e8e25aed7333bc6deef9c08a69d6ad|||ARM|||Arm Is Down 25% in a Month, but Rene Haas Calls $2 Billion in Chip Sales “Now Very Achievable”|||Arm 一個月下跌 25%，但 Rene Haas 稱 $2 Billion 晶片銷售「現在非常可達成」
-2026-11-30T10:18:17+00:00|||PASS|||c71aa65b675cefe4be5ffff750fb8eab|||SKHY|||China's CXMT to showcase next-gen DRAM research alongside SK hynix
-2026-11-30T10:18:20+00:00|||PASS|||db617f382fdf40bc17a1ff769e14adb5|||SNDK|||Sandisk Just Did Its 8-for-1 Stock Split. Now Is the Time to Buy.
-2026-11-30T10:19:02+00:00|||PASS|||a237e8f734f38124d8f71b46b686f873|||HPE|||How New Tariffs Could Hit Arista, HPE, And Super Micro Stock
-2026-11-30T10:19:15+00:00|||PASS|||6ced66ae34888405ac215947e8bb8dcc|||CRM|||Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week
-2026-11-30T10:19:16+00:00|||PASS|||0ec4865ac55cde168893784ecf36c630|||CRM|||Salesforce Could Swing By $17.3 Billion After Earnings - Salesforce (NYSE:CRM), C3.ai (NYSE:AI), Kroger
-2026-11-30T10:19:38+00:00|||PASS|||096bfa8ffc049312841d6f06f97e1069|||AMBA|||Ambarella, Sigma Connectivity Collaborate on Edge AI Product Development
-2026-11-30T10:19:50+00:00|||PASS|||567d7b4ad9b810de5a685aca0c89104f|||SPCX|||Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.
-2026-11-30T10:19:52+00:00|||PASS|||18fea922b31e1a767f4a8abb814fe92d|||SPCX|||Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms
-2026-11-30T10:19:53+00:00|||PASS|||7c5496c720b233655312a2e9895f4be5|||SPCX|||India’s Astrobase raises $75M to build SpaceX-style reusable rockets
-2026-11-30T10:19:54+00:00|||PASS|||cd0e9df6e877430ca6ec5791e118c063|||SPCX|||SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire
-2026-11-30T10:20:03+00:00|||PASS|||111692b65055323dcb77a5e5b7d73852|||USAR|||MP, CRML, UUUU, USAR Stocks Rise Overnight: Retail Bets Thailand's Myanmar Chemical Ban Could Tighten Rare Earth Supply
 2026-12-01T02:45:12+00:00|||PASS|||0b3be319d61cd5e771450342b64d0248|||MU|||Micron: I Called The Peak At $1,088 - At $647, I'm Upgrading To Buy (NASDAQ:MU)
 2026-12-01T02:45:26+00:00|||PASS|||fa398381d43f46eef49dbd507a3af140|||AVGO|||Broadcom Short Interest Rises Ahead Of Q4 Earnings
 2026-12-01T02:45:29+00:00|||PASS|||80e50a3c3d3fd790c61d0d229200bbba|||AVGO|||Broadcom’s AI Revenue Jumped 221%, but Its Backstop Ceiling Reached $43 Billion
@@ -1398,3 +1373,10 @@
 2026-12-14T09:31:56+00:00|||PASS|||8c81a071467f949a54dd10a4feb5674e|||META|||Meta outage disrupts Instagram, Facebook and WhatsApp worldwide
 2026-12-14T09:32:01+00:00|||PASS|||d772245137d82073e20eaf396520fab9|||NVDA|||Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates
 2026-12-14T09:32:02+00:00|||PASS|||a895f2506ae38c497429631b3410c1a0|||NVDA|||Nvidia needs to lower 2027 guidance to reset expectations: Klay Group
+2026-12-14T10:32:25+00:00|||PASS|||5e9774879049cf2a5c501d7ae390a1e6|||MSFT|||Microsoft Azure outage disrupts IndiGo operations, tech leaders ‘warn’ of shared cloud dependencies
+2026-12-14T10:32:27+00:00|||PASS|||1725762372724f2ff63338aba4347e29|||MSFT|||India's IndiGo cancels 230 flights, delays 870 due to Microsoft outage
+2026-12-14T10:32:29+00:00|||PASS|||8218919464f3c5bd7f62a77ff48d1a06|||MSFT|||Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India
+2026-12-14T10:32:35+00:00|||SENT|||c6301ab325b80e17ce76f4a29eb425f2|||MSFT|||UK Atomic Energy Authority suspends Microsoft use after cyber breach|||UK Atomic Energy Authority 在網路入侵後暫停使用 Microsoft
+2026-12-14T10:32:39+00:00|||PASS|||1139836c9452ece4de76d8f5e6ffc813|||MSFT|||Microsoft says Azure services restored after global outage
+2026-12-14T10:32:43+00:00|||PASS|||0b73d6f5ba730896ce8a24a5cefc9564|||META|||Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India
+2026-12-14T10:32:48+00:00|||PASS|||55b1edd688a288f9501bf508a4a8ff04|||NVDA|||Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.
