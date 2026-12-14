@@ -1506,3 +1506,4 @@
 0001193125-26-495470|||2026-12-14|||SKIP|||AEIS|||4
 0001568238-26-000005|||2026-12-14|||SENT|||MU|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/723125/000156823826000005/xsl144X01/primary_doc.xml
 0001326160-26-000055|||2026-12-14|||SENT|||DUK|||留意｜【公開發行說明書】|||https://www.sec.gov/Archives/edgar/data/1326160/000132616026000055/december142026premiernotes.htm
+0000912093-26-000122|||2026-12-14|||SKIP|||VIAV|||4
