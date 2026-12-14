@@ -1,9 +1,3 @@
-2026-12-07T07:45:27+00:00|||JUNK|||e4bb9f4ac5011064264de4a0c516be8e|||||||||U.S. Treasury Yields Edge Up, Fed's Wednesday Policy Decision Awaited|||
-2026-12-07T07:45:27+00:00|||JUNK|||93878e2a271b459c796808a92dbb34ae|||||||||Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears|||
-2026-12-07T07:45:27+00:00|||PASS|||0c9adb3c439aec4cb71f048ac90d1e62|||3||||||China Vows to Maintain Policy Support in 2027|||中國誓言2027年維持政策支持
-2026-12-07T07:45:27+00:00|||PASS|||9470e86a9b552d6d6c1c5e3aedd05e61|||3||||||Germany Factory Orders Tumbled in October|||德國10月工廠訂單大幅下滑
-2026-12-07T07:45:27+00:00|||SENT|||15e6bfb270514868a226e69d12eb7909|||4||||||Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns|||新一輪攻擊再度引發中東供應疑慮，油價反彈
-2026-12-07T07:45:27+00:00|||SENT|||c85dfa48aa8667aba8d478d301023403|||4||||||LG Energy Solution Suspends Global Production After Suspected Cyberattack|||LG新能源疑遭網路攻擊，全球生產暫停
 2026-12-07T08:45:29+00:00|||JUNK|||5f2c046c358b7ed7bf7a5b9ad2fe228c|||||||||Bitcoin Rises as AI Companies Seek to Ease Encryption Fears|||
 2026-12-07T08:45:29+00:00|||PASS|||ccb6e91d5e98ee382aadbb9f4c79083b|||3||||||European Indexes Largely Fall as AI Stocks Weaken|||歐股多數收跌，AI 類股走弱
 2026-12-07T08:45:29+00:00|||PASS|||6abc105c528276fb33f12084ed380fa9|||1-2||||||Dollar Trades Flat as Investors Await Fed Rate Meeting This Week|||
@@ -786,3 +780,11 @@
 2026-12-14T03:45:41+00:00|||PASS|||e2b442587518ba5fce310daa510aa4d1|||1-2||||||Singapore Dollar Steady as Risk Appetite Offers Support|||
 2026-12-14T03:45:41+00:00|||SENT|||55090464b7ed17b67baef2e00937829c|||4||||||Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal|||貝克休斯以35億美元將海底與軟管業務出售給Expro
 2026-12-14T04:45:30+00:00|||SENT|||ad5bd062dcfeeead805ab2f26b52d797|||4|||MSFT|||Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations|||微軟 Azure 當機，雲端儲存服務中斷並導致航班取消
+2026-12-14T07:45:33+00:00|||JUNK|||bac5c7c1d0d1ce2e4a24e84bfbc07dd9|||||||||Dollar Stays Firm on U.S. Rate-Rise Expectations|||
+2026-12-14T07:45:33+00:00|||PASS|||3e14be07b344a8e669b43a7c6aa6d27f|||3||||||Rio Tinto Expects Higher Output of Iron Ore, Copper in 2027|||力拓預期2027年鐵礦砂與銅產量提高
+2026-12-14T07:45:33+00:00|||PASS|||8fa450e81b5088ae2057f93f27158626|||1-2||||||Asian Equities Rise as Tech Stocks Rebound|||
+2026-12-14T07:45:33+00:00|||PASS|||839eb4c201997d6b9582fb2eda0c01a7|||1-2||||||Comex Gold Futures' Bullish Momentum Yet to Pick Up, Chart Shows|||
+2026-12-14T07:45:33+00:00|||PASS|||1e2c78c2037606a0926edc5fb7dad822|||3||||||Deutsche Bank Closes Long in Two- to 10-Year Treasury Spread, Ready to Re-Enter|||德意志銀行平倉2年與10年期公債利差多單，準備伺機重新進場
+2026-12-14T07:45:33+00:00|||PASS|||883d4286700d658091089bab3681ac68|||1-2||||||Japanese Shipping Companies Set to Benefit From High Energy Carrier Rates|||
+2026-12-14T07:45:33+00:00|||SENT|||07d0d9792dda467ba7613d891b0852eb|||4||||||U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes|||市場預期聯準會續升息，美國2年期與10年期公債殖利率差縮至兩年新低
+2026-12-14T07:45:33+00:00|||SENT|||fdfe61c21a69fc40734a9039c7c83e99|||4||||||ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance|||歐洲央行與英國央行本週預期跟進升息，但不會暗示2027年續升
