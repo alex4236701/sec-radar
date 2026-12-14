@@ -1393,3 +1393,8 @@
 2026-12-14T08:33:09+00:00|||PASS|||aff08c7009856f02940944a664a10fd8|||CRWV|||CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?
 2026-12-14T08:33:13+00:00|||PASS|||15cf7a27f263a7162115c44d62c5923e|||PLTR|||‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’
 2026-12-14T08:34:52+00:00|||PASS|||06ee1b6e0a854c59c772a6c5cb6f9b08|||V|||EU to slap visa ban on Russian athletes
+2026-12-14T09:31:43+00:00|||PASS|||d6fe0e65b2f104237ccc19372f5d0ac3|||MSFT|||IndiGo cancels 287 flights as Microsoft outage strands thousands
+2026-12-14T09:31:54+00:00|||PASS|||fa904c410bac036b1d32dc48b782e849|||META|||Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users
+2026-12-14T09:31:56+00:00|||PASS|||8c81a071467f949a54dd10a4feb5674e|||META|||Meta outage disrupts Instagram, Facebook and WhatsApp worldwide
+2026-12-14T09:32:01+00:00|||PASS|||d772245137d82073e20eaf396520fab9|||NVDA|||Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates
+2026-12-14T09:32:02+00:00|||PASS|||a895f2506ae38c497429631b3410c1a0|||NVDA|||Nvidia needs to lower 2027 guidance to reset expectations: Klay Group
