@@ -1,5 +1,3 @@
-2026-12-07T02:45:27+00:00|||PASS|||f1ecc40f54c0963bcae1825152a1debe|||1-2||||||Schumer's Exit Means Both Parties Are Remaking Themselves—at the Same Time|||
-2026-12-07T02:45:27+00:00|||SENT|||1fbeaf4d966717bdb37eda2120689f96|||4|||GOOGL|||Waymo's Robotaxi Rollout Is Losing Momentum|||Waymo 無人計程車擴張失去動能
 2026-12-07T03:45:27+00:00|||PASS|||98bf6bd16cc3cd0a6dec77b8de8c932c|||3||||||Warburg Pincus Withdraws $1.5 Billion Offer for Australia's Ingenia|||華平投資撤回15億美元對澳洲Ingenia的收購報價
 2026-12-07T03:45:27+00:00|||PASS|||e2468282a1dee3ad70157e359df6feef|||1-2||||||Asian Currencies Mixed as Traders Digest U.S. Jobs Report|||
 2026-12-07T04:45:33+00:00|||JUNK|||bfb39382128d92ef54f064c5cf0be686|||||||||Asian Stocks Mixed as Wall Street Launches 23-Hour Trading|||
@@ -787,3 +785,6 @@
 2026-12-14T01:45:31+00:00|||PASS|||aa2a997c555980f7d8d07f27e793762c|||3||||||Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows|||金價小幅走高，市場權衡利率逆風與避險買盤
 2026-12-14T01:45:31+00:00|||PASS|||b3e64288ea8495512042bbb7974d9420|||1-2||||||Yen Consolidates, But May Strengthen Amid Forex Intervention Risks|||
 2026-12-14T01:45:31+00:00|||SENT|||5908ca72c7e89ccc32cbecdcb32d7dcb|||4||||||How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran's Covert War|||英國空軍基地遭笨拙攻擊，顯示伊朗對西方隱蔽戰進入新階段
+2026-12-14T02:45:29+00:00|||PASS|||e7b1400b190561687a9c77feede05f86|||3||||||Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks|||美國準退休族股票配置偏高，開始重新思考風險
+2026-12-14T02:45:29+00:00|||PASS|||8c008af3c76004c052bd280bd28297f6|||1-2||||||The Workers Teaching AI How to Run a Factory|||
+2026-12-14T02:45:29+00:00|||PASS|||da31bbe6ba0d7cf5a81c65a88f6aab2a|||3||||||Companies Got Workers to Use AI. Now They're Wondering Where the Return Is.|||企業讓員工用上 AI，現在卻在問回報在哪裡
