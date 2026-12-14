@@ -1352,3 +1352,5 @@
 2026-12-13T23:58:31+00:00|||PASS|||c367751c949e58bdb828e10e1170a7c7|||MU|||Stock Futures Are Rising Ahead of Oracle, Micron Earnings
 2026-12-13T23:59:41+00:00|||SENT|||716ec50e4fa48bbf262d0cd92f3a9ca1|||ALAB|||Astera Labs Sees Steady Demand as Scorpio Hits $1 Billion Run Rate|||Astera Labs 看到需求穩定，Scorpio 達到 $1 billion 年化營收規模
 2026-12-14T00:00:08+00:00|||PASS|||98a4ddebd73bd2ab82502dfc1539cdf4|||ORCL|||Stock Futures Are Rising Ahead of Oracle, Micron Earnings
+2026-12-14T00:31:40+00:00|||PASS|||b6d7461a28a99c73657b3dde5bfda6d4|||MSFT|||Microsoft flags outage in Azure services By Investing.com
+2026-12-14T00:31:42+00:00|||PASS|||eeb12c39fbee245f6460f54e6643fd10|||MSFT|||Microsoft flags outage in Azure services
