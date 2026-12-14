@@ -1,8 +1,3 @@
-2026-12-07T01:45:29+00:00|||JUNK|||fe28148c43e1a1288199089860483e99|||||||||Dollar's Further Gains Face a Higher Bar|||
-2026-12-07T01:45:29+00:00|||JUNK|||b601e266ae352deaaeb1c4ef0eb8353e|||||||||Gold Falls as Investors Assess Outlook for U.S. Monetary Policy|||
-2026-12-07T01:45:29+00:00|||PASS|||8fa4e75803f9b4aa1d6c33e38216c7bf|||1-2||||||Oil Flat; Risk-Off Tone Likely Weighing on Sentiment|||
-2026-12-07T01:45:29+00:00|||PASS|||a8d3989d9357b2367ed3a2a64a70db64|||1-2||||||Nikkei Rises 1.0%; Chip Stocks Lead Gains|||
-2026-12-07T01:45:29+00:00|||PASS|||1e0ee03843731587a47cbcca218a1fb6|||1-2||||||Euro Seen as Better Way to Bet on Yen's Recovery|||
 2026-12-07T02:45:27+00:00|||PASS|||f1ecc40f54c0963bcae1825152a1debe|||1-2||||||Schumer's Exit Means Both Parties Are Remaking Themselves—at the Same Time|||
 2026-12-07T02:45:27+00:00|||SENT|||1fbeaf4d966717bdb37eda2120689f96|||4|||GOOGL|||Waymo's Robotaxi Rollout Is Losing Momentum|||Waymo 無人計程車擴張失去動能
 2026-12-07T03:45:27+00:00|||PASS|||98bf6bd16cc3cd0a6dec77b8de8c932c|||3||||||Warburg Pincus Withdraws $1.5 Billion Offer for Australia's Ingenia|||華平投資撤回15億美元對澳洲Ingenia的收購報價
@@ -785,3 +780,10 @@
 2026-12-14T00:45:37+00:00|||JUNK|||238ff852a37eb4a86cc1bc8adc10eea7|||||||||Oil Futures Edge Higher on Likely Technical Recovery|||
 2026-12-14T00:45:37+00:00|||PASS|||1ee8596f2a42bb85990543caf2dd9f23|||3||||||BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion|||BP 同意出售英國北海業務，金額最高 36 億美元
 2026-12-14T00:45:37+00:00|||PASS|||d00ea21c82d13bd157f2b1ea4f6efe87|||1-2||||||Nikkei Rises 2.0%; Tech Stocks Advance|||
+2026-12-14T01:45:31+00:00|||PASS|||52afe598bebed8904cfb771c0967dd54|||3||||||ADP Says Private-Sector Hiring Climbed Again in November|||ADP：11月民間就業再度增加
+2026-12-14T01:45:31+00:00|||PASS|||e38d6212f5e3f51419537e8f6c8e9a94|||1-2||||||The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power|||
+2026-12-14T01:45:31+00:00|||PASS|||01e9738c62189ad3c04af9c9a94c0028|||1-2||||||As world leaders gather for the Group of 20 summit at President Trump's golf club, events featuring billionaires and entertainers are packing venues throughout Miami|||
+2026-12-14T01:45:31+00:00|||PASS|||08b897a6f23160d2d4bcc0b5ae1ae8a8|||1-2||||||JGBs Fall as Risk-on Sentiment Weighs|||
+2026-12-14T01:45:31+00:00|||PASS|||aa2a997c555980f7d8d07f27e793762c|||3||||||Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows|||金價小幅走高，市場權衡利率逆風與避險買盤
+2026-12-14T01:45:31+00:00|||PASS|||b3e64288ea8495512042bbb7974d9420|||1-2||||||Yen Consolidates, But May Strengthen Amid Forex Intervention Risks|||
+2026-12-14T01:45:31+00:00|||SENT|||5908ca72c7e89ccc32cbecdcb32d7dcb|||4||||||How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran's Covert War|||英國空軍基地遭笨拙攻擊，顯示伊朗對西方隱蔽戰進入新階段
