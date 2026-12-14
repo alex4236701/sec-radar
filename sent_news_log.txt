@@ -1384,3 +1384,12 @@
 2026-12-14T07:31:40+00:00|||PASS|||9b3ef0b65162f0087d3d975566b50ccd|||META|||Instagram outage hits thousands as Facebook, WhatsApp also go down
 2026-12-14T07:31:42+00:00|||PASS|||5d0fbeac497472d54e61c3dde83e7b72|||META|||Meta outage: Facebook, Instagram, WhatsApp and other services down for users worldwide
 2026-12-14T07:34:52+00:00|||PASS|||6fa47cfda4610b5e8c6841ebcf6038fa|||RSG|||Republic of the Congo: TotalEnergies Divests its Interest in the Yanga-Sendji Mature Fields
+2026-12-14T08:30:53+00:00|||PASS|||1703b94f3101e76cd06a022d6805843c|||AMKR|||AI chip giants pick the testers, but it's TSMC and Amkor that pay, says US test equipment maker Teradyne
+2026-12-14T08:31:40+00:00|||PASS|||94a4a3553834d7d1cb6dae68ed12476f|||GLW|||Corning CEO: Data centers can win over communities by being good neighbors
+2026-12-14T08:32:01+00:00|||PASS|||18f8bc81ad320a0bff4543ae1abc23d9|||META|||WhatsApp, Instagram and Facebook recovering after outage that also hit Malaysia, Meta yet to explain
+2026-12-14T08:32:02+00:00|||PASS|||62a798c8d85c8b33fdb3d13ca4be6236|||META|||Meta’s Instagram, Facebook and WhatsApp hit by widespread outage
+2026-12-14T08:32:10+00:00|||PASS|||43f43eb3a23036802f97bca8df370b06|||NVDA|||Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
+2026-12-14T08:32:28+00:00|||PASS|||1f245e66f9415d79e1a816879e3fd829|||ASML|||China lifts export sanctions on Sindlhauser, the German coatings supplier to ASML
+2026-12-14T08:33:09+00:00|||PASS|||aff08c7009856f02940944a664a10fd8|||CRWV|||CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?
+2026-12-14T08:33:13+00:00|||PASS|||15cf7a27f263a7162115c44d62c5923e|||PLTR|||‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’
+2026-12-14T08:34:52+00:00|||PASS|||06ee1b6e0a854c59c772a6c5cb6f9b08|||V|||EU to slap visa ban on Russian athletes
