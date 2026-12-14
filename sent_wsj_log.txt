@@ -1,12 +1,3 @@
-2026-12-07T14:45:40+00:00|||JUNK|||ad924ed53993375331688a99afbc301d|||||||||Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist|||
-2026-12-07T14:45:40+00:00|||JUNK|||029dbbde453fd8d6e5139630af7ff986|||||||||Treasury Yields Slip Ahead of Fed Meeting|||
-2026-12-07T14:45:40+00:00|||PASS|||8336a824850a5a1a4a3e6e843b8e6db2|||1-2||||||New York Gov. Hochul Calls for Higher Taxes to Pay for Universal Child Care|||
-2026-12-07T14:45:40+00:00|||DUP|||e4f455ec2209b22e222b7457dd8cd478|||3|||CRWV|||CoreWeave Seeks Nearly $3 Billion in Stock-and-Warrant Offering|||CoreWeave 尋求近 30 億美元股票加認股權證增資
-2026-12-07T14:45:40+00:00|||PASS|||6c21837ab8e87622521afc488610e2a3|||3||||||Global Ad Spending Surges 11% This Year, With AI and Commerce Fueling a Boom|||全球廣告支出今年大增 11%，AI 與電商推升榮景
-2026-12-07T14:45:40+00:00|||PASS|||f10f48cd0297daca1ed12f592ec83ff0|||1-2||||||Verizon Announces Two Deals Totaling $8 Billion to Expand Broadband Reach, Meet Demand|||
-2026-12-07T14:45:40+00:00|||PASS|||521f470614ebd1141913e86c94a72c36|||3||||||New York Times Signs $330 Million Deal to Buy Letterboxd|||紐約時報以 3.3 億美元現金收購影迷社群 Letterboxd
-2026-12-07T14:45:40+00:00|||SENT|||2e3478ed69c86329f3dfca733f60f599|||4|||NVDA|||The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump's Truce|||對中強硬派藉輝達風波，考驗川普的貿易休兵
-2026-12-07T14:45:40+00:00|||SENT|||2412799ea84f354ef0dc1760f828c249|||4||||||Verizon Strikes $8 Billion in Deals to Expand Broadband Reach, 5G Coverage|||威瑞森砍下 80 億美元交易，收購 Fidium 與 Array 擴張寬頻與 5G
 2026-12-07T15:45:32+00:00|||JUNK|||1b923d5bd01d57a61bccb0ca9e412dc6|||||||||Stocks Mixed, Tesla Shares Slide After SpaceX Merger Talks End|||
 2026-12-07T15:45:32+00:00|||JUNK|||826abf3ff6e62f393b09477784003dc5|||||||||Natural Gas Falls as Traders Evaluate Weather Outlook|||
 2026-12-07T15:45:32+00:00|||DUP|||dee1131c4f5e727c0238b4078ab0e1d0|||3|||CRWV|||CoreWeave Secures Financing to Fund Backlog Through 2027|||CoreWeave 取得融資，資金可支撐訂單積壓至 2027 年
@@ -784,3 +775,13 @@
 2026-12-14T12:45:42+00:00|||SENT|||b86eadbbf7d48bad5591fbccad9a3f79|||4||||||Putin to Dial In to G-20 as Trump's Foreign Policy Faces a Huge Test|||普丁將連線參加G20，川普外交政策面臨重大考驗
 2026-12-14T13:45:41+00:00|||PASS|||a8f21530f961f7e3666f152c96340b3e|||3||||||Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing|||波音 777X 再遇挫折：GE9X 引擎修正方案未通過測試
 2026-12-14T13:45:41+00:00|||SENT|||6205f5a2ef1e769a0b91dba14a5dee39|||4||||||Bristol Myers, J&J Shares Down After Blood Thinner Fails in Late-Stage Stroke Study|||抗凝血藥在晚期中風試驗失敗，必治妥施貴寶與嬌生股價下跌
+2026-12-14T14:45:34+00:00|||JUNK|||324f27c0fe887539043e7c632d4886d4|||||||||Stock Market Today: Nasdaq Jumps as Stocks Extend Rebound|||
+2026-12-14T14:45:34+00:00|||JUNK|||5d404266061e430c56e15ce6379aa2c0|||||||||U.S. Natural Gas Futures Give Back Gains|||
+2026-12-14T14:45:34+00:00|||JUNK|||9016543f0464e6cc784978afdaf37861|||||||||U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes|||
+2026-12-14T14:45:34+00:00|||JUNK|||deb110b2816ee899ffc814c2f881498e|||||||||U.S. Treasury Yields Lower to Start Week of Key Inflation Data|||
+2026-12-14T14:45:34+00:00|||PASS|||607d7abd8a4a0fda2171ff4c5a601fe0|||3||||||Canada Inflation Cools to 2.4% in November|||加拿大11月通膨降溫至2.4%
+2026-12-14T14:45:34+00:00|||PASS|||8e4b1adc847ff20625bb1fa7369ce3a8|||3||||||Oil Futures Pick Up on Lingering Geopolitical Risk|||地緣風險未解，油價期貨自上週跌勢回升
+2026-12-14T14:45:34+00:00|||PASS|||c389114a756806efb0722d82111abee7|||1-2||||||Smarter AI Models, Bigger Bottlenecks|||
+2026-12-14T14:45:34+00:00|||PASS|||9e4400712313586a816c4252c01efd0f|||1-2||||||Movie Theaters Cash In on 'Dunesday' With Record Merch and 24-Hour Screenings|||
+2026-12-14T14:45:34+00:00|||SENT|||337231258823a3d3a4ca039344cda62d|||4|||NVDA|||The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia|||晨間風險報告：國會山莊計畫就輝達問題加強監督川普政府
+2026-12-14T14:45:34+00:00|||SENT|||c002e1e752ca1e52fff290abbb122426|||4||||||Saudi Crude Output Falls in November Amid Escalating Attacks|||沙烏地原油11月產量因攻擊升級下滑

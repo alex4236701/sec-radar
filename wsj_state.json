@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-14",
- "pending": [
-  {
-   "fp": "337231258823a3d3a4ca039344cda62d",
-   "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia",
-   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-14T12:53:00+00:00",
-   "summary": "Plus, Meta and Microsoft suffer outage across services, and SoftBank sells a data center startup over possible Alice Huang link.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 1,
-    "score": 4,
-    "dup": false,
-    "category": "政策",
-    "direction": "利空",
-    "zh": "晨間風險報告：國會山莊計畫就輝達問題加強監督川普政府",
-    "why": "國會將深入調查政府在輝達晶片議題上的作為，增添輝達出口與監管不確定性。",
-    "impact": "輝達、AI 晶片供應鏈",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
