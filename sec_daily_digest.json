@@ -14,5 +14,13 @@
   "text": "10-K 年報",
   "ticker": "HPE",
   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Higgins Bren D.（高階主管），22,545 股（佔總股數 0.002%），約 $3.17M，依 05/11/2026 採用的 10b5-1 售股計畫",
+  "ticker": "KLAC",
+  "url": "https://www.sec.gov/Archives/edgar/data/319201/000195917326008767/xsl144X01/primary_doc.xml"
  }
 ]
