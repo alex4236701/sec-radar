@@ -1459,3 +1459,11 @@
 2026-12-14T17:34:07+00:00|||SENT|||4fc25ba55a93909e95781fb85e18eee8|||SPCX|||SpaceX’s $50 billion Arizona AI campus clears key vote despite local opposition|||SpaceX 價值 $50 billion 的亞利桑那 AI 園區在當地反對聲中通過關鍵投票
 2026-12-14T17:34:09+00:00|||PASS|||5236493b59665c94b7073c143915f688|||SPCX|||‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After SpaceX Merger Talks Collapsed
 2026-12-14T17:35:13+00:00|||PASS|||f0c7b9ba8b8fe2de0280989f8e266c76|||V|||EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package
+2026-12-14T18:30:47+00:00|||PASS|||4d183e36b99c40e3f3157ab2ff7f43b2|||WULF|||TeraWulf Inc. Announces Proposed Offering of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus
+2026-12-14T18:31:46+00:00|||PASS|||e2a0d7e777380d4cd21b166134ea148c|||MSFT|||Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams
+2026-12-14T18:31:50+00:00|||PASS|||8195cab68bdc18c4022248929c427be1|||META|||Meta Stocks Move Lower After Global Instagram, Facebook and WhatsApp Outage
+2026-12-14T18:32:03+00:00|||PASS|||833153a5b64f302a007d84297af6c3ca|||TSLA|||Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?
+2026-12-14T18:34:15+00:00|||PASS|||73ea68e99a13352a7b0fd3353d7d69ea|||SPCX|||EU states agree new sanctions against Russia, target Moscow's answer to Starlink
+2026-12-14T18:34:28+00:00|||SENT|||7fce583f36ffcd208bb2905733430d4e|||USAR|||USA Rare Earth shares sink after a $300 million stock sale priced 15% under Friday's close|||USA Rare Earth 股價下挫，$300 million 增發新股定價較週五收盤價低 15%
+2026-12-14T18:34:40+00:00|||PASS|||cf2c83a96eac694427a3891d3470638f|||TE|||T1 Energy Wants Tariff Relief to Fuel Its Texas Solar Ambitions
+2026-12-14T18:34:47+00:00|||SENT|||b9b7e7230841c4c5493c35494f3fe4bd|||ETN|||Dana Stockholders Approve Eaton Mobility Merger|||Dana 股東通過 Eaton Mobility 合併案
