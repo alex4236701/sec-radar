@@ -1405,3 +1405,15 @@
 2026-12-14T13:33:44+00:00|||PASS|||122cc8a65aafbfa9bc8d9991f0a699dc|||ORCL|||US Stocks Set to Rebound as Investors Brace for Oracle Earnings
 2026-12-14T13:34:30+00:00|||PASS|||10fa71da1c438de68d3fcef58e6e57fb|||SPCX|||Abishai Financial Asia Announces Outlook on Potential Tesla-SpaceX Merger Developments by Year-End
 2026-12-14T13:35:17+00:00|||PASS|||46e97bfb8082a0941b0abacaaad5e415|||ABBV|||Viking Therapeutics Looks Pricey Without An AbbVie Buyout (NASDAQ:VKTX)
+2026-12-14T14:30:53+00:00|||PASS|||6873a13a2c6a21f6267b0f872a27fd4c|||MU|||Dow Jones Futures Rise, Anthropic Falls On OpenAI, IPO Lockup Expiry. Oracle, Micron Earnings Ahead.
+2026-12-14T14:30:54+00:00|||PASS|||8fde268be9407973a32e95e36f50c180|||MU|||Micron Stock: 3 Crucial Things to Watch Ahead of the Memory Giant's Earnings
+2026-12-14T14:31:08+00:00|||PASS|||d62839f6f14c1dee488fdbd1e620340e|||AVGO|||Prediction: This Will Be Broadcom’s Stock Price in 2027 After Its Phenomenal Q4 Results
+2026-12-14T14:31:10+00:00|||PASS|||21ddb912527727f7953816e89c34af32|||AVGO|||Broadcom Is the Real Winner of Anthropic’s $121 Billion Google Cloud Pledge
+2026-12-14T14:31:34+00:00|||PASS|||fc582297a16f4b4757a6e38017072c9f|||MSFT|||Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails
+2026-12-14T14:31:35+00:00|||PASS|||5a019fab1b64534e52c978623f85a0f3|||MSFT|||Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors
+2026-12-14T14:31:36+00:00|||PASS|||9dd0b243f1d949cb693e76422eb7d628|||MSFT|||Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record
+2026-12-14T14:31:49+00:00|||PASS|||4dea1c337bbbedbab867699e7806d7cd|||META|||Meta Says WhatsApp, Instagram And Facebook Outage Was Not A Cyberattack — Says Internal Technical Issue Resolved
+2026-12-14T14:33:25+00:00|||PASS|||bb9489eae5faa7ba59887c19994242a7|||ORCL|||Dow Jones Futures Rise, Anthropic Falls On OpenAI, IPO Lockup Expiry. Oracle, Micron Earnings Ahead.
+2026-12-14T14:33:53+00:00|||PASS|||a8dfd8f2d7273f75f94bd9f9f0990710|||BB|||BlackBerry Ahead of Q3 Earnings: How to Approach the Stock?
+2026-12-14T14:34:08+00:00|||PASS|||3ce04db59f398c309bc677d35b16fc61|||RKLB|||Rocket Lab Selected by Viasat to Build 160 Satellite Buses
+2026-12-14T14:34:17+00:00|||SENT|||4f5aa6c372c34373ddb182bd8b49227c|||USAR|||USA Rare Earth launches $300M stock offering, outlines fully funded $650M 2027 capital plan|||USA Rare Earth 啟動 $300M 股票發行，並說明 2027 年 $650M 資本支出計畫已完全獲得資金
