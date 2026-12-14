@@ -1359,3 +1359,6 @@
 2026-12-14T01:31:54+00:00|||PASS|||684899cf1c11138a4eef98bbb6bb86a3|||NVDA|||An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose
 2026-12-14T01:33:21+00:00|||PASS|||9705eaf3b30124b130c446a0091d1c5c|||AKAM|||Akamai Technologies Eyes Up to $1.3 Billion in 2027 Cloud Revenue as AI Demand Grows
 2026-12-14T01:33:47+00:00|||SENT|||e3016417b75d2c8eeb333a44393527d8|||SPCX|||Cathie Wood Keeps Buying SpaceX Stock as Tesla Merger Collapses|||Cathie Wood 持續買進 SpaceX 股票，Tesla 合併案告吹
+2026-12-14T02:30:43+00:00|||PASS|||063359da63cfad70ec4dad8e71636b66|||UUUU|||UUUU Investors Have Opportunity to Join Energy Fuels Inc. Fraud Investigation with SBS Law
+2026-12-14T02:31:14+00:00|||PASS|||be17b06007b8327e8873589fec88275e|||MSFT|||Microsoft Says Azure Services Are Recovering After Storage Bug, Rules Out Cyberattack
+2026-12-14T02:31:17+00:00|||PASS|||62c59485bc453d484296a3837e0934c4|||MSFT|||India's IndiGo says systems back up after Microsoft outage disrupts flights
