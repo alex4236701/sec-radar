@@ -1,4 +1,58 @@
 {
  "heartbeat": "2026-12-14",
- "pending": []
+ "pending": [
+  {
+   "fp": "09b1043d9867a3567a9929a12e1ad7c2",
+   "title": "Meta, Microsoft Suffer Outages Across Services",
+   "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a?mod=rss_Technology",
+   "time": "2026-12-14T08:37:00+00:00",
+   "summary": "The outages are the latest in a wave of tech disruptions that have affected millions of users and businesses across the globe.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "META",
+    "MSFT"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "Meta、微軟多項服務同時當機",
+    "why": "微軟雲端與Meta服務接連中斷，凸顯科技基礎設施風險，並波及企業營運。",
+    "impact": "MSFT、META；雲端與依賴雲端服務的企業",
+    "tickers": [
+     "META",
+     "MSFT"
+    ]
+   }
+  },
+  {
+   "fp": "d2e480cb5ee74b65891dd18f42c21abc",
+   "title": "Genmab, AbbVie Say Experimental Therapy Cuts Risk of Death in Lymphoma Patients",
+   "url": "https://www.wsj.com/health/pharma/genmab-abbvie-say-experimental-therapy-cuts-risk-of-death-in-lymphoma-patients-c647a357?mod=rss_Technology",
+   "time": "2026-12-14T08:37:00+00:00",
+   "summary": "A late-stage trial of an experimental cancer treatment, involving an antibody co-developed by the two companies, has helped cut the risk of the disease spreading in patients.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "ABBV"
+   ],
+   "ai": {
+    "id": 4,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利多",
+    "zh": "Genmab、艾伯維：實驗性療法可降低淋巴瘤患者死亡風險",
+    "why": "後期臨床試驗顯示療效，若獲核准將成為兩家公司重要的腫瘤產品線。",
+    "impact": "受惠：ABBV、GMAB；生技製藥股",
+    "tickers": [
+     "ABBV",
+     "GMAB"
+    ]
+   }
+  }
+ ]
 }

@@ -1,7 +1,3 @@
-2026-12-07T08:45:29+00:00|||JUNK|||5f2c046c358b7ed7bf7a5b9ad2fe228c|||||||||Bitcoin Rises as AI Companies Seek to Ease Encryption Fears|||
-2026-12-07T08:45:29+00:00|||PASS|||ccb6e91d5e98ee382aadbb9f4c79083b|||3||||||European Indexes Largely Fall as AI Stocks Weaken|||歐股多數收跌，AI 類股走弱
-2026-12-07T08:45:29+00:00|||PASS|||6abc105c528276fb33f12084ed380fa9|||1-2||||||Dollar Trades Flat as Investors Await Fed Rate Meeting This Week|||
-2026-12-07T08:45:29+00:00|||SENT|||b3af258fa43e78442123e1ef4f3fa058|||4||||||A Third of Everything Is Now Made in China. It's a Huge Problem for Everyone Else.|||全球三分之一製造品出自中國，各國工廠承受擠壓
 2026-12-07T08:55:43+00:00|||PASS|||0db4f9838310832fd2526925185fdc81|||1-2||||||European Gas Prices Fall on Higher U.S. Supplies|||
 2026-12-07T08:55:43+00:00|||PASS|||1cca7ce1fced475d68d75465006c7f59|||3||||||Gold Above $3,800 an Ounce Ahead of Fed Meeting|||聯準會會議前夕，金價突破每盎司3,800美元
 2026-12-07T08:55:43+00:00|||PASS|||6d9555f59070f70f1a3d60a5661f65b2|||3||||||LG Energy Partly Resumes Production After Cyberattack|||LG新能源遭網攻後，部分產線恢復運作
@@ -794,3 +790,5 @@
 2026-12-14T08:16:52+00:00|||PASS|||d26f1cc226bf4bbcf842b7cac50e0246|||3||||||Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year|||力拓預期明年鐵礦砂與銅產量增加
 2026-12-14T08:16:52+00:00|||PASS|||ecc2c50597b49e1c6d6b2528e5da8d5d|||1-2||||||Carlsberg Launches IPO of India Business|||
 2026-12-14T08:16:52+00:00|||PASS|||469a115500cd0de30230e6440117c032|||1-2||||||European Gas Prices Fall on Easing Supply Fears|||
+2026-12-14T08:45:33+00:00|||PASS|||bc5a4703d7a90c35e32ca153c53fced0|||1-2||||||Eurozone Bond Yields Little Changed in Directionless Trade|||
+2026-12-14T08:45:33+00:00|||PASS|||cbca3c71be4df7965b0728c96a1452f6|||3||||||European Indexes Start Busy Central Bank Rate Decision Week Mostly Higher|||歐洲股市在央行決策週開盤多數走高
