@@ -1,10 +1,3 @@
-2026-12-07T23:17:13+00:00|||JUNK|||eb7173e1e32debc7c05f75fdb05a5751|||||||||Opinion | Better Antibiotics Would Mean Big Profit for Big Pharma|||
-2026-12-07T23:17:13+00:00|||PASS|||d3f187d7df0ed80d482c27fccaa20069|||3||||||Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself|||收購破產醫院的業者自己也聲請破產
-2026-12-07T23:45:28+00:00|||JUNK|||c4be70d4d1eaab6d64bc08a0d9a0dcfe|||||||||Automotive Industry and Car News - Latest News and Analysis|||
-2026-12-07T23:45:28+00:00|||PASS|||db56810c7b18e5e23b41ad28fe8bd033|||1-2||||||Comex Gold Settles 0.05% Higher at $3758.40|||
-2026-12-07T23:45:28+00:00|||PASS|||5e72463345839c0329b456199e755557|||1-2||||||The WSJ Dollar Index Falls 0.17% to 99.34|||
-2026-12-07T23:45:28+00:00|||SENT|||ae321a831494c9e7d8a71d283553b12b|||4|||NVDA|||What Nvidia's Legal Chief Told Congress About the Jensen Huang Saga|||輝達法務長向國會說明黃仁勳風波：與川普政府的討論與對黃愛麗的了解
-2026-12-07T23:45:28+00:00|||SENT|||96cf97d1925ff366cd1964b42a2b8da0|||4||||||Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk|||Northern Star 拒絕 Gold Fields 最新逾 250 億美元收購提案，不願洽談
 2026-12-08T00:45:29+00:00|||PASS|||8bc7265c6813d2c20e82b18cc743e022|||3||||||Twitchy Trading Strategies Are Fueling Market Volatility|||神經質的交易策略正在加劇市場波動
 2026-12-08T00:45:29+00:00|||PASS|||93a7f70f8d0479d88dadd7d5b753fbd5|||1-2||||||Nikkei Falls 1.1%, Dragged by Electronics Makers, Trading Houses|||
 2026-12-08T00:45:29+00:00|||SENT|||fc53c581d2e311d382334c7dde4347ce|||4||||||Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in Event of Shutdown|||獨家｜赫格塞斯起草命令：若政府關門，停止援助烏克蘭並從歐洲撤軍
@@ -798,3 +791,8 @@
 2026-12-14T22:45:32+00:00|||PASS|||91b7b103617ad4c0b8774806aacff580|||3||||||Dave & Buster's Posts Wider Third-Quarter Loss, Lower Same-Store Sales|||Dave & Buster's 第三季虧損擴大，同店銷售下滑
 2026-12-14T22:45:32+00:00|||PASS|||06568ba3c5dbfd07664a0f25c04bf9fe|||1-2||||||The WSJ Dollar Index Rises 0.34% to 100.30|||
 2026-12-14T22:45:32+00:00|||SENT|||2f25ab9d5cc01927179a0f91adaa76f0|||4|||ORCL|||Oracle Reports Surging Cloud Growth, Completes Texas Data Center|||甲骨文雲端成長強勁、德州資料中心完工，投資計畫已全額到位
+2026-12-14T23:45:35+00:00|||PASS|||6f7c834333246a3157984acf1e5d5d11|||3||||||Chipotle to Remove Nonstick Coating From Grills After Customer Backlash|||Chipotle 在顧客反彈後將移除烤爐不沾塗層
+2026-12-14T23:45:35+00:00|||PASS|||c1e17d38eefe5174ef2c116ed9605f66|||1-2||||||Who Ended Up in Warren Buffett's Will?|||
+2026-12-14T23:45:35+00:00|||PASS|||6539aaf4ca9ef13e899ca6a44844754a|||1-2||||||Five Takeaways From the First Day of the G-20 Summit|||
+2026-12-14T23:45:35+00:00|||PASS|||cdd19a4508b40abad6be72aa0a23b9b3|||3||||||Attorneys General Sue CFTC Over Sports Betting Rule|||多州檢察長就體育博彩規則控告商品期貨交易委員會
+2026-12-14T23:45:35+00:00|||DUP|||bc87d8bbd3bc81bb0836fd3bf8361133|||3||||||State Attorneys General Sue CFTC Over Sports Betting Rule|||州檢察長就體育博彩規則控告商品期貨交易委員會
