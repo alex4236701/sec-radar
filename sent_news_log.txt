@@ -1379,3 +1379,8 @@
 2026-12-14T06:32:21+00:00|||PASS|||596b9c2a92abe12f6a39e4d1decd49d7|||ASX|||Taiwan launches ETS pilot platform with TSMC, UMC, and ASE among initial participants
 2026-12-14T06:32:23+00:00|||PASS|||86efdb20e6a18a30188099e3ca3dd58c|||SKHY|||South Korean President Now May Be Cheapest Time to Buy the Country's Stocks - SK hynix (NASDAQ:SKHY)
 2026-12-14T06:32:30+00:00|||PASS|||cb4dafb1fda0a1df6a7bfd6647593216|||ASML|||China Lifts Sanctions on German Company in ASML Supply Chain
+2026-12-14T07:31:07+00:00|||SENT|||72dea0899cd6e20f1cca870f4c6038bd|||CIEN|||Ciena Raises Outlook as AI-Networking Demand Outpaces Supply|||Ciena 上調展望，AI 網路需求超過供給
+2026-12-14T07:31:28+00:00|||PASS|||40f5d0f6154c2d0200bba26010744e7f|||MSFT|||IndiGo cancels 10% of flights amid Microsoft outage fallout
+2026-12-14T07:31:40+00:00|||PASS|||9b3ef0b65162f0087d3d975566b50ccd|||META|||Instagram outage hits thousands as Facebook, WhatsApp also go down
+2026-12-14T07:31:42+00:00|||PASS|||5d0fbeac497472d54e61c3dde83e7b72|||META|||Meta outage: Facebook, Instagram, WhatsApp and other services down for users worldwide
+2026-12-14T07:34:52+00:00|||PASS|||6fa47cfda4610b5e8c6841ebcf6038fa|||RSG|||Republic of the Congo: TotalEnergies Divests its Interest in the Yanga-Sendji Mature Fields
