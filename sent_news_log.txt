@@ -1349,3 +1349,6 @@
 2026-12-13T22:33:26+00:00|||PASS|||6f7edfd9ed3268c45f4a6a45c39eb646|||SPCX|||Why the SpaceX-Tesla merger fell apart
 2026-12-13T23:32:00+00:00|||PASS|||e11266b3aeef0d524a8aebe18c68bd65|||TSLA|||Why the SpaceX-Tesla merger fell apart
 2026-12-13T23:33:20+00:00|||SENT|||d0b548df8233714000f887b5c77fae1f|||ZS|||CrowdStrike Zscaler $43.9 billion deal|||CrowdStrike Zscaler $43.9 billion 交易
+2026-12-13T23:58:31+00:00|||PASS|||c367751c949e58bdb828e10e1170a7c7|||MU|||Stock Futures Are Rising Ahead of Oracle, Micron Earnings
+2026-12-13T23:59:41+00:00|||SENT|||716ec50e4fa48bbf262d0cd92f3a9ca1|||ALAB|||Astera Labs Sees Steady Demand as Scorpio Hits $1 Billion Run Rate|||Astera Labs 看到需求穩定，Scorpio 達到 $1 billion 年化營收規模
+2026-12-14T00:00:08+00:00|||PASS|||98a4ddebd73bd2ab82502dfc1539cdf4|||ORCL|||Stock Futures Are Rising Ahead of Oracle, Micron Earnings
