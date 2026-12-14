@@ -1,6 +1,3 @@
-2026-12-07T21:45:30+00:00|||JUNK|||21deca72a60533fc618ae115091aaa7e|||||||||U.S. Stocks Fall as Flight From Tech Continues|||
-2026-12-07T21:45:30+00:00|||PASS|||6ad5bc1a1abc7ec44662ede1dc2a0087|||3||||||Record-Breaking El Niño Unleashes Floods, Drought and Wildfires Across the Americas|||創紀錄聖嬰現象肆虐美洲，洪水、乾旱與野火齊發且尚未達高峰
-2026-12-07T21:45:30+00:00|||DUP|||35d793d1b3b40d40cdb4803c45e6284b|||4|||NVDA,SPCX,TSLA|||SpaceX-Tesla Merger Fails to Launch|||SpaceX 與特斯拉合併案告吹；輝達延遲申報後下跌，晶片股持續走弱
 2026-12-07T22:45:29+00:00|||JUNK|||c10409a2eac6791fa5fb747fcec5a79f|||||||||Opinion | Don't Mistake an Oil Shock for an Overheated Economy|||
 2026-12-07T22:45:29+00:00|||JUNK|||761b756438d139157021f4ee094ffa0e|||||||||Opinion | Bukele and the Failure of the Old Order|||
 2026-12-07T22:45:29+00:00|||JUNK|||338016373cd15dac6a76dbac19a59394|||||||||Opinion | Making Netflix Bail Out the BBC|||
@@ -788,3 +785,10 @@
 2026-12-14T20:45:33+00:00|||PASS|||8e0e74fc8d74a482e37e6d5715dba66e|||1-2||||||Buffett's Will Leaves Millions to Friends, Family—and a CNBC Anchor|||
 2026-12-14T20:45:33+00:00|||PASS|||1a35d0ac901740b9791fcfc8a355d179|||3||||||Berkshire Hathaway's Business Wire Is Replacing Its CEO|||波克夏旗下商業新聞通訊社（Business Wire）將換執行長
 2026-12-14T20:45:33+00:00|||PASS|||6fdec439ce2688afb3e3bf5d28f6a910|||3|||AAPL|||Apple Delays Two AI Features for Watches Designed to Listen In on Conversations|||蘋果延後兩項智慧手錶 AI 功能，這些功能可聆聽對話
+2026-12-14T21:45:35+00:00|||JUNK|||9b0f034c6dd4cfc69c9508c6b4fdf72f|||||||||U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow|||
+2026-12-14T21:45:35+00:00|||PASS|||c359252a313eb49a39f7cd1e0a3b7051|||3||||||Stellantis Will Idle Nine Plants to Realign North American Inventory|||Stellantis 將閒置北美九座工廠以調整庫存
+2026-12-14T21:45:35+00:00|||PASS|||8722cc9466e629125deb80663c215e8c|||3||||||Oil Futures End Little Changed as Gulf Risks Temper Oversupply Fears|||油價持平：中東風險對沖供給過剩疑慮
+2026-12-14T21:45:35+00:00|||PASS|||6122db1a3aa0bf5a97f88ac56baffc84|||1-2||||||Persian Gulf Risks Put Brakes on Oil Price Slide|||
+2026-12-14T21:45:35+00:00|||PASS|||833d24ad6ba50a8563b8effd5622f538|||1-2||||||In Buffett's Will, Friends, Family—and a CNBC Anchor|||
+2026-12-14T21:45:35+00:00|||PASS|||98ff5bd0d54d3e9faaa8129e3514a5c5|||1-2||||||Tech Leads Stocks Lower|||
+2026-12-14T21:45:35+00:00|||PASS|||809c3bf33ba161b217b24410e39c3fd6|||1-2||||||Tech Leads Stocks Lower While World Leaders Gather | Markets P.M. for Dec. 14|||
