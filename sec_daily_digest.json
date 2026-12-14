@@ -46,5 +46,69 @@
   "text": "Form 144 內部人預告賣股：EUGENIA CORRALES（董事），9,000 股（佔總股數 0.004%），約 $296,461",
   "ticker": "VIAV",
   "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726012192/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Olivan Javier（高階主管），1,466 股（佔總股數 0.000%），約 $1.01M，依 11/17/2025 採用的 10b5-1 售股計畫",
+  "ticker": "META",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001325/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：MAGICAL BLAKE GLOBAL LIMITED（高階主管），13,000 股（佔總股數 0.000%），約 $4.76M",
+  "ticker": "TSLA",
+  "url": "https://www.sec.gov/Archives/edgar/data/1318605/000195004726012209/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Teter Timothy S.（高階主管），30,463 股（佔總股數 0.000%），約 $3.92M，依 05/22/2026 採用的 10b5-1 售股計畫",
+  "ticker": "NVDA",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001326/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：OLIVER TUSZIK（高階主管），638 股（佔總股數 0.000%），約 $75,016，依 12/17/2025 採用的 10b5-1 售股計畫",
+  "ticker": "CSCO",
+  "url": "https://www.sec.gov/Archives/edgar/data/858877/000195004726012227/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：THIMAYA SUBAIYA（高階主管），312 股（佔總股數 0.000%），約 $36,685，依 03/17/2026 採用的 10b5-1 售股計畫",
+  "ticker": "CSCO",
+  "url": "https://www.sec.gov/Archives/edgar/data/858877/000195004726012226/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Ramaswamy Sridhar（高階主管、董事），500 股（佔總股數 0.000%），約 $139,602，依 09/10/2026 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008793/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Kerry Acocella（高階主管），5,551 股（佔總股數 0.002%），約 $917,858，依 12/11/2025 採用的 10b5-1 售股計畫",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000195004726012243/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ALEXIS T LEQUOC（董事、高階主管），55,512 股（佔總股數 0.016%），約 $9.18M，依 06/15/2026 採用的 10b5-1 售股計畫",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000195004726012233/xsl144X01/primary_doc.xml"
  }
 ]
