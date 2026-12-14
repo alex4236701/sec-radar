@@ -1397,3 +1397,11 @@
 2026-12-14T12:32:30+00:00|||PASS|||c4e94d92c52d20afc6c0e55b1f9d58f8|||ASML|||China Removes ASML’s German Supplier From Export Control List
 2026-12-14T12:33:09+00:00|||PASS|||f3ae2d34dd7aa333714c52c601fd72f3|||ORCL|||Morning Call Sheet: Oracle earnings, AI credit risks and Fed outlook
 2026-12-14T12:34:01+00:00|||PASS|||4ff85be6fa442e5e98531c4d63f20f12|||SOLS|||Solstice Gold Announces Closing of $1.25M Upsized Private Placement
+2026-12-14T13:31:08+00:00|||PASS|||56dbffbc26bfbe7c75b23374c817cabf|||MU|||Micron likely to beat estimates amid strong contract pricing, Wedbush says (MU)
+2026-12-14T13:32:16+00:00|||PASS|||0da896d84543f292f646efc2ddb53c83|||MSFT|||UK nuclear fusion agency pulls plug on Microsoft services after cyberattack
+2026-12-14T13:32:44+00:00|||PASS|||43bb1b56fcffda0dc3701c83df69c72f|||META|||Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors
+2026-12-14T13:32:47+00:00|||PASS|||480256df2b8b683a47644e9e94ad81b7|||TSLA|||Abishai Financial Asia Announces Outlook on Potential Tesla-SpaceX Merger Developments by Year-End
+2026-12-14T13:33:44+00:00|||PASS|||25f158d5f70e431bce65070d721c09d0|||ORCL|||How to Earn $500 a Month From Oracle Stock Ahead of Q2 Earnings
+2026-12-14T13:33:44+00:00|||PASS|||122cc8a65aafbfa9bc8d9991f0a699dc|||ORCL|||US Stocks Set to Rebound as Investors Brace for Oracle Earnings
+2026-12-14T13:34:30+00:00|||PASS|||10fa71da1c438de68d3fcef58e6e57fb|||SPCX|||Abishai Financial Asia Announces Outlook on Potential Tesla-SpaceX Merger Developments by Year-End
+2026-12-14T13:35:17+00:00|||PASS|||46e97bfb8082a0941b0abacaaad5e415|||ABBV|||Viking Therapeutics Looks Pricey Without An AbbVie Buyout (NASDAQ:VKTX)
