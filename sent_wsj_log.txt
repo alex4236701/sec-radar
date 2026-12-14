@@ -1,9 +1,3 @@
-2026-12-07T22:45:29+00:00|||JUNK|||c10409a2eac6791fa5fb747fcec5a79f|||||||||Opinion | Don't Mistake an Oil Shock for an Overheated Economy|||
-2026-12-07T22:45:29+00:00|||JUNK|||761b756438d139157021f4ee094ffa0e|||||||||Opinion | Bukele and the Failure of the Old Order|||
-2026-12-07T22:45:29+00:00|||JUNK|||338016373cd15dac6a76dbac19a59394|||||||||Opinion | Making Netflix Bail Out the BBC|||
-2026-12-07T22:45:29+00:00|||PASS|||9300d74544985d7da0081140b48e7718|||3||||||AT&T Anticipates Customer Growth in Fourth Quarter|||AT&T預期第四季客戶成長，後付費手機淨增約40萬
-2026-12-07T22:45:29+00:00|||DUP|||5c7971646ef86bec4ca7e101d59eee31|||4|||SPCX,TSLA|||The Tesla-SpaceX Merger Is Put on Ice|||特斯拉與SpaceX合併案暫時擱置
-2026-12-07T22:45:29+00:00|||SENT|||50bd8bbbfac0548389a2c9bbc18f7f3e|||4||||||Toll Bros. Says Rising Rates Weighed Further on Housing Demand|||Toll Brothers：利率上升進一步壓抑住宅需求
 2026-12-07T23:17:13+00:00|||JUNK|||eb7173e1e32debc7c05f75fdb05a5751|||||||||Opinion | Better Antibiotics Would Mean Big Profit for Big Pharma|||
 2026-12-07T23:17:13+00:00|||PASS|||d3f187d7df0ed80d482c27fccaa20069|||3||||||Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself|||收購破產醫院的業者自己也聲請破產
 2026-12-07T23:45:28+00:00|||JUNK|||c4be70d4d1eaab6d64bc08a0d9a0dcfe|||||||||Automotive Industry and Car News - Latest News and Analysis|||
@@ -792,3 +786,15 @@
 2026-12-14T21:45:35+00:00|||PASS|||833d24ad6ba50a8563b8effd5622f538|||1-2||||||In Buffett's Will, Friends, Family—and a CNBC Anchor|||
 2026-12-14T21:45:35+00:00|||PASS|||98ff5bd0d54d3e9faaa8129e3514a5c5|||1-2||||||Tech Leads Stocks Lower|||
 2026-12-14T21:45:35+00:00|||PASS|||809c3bf33ba161b217b24410e39c3fd6|||1-2||||||Tech Leads Stocks Lower While World Leaders Gather | Markets P.M. for Dec. 14|||
+2026-12-14T22:45:32+00:00|||JUNK|||fc42db58189071f9d9dc695ed446c68e|||||||||Opinion | China's WTO Accession Was a Grave Mistake|||
+2026-12-14T22:45:32+00:00|||JUNK|||1501f4330e1b53695b086f82e412a7ea|||||||||Opinion | How to Preserve a Language in the AI Age|||
+2026-12-14T22:45:32+00:00|||JUNK|||96db6af5917e0e80f00aca440750ffb1|||||||||Opinion | U.N. Out of Lebanon|||
+2026-12-14T22:45:32+00:00|||JUNK|||c84b327bf7861db2c17ee995fa04328e|||||||||Opinion | This Man May Have the World's Hardest Job|||
+2026-12-14T22:45:32+00:00|||JUNK|||4b8f3dd13d5569124c4cc24b5c6d8fb1|||||||||Opinion | Jacky Liang, Failing Families and Killer Kids|||
+2026-12-14T22:45:32+00:00|||JUNK|||7de9be3ab01231e151a0efbee59df214|||||||||Opinion | Let Jensen Huang Win the AI Race|||
+2026-12-14T22:45:32+00:00|||JUNK|||9b230306ef521d4e45e587178ab5298f|||||||||Opinion | The Man Who Saved Canada|||
+2026-12-14T22:45:32+00:00|||JUNK|||f7645f9f53a464b01c0b55680a29f9b2|||||||||Opinion | Stranger Things: Trump Edition|||
+2026-12-14T22:45:32+00:00|||PASS|||0ec4b0d70769f442d6809b6c034a0ab3|||3||||||Stellantis to Idle Nine Plants to Realign North American Inventory|||Stellantis 將停工九座工廠，以調整北美庫存
+2026-12-14T22:45:32+00:00|||PASS|||91b7b103617ad4c0b8774806aacff580|||3||||||Dave & Buster's Posts Wider Third-Quarter Loss, Lower Same-Store Sales|||Dave & Buster's 第三季虧損擴大，同店銷售下滑
+2026-12-14T22:45:32+00:00|||PASS|||06568ba3c5dbfd07664a0f25c04bf9fe|||1-2||||||The WSJ Dollar Index Rises 0.34% to 100.30|||
+2026-12-14T22:45:32+00:00|||SENT|||2f25ab9d5cc01927179a0f91adaa76f0|||4|||ORCL|||Oracle Reports Surging Cloud Growth, Completes Texas Data Center|||甲骨文雲端成長強勁、德州資料中心完工，投資計畫已全額到位
