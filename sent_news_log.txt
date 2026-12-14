@@ -1387,3 +1387,13 @@
 2026-12-14T11:31:55+00:00|||PASS|||6c48f7e79782874633864ec5022d923d|||NVDA|||“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia
 2026-12-14T11:33:16+00:00|||PASS|||1b591c1c3d0ff38bada63c5d619cf68b|||ORCL|||Oracle Earnings: What to Watch in Q2 as AI Spending Pressures Cash Flow and Stock Price
 2026-12-14T11:34:57+00:00|||PASS|||9f0279e77f32cedf0d677d01ef218a47|||V|||Celebrity Entry Bans: What Kanye West's Australia Ban Teaches Travellers About Visa Rules
+2026-12-14T12:30:50+00:00|||PASS|||4b6906e09117f2faf4be2c3cf7b0b879|||MU|||3 Crucial Things to Watch Ahead of Micron Earnings
+2026-12-14T12:31:20+00:00|||PASS|||9ee2a64e219733073304b9b71fc42ed7|||AVGO|||Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate
+2026-12-14T12:31:51+00:00|||PASS|||5f654d7b00e5a7da18d5a7c79e7cb10d|||MSFT|||Microsoft restores Azure Storage after multi-region outage
+2026-12-14T12:31:55+00:00|||PASS|||c5a14d6aa0d53be701102432851cec8a|||META|||Instagram, WhatsApp, Facebook back online after major outage
+2026-12-14T12:31:58+00:00|||PASS|||2b611dec5281e3903d89dc926c8f0a44|||META|||WhatsApp, Instagram, Facebook are down for users in Meta outage
+2026-12-14T12:32:11+00:00|||PASS|||5759f1b8ff27a2379a7c1c5905fdc247|||NVDA|||Nvidia Is Cheap by Its Own Historical Standards, but Is It Enough to Buy the Dip?
+2026-12-14T12:32:14+00:00|||PASS|||29a83cde97f29c1e5388a393c37419b2|||MRVL|||Marvell stock rating upgraded to Buy by BofA on AI infrastructure growth
+2026-12-14T12:32:30+00:00|||PASS|||c4e94d92c52d20afc6c0e55b1f9d58f8|||ASML|||China Removes ASML’s German Supplier From Export Control List
+2026-12-14T12:33:09+00:00|||PASS|||f3ae2d34dd7aa333714c52c601fd72f3|||ORCL|||Morning Call Sheet: Oracle earnings, AI credit risks and Fed outlook
+2026-12-14T12:34:01+00:00|||PASS|||4ff85be6fa442e5e98531c4d63f20f12|||SOLS|||Solstice Gold Announces Closing of $1.25M Upsized Private Placement
