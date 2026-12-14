@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-14
-@@AI|||2026-12-14|||2
+@@AI|||2026-12-14|||3
 0001385849-26-000045|||2026-11-14|||SKIP|||UUUU|||4
 0001385849-26-000044|||2026-11-14|||SKIP|||UUUU|||4
 0001385849-26-000043|||2026-11-14|||SKIP|||UUUU|||4
@@ -1507,3 +1507,8 @@
 0001568238-26-000005|||2026-12-14|||SENT|||MU|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/723125/000156823826000005/xsl144X01/primary_doc.xml
 0001326160-26-000055|||2026-12-14|||SENT|||DUK|||留意｜【公開發行說明書】|||https://www.sec.gov/Archives/edgar/data/1326160/000132616026000055/december142026premiernotes.htm
 0000912093-26-000122|||2026-12-14|||SKIP|||VIAV|||4
+0001683168-26-009499|||2026-12-14|||SKIP|||AAOI|||4
+0001769628-26-000496|||2026-12-14|||SENT|||CRWV|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm
+0001950047-26-012194|||2026-12-14|||DIGEST|||CRM|||144 Form 144 內部人預告賣股：SABASTIAN NILES（高階主管），372 股（佔總股數 0.000%），約 $61,852，依 09/14/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1108524/000195004726012194/xsl144X01/primary_doc.xml
+0001950047-26-012199|||2026-12-14|||DIGEST|||VIAV|||144 Form 144 內部人預告賣股：KEITH LEE BARNES（董事），10,223 股（佔總股數 0.004%），約 $331,981|||https://www.sec.gov/Archives/edgar/data/912093/000195004726012199/xsl144X01/primary_doc.xml
+0001950047-26-012192|||2026-12-14|||DIGEST|||VIAV|||144 Form 144 內部人預告賣股：EUGENIA CORRALES（董事），9,000 股（佔總股數 0.004%），約 $296,461|||https://www.sec.gov/Archives/edgar/data/912093/000195004726012192/xsl144X01/primary_doc.xml

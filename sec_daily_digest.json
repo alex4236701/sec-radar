@@ -22,5 +22,29 @@
   "text": "Form 144 內部人預告賣股：Higgins Bren D.（高階主管），22,545 股（佔總股數 0.002%），約 $3.17M，依 05/11/2026 採用的 10b5-1 售股計畫",
   "ticker": "KLAC",
   "url": "https://www.sec.gov/Archives/edgar/data/319201/000195917326008767/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：SABASTIAN NILES（高階主管），372 股（佔總股數 0.000%），約 $61,852，依 09/14/2026 採用的 10b5-1 售股計畫",
+  "ticker": "CRM",
+  "url": "https://www.sec.gov/Archives/edgar/data/1108524/000195004726012194/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：KEITH LEE BARNES（董事），10,223 股（佔總股數 0.004%），約 $331,981",
+  "ticker": "VIAV",
+  "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726012199/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-14",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：EUGENIA CORRALES（董事），9,000 股（佔總股數 0.004%），約 $296,461",
+  "ticker": "VIAV",
+  "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726012192/xsl144X01/primary_doc.xml"
  }
 ]
