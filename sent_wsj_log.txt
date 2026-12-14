@@ -1,9 +1,3 @@
-2026-12-07T15:45:32+00:00|||JUNK|||1b923d5bd01d57a61bccb0ca9e412dc6|||||||||Stocks Mixed, Tesla Shares Slide After SpaceX Merger Talks End|||
-2026-12-07T15:45:32+00:00|||JUNK|||826abf3ff6e62f393b09477784003dc5|||||||||Natural Gas Falls as Traders Evaluate Weather Outlook|||
-2026-12-07T15:45:32+00:00|||DUP|||dee1131c4f5e727c0238b4078ab0e1d0|||3|||CRWV|||CoreWeave Secures Financing to Fund Backlog Through 2027|||CoreWeave 取得融資，資金可支撐訂單積壓至 2027 年
-2026-12-07T15:45:32+00:00|||PASS|||fcc6144a7b589a61bb3975450353e682|||3||||||Gold Remains Above $3,800 an Ounce, With Fed Meeting in Focus|||金價守穩每盎司 3,800 美元上方，市場聚焦聯準會會議
-2026-12-07T15:45:32+00:00|||PASS|||0e03d95147aa93779c048bad57c5c269|||1-2||||||U.S. Employment Trends Index Rose in November, Conference Board Says|||
-2026-12-07T15:45:32+00:00|||PASS|||63c025f8070dbb828f8f2baab84e71a4|||3||||||Dollar Expected to Lose Steam|||市場預期聯準會升息，但美元利差支撐正在減弱
 2026-12-07T16:45:32+00:00|||JUNK|||50f3ab7b417deebd885c68079279a1fb|||||||||Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End|||
 2026-12-07T16:45:32+00:00|||PASS|||14502f4ffa957a5d974ad8eb558bd7dd|||3||||||Energy Bill Divides Environmental and Industry Groups|||能源法案讓環保團體與產業團體意見分歧
 2026-12-07T16:45:32+00:00|||PASS|||8022bea8a5d6a8e831d6a83c64a23ab1|||1-2||||||Israeli Opposition Leader Gambles on a High-Stakes Vote to Oust Netanyahu|||
@@ -785,3 +779,7 @@
 2026-12-14T14:45:34+00:00|||PASS|||9e4400712313586a816c4252c01efd0f|||1-2||||||Movie Theaters Cash In on 'Dunesday' With Record Merch and 24-Hour Screenings|||
 2026-12-14T14:45:34+00:00|||SENT|||337231258823a3d3a4ca039344cda62d|||4|||NVDA|||The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia|||晨間風險報告：國會山莊計畫就輝達問題加強監督川普政府
 2026-12-14T14:45:34+00:00|||SENT|||c002e1e752ca1e52fff290abbb122426|||4||||||Saudi Crude Output Falls in November Amid Escalating Attacks|||沙烏地原油11月產量因攻擊升級下滑
+2026-12-14T15:45:34+00:00|||JUNK|||2114b5588ca59c8cfb610b8a42af6375|||||||||Stocks Extend Tentative Rebound|||
+2026-12-14T15:45:34+00:00|||JUNK|||ed4a670d277326a2d06dd8489c64b6bd|||||||||Treasury Yields Fall as Investors Watch Fedspeak|||
+2026-12-14T15:45:34+00:00|||PASS|||33f86f2249e137eb7e2766a774a01dc2|||1-2||||||Euro Could Remain Weak Versus Dollar Due to Political Uncertainty|||
+2026-12-14T15:45:34+00:00|||SENT|||2675a22458ab880c5fc11cc8497e19be|||4||||||The Dutch Are Mad at the U.S. for Policing Their China Chip Interests|||荷蘭不滿美國插手管制其對中國的晶片利益
