@@ -1446,3 +1446,16 @@
 2026-12-14T16:33:42+00:00|||PASS|||cbe00d69745812167280355eca5c8843|||NOW|||Is It Too Early To Buy ServiceNow Stock?
 2026-12-14T16:34:16+00:00|||PASS|||cfd5d13fd91936d3a66a2c0d1a952c6b|||SPCX|||EU states agree on new sanctions against Russia, target Moscow's answer to Starlink
 2026-12-14T16:35:22+00:00|||PASS|||7ed8eb1b9843925eca26d74e1b423c08|||V|||EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push
+2026-12-14T17:30:49+00:00|||PASS|||60a380dc2ef56bae8bb25178fbf5f91e|||MU|||Why Are Micron Technology Analysts Slashing Price Targets Ahead of Q1 Earnings?
+2026-12-14T17:31:13+00:00|||SENT|||66b4a24acc7a71a14550b9a8af4a91f5|||AVGO|||Broadcom Stocks Rise 4.11% After Lifting 2027 AI Revenue Target to $125 Billion|||Broadcom 股價上漲 4.11%，因將 2027 年 AI 營收目標上調至 $125 Billion
+2026-12-14T17:31:27+00:00|||PASS|||9efc663077a475546673d5f11a8f8ba2|||MSFT|||IREN Expands Microsoft Capacity: Will Deliveries Stay on Track?
+2026-12-14T17:31:31+00:00|||PASS|||7166b4f2ce8f0f070b887aa2eb811503|||META|||Outages hit Meta and Microsoft Azure. Neither was a cyberattack.
+2026-12-14T17:32:01+00:00|||PASS|||d50c7858a1a1b512b071c9a4d731f210|||TSLA|||'Design over safety': Tesla doors would not open after fiery crash into pecan tree, trapping and killing father and son, lawsuit says
+2026-12-14T17:32:03+00:00|||PASS|||fcc494359a3e38c807bed94f45be89a4|||NVDA|||Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update
+2026-12-14T17:32:10+00:00|||PASS|||db2b6a9dd7ccb3d081014b15bf0433d7|||INTC|||Memory, PSU & Cooler Manufacturers Gear Up For Intel Nova Lake CPUs: Bring Faster 10,000 MT/s DDR5 Memory & Triple 8-Pin CPU Connectors In Next-Gen Designs
+2026-12-14T17:33:04+00:00|||PASS|||15fa7527f4264292c955e8c11e5a4e95|||NOK|||Nokia cuts 205 jobs in Finland
+2026-12-14T17:33:21+00:00|||SENT|||f1a179b780f55e0eff693197c4b43d61|||CRWV|||CoreWeave Secures $4.3 Billion Funding to Fuel AI Cloud Expansion|||CoreWeave 取得 $4.3 Billion 資金，用於擴張 AI 雲端
+2026-12-14T17:33:24+00:00|||PASS|||de0b72274f1e023653dbb79727235b14|||NBIS|||NBIS Investors Have Opportunity to Join Nebius Group N.V. Fraud Investigation with SBS Law
+2026-12-14T17:34:07+00:00|||SENT|||4fc25ba55a93909e95781fb85e18eee8|||SPCX|||SpaceX’s $50 billion Arizona AI campus clears key vote despite local opposition|||SpaceX 價值 $50 billion 的亞利桑那 AI 園區在當地反對聲中通過關鍵投票
+2026-12-14T17:34:09+00:00|||PASS|||5236493b59665c94b7073c143915f688|||SPCX|||‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After SpaceX Merger Talks Collapsed
+2026-12-14T17:35:13+00:00|||PASS|||f0c7b9ba8b8fe2de0280989f8e266c76|||V|||EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package
