@@ -1367,3 +1367,8 @@
 2026-12-14T03:34:58+00:00|||SENT|||92e28779dc9ffbb4ec441970f1a8b416|||NEE|||Final arguments due in $67B Dominion-NextEra merger battle|||價值 $67B 的 Dominion-NextEra 合併爭奪戰，最終辯論即將登場
 2026-12-14T04:31:24+00:00|||PASS|||162339f62bccc5e6055524f50bcf5dc2|||MSFT|||Microsoft Azure Outage Disrupts Cloud Services Across Multiple Regions, India’s Largest Airline Scrambles
 2026-12-14T04:33:22+00:00|||PASS|||5b39b22690c32070ddbec163deac9977|||IBM|||IBM Targets $5 Billion Quantum Computing Backlog by 2030
+2026-12-14T05:30:50+00:00|||PASS|||f7f7c7836773e2bf9dcee548b7162b93|||MU|||[News] Rapidus Advances 600mm Panel-Level Packaging, Unveils Prototype with Eight HBM Stacks Reportedly from Micron
+2026-12-14T05:31:27+00:00|||PASS|||9e70906e1a0b40e44e6d7137ce82a687|||MSFT|||India’s IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage By Reuters
+2026-12-14T05:31:29+00:00|||PASS|||7378b3f3b2a64a7c94dc217cf395f8d7|||MSFT|||India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage
+2026-12-14T05:31:33+00:00|||PASS|||fd31e8fd165fea2ceb93362a8dbb7b2b|||META|||WhatsApp users report service outage, Facebook, Instagram, Muse reportedly affected too
+2026-12-14T05:33:30+00:00|||PASS|||038c4c14881840b2021376a714d95f93|||SPCX|||SpaceX's Falcon 9 launches from California carrying 'national security payload' for US Space Force
