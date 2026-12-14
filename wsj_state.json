@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-14",
- "pending": [
-  {
-   "fp": "ad5bd062dcfeeead805ab2f26b52d797",
-   "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
-   "time": "2026-12-14T02:31:00+00:00",
-   "summary": "",
-   "section": "科技",
-   "exclusive": false,
-   "tracked": [
-    "MSFT"
-   ],
-   "ai": {
-    "id": 4,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利空",
-    "zh": "微軟 Azure 當機，雲端儲存服務中斷並導致航班取消",
-    "why": "微軟雲端服務大規模中斷，波及航空營運，影響雲端可靠性與客戶信心。",
-    "impact": "微軟、雲端服務商、航空股",
-    "tickers": [
-     "MSFT"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
