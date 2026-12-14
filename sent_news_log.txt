@@ -1362,3 +1362,6 @@
 2026-12-14T02:30:43+00:00|||PASS|||063359da63cfad70ec4dad8e71636b66|||UUUU|||UUUU Investors Have Opportunity to Join Energy Fuels Inc. Fraud Investigation with SBS Law
 2026-12-14T02:31:14+00:00|||PASS|||be17b06007b8327e8873589fec88275e|||MSFT|||Microsoft Says Azure Services Are Recovering After Storage Bug, Rules Out Cyberattack
 2026-12-14T02:31:17+00:00|||PASS|||62c59485bc453d484296a3837e0934c4|||MSFT|||India's IndiGo says systems back up after Microsoft outage disrupts flights
+2026-12-14T03:31:54+00:00|||SENT|||b4694063bb83762ba1b1ceeffdb309e6|||MSFT|||India's largest airline cancels hundreds of flights amid global Microsoft outage|||全球 Microsoft 當機，印度最大航空公司取消數百班航班
+2026-12-14T03:31:57+00:00|||PASS|||308531bd4b064f4f3f0ad3662917b438|||MSFT|||Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations
+2026-12-14T03:34:58+00:00|||SENT|||92e28779dc9ffbb4ec441970f1a8b416|||NEE|||Final arguments due in $67B Dominion-NextEra merger battle|||價值 $67B 的 Dominion-NextEra 合併爭奪戰，最終辯論即將登場
