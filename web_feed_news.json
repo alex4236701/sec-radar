@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-16T00:35:03+08:00",
+ "updated_at": "2026-12-16T02:34:25+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-8a709631b97975dc",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "QNT",
+   "time": "2026-12-16 02:23",
+   "ts": "2026-12-16T02:34:24+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Quantinuum 股價上漲，因其對 Monarch Quantum 進行 $40 million 策略性投資",
+   "title_en": "Quantinuum Stock Rises on $40 Million Strategic Investment in Monarch Quantum",
+   "summary": "• **【核心要點】**：Quantinuum 宣布對 Monarch Quantum 投入 $40 million 的策略性投資，消息公布後股價走高。標題只提到投資金額，沒有說明持股比例或合作內容。\n• **【財務影響】**：依標題看，這是 Quantinuum 對外投資的現金支出，不是營收進帳。標題未提及持股比例或條款，實際財務效益無法判斷，短期主要是現金減少。",
+   "source_name": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVXU4Z2NaZG1LNVZJSlR3TkFrUkhZX2tvRWxXU2ZTb2Jva0s5MmRYc09GYnFfd3dyQ0tBeTlnblVPM0pBdnptM0tlVjQ1QVNnajdyWlRTMHVkWGdGQ1BOWHpOVXk0QUVXS3dyTHlCdXdXbVVveUVRdzF4bGVPRnBhalF1S3dMaFRwdHp3Tmw4Nkx5OGloMS14NHNCTTNTOUdqU19scG01VzRBOGpxeW5JaUdwRldZX0d5bGpGQ0xyQVBqQ0txV1Q4NGVqRHNvLWNpR3A0?oc=5"
+  },
+  {
+   "id": "news-3f9e7bcca3b8041b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "RKLB",
+   "time": "2026-12-16 01:12",
+   "ts": "2026-12-16T02:33:37+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Rocket Lab (RKLB) 贏得 $2.6 Billion 商業衛星合約",
+   "title_en": "Rocket Lab (RKLB) Wins $2.6 Billion Commercial Satellite Contract",
+   "summary": "• **【核心要點】**：Rocket Lab 贏得一筆 $2.6 Billion 的商業衛星合約，標題沒有說明客戶是誰，也沒有交代執行年限與交付內容。\n• **【財務影響】**：Rocket Lab 是接單收錢的一方，$2.6 Billion 相對其年營收規模很大，可能明顯墊高未來營收與在手訂單。認列時程與毛利率標題未提及。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ1cydmZybG1Iak4zOVRwc25TcGo2WWNCR0s0OFdXYnFsYnVKbDVJSkt6U243aHBvbWlKRjJOMDVMLV9Yd2RTaGNLZWJMQUZqa29SQ01od2R1aUlTd2ZoVlJCUm1GOWp3eXlVTVJ3bW1nLTZHSllVTUVXWlBSUURfbFJIbElfZEo3cmJQSFRCWUc?oc=5"
+  },
   {
    "id": "news-ddc76845786afa78",
    "kind": "news",

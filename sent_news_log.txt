@@ -1,62 +1,4 @@
 @@HEARTBEAT|||2026-12-15|||2026-10-21T13:41:10+00:00
-2026-12-01T17:51:58+00:00|||PASS|||d254b727df9a9337c6a4951868f79954|||VSH|||Vishay launches two thin film chip fuse series for overcurrent protection
-2026-12-01T17:52:14+00:00|||PASS|||95b8f37eee6d5a59d2d494159d527ece|||MSFT|||Nadella Calls Outlook Outage a “Perfect Storm.” Microsoft’s 48% Azure Growth Must Carry January
-2026-12-01T17:52:21+00:00|||SENT|||ed38bdba5fec31b0c9931274a4b93d10|||AMZN|||Amazon Plans to Borrow $13 Billion as AI Spending Rises|||Amazon 計劃在 AI 支出增加之際借款 $13 billion
-2026-12-01T17:52:28+00:00|||SENT|||26e9aeb1ccdf9fbcc8ba1b32060c5017|||AMZN|||Amazon aims to raise $13 billion through convertible bonds sale|||Amazon 擬透過發行可轉換債券籌資 $13 billion
-2026-12-01T17:52:31+00:00|||PASS|||a02e471e0402654da1e2839c82590009|||META|||Exclusive: Meta-backed Scale AI hires former Spotify CFO Paul Vogel
-2026-12-01T17:52:35+00:00|||PASS|||2d8e8d86e5befbbcb98ebf90fdff3c0e|||AAPL|||The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
-2026-12-01T17:52:37+00:00|||PASS|||85cbd7dc3c323802f19a9383ab83f549|||TSLA|||Katie Stockton sees SpaceX merger hopes giving Tesla shares a boost
-2026-12-01T17:52:39+00:00|||PASS|||b96ebc822510820a00baccdc48c8f7af|||TSLA|||Tesla plans acquisition of German machine tool firm as it expands Optimus work
-2026-12-01T17:52:40+00:00|||PASS|||270d65089e85b48b2bb4c231ff222c01|||TSLA|||Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says
-2026-12-01T17:52:42+00:00|||PASS|||b190db5846ec651ad0638874f6a1f58a|||TSLA|||Tesla’s November Sales Soar 479% In France — Denmark, Sweden Show Sharp Growth, But Norway Bucks Trend
-2026-12-01T17:52:42+00:00|||PASS|||127e788286a041270d29be1c783d37ff|||TSLA|||Tesla’s November sales diverge across key European markets (TSLA:NASDAQ)
-2026-12-01T17:52:45+00:00|||PASS|||7ab958292b54aef9bad54373708f8adf|||TSLA|||Tesla November sales surge in France, rise across most of Europe
-2026-12-01T17:52:45+00:00|||PASS|||9d96bfa26aafb806ea9ed4eba445cd86|||TSLA|||Tesla–SpaceX Merger: Track the TSLA/SPCX Ratio on Investing.com Charts By Investing.com
-2026-12-01T17:52:46+00:00|||PASS|||d1a0502742e89bec3b22d541f8e75cb7|||TSLA|||Ross Gerber Sees No Windfall From Tesla-SpaceX Merger, Expects SPCX Shares to Decline: ‘Tesla 420 Is Coming’
-2026-12-01T17:52:48+00:00|||PASS|||928afb364e3aa1dc336dc1d17972b747|||NVDA|||Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst
-2026-12-01T17:52:49+00:00|||PASS|||8f3e6eef4930f74db1c5cd9bd3a216f9|||NVDA|||CFR's Chris McGuire on Nvidia: Everyone can acknowledge that export controls failed
-2026-12-01T17:52:50+00:00|||PASS|||340a712155412b02cc139a0e2f411375|||NVDA|||NVIDIA Says AI Demand Still Outstrips Supply Despite Export Controls
-2026-12-01T17:52:51+00:00|||PASS|||dac48807a83fe634e625ad52c2c3c860|||NVDA|||Nvidia CFO says export curbs, leadership turmoil have not dented growth plans
-2026-12-01T17:53:09+00:00|||SENT|||b9f5d0e27c68dcf4e4f99a17a4461abf|||NVDA|||EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier|||獨家：Megaspeed 紀錄揭露 Nvidia 與阿里巴巴旗下單位、Inspur 關聯供應商的交易達 $13 billion
-2026-12-01T17:53:10+00:00|||PASS|||fa127d0cfb68bc2161920295c19b0089|||NVDA|||The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs
-2026-12-01T17:53:16+00:00|||SENT|||5140aa29c2b0127481826594b8a1de0a|||NVDA|||Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance|||據報川普對美國入股 Nvidia「認真看待」，時值黃仁勳赴國會山莊之前
-2026-12-01T17:53:20+00:00|||PASS|||7b35e349fc2ce53b3bfcd9ed461cd2a8|||MRVL|||Options Action: Marvell options pop into earnings
-2026-12-01T17:53:22+00:00|||PASS|||4dcad48f8e1649d0d3ef29758e00fa0f|||MRVL|||Marvell Stock Climbs Ahead of Q3 Earnings: What You Should Know
-2026-12-01T17:53:22+00:00|||PASS|||5bb971b548ebc3bf316cc04d212d663e|||MRVL|||Top Wall Street Forecasters Revamp Marvell Technology Expectations Ahead Of Q3 Earnings
-2026-12-01T17:53:30+00:00|||PASS|||cbd1280fadc7e1553172f03b45fe3c77|||TSM|||The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
-2026-12-01T17:53:31+00:00|||PASS|||525d51da1f5587bb59a3012687e8b8af|||TSM|||Can TSM's Revenues Withstand Stiff U.S. Export Control Pressures?
-2026-12-01T17:53:37+00:00|||PASS|||86a5d082fe4bffd632e3ba0b766fe77b|||ASX|||Aspeed and ASE sign long-term supply agreement
-2026-12-01T17:53:41+00:00|||PASS|||d81834b67d5b1a4ed8ae47c187c05964|||SNDK|||Sandisk Stock Hasn't Been This Cheap Since April. Is Now the Time to Buy?
-2026-12-01T17:53:47+00:00|||PASS|||8e2c9719f4a0f9b8633abf81c5cba431|||ASML|||ASML reports transactions under its current share buyback program
-2026-12-01T17:53:49+00:00|||PASS|||b7638aa5d225f8c4bb2f10c09f642a15|||AMAT|||Applied Materials: A $64 Billion Capacity Plan At 17x Earnings
-2026-12-01T17:54:03+00:00|||PASS|||dd8f3531239e50c5d4500055dfd27451|||AEHR|||Aehr Test Systems Receives First FOX-XP Production Wafer-Level Burn-In Order from OpenLight Photonics
-2026-12-01T17:54:06+00:00|||PASS|||3246a14c209c298bd27da049462f30ea|||AEIS|||Advanced Energy Industries (AEIS) Raises Guidance but Faces AI Sentiment Headwinds
-2026-12-01T17:54:21+00:00|||PASS|||7a7952d6813d135e227dd3a25a71cd12|||NOK|||Nokia selected by Neysa to scale AI infrastructure in India
-2026-12-01T17:54:22+00:00|||PASS|||951e0aa8039b666c92e67ddfbd661d9d|||NOK|||[News] Nokia Places Repeat Orders for AIXTRON’s InP Epitaxy Systems, with Deliveries Scheduled throughout 2027
-2026-12-01T17:54:37+00:00|||PASS|||8967eae699bb54fbf5286134308fd498|||ORCL|||Oracle Health chairman steps down
-2026-12-01T17:54:40+00:00|||PASS|||9eb2a86b8376f84ebf1bf268797bccd1|||CRWV|||CoreWeave, Nebius risk Nasdaq 100 delisting. Here’s why
-2026-12-01T17:54:44+00:00|||PASS|||e3cc9fb3021fa755416feb4f88e36fbe|||NBIS|||Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel
-2026-12-01T17:54:47+00:00|||PASS|||a2593eca832f5fbb81631c72da0836f4|||NBIS|||CoreWeave, Nebius risk Nasdaq 100 delisting. Here’s why
-2026-12-01T17:54:49+00:00|||PASS|||80f7003223f1135ae1d5f87367dc47d6|||CIFR|||Cipher Digital Soars 11% as Rival Core Scientific Lands $1.125 Billion Loan in “An Increasingly Selective Market”
-2026-12-01T17:54:52+00:00|||PASS|||c1cb5124d27420f3ed5c531edcef3409|||NOW|||Syndio Partners with ServiceNow to Turn Pay Transparency Requests Into a Routine HR ticket
-2026-12-01T17:54:55+00:00|||PASS|||c34cb8d01701efd74f1e98c99e4308e8|||SNOW|||Concurrence Launches Data and AI Platform on Snowflake Marketplace to Turn Healthcare Data into Better Patient Outcomes
-2026-12-01T17:55:05+00:00|||PASS|||15ed84eaa7a69c184bcf60de86303ea4|||ZS|||Zscaler's Pending Acquisition By CrowdStrike Is A Good Opportunity To Sell (NASDAQ:ZS)
-2026-12-01T17:55:05+00:00|||PASS|||360ea9e99be57381a3cabc39898cf28d|||ZS|||CrowdStrike-Zscaler acquisition puts channel consolidation in the spotlight
-2026-12-01T17:55:07+00:00|||PASS|||ab136e12a86dd986a3df35cb3b7a95ce|||OKTA|||Okta Stock Is Up 147% in a Brutal Year for Software. Earnings Must Be Stellar.
-2026-12-01T17:55:13+00:00|||PASS|||e200a173dca50b1590f1290fcf1165a2|||AKAM|||Akamai launches Agent Security to discover, govern and protect enterprise AI agents
-2026-12-01T17:55:16+00:00|||SENT|||8c1fcf170fe04b6aaf91beacc2c26b94|||RBRK|||Rubrik unveils AWS blast radius investigation tool for cloud security By Investing.com|||Rubrik 推出 AWS 爆炸半徑調查工具，強化雲端安全
-2026-12-01T17:55:36+00:00|||PASS|||8acc42217e16b6d3a04d24997d38fe8e|||SPCX|||Katie Stockton sees SpaceX merger hopes giving Tesla shares a boost
-2026-12-01T17:55:42+00:00|||SENT|||a48e1de6d9dcc35a7477c50da75db38b|||SPCX|||Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing|||Nvidia 與 SpaceX 合作開發軌道資料中心運算平台，名為 Space Computing
-2026-12-01T17:55:44+00:00|||PASS|||4c5920a7d204a0b214717aeef331a381|||SPCX|||Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says
-2026-12-01T17:55:45+00:00|||PASS|||5d2bb968bfafc2016c14c61950c59347|||SPCX|||Tesla–SpaceX Merger: Track the TSLA/SPCX Ratio on Investing.com Charts By Investing.com
-2026-12-01T17:55:47+00:00|||PASS|||989023bfeca34afe1dcaea2531861aa2|||SPCX|||A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk’s influence
-2026-12-01T17:55:47+00:00|||PASS|||e9d0ca1d9d4d4b6c6a5284b6a6ecaf0f|||SPCX|||Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX
-2026-12-01T17:55:48+00:00|||PASS|||8e96e565f8314deced88d620efe38e67|||SPCX|||Tesla-SpaceX merger talks: 3 key questions for investors
-2026-12-01T17:56:10+00:00|||SENT|||97fec78dea09e1c28c088435325c6b0d|||BE|||SpaceX plans 4.3GW of Bloom Energy fuel cells for US$24 billion Starbase compute site|||SpaceX 規劃為 US$24 billion 的 Starbase 運算據點採用 4.3GW 的 Bloom Energy 燃料電池
-2026-12-01T17:56:32+00:00|||PASS|||6830e634ebed8817051aab85ec51a3dd|||NEE|||Understanding the NextEra-Dominion merger
-2026-12-01T17:56:44+00:00|||PASS|||693e136b03afa59f678bc5314ff9850a|||LLY|||Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio
-2026-12-01T17:57:01+00:00|||PASS|||3ca0e53b4ae50244ce9bdd2264e06d6a|||OSCR|||Oscar Health at Piper Sandler conference: ACA strategy lifts outlook
-2026-12-01T17:57:09+00:00|||PASS|||3cedf7c2678d8dc4e3a6bb2322a9f8e5|||RSG|||Republic Business Credit Provides $10 Million E-Commerce ABL Facility to Powersports Parts Retailer
 2026-12-01T20:30:59+00:00|||SENT|||21265158d08410dc7b63a3b04c792cbd|||MU|||Micron Technology Sees Tighter Memory Supply Through 2028, Plans Buyback Restart|||Micron Technology 預期記憶體供應到 2028 年都偏緊，並計畫重啟庫藏股買回
 2026-12-01T20:31:26+00:00|||PASS|||772f3f1ae7a44492daa367f88974d341|||OUST|||Ex-NBA Owner Sues Real Estate Partners Over ‘Crown Jewel’ Ouster
 2026-12-01T20:31:29+00:00|||PASS|||bf831a235db516ff014ca54ca23ef179|||VSH|||Vishay Intertechnology Time Lag and Long Time Lag Thin Film Chip Fuses Provide Protection from 0.40 A to 7.00 A
@@ -1535,3 +1477,9 @@
 2026-12-15T17:32:33+00:00|||PASS|||aa4b88921183bbbc4b2b22bfb710af33|||WDC|||Western Digital Shares Plummet 55% in 6 Months: Time to Buy?
 2026-12-15T17:33:15+00:00|||PASS|||a00873b6fc20371d13fe70523aa391e4|||DELL|||Dell Technologies (DELL): AI Server Sales Double as Full-Year Revenue Guidance Boosted by $25 Billion
 2026-12-15T17:34:02+00:00|||PASS|||b2ed8cf0772c54744ff7992db55c9842|||AKAM|||Why Akamai Still Has ‘a Lot to Prove’ After Its $11.6 Billion Anthropic Deal
+2026-12-15T18:31:20+00:00|||PASS|||bb5c7f26fb5e72b772b153efcb6a78ca|||GEV|||Own GE Vernova? You Own A $9 Billion Deal
+2026-12-15T18:31:50+00:00|||PASS|||df3e73b055ab0434a0bdfca0ebdcf8f3|||TSLA|||Tesla’s Full-Self Driving (Supervised) System Wins Approval In The European Union
+2026-12-15T18:31:50+00:00|||PASS|||a16c2663cfe6f08b33a401d054e12419|||TSLA|||Tesla wins EU approval for full self-driving, stock gains
+2026-12-15T18:32:43+00:00|||PASS|||e3f5ae32a8330c4ac565553e438fa73f|||POWI|||Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs
+2026-12-15T18:33:37+00:00|||SENT|||26f9176024c29cf699585e27c624a7fc|||RKLB|||Rocket Lab (RKLB) Wins $2.6 Billion Commercial Satellite Contract|||Rocket Lab (RKLB) 贏得 $2.6 Billion 商業衛星合約
+2026-12-15T18:34:24+00:00|||SENT|||2ae9aa86644c65a81876a1700982835b|||QNT|||Quantinuum Stock Rises on $40 Million Strategic Investment in Monarch Quantum|||Quantinuum 股價上漲，因其對 Monarch Quantum 進行 $40 million 策略性投資
