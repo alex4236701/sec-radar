@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-15T14:39:06+08:00",
+ "updated_at": "2026-12-15T15:34:44+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-5f01a2d5f5acf9e7",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "LLY",
+   "time": "2026-12-15 08:30",
+   "ts": "2026-12-15T15:34:43+08:00",
+   "direction": "利多",
+   "tag": "財報/財測更新",
+   "title_zh": "Eli Lilly 剛宣布 $30 Billion 庫藏股與調升股利，但文章提醒先別急著買 LLY 股票",
+   "title_en": "Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though.",
+   "summary": "• **【核心要點】**：禮來宣布 $30 Billion 的庫藏股計畫，同時提高股利；Yahoo Finance 這篇文章則提醒投資人先別急著追買 LLY 股票。\n• **【財務影響】**：買回股票可能減少流通股數、墊高每股盈餘，股利增加則加重現金支出；標題未提及執行期限與股利調幅。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEpmNU12MFBoa2RaZ2ItTGxxSERPa3NTZFdmTjRvSDBSRFdQNURpNG40MEJXSThXdy1ocXd1Sm5YNkhuTko4OGtmUmN3VWY0Uy1sbDRtZzExcEhYLWNvNWJNMU1EOWliU25UOURndm9rZGRDTDQtQXJzRlBmUnJid1RpbDRtbnR2RjBHRVRXUWh0dw?oc=5"
+  },
+  {
+   "id": "news-7bd69b6060a533c5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVTS",
+   "time": "2026-12-15 12:30",
+   "ts": "2026-12-15T15:31:02+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Navitas 與 X-FAB 宣布長期策略合作，強化美國本土 SiC 製造，鎖定下一代 AI 基礎設施市場",
+   "title_en": "Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.S. Domestic SiC Manufacturing for the Next-Gen AI Infrastructure Market",
+   "summary": "• **【核心要點】**：Navitas 與 X-FAB 宣布長期策略合作夥伴關係，目標是擴大美國本土的碳化矽（SiC）製造，供應下一代 AI 基礎設施市場。\n• **【財務影響】**：標題未提及金額或條款。Navitas 可能是向 X-FAB 採購代工產能，屬成本與供應鏈面的安排，而非直接營收；本土產能可能有助供應穩定，實際效益要看後續細節。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd1ZBRWhVVXZqc1VoQWpkaVkxUHRTZ3g2VVd4OEdqSTB4RHhoRzg1Z0pmck9EYTN2czFETjBFRE5KWnZyVE5NQ0g3bmcwcEswUXRzeGg0VU16SDlkR056TURNdF9DRDlrYjFKUGlWcnh0azBxNnpuTm9WLXplT3JNWlhxbFdpY2JORjNJeHdpa1FSZlZVT3c?oc=5"
+  },
   {
    "id": "news-hist-a38426c14d973e4b",
    "kind": "news",

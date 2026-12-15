@@ -1455,3 +1455,5 @@
 2026-12-15T04:34:34+00:00|||SENT|||a38426c14d973e4b240e9f62b1947270|||UNH|||UnitedHealth Defeats DOJ’s $2.1 Billion Medicare Fraud Case|||UnitedHealth 擊敗 DOJ 提出的 $2.1 Billion Medicare 詐欺案
 2026-12-15T05:32:45+00:00|||PASS|||8becffe24b9822f3cedcc92a9c020e99|||CRWV|||CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand
 2026-12-15T06:34:23+00:00|||PASS|||a2be43e21484c424aaf86e09037bda03|||ISRG|||Havoc Appoints Former Intuitive Machines and Blue Origin Executive Erik Sallee as Chief Financial Officer
+2026-12-15T07:31:02+00:00|||SENT|||ab6060e853a46a923efb6ec6c8ab5ec1|||NVTS|||Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.S. Domestic SiC Manufacturing for the Next-Gen AI Infrastructure Market|||Navitas 與 X-FAB 宣布長期策略合作，強化美國本土 SiC 製造，鎖定下一代 AI 基礎設施市場
+2026-12-15T07:34:43+00:00|||SENT|||95705a67a4d38d3d8d033afa638d3ca0|||LLY|||Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though.|||Eli Lilly 剛宣布 $30 Billion 庫藏股與調升股利，但文章提醒先別急著買 LLY 股票
