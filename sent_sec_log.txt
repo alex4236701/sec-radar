@@ -1578,3 +1578,5 @@
 0001715472-26-000013|||2026-12-15|||SKIP|||SNOW|||4
 0001628280-26-079045|||2026-12-15|||SKIP|||VRNS|||4
 0001988271-26-000019|||2026-12-15|||DIGEST|||STX|||144 Form 144 內部人預告賣股：Morris John Christopher（高階主管），470 股（佔總股數 0.000%），約 $245,459|||https://www.sec.gov/Archives/edgar/data/1137789/000198827126000019/xsl144X01/primary_doc.xml
+0001973727-26-000070|||2026-12-15|||SENT|||AVGO|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1730168/000197372726000070/xsl144X01/primary_doc.xml
+0001973727-26-000069|||2026-12-15|||SENT|||AVGO|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1730168/000197372726000069/xsl144X01/primary_doc.xml
