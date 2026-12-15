@@ -1499,3 +1499,5 @@
 2026-12-15T01:32:21+00:00|||PASS|||78704db602819b3fb70db1b746bbe8aa|||MSFT|||In Next 60 Days AI-Related Cyberattack Could Hit Critical Infrastructure, Microsoft's Brad Smith Warns: 'We're Living on Borrowed Time,' as Jamie Dimon Urges Congress to Act
 2026-12-15T01:32:25+00:00|||PASS|||810fec9d2cb5af460a25da1c3e8a9db8|||MSFT|||Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage
 2026-12-15T01:32:32+00:00|||PASS|||47894ec57e6f61655fd20326039d496a|||NVDA|||Perplexity raises at $35B valuation with participation from Nvidia
+2026-12-15T02:31:59+00:00|||SENT|||23c1cd04cc0098dacc43276a66e64eec|||MSFT|||Microsoft Azure Storage Outage Hits Most Regions Worldwide|||Microsoft Azure Storage 中斷，影響全球大多數區域
+2026-12-15T02:32:16+00:00|||PASS|||8b947068a34626fcb248c2769dbf6c98|||NVDA|||Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation
