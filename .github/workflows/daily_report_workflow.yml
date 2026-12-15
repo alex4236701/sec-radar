@@ -72,11 +72,8 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          if [ ! -f daily_report_state.json ]; then
-            echo "沒有狀態檔需要更新。"
-            exit 0
-          fi
-          git add daily_report_state.json
+          if [ -f daily_report_state.json ]; then git add daily_report_state.json; fi
+          if [ -f web_daily_reports.json ]; then git add web_daily_reports.json; fi
           if git diff --cached --quiet; then
             echo "無新紀錄需更新。"
             exit 0

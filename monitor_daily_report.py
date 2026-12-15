@@ -59,6 +59,9 @@ SEC_LOG = "sent_sec_log.txt"
 NEWS_LOG = "sent_news_log.txt"
 WSJ_LOG = "sent_wsj_log.txt"
 STATE_FILE = "daily_report_state.json"     # 兩份日報各自的上次時間、已經寫進日報的項目（避免早晚重複）
+WEB_REPORTS_FILE = "web_daily_reports.json"  # 供網頁儀表板閱讀的早晚整理報告（保留近 14 天）
+WEB_REPORTS_KEEP_DAYS = 14
+WEB_REPORTS_MAX_ITEMS = 30
 
 # ==================== 可調整參數 ====================
 FIRST_RUN_HOURS = 24          # 第一次執行（還沒有狀態檔）往回看幾小時
@@ -161,6 +164,30 @@ def load_state():
     except Exception:
         pass
     return {}
+
+
+def save_web_daily_report(entry):
+    """將送出成功的早晚雷達整理報告寫入 web_daily_reports.json 供網頁閱讀（容錯，不影響 Discord 推播）。"""
+    try:
+        items = []
+        if os.path.exists(WEB_REPORTS_FILE):
+            with open(WEB_REPORTS_FILE, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, dict) and isinstance(data.get("items"), list):
+                    items = data["items"]
+        items = [x for x in items if x.get("id") != entry["id"]]
+        items.insert(0, entry)
+        cutoff = (datetime.now(TW_TZ) - timedelta(days=WEB_REPORTS_KEEP_DAYS)).isoformat(timespec="seconds")
+        items = [x for x in items if (x.get("ts") or "") >= cutoff][:WEB_REPORTS_MAX_ITEMS]
+        tmp = WEB_REPORTS_FILE + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump({
+                "updated_at": datetime.now(TW_TZ).isoformat(timespec="seconds"),
+                "items": items,
+            }, f, ensure_ascii=False, indent=1)
+        os.replace(tmp, WEB_REPORTS_FILE)
+    except Exception as e:
+        print(f"   ⚠️ [web_daily_reports] 寫入略過：{e}", flush=True)
 
 
 def save_state(state):
@@ -774,8 +801,11 @@ def run_one(kind, state, holdings, now):
              "skipped": len(data["sec_other_digest"])}
     print(f"📦 {stats_line(kind, stats)}" + (f" 非持股例行申報 {stats['skipped']} 則" if kind == "sec" else ""), flush=True)
 
+    web_body = ""
+    web_used = ""
     if not items:
-        ok = discord_post(cfg["webhook"], f"## {title}\n本時段（{range_text}）雷達沒有新推播。")
+        web_body = f"本時段（{range_text}）雷達沒有新推播。"
+        ok = discord_post(cfg["webhook"], f"## {title}\n{web_body}")
     else:
         excerpts = {}
         for r in data["sec_cards"][:SEC_FETCH_MAX]:
@@ -798,7 +828,9 @@ def run_one(kind, state, holdings, now):
             report = plain_report(kind, data, holdings, stats)
             used = f"程式清單（AI 失敗：{mn.CLAUDE_STATE.get('last_error') or '未知原因'}）"
 
-        chunks = split_for_discord(f"## {title}\n" + link_sources(report.strip(), kind, data))
+        web_body = link_sources(report.strip(), kind, data)
+        web_used = used
+        chunks = split_for_discord(f"## {title}\n" + web_body)
         chunks.append(f"-# 本時段 {range_text}｜撰寫：{used}｜點「原文」可開原始網頁，完整清單見附檔")
         ok = True
         for i, c in enumerate(chunks):
@@ -815,6 +847,23 @@ def run_one(kind, state, holdings, now):
             for r in data[group]:
                 kstate["reported"][r["id"]] = today
         kstate["last_run"] = now.isoformat(timespec="seconds")
+        tickers_in_report = sorted({
+            r["ticker"] for g in ("sec_cards", "sec_hold_digest", "news")
+            for r in data.get(g, []) if r.get("ticker")
+        })
+        save_web_daily_report({
+            "id": f"{kind}-{now_tw.strftime('%Y%m%d-%H%M')}",
+            "kind": kind,
+            "slot": slot or "補送",
+            "title": title,
+            "range": range_text,
+            "time": now_tw.strftime("%Y-%m-%d %H:%M"),
+            "ts": now_tw.isoformat(timespec="seconds"),
+            "used": web_used,
+            "tickers": tickers_in_report,
+            "item_count": len(items),
+            "body": web_body,
+        })
         print("✅ 已送出", flush=True)
     else:
         print("❌ 有部分沒送出，這份不更新紀錄，下次會再包含這些項目", flush=True)
