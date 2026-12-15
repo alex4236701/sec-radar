@@ -1483,3 +1483,10 @@
 2026-12-15T22:34:31+00:00|||PASS|||e479badf6b2d87ec2cf9583b677cacd1|||IRDM|||Regulatory approvals completed for Rocket Lab merger with Iridium Communications
 2026-12-15T22:34:31+00:00|||PASS|||be9d3b2241379d8f19ce633859d3c7d1|||IRDM|||Iridium Stock Jumps After FCC Approves Rocket Lab's Planned Acquisition
 2026-12-15T22:34:32+00:00|||PASS|||9437a7bae705307a2b0942b87fd02b4d|||IRDM|||RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover
+2026-12-15T23:30:57+00:00|||PASS|||9e464d89f16ab5a3aa6a6f5c6c4e4de5|||VSH|||Vishay launches thin film chip resistor for industrial use By Investing.com
+2026-12-15T23:31:36+00:00|||PASS|||80580f4e24a32352c510c59329a7492d|||TSLA|||Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?
+2026-12-15T23:33:14+00:00|||PASS|||ba5b6d411081cf7410276d291a6d2cf3|||CRM|||Salesforce to refile HSR notification for pending Braze acquisition By Investing.com
+2026-12-15T23:33:50+00:00|||PASS|||b981400f043790abe42f6124944129c7|||RKLB|||FCC OKs Rocket Lab’s $8B acquisition of Iridium
+2026-12-15T23:33:51+00:00|||PASS|||4be3eded205e027c927c1b56709493a5|||RKLB|||RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover
+2026-12-15T23:33:57+00:00|||PASS|||355781c43082acf175d70c349fbf1c6d|||IRDM|||FCC OKs Rocket Lab’s $8B acquisition of Iridium
+2026-12-15T23:34:25+00:00|||PASS|||36700e83bd6b0c524629c0230b0d5986|||DUK|||Exelon Corporation (EXC) vs. AEP and DUK: Can a $41.7 Billion Grid Investment Turn Into Sustainable Earnings Growth?
