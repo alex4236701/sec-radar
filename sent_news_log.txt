@@ -1513,3 +1513,17 @@
 2026-12-15T15:32:55+00:00|||PASS|||69f3d02b1cbe6b422e61a3eec9d7b27c|||CSCO|||Cisco names Turing Award winner Richard Sutton to lead new $9M Agentic AI research consortium with the University of Alberta – Company Announcement - FT.com
 2026-12-15T15:33:08+00:00|||PASS|||5812eb0384a5ce932770a8f342141938|||DELL|||Data Center Component Revenue Surged 202 Percent in 3Q 2026 as Memory and CPU Growth Outpaced Accelerators, According to Dell'Oro Group
 2026-12-15T15:33:29+00:00|||SENT|||bb74c5a0c4337396533fb9c2281745e8|||IBM|||IBM targeting $30bn in annual quantum revenue within a decade, with $5bn in orders expected by 2030|||IBM 目標十年內量子運算年營收達 $30bn，預期 2030 年前累積訂單 $5bn
+2026-12-15T16:31:03+00:00|||PASS|||a09e2f86ff33d638c44bdb681cb0cbee|||VSH|||Vishay launches thin film chip resistor for industrial use
+2026-12-15T16:31:04+00:00|||PASS|||ed631673b821487f8e9d809665b4ddbf|||VSH|||Vishay Intertechnology Thin Film Chip Resistor Combines
+2026-12-15T16:31:08+00:00|||PASS|||cd3a1ed58a6aa0a9ceb14ba8b23e5d4a|||AVGO|||Broadcom: The $50 Billion Footnote And The 47.4% Cash Flow Hurdle (AVGO)
+2026-12-15T16:31:10+00:00|||PASS|||8a598957c5399c962b09c6db4ebadfab|||COHR|||BofA upgrades Marvell and Coherent to Buy
+2026-12-15T16:31:31+00:00|||PASS|||08bf13903706da04e72371c4a16a5ed0|||AMZN|||Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
+2026-12-15T16:32:01+00:00|||PASS|||05bbacedf673ff6213f609a19a5dd36e|||TSLA|||Tesla Stock Jumps After EU Approves Driving Tech
+2026-12-15T16:32:05+00:00|||PASS|||5715ba144cdaba1f0231cb21e1182bdf|||MRVL|||BofA upgrades Marvell and Coherent to Buy
+2026-12-15T16:34:07+00:00|||PASS|||37236d5e2752b0738ea10567e21fa106|||BE|||Bloom Energy Is Up 103% in 2026 but 50% Off Its June High. Time to Buy?
+2026-12-15T16:34:53+00:00|||PASS|||cb287bfe73320509fadadcb484132e40|||QNT|||Quantinuum jumps 11% after $40M strategic investment in Monarch Quantum (QNT)
+2026-12-15T16:34:57+00:00|||PASS|||1ec69190b723324aba97b173ea86f0cf|||QNT|||Inside Quantinuum’s $40 Million Bet to Mass-Produce Quantum Computers
+2026-12-15T16:35:03+00:00|||SENT|||389263c68765806a2b0ee97e4b67851a|||COIN|||Coinbase launches US stock 'perps' as it takes on exchange operators|||Coinbase 推出美股「perps」永續合約，直接挑戰交易所營運商
+2026-12-15T16:35:05+00:00|||PASS|||1090615a25a5c02ad9310c6db1f781f1|||COIN|||Nodal Clear Launches Clearing for Perpetual Single Stock Futures Contracts Listed by Coinbase Derivatives
+2026-12-15T16:35:30+00:00|||PASS|||aa566348c0845c77894c44326f40c438|||MA|||Mastercard Short Interest Rises For Third Straight Report After Q3 Results
+2026-12-15T16:35:33+00:00|||PASS|||c0d9a449c6aaa80ec380283ecbafc06f|||APP|||AppLovin Stock: A $7 Billion Free Cash Flow Machine Priced At A Steal (NASDAQ:APP)

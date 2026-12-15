@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-15T23:33:29+08:00",
+ "updated_at": "2026-12-16T00:35:03+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-ddc76845786afa78",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COIN",
+   "time": "2026-12-16 00:05",
+   "ts": "2026-12-16T00:35:03+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Coinbase 推出美股「perps」永續合約，直接挑戰交易所營運商",
+   "title_en": "Coinbase launches US stock 'perps' as it takes on exchange operators",
+   "summary": "• **【核心要點】**：Coinbase 推出以美股為標的的永續合約（perps）產品，標題指出此舉是在與傳統交易所營運商正面競爭，切入原本由它們主導的股票衍生品市場。\n• **【財務影響】**：標題未提及金額或條款。新產品可能帶來新的交易手續費來源並擴大衍生品業務，但實際貢獻與監管限制標題都沒說明，短期影響仍不明確。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObk9IZHhCb3N3alhwa09BNm85YTk3c29ZZUVhNWYzblJVM0o2QVBzeTVrUUJ4LUtJR185Q01nN1JHUjk5dDl3VTZJNGFYV3Z3R1RkbUJMMTg0Q0NTOFZReElrd1Y2cW8ybHFVLXB2bXV5ZDludFBkdkNsRm9KVkJYVTRrWk5iNDBJSFJBTVU1djBscVp0QzZpMDVuVG9WVExuYlIxWDBGLWxTY3RtNUR4M0VZTQ?oc=5"
+  },
   {
    "id": "news-3f96ba1fc45a2302",
    "kind": "news",
