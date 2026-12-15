@@ -1503,3 +1503,13 @@
 2026-12-15T14:33:18+00:00|||PASS|||093aac82c59c6b4a3c4aa7ab5e1242b5|||CRWV|||CoreWeave secures further $4.3 billion credit facility for GPU purchases
 2026-12-15T14:33:22+00:00|||PASS|||cea196b68eeb77f277bcdd4c9cd45382|||CRWV|||lenders bid $8 billion for CoreWeave debt
 2026-12-15T14:35:19+00:00|||PASS|||8bb586f3cc00b793a9d0a70122573c0b|||APP|||AppLovin To Rally Over 27%? Here Are 10 Top Analyst Forecasts For Tuesday
+2026-12-15T15:30:48+00:00|||PASS|||df8ddc6c2db8e26f55f5f466350061b0|||GOOGL|||Alphabet Has a Google Search Problem—and a $278 Billion Cloud Answer
+2026-12-15T15:31:04+00:00|||PASS|||d29a67078acd6bde8f218808a2c8a5f3|||AVGO|||Will Broadcom Stock Rejoin the $2 Trillion Club in 2027?
+2026-12-15T15:31:47+00:00|||PASS|||a5b52b1ddc137dabb7466804248dca2d|||TSLA|||Tesla Rises 4% on Long-Awaited EU Assisted Driving Approval: “The Software Is Ready to Go”
+2026-12-15T15:31:48+00:00|||PASS|||b0ec9906d4e0410055138144b2c6bee4|||TSLA|||Tesla gets the green light for FSD rollout in Europe
+2026-12-15T15:31:48+00:00|||PASS|||816f072be6823773fdb4df0e96ce7d1f|||TSLA|||Tesla's self-driving system approved for whole of EU
+2026-12-15T15:31:49+00:00|||PASS|||5d38a8f6d86696b3f6d7e6164edcb857|||TSLA|||Tesla stock jumps after EU votes to approve Assisted Driving
+2026-12-15T15:31:53+00:00|||PASS|||39895db1d50bb2f64900ab964c15cbe7|||NVDA|||Nvidia Stock's New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022
+2026-12-15T15:32:55+00:00|||PASS|||69f3d02b1cbe6b422e61a3eec9d7b27c|||CSCO|||Cisco names Turing Award winner Richard Sutton to lead new $9M Agentic AI research consortium with the University of Alberta – Company Announcement - FT.com
+2026-12-15T15:33:08+00:00|||PASS|||5812eb0384a5ce932770a8f342141938|||DELL|||Data Center Component Revenue Surged 202 Percent in 3Q 2026 as Memory and CPU Growth Outpaced Accelerators, According to Dell'Oro Group
+2026-12-15T15:33:29+00:00|||SENT|||bb74c5a0c4337396533fb9c2281745e8|||IBM|||IBM targeting $30bn in annual quantum revenue within a decade, with $5bn in orders expected by 2030|||IBM 目標十年內量子運算年營收達 $30bn，預期 2030 年前累積訂單 $5bn

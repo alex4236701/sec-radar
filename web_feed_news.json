@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-15T20:31:41+08:00",
+ "updated_at": "2026-12-15T23:33:29+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-3f96ba1fc45a2302",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "IBM",
+   "time": "2026-12-15 23:12",
+   "ts": "2026-12-15T23:33:29+08:00",
+   "direction": "利多",
+   "tag": "產品/技術發表",
+   "title_zh": "IBM 目標十年內量子運算年營收達 $30bn，預期 2030 年前累積訂單 $5bn",
+   "title_en": "IBM targeting $30bn in annual quantum revenue within a decade, with $5bn in orders expected by 2030",
+   "summary": "• **【核心要點】**：IBM 提出量子運算的長期營收目標：十年內年營收達 $30bn，並預期到 2030 年前累積取得 $5bn 的訂單。\n• **【財務影響】**：目標若達成，會是相當大的新營收來源。但這是長期目標，標題未提及毛利、投入成本或達成路徑，短期對財報影響有限。",
+   "source_name": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnBETWl5bmQwQ3Nfd1dERjRKd1JWa2ZSaEhNQ2dTdU92bEg1RkhRcW1qQnQwQkhpaG1DWG1SZ0NTa2FkVFZZSmdQWThSMzYtdVNzVWFZbHJscXA2dE5GbHJTRVQ3NUVSc2pmTW5NWHBKQVRWN0V5dU05THdTbktmb2hXa1JydjhlYTlrY0laUDFGWG9fVzg5bEtmTV9Md21FT2hMNXU2dThzODJqWEQzRUJYVWZndHJBYU53aU5sbEhiZWpaelF0dzMzcTJETEJrRld1bXVSTQ?oc=5"
+  },
   {
    "id": "news-f45a67c475a6cc4b",
    "kind": "news",
