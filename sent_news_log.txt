@@ -1457,3 +1457,7 @@
 2026-12-15T06:34:23+00:00|||PASS|||a2be43e21484c424aaf86e09037bda03|||ISRG|||Havoc Appoints Former Intuitive Machines and Blue Origin Executive Erik Sallee as Chief Financial Officer
 2026-12-15T07:31:02+00:00|||SENT|||ab6060e853a46a923efb6ec6c8ab5ec1|||NVTS|||Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.S. Domestic SiC Manufacturing for the Next-Gen AI Infrastructure Market|||Navitas 與 X-FAB 宣布長期策略合作，強化美國本土 SiC 製造，鎖定下一代 AI 基礎設施市場
 2026-12-15T07:34:43+00:00|||SENT|||95705a67a4d38d3d8d033afa638d3ca0|||LLY|||Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though.|||Eli Lilly 剛宣布 $30 Billion 庫藏股與調升股利，但文章提醒先別急著買 LLY 股票
+2026-12-15T08:31:50+00:00|||PASS|||69541cf1b7506b162f8b628694665221|||CAT|||Caterpillar introduces first Cat® Down-the-Hole Hammer and Bits for blasthole drilling
+2026-12-15T08:32:08+00:00|||SENT|||972b2781fae66bd723feea11a3a1649d|||NVDA|||Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers|||據報 Nvidia 為主要客戶延長 AI 晶片付款期限，並停止向中國客戶出售已獲核准的晶片
+2026-12-15T08:32:20+00:00|||SENT|||d5f77fda1ac845c9014474bd1820045a|||TSM|||[News] U.S. Backside Power Delivery Export Curbs Take Effect Dec. 15, Raising EDA Access Concerns for TSMC A16|||[News] 美國背面供電出口管制 12 月 15 日生效，TSMC A16 的 EDA 取得引發疑慮
+2026-12-15T08:34:15+00:00|||SENT|||92899474ca9cebc6c618ccb950b3c4c4|||SPCX|||SpaceX Just Borrowed $32 Billion, and It's Not for Rockets|||SpaceX 剛借了 $32 billion，而且不是為了火箭

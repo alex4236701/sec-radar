@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-15T15:34:44+08:00",
+ "updated_at": "2026-12-15T16:34:15+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-d82fb13cd08b913e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-15 15:50",
+   "ts": "2026-12-15T16:34:15+08:00",
+   "direction": "利空",
+   "tag": "資本融資與稀釋警報",
+   "title_zh": "SpaceX 剛借了 $32 billion，而且不是為了火箭",
+   "title_en": "SpaceX Just Borrowed $32 Billion, and It's Not for Rockets",
+   "summary": "• **【核心要點】**：SpaceX 被報導借了 $32 billion，標題強調這筆錢不是用在火箭業務上。貸款來源、利率與具體用途，標題都沒有說明。\n• **【財務影響】**：這是借款而非發行新股，標題沒有提到股權稀釋。債務增加會墊高負債與未來利息支出，但標題未提及金額以外的利率與條款，實際壓力無法判斷。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWXFPYTJkbkRQLTVmb2kyYU1NSWhHSVFwbXhkZDhKYU9VNFNSdnJteTZlUVQxRS1aWk54ZUFjbTE5Q2FBQjNjUmc0X0ZGR05EeERnM0xhQ3hvV3R2ZE0tN3hmNS0tT2Y5TmlqOHJwaVZTWUdqRXBLV1luOUhkZUNNckxqZ1BTSDQ5SjN3WVNZVUZQNG9KT3B2d3VZWQ?oc=5"
+  },
+  {
+   "id": "news-2725a1203853e1cd",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSM",
+   "time": "2026-12-15 14:58",
+   "ts": "2026-12-15T16:32:20+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "[News] 美國背面供電出口管制 12 月 15 日生效，TSMC A16 的 EDA 取得引發疑慮",
+   "title_en": "[News] U.S. Backside Power Delivery Export Curbs Take Effect Dec. 15, Raising EDA Access Concerns for TSMC A16",
+   "summary": "• **【核心要點】**：美國針對背面供電（backside power delivery）技術的出口管制 12 月 15 日起生效，標題指出 TSMC 的 A16 製程在取得 EDA 工具上可能受到影響。\n• **【財務影響】**：標題未提及金額或條款。A16 若拿不到所需 EDA 工具，先進製程的開發與量產時程可能受影響，進而波及未來營收，實際衝擊要看管制細節與是否有豁免。",
+   "source_name": "TrendForce",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeEFiVi1uTjBfZUZHd2lYcDZQVjdaakJSdmFuRzVuX1R2cDl3anpHT0pyMHRzTEZuMTFBUjhHS3JfV1Z5MXRiUnoweGVIbUEtbEVDVk1mWXZDOEFyR25SSzE2ZmZtU3ExWkhBYk10ZW5ja1QyVWhUZURUYUJTWklENUpDZlFIbTJHTG9yOFk0dWNUczViVjREck9MNDYyb09tUXVmOUpYX0daN0ZMbGpCRlJXajZRTU5BUEpXMnVLbGRxWlpjTVE4SS1ZY1ByNTYway0zXzRsQUtucklINURSX1lLMA?oc=5"
+  },
+  {
+   "id": "news-c8b42a287b19e0f7",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-15 15:42",
+   "ts": "2026-12-15T16:32:08+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "據報 Nvidia 為主要客戶延長 AI 晶片付款期限，並停止向中國客戶出售已獲核准的晶片",
+   "title_en": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers",
+   "summary": "• **【核心要點】**：傳 Nvidia 對主要客戶延長 AI 晶片付款期限，同時停止向中國客戶出售已獲核准的晶片。這是媒體報導，標題未見公司證實。\n• **【財務影響】**：延長付款期限可能拖慢收款、墊高應收帳款；停售中國可能減少該地區營收。標題未提及金額或條款，實際衝擊無法判斷。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmJOOXk0elM5eUpCVE1RbWlLcVlGYjhLMEs1Y1YtaE5qVlZ2aXZ4a2tNSTI5TWJGTVgteF9rdGxfMXJvbE1VZFA3Y3BvUmFEeFo0aUF2T3Y2YVNXSUxBZW1seTY0ZHdZc2Rzb0RWcGpmcm4tZ1U4LUhxSlNtbldpVERRQ2RQWnFNSE1pc3lKMHRVaFhiWEdVbGs2SUZuUQ?oc=5"
+  },
   {
    "id": "news-5f01a2d5f5acf9e7",
    "kind": "news",
