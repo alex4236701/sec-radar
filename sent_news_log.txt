@@ -1483,3 +1483,19 @@
 2026-12-15T18:32:43+00:00|||PASS|||e3f5ae32a8330c4ac565553e438fa73f|||POWI|||Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs
 2026-12-15T18:33:37+00:00|||SENT|||26f9176024c29cf699585e27c624a7fc|||RKLB|||Rocket Lab (RKLB) Wins $2.6 Billion Commercial Satellite Contract|||Rocket Lab (RKLB) 贏得 $2.6 Billion 商業衛星合約
 2026-12-15T18:34:24+00:00|||SENT|||2ae9aa86644c65a81876a1700982835b|||QNT|||Quantinuum Stock Rises on $40 Million Strategic Investment in Monarch Quantum|||Quantinuum 股價上漲，因其對 Monarch Quantum 進行 $40 million 策略性投資
+2026-12-15T19:31:00+00:00|||SENT|||7c7854da4d3367a1ce36e1b474450ddf|||MU|||Micron Just Unlocked a $35 Billion Buyback Days Before December 17 Earnings|||Micron 剛解鎖 $35 Billion 庫藏股，距 12 月 17 日財報只剩幾天
+2026-12-15T19:31:01+00:00|||PASS|||947350db437ae16388863ea8e64727ef|||MU|||Micron vs. Intel Stock: 1 Is the Better AI Chip Bargain to Buy for the Next Decade
+2026-12-15T19:31:56+00:00|||PASS|||d56064f2da68c2971a6a292a8c367c9a|||AMZN|||Amazon weighs lawsuit against NYC as city council nears vote on Delivery Protection Act: sources
+2026-12-15T19:31:56+00:00|||PASS|||63f280ff98647f7fb64e8e010a85d885|||AMZN|||Amazon owes weight-loss brand $27.8 million in trademark lawsuit, US jury says
+2026-12-15T19:32:07+00:00|||SENT|||bf1aeb0da3f47eec82b9533a53a61758|||AAPL|||Apple Plans Over $60B In Texas Investments Through 2028 As Houston Manufacturing Expands|||Apple 計畫到 2028 年在德州投資超過 $60B，休士頓製造據點同步擴張
+2026-12-15T19:32:18+00:00|||PASS|||8eda8d1c075afb64a96e4ab156cebc79|||INTC|||Micron vs. Intel Stock: 1 Is the Better AI Chip Bargain to Buy for the Next Decade
+2026-12-15T19:32:31+00:00|||PASS|||8e2c9719f4a0f9b8633abf81c5cba431|||ASML|||ASML reports transactions under its current share buyback program
+2026-12-15T19:32:56+00:00|||PASS|||71cc08e6800c03b95cb55852d3c4d5b0|||CSCO|||Cisco fiscal first quarter earnings forecast
+2026-12-15T19:33:08+00:00|||PASS|||75a8df65a07d279f286f83d7acc9c335|||ADI|||ADI Foundation Announces Launch of BlackRock's BUIDL on ADI Chain
+2026-12-15T19:33:15+00:00|||PASS|||9bf30b7f59aa623b7eb60fbf25597802|||ORCL|||Oracle Cloud Infrastructure Surges 146% to $10 Billion as Abilene AI Campus Completes – While a $638 Billion Backlog and Power Approvals Test Execution
+2026-12-15T19:34:04+00:00|||SENT|||a371f6ba121c66385a2db26509b3ffc7|||RKLB|||FCC approves Rocket Lab-Iridium deal|||FCC 批准 Rocket Lab-Iridium 交易
+2026-12-15T19:34:07+00:00|||PASS|||a54fd778d65e1ba4197e545346d713f7|||RKLB|||Rocket Lab 100th Electron launch
+2026-12-15T19:34:20+00:00|||SENT|||cb2c88209eb5323f80d6bcbb21efb140|||USAR|||USA Rare Earth raises $464.8 million, avoids government funding|||USA Rare Earth 募資 $464.8 million，避開政府資金
+2026-12-15T19:34:54+00:00|||PASS|||c5f722fdc77e3f6d1f11d3c08fffc2e7|||QNT|||Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing
+2026-12-15T19:35:05+00:00|||PASS|||792a086ce54c219e6b8ca6378ab6bc81|||ABBV|||VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching
+2026-12-15T19:35:10+00:00|||PASS|||4e6bee6bb309fbc0f41fe8dcd524fed6|||UNH|||Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth
