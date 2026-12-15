@@ -1470,3 +1470,13 @@
 2026-12-15T10:33:09+00:00|||PASS|||cbb764f2459834bc0cb3b74ebd0793e6|||ORCL|||Oracle's AI Business Is Booming, but Its $24.4 Billion Cash Burn Is Hard to Ignore
 2026-12-15T10:33:10+00:00|||PASS|||e3f4a4e526ed80baa11c19df0aa0557c|||ORCL|||Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption
 2026-12-15T10:34:28+00:00|||PASS|||32a093eceffb889a95f39f012f137e26|||QNT|||Exclusive: Quantinuum makes a $40m strategic investment into Monarch Quantum
+2026-12-15T11:30:53+00:00|||SENT|||562140bf06875dcda5b0da05bfa90903|||CRUS|||Cirrus Logic, xMEMS pair audio chips for AI glasses By Investing.com|||Cirrus Logic 與 xMEMS 將音訊晶片搭配用於 AI 眼鏡
+2026-12-15T11:32:20+00:00|||SENT|||47f24f856cbeb72caad907dc76c3d67e|||TSLA|||Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system|||Tesla 股價上漲，Musk 的電動車公司獲歐盟批准輔助駕駛系統
+2026-12-15T11:32:22+00:00|||PASS|||6d0dfddc8708b87bafee92478a9a4dcd|||TSLA|||EU countries vote to approve Tesla assisted driving across the continent (TSLA)
+2026-12-15T11:32:26+00:00|||PASS|||dfbf95a7da74c289c832ee8ef64e5384|||MRVL|||Marvell AI chip ramp and Lumentum merger
+2026-12-15T11:32:36+00:00|||PASS|||4448e969f443ab7d0f1411977bb65076|||SKHY|||SemiAI Appoints Former SK hynix President Noh Jong-won as Outside Director
+2026-12-15T11:33:16+00:00|||PASS|||72e9dcd6997ccfda9786e8755bbee808|||IFNNY|||Infineon Unveils 800V Power Distribution Board for AI Data Centers
+2026-12-15T11:33:22+00:00|||PASS|||380be5d655b3ca6dfd484ccdb136d634|||DELL|||AI server price hikes driving Dell HPE revenue
+2026-12-15T11:33:23+00:00|||PASS|||eeff48ffb72c6dbc519513cebca6a9df|||HPE|||AI server price hikes driving Dell HPE revenue
+2026-12-15T11:33:27+00:00|||PASS|||3c397b769c5e2c52910dc8ffccd2644e|||ORCL|||Oracle's AI boom comes with a $24.4 billion cash flow nightmare
+2026-12-15T11:33:29+00:00|||PASS|||cc899ecb86c1333277a658ac279d9ef1|||CRWV|||CoreWeave's Immediate Bankruptcy Fears May Be Overblown, Strategist Says

@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-15T18:13:59+08:00",
+ "updated_at": "2026-12-15T19:32:20+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-1f33b83447d22da3",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSLA",
+   "time": "2026-12-15 19:20",
+   "ts": "2026-12-15T19:32:20+08:00",
+   "direction": "利多",
+   "tag": "產品/技術發表",
+   "title_zh": "Tesla 股價上漲，Musk 的電動車公司獲歐盟批准輔助駕駛系統",
+   "title_en": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "summary": "• **【核心要點】**：Tesla 的輔助駕駛系統取得歐盟核准，消息帶動股價上漲。標題未說明是哪個系統版本，也沒提到開放的國家範圍或上線時程。\n• **【財務影響】**：標題未提及金額或條款。依常識，歐盟核准可能讓輔助駕駛功能在歐洲銷售並收費，有機會增加軟體營收，但實際貢獻要看後續開放範圍與用戶付費情況。",
+   "source_name": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyaVUyTUxlSWMxaW9acFlEd2p6c2JjajFmMW1OVmx5cnZIMVFJdmpCS0NUWWMwNVNHaWJUWEhfSEp5MEQwRDBuVWJlWEFrVDdZVzNtNWV2UWNtMWx4dUkwa29Jb1hYUFYtcndKTF9qVdIBdEFVX3lxTE5MMHhobzVsRFpvWWJCU000VDdFelpmVWF6a3FERU5aMWkzSC1WbjlZcTJJREJfV2tZV2NZd2xER0JTVFk4R2VaaHZCd3FEcDVSZHNLUkYzc3BjdjJHVDJWeHFrZVpkOElyMFc4ZHU2Y2s3RU42?oc=5"
+  },
+  {
+   "id": "news-d6aa080e9db585f5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CRUS",
+   "time": "2026-12-15 19:17",
+   "ts": "2026-12-15T19:30:53+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Cirrus Logic 與 xMEMS 將音訊晶片搭配用於 AI 眼鏡",
+   "title_en": "Cirrus Logic, xMEMS pair audio chips for AI glasses By Investing.com",
+   "summary": "• **【核心要點】**：Cirrus Logic 與 xMEMS 宣布把各自的音訊晶片搭配起來，用在 AI 眼鏡上，屬於兩家公司在 AI 眼鏡音訊方案的合作。\n• **【財務影響】**：標題未提及金額或條款，無法判斷營收貢獻。AI 眼鏡可能是 Cirrus 音訊晶片的新應用場景，但目前看不出出貨量或客戶，短期財務影響不明。",
+   "source_name": "Investing.com India",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkdWLUxjR0lsOHlCU3F0SHZfUm9NOU1FRGQ2TnpDRnVKUnB3aHVacjRLU3Y0UkJKbEw3WktJQmNvT3lYQ3BQNy1weS1yY0FkZVlsUEw4OFhzbW1INkNDRTVKWEszNWJfNHN0bGdXdDJSSTlSR1g2REgzdThXaDlwN3pKenUxbDdTOEZSWDJ3bzI2SnltRUU1bUdJUy1MNWszU3EzZGxjVDJuUTNxWlkyNg?oc=5"
+  },
   {
    "id": "news-30111a3a1fa9e19d",
    "kind": "news",
