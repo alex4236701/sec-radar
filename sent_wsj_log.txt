@@ -787,3 +787,4 @@
 2026-12-15T04:45:31+00:00|||JUNK|||9b79318145b9350a655460156dd2b9e8|||||||||Yen Edges Higher Against Dollar as Intervention Risks Loom|||
 2026-12-15T04:45:31+00:00|||PASS|||d2118d1e262e7242d1d52fa9c190db1a|||1-2||||||Colombia Severs Diplomatic Ties with Cuba and Nicaragua|||
 2026-12-15T04:45:31+00:00|||SENT|||bb2c068c50c68967f8258da0f318c182|||4||||||China's Economy Sputters Further, Leaving Exports as the Only Plus|||中國經濟進一步失速，出口成為唯一亮點
+2026-12-15T05:39:32+00:00|||SENT|||70e2f0dbd307b8b2d95bff1a0602a26b|||4||||||U.S. and India Sign Trade Deal, With Tariff Details Still Unclear|||美印簽署貿易協議，關稅細節仍不明朗
