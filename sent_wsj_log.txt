@@ -1,11 +1,3 @@
-2026-12-08T14:45:32+00:00|||JUNK|||546c27eeb8e73abb7d118a19513b656b|||||||||Stock Market Today: Stocks Stage Tentative Rebound|||
-2026-12-08T14:45:32+00:00|||JUNK|||b0b06f1401395907e5f0b4ef65281261|||||||||Sterling Likely to Hold Steady Ahead of Fed Rate Decision|||
-2026-12-08T14:45:32+00:00|||JUNK|||f293705743b569342f58766bd97d6a31|||||||||Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook|||
-2026-12-08T14:45:32+00:00|||PASS|||0c5554fef718c7226d305379fb1dbee7|||3|||CSCO|||Cisco's President Says AI Can Liberate 'Legacy' Companies|||思科總裁：AI可讓傳統企業重獲新生
-2026-12-08T14:45:32+00:00|||PASS|||0cb79b3898c8551648bd1874eb407320|||1-2||||||Canada Goods-Trade Surplus Narrows in October|||
-2026-12-08T14:45:32+00:00|||PASS|||7c0e2e2aa854b0f6343293bca25d72c1|||3||||||U.S. Trade Deficit Widens in October|||美國10月貿易逆差擴大，進口增5.8%、出口增2.8%
-2026-12-08T14:45:32+00:00|||PASS|||b11fabf3a7768aa53eb533c007d31d20|||1-2||||||Treasury Yields Mixed Ahead of Fed, Potential Government Shutdown|||
-2026-12-08T14:45:32+00:00|||SENT|||9a786589d5bd362e54323c0e069d4a26|||4||||||Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount|||卡達指控伊朗攻擊液化天然氣運輸船，波斯灣航運風險升高
 2026-12-08T15:45:33+00:00|||JUNK|||03c43df6893000cc0e1494e00c65cb5f|||||||||Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks|||
 2026-12-08T15:45:33+00:00|||JUNK|||31bb49409c5e9aaa61e2793ff81fd635|||||||||Stocks Stage Tentative Rebound|||
 2026-12-08T15:45:33+00:00|||JUNK|||2ed45835f58231e3dab24f7e6e5b8803|||||||||Gold Rises But Big Moves Seen as Unlikely for Now|||
@@ -791,3 +783,15 @@
 2026-12-15T13:45:42+00:00|||PASS|||9085ad9404624e3d66d56e7cf75eaa6a|||1-2||||||Two Passenger Jets Collide on Taxiway at JFK Airport|||
 2026-12-15T13:45:42+00:00|||SENT|||7876e8020855563c8258f11ff6491bb0|||4|||NVDA|||Behind the Nvidia Affair: How Beijing's Spies Find and Exploit Access|||輝達事件內幕：北京間諜如何尋找並利用管道
 2026-12-15T13:45:42+00:00|||SENT|||d6c85a1364ea289da7acf167b93ed85c|||4||||||BP to Cut Costs, Boost Shareholder Returns Under Renewed Strategy|||BP 啟動新策略：削減成本、提高股東回報
+2026-12-15T14:45:41+00:00|||JUNK|||9680dd0611a8c7363b526b6dddd9f14c|||||||||Stock Market Today: Oracle Earnings Give Nasdaq a Lift|||
+2026-12-15T14:45:41+00:00|||JUNK|||ce05f993da5a646bd1cce18b742e4919|||||||||U.S. Natural Gas Futures Edge Down in Early Trading|||
+2026-12-15T14:45:41+00:00|||JUNK|||d989d91f211ba21eb686e33cd1ed364a|||||||||Euro Could Fall Below $1.07 if Dollar Rises Further|||
+2026-12-15T14:45:41+00:00|||PASS|||5226d37a1bcd8cb14b65951fc6ed2ddb|||3||||||DoorDash Merger Attracts Scrutiny From Congressional Democrats|||DoorDash 併購案遭國會民主黨議員關切
+2026-12-15T14:45:41+00:00|||PASS|||443f8ef817460655f53fb9f3fcba23e2|||1-2||||||Canada Housing Starts Rise in November but Trend Remains Flat|||
+2026-12-15T14:45:41+00:00|||PASS|||ebdfbc7c6c0353caa3a2167487c3bb11|||3|||META|||Meta Fined Nearly $300 Million in France Over Online Ad Practices|||Meta 因線上廣告做法在法國被罰近 3 億美元
+2026-12-15T14:45:41+00:00|||PASS|||cb09349c2a93a7edc710bd6a34c4ac3e|||1-2||||||Buena Vista or Byoona Vista: Do You Say the Names of These U.S. Cities Correctly?|||
+2026-12-15T14:45:41+00:00|||PASS|||c5696f527793888c7433c688a76cae71|||1-2||||||Business Wire Seeks a New CEO as AI Reshapes Corporate PR|||
+2026-12-15T14:45:41+00:00|||PASS|||f0e85a5468203ba29adb89292b89339e|||3||||||OpenAI Makes Pivotal Bet on Voice Interface|||OpenAI 押注語音介面
+2026-12-15T14:45:41+00:00|||DUP|||82d080e05da4a74b82645b123af2faa1|||4||||||BP Charts Path to Resume Share Buybacks Under Revamped Strategy|||BP 新策略下規劃重啟股票回購
+2026-12-15T14:45:41+00:00|||PASS|||0ac5aff06c991864470ce9c90f85c297|||3||||||Oil Futures Back in the Red on Oversupply Concerns|||供給過剩疑慮再度壓低油價
+2026-12-15T14:45:41+00:00|||SENT|||23d0af2a772072888eeb9d1e00391aeb|||4||||||GM Names Mark Reuss as Vice Chair, Sterling Anderson as President|||通用汽車任命 Reuss 為副董事長、Anderson 為總裁
