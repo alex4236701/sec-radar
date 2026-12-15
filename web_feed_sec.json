@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-0001969223-26-001271",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "• **【申報人】**：Jaymin Amin（高階主管）\n• **【預計賣出】**：27,806 股（佔總股數 0.003%），約 $2.80M，預計日期 12/15/2026\n• **【解讀】**：Form 144 是內部人「預告」要賣股，實際成交會在之後的 Form 4 揭露；常見原因包含既定的 10b5-1 售股計畫或股票獎酬變現。",
+   "tag": "144 (擬出售證券通知)",
+   "ticker": "GLW",
+   "tier": "alert",
+   "time": "2026-12-15 01:05",
+   "title_en": "",
+   "title_zh": "【內部人預告賣股 Form 144】",
+   "ts": "2026-12-16T01:05:32+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000196922326001271/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/6281/000195917326008807/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -3827,5 +3842,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-16T00:05:54+08:00"
+ "updated_at": "2026-12-16T01:05:32+08:00"
 }
