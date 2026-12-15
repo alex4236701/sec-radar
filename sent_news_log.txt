@@ -1451,3 +1451,5 @@
 2026-12-15T03:33:31+00:00|||PASS|||a436960d47316446f164c01b5b4dbd61|||NET|||Cloudflare signs seven-year AI infrastructure deal worth more than US$8.6 billion
 2026-12-15T03:34:13+00:00|||SENT|||05f98a73155f897281903b3739683f64|||CMI|||Cummins board approves $3B share repurchase program|||Cummins 董事會批准 $3B 庫藏股計畫
 2026-12-15T03:35:07+00:00|||SENT|||155ba1d088ce8dffb2dad737bc19a80b|||APP|||AppLovin Wins Dismissal of Investor Lawsuit Over AI Advertising|||AppLovin 贏得駁回有關 AI 廣告的投資人訴訟
+2026-12-15T04:33:16+00:00|||PASS|||b1f8a5d9dcf30f60628de6b6e19d7a53|||FTNT|||Fortinet Unveils Three AI and Cloud Security Features
+2026-12-15T04:34:34+00:00|||SENT|||a38426c14d973e4b240e9f62b1947270|||UNH|||UnitedHealth Defeats DOJ’s $2.1 Billion Medicare Fraud Case|||UnitedHealth 擊敗 DOJ 提出的 $2.1 Billion Medicare 詐欺案
