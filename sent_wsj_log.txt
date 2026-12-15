@@ -1,10 +1,3 @@
-2026-12-08T10:45:29+00:00|||JUNK|||86c9a532e128d4205b7440276beb3d4b|||||||||Stock Market Today: Stock Futures Point to Tech Rebound|||
-2026-12-08T10:45:29+00:00|||JUNK|||587e48d411f1a26ecd8cec9eed4f6c0b|||||||||Nasdaq Futures Rise as AI Trade Steadies|||
-2026-12-08T10:45:29+00:00|||JUNK|||90ec10f7b56c39f774775483cdeed165|||||||||U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply|||
-2026-12-08T10:45:29+00:00|||PASS|||cb7a741489b4c5ff79017c0a56123782|||1-2||||||Buffett's Investments Traced the Rise and Fall of American Brands|||
-2026-12-08T10:45:29+00:00|||DUP|||3d53441691d8ef4249c91573dc652225|||4||||||The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.|||聯準會即將升息，市場更關注後續還會升多少
-2026-12-08T10:45:29+00:00|||PASS|||8df6b05652027c3617c54f94221cc225|||3||||||German Industrial Production Slumps Ahead of ECB Rate Call|||歐洲央行利率決策前夕，德國工業生產下滑
-2026-12-08T10:45:29+00:00|||SENT|||f66e8a6bf3cad6ec3332feb508b6ae70|||5||||||Federal Reserve officials are set to raise interest rates by a quarter point Wednesday for the second time in three months, and a growing number of them think more increases will be needed next year|||聯準會本週三料升息一碼，三個月內第二度升息，且愈來愈多官員認為明年還需續升
 2026-12-08T11:45:39+00:00|||DUP|||52a972219997675ad15b8cf3b9dc9933|||4|||AMZN,MSFT|||Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software|||微軟、亞馬遜的雲端軟體業務面臨歐盟更嚴格審查
 2026-12-08T11:45:39+00:00|||PASS|||6e0bfc4e31125595be5d266d97c94fe4|||3||||||Will Warsh Backstop the Market?|||沃許會成為市場的後盾嗎？
 2026-12-08T11:45:39+00:00|||PASS|||fbc351c9499bf70eba5ecbdece29858c|||1-2||||||How CEOs Should Define Geopolitical Risk Now|||
@@ -789,3 +782,9 @@
 2026-12-15T09:45:35+00:00|||PASS|||faf70a29931c5e0b205562e1a3c68940|||3||||||European Gas Prices Down 10% on Week Amid Ample LNG Supplies|||歐洲天然氣週跌 10%，市場看好液化天然氣供應充足
 2026-12-15T09:45:35+00:00|||PASS|||a34feb94cdaffada27473dffc4dc7743|||3||||||Brightspeed Gets $2.5 Billion Bankruptcy Loan as It Files for Chapter 11|||Brightspeed 申請第 11 章破產保護，取得 25 億美元破產融資
 2026-12-15T09:45:35+00:00|||SENT|||9b7a583a7bebf83c7a4d6a103d228d78|||4||||||Energy Shock, Fed's Hawkish Policy Shift Fuel Dollar Strength|||能源衝擊與聯準會鷹派轉向推升美元，美元指數創 21 個月新高
+2026-12-15T10:45:34+00:00|||JUNK|||6caccce2a2c96c9a946675dd3d5d8fd4|||||||||U.S. Futures Rise Ahead of Inflation Data|||
+2026-12-15T10:45:34+00:00|||JUNK|||5456c6cdaabf53fa69c77213aca1c457|||||||||Stock Market Today: Oracle Earnings Give Stock Futures a Lift|||
+2026-12-15T10:45:34+00:00|||DUP|||95b33afeff95875087e5c0fa6a0cf686|||4||||||AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion|||阿斯特捷利康擬以最高112億美元收購美國肥胖症藥廠Rhythm
+2026-12-15T10:45:34+00:00|||PASS|||735c8149ba05f39cca9a463d012224de|||1-2||||||Manhattan's High-End Office Market Is Entering a New Golden Era|||
+2026-12-15T10:45:34+00:00|||PASS|||765db080ee13b78261c5afaefe13b921|||1-2||||||The 20-Somethings Who Hang Out at the Senior Living Facility|||
+2026-12-15T10:45:34+00:00|||SENT|||23a9dc8d07bac38da8a3cd4bb54ffe78|||4||||||Risky Loans to Software Companies Are Getting Battered|||軟體公司的高風險貸款遭重創

@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-15",
- "pending": []
+ "pending": [
+  {
+   "fp": "b3495903a2b1786c09e77b95b806c7d3",
+   "title": "Oracle Sits on an AI Knife-Edge",
+   "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main",
+   "time": "2026-12-15T10:30:00+00:00",
+   "summary": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "ORCL"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "甲骨文的AI布局走在鋼索上",
+    "why": "AI運算業務轉為產生現金流前的空窗期，不確定性比幾個月前更高，涉及龐大資本支出與債務壓力。",
+    "impact": "承壓：甲骨文；留意：AI基礎建設供應鏈",
+    "tickers": [
+     "ORCL"
+    ]
+   }
+  }
+ ]
 }
