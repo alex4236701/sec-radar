@@ -1490,3 +1490,7 @@
 2026-12-14T22:35:37+00:00|||PASS|||52cf98ae06f7e6ed7cf2d55a300f1e87|||V|||EU backs visa ban for foreign personnel who served with Russian military
 2026-12-14T23:33:29+00:00|||PASS|||bfd855b4f56d755b0a11ca3ad073161f|||FTNT|||Fortinet Sees $25 Billion Industrial Security Opportunity as Critical Infrastructure Threats Grow
 2026-12-14T23:34:11+00:00|||PASS|||f89025515a4eeb900b135a98d0ac3f58|||TE|||T1 Energy Seeks Tariff Relief to Supercharge US Solar Manufacturing
+2026-12-15T00:31:29+00:00|||PASS|||030f642defe67ec73e13a9f94af95b59|||COHR|||BofA flips Marvell and Coherent to Buy as AI optics get picked over GPUs
+2026-12-15T00:31:58+00:00|||PASS|||bc73d2ae7369bd09647e348a6749d2c0|||MRVL|||BofA flips Marvell and Coherent to Buy as AI optics get picked over GPUs
+2026-12-15T00:32:00+00:00|||PASS|||063a75887ffbf65d009ec69486294f5d|||MRVL|||Marvell Q3 earnings guidance
+2026-12-15T00:33:35+00:00|||SENT|||194f5931e10e6997c18e60db1943c9bc|||ORCL|||Oracle's contracted backlog falls despite $42 billion in new deals|||儘管新增 $42 billion 合約，Oracle 的合約積壓訂單仍下滑
