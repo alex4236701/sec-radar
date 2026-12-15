@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-16T05:35:19+08:00",
+ "updated_at": "2026-12-16T06:32:39+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-feff87369f8058ea",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-16 05:36",
+   "ts": "2026-12-16T06:32:39+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Semafor 報導：Nvidia 提供 Oracle 157 億美元設備融資",
+   "title_en": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+   "summary": "• **【核心要點】**：Semafor 報導，Nvidia 為 Oracle 提供了 $15.7 billion 的設備融資。這代表 Nvidia 不只賣晶片，也替客戶出資，與前幾天報導的延長付款條件屬同一類做法。\n• **【財務影響】**：Nvidia 是出資方，這筆 $15.7 billion 是對客戶的融資曝險，可能增加應收與信用風險。標題未提及利率、期限或擔保條款，無法判斷實際影響。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGlRcDc1aXNlVk93SVdWeGFJZkxpSmg1ZXBOYzgtN0VUTlZ1cEpmcTB0OUZvSXBpcGVXWkxiV1lVcGhMMWh1NEFyaXVyS2pac2JYZ3ZpVkprMHFHeW04dTI2TGY4TC1vOTFUZXpvWTk1YTRRM1cwX1pkTVpfclM5QlE3OW85a2UzTlhKdGs5TTFzOFlDMUMxc1NUQkk0RDhBQjhfVm1Va2YwbG1EWDdseVV4Y3hUZktfTmdlR3RIWmJNZ2Zib0g5Q2kyR0Y?oc=5"
+  },
+  {
+   "id": "news-5c38a31f7afd0de4",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "UUUU",
+   "time": "2026-12-16 05:15",
+   "ts": "2026-12-16T06:31:05+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Energy Fuels 與德國、荷蘭政府及歐洲工業企業簽署備忘錄，擬擴大德國稀土磁鐵生產",
+   "title_en": "Energy Fuels Signs Memorandum of Understanding with German and Dutch Governments and European Industrial Companies to Pursue Expansion of Rare Earth Magnet Production in Germany",
+   "summary": "• **【核心要點】**：Energy Fuels 與德國、荷蘭政府及歐洲工業公司簽了合作備忘錄，目標是一起推動在德國擴大稀土磁鐵的生產。\n• **【財務影響】**：標題未提及金額或條款。備忘錄通常不具約束力，短期不會直接帶來營收，要看後續是否簽成正式合約或取得資金。",
+   "source_name": "PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZGFKdkEwNVlEeFZjcUdjaTVJbTBRYm53dkJKSjJXWEM4RkFBQ2FMWTNtVXc3b0wxbXFkN2tySkY3eTZZems2amJqajB4R00ybC01a2FyRFpoekNiOFJYd0ZkMmhBR0RPX2hGNFlNZUE0M0IyWkhTODVLZW1xYmRMM3B3ZlJwaGIzS2FXa29tSm9RYURQaUt5aVBWSW9qS3k0Wm9xT0N3aEEtcWh6N0NYS2pNcERfa0t6QUxFaTByNWc1YU1LRktIQXFQcmdvMEdNUTAzYlV5ek1zMjRoZGoyZWkwZ2JpU1pScEFpTnZaUjl4TTZpem13dS1pTEN6a2d3OXIyR0haUU5ZNUtyWVpYdk00SFpRN1ZuNXZ2MHBNazN3elRSdmVXT2NzbFBUVFBfVlJWcnF5ZmNFVGktN0Q1VWcyUjBOVWtib092Vkdyd0FfUVk?oc=5"
+  },
   {
    "id": "news-d63574a0ff1f7b37",
    "kind": "news",

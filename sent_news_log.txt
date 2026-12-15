@@ -1474,3 +1474,12 @@
 2026-12-15T21:34:22+00:00|||PASS|||7806797a46a6437a1362d4605b9462d6|||RKLB|||FCC Approves Rocket Lab’s Acquisition of Iridium Communications
 2026-12-15T21:34:29+00:00|||PASS|||ab08115c8efb3a3f899cfc90d2efba7e|||IRDM|||FCC Approves Rocket Lab’s Acquisition of Iridium Communications
 2026-12-15T21:35:19+00:00|||SENT|||234d009055a10c8a259e66d311d80b02|||UNH|||UnitedHealth forecasts 2027 profit above estimates, revenue outlook falls short|||UnitedHealth 預測 2027 年獲利高於預期，營收展望低於預期
+2026-12-15T22:31:05+00:00|||SENT|||9246b91bb4a40c355e5ac23c25524763|||UUUU|||Energy Fuels Signs Memorandum of Understanding with German and Dutch Governments and European Industrial Companies to Pursue Expansion of Rare Earth Magnet Production in Germany|||Energy Fuels 與德國、荷蘭政府及歐洲工業企業簽署備忘錄，擬擴大德國稀土磁鐵生產
+2026-12-15T22:32:30+00:00|||PASS|||4fe49f5c79a8533a72dc26c196024d56|||MSFT|||Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.
+2026-12-15T22:32:39+00:00|||SENT|||cbb87cf704569638216a60d39463a440|||NVDA|||Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports|||Semafor 報導：Nvidia 提供 Oracle 157 億美元設備融資
+2026-12-15T22:33:39+00:00|||PASS|||06fd0f58c0ddaf7a18bfb4b88aa0b0b4|||ORCL|||Oracle Post Q2: No Need To Buy The Hype To Buy The Stock (NYSE:ORCL)
+2026-12-15T22:34:23+00:00|||PASS|||3c60c1c084f99bc86fdf11841ce3f9f3|||RKLB|||Regulatory approvals completed for Rocket Lab merger with Iridium Communications
+2026-12-15T22:34:23+00:00|||PASS|||c2d6fc151f2ffb03e8db82dea5d896d5|||RKLB|||Iridium Stock Jumps After FCC Approves Rocket Lab's Planned Acquisition
+2026-12-15T22:34:31+00:00|||PASS|||e479badf6b2d87ec2cf9583b677cacd1|||IRDM|||Regulatory approvals completed for Rocket Lab merger with Iridium Communications
+2026-12-15T22:34:31+00:00|||PASS|||be9d3b2241379d8f19ce633859d3c7d1|||IRDM|||Iridium Stock Jumps After FCC Approves Rocket Lab's Planned Acquisition
+2026-12-15T22:34:32+00:00|||PASS|||9437a7bae705307a2b0942b87fd02b4d|||IRDM|||RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover
