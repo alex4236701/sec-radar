@@ -1494,3 +1494,8 @@
 2026-12-15T00:31:58+00:00|||PASS|||bc73d2ae7369bd09647e348a6749d2c0|||MRVL|||BofA flips Marvell and Coherent to Buy as AI optics get picked over GPUs
 2026-12-15T00:32:00+00:00|||PASS|||063a75887ffbf65d009ec69486294f5d|||MRVL|||Marvell Q3 earnings guidance
 2026-12-15T00:33:35+00:00|||SENT|||194f5931e10e6997c18e60db1943c9bc|||ORCL|||Oracle's contracted backlog falls despite $42 billion in new deals|||儘管新增 $42 billion 合約，Oracle 的合約積壓訂單仍下滑
+2026-12-15T01:32:13+00:00|||PASS|||bbe2fa513bbcdd71c7e2e42fff425154|||MSFT|||Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage
+2026-12-15T01:32:19+00:00|||SENT|||db904a4972da97378d0cf7cdd9f6acc8|||MSFT|||Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say|||資安公司稱，駭客利用 Microsoft 漏洞攻擊聯邦、州及地方機構
+2026-12-15T01:32:21+00:00|||PASS|||78704db602819b3fb70db1b746bbe8aa|||MSFT|||In Next 60 Days AI-Related Cyberattack Could Hit Critical Infrastructure, Microsoft's Brad Smith Warns: 'We're Living on Borrowed Time,' as Jamie Dimon Urges Congress to Act
+2026-12-15T01:32:25+00:00|||PASS|||810fec9d2cb5af460a25da1c3e8a9db8|||MSFT|||Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage
+2026-12-15T01:32:32+00:00|||PASS|||47894ec57e6f61655fd20326039d496a|||NVDA|||Perplexity raises at $35B valuation with participation from Nvidia
