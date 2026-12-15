@@ -1466,3 +1466,7 @@
 2026-12-15T10:12:04+00:00|||PASS|||64351b29726e449cb905aed702473711|||TSM|||TSMC record sales failed to stop selloff
 2026-12-15T10:13:25+00:00|||PASS|||e86e8c3cba03a988123b64ff11e1ccba|||ZS|||why CrowdStrike stock rose after Zscaler acquisition
 2026-12-15T10:13:58+00:00|||SENT|||fb750f19e4ce5d72ab9577f62b6d04f4|||PL|||Planet Labs full-year outlook $430 million|||Planet Labs 全年展望 $430 million
+2026-12-15T10:32:13+00:00|||PASS|||ce013d581bf661580c6091a9865df7d4|||NVDA|||Nvidia Won’t Be Hurt Much by This Year’s Chip-Export Restrictions. Next Year Congress Could Get Tougher.
+2026-12-15T10:33:09+00:00|||PASS|||cbb764f2459834bc0cb3b74ebd0793e6|||ORCL|||Oracle's AI Business Is Booming, but Its $24.4 Billion Cash Burn Is Hard to Ignore
+2026-12-15T10:33:10+00:00|||PASS|||e3f4a4e526ed80baa11c19df0aa0557c|||ORCL|||Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption
+2026-12-15T10:34:28+00:00|||PASS|||32a093eceffb889a95f39f012f137e26|||QNT|||Exclusive: Quantinuum makes a $40m strategic investment into Monarch Quantum
