@@ -1,9 +1,3 @@
-2026-12-08T17:45:30+00:00|||JUNK|||3efa1d38476e993fba7890b40e45cad5|||||||||Opinion | The Best and Worst of American Business|||
-2026-12-08T17:45:30+00:00|||PASS|||d61328efaac06cd89d77b85084313238|||1-2||||||Jane Krakowski's Vocal-Cord Polyp Helped Her Win Her First Pro Stage Role|||
-2026-12-08T17:45:30+00:00|||PASS|||eeb3fac722b80ca84aac25fa03bff958|||3||||||OpenAI Is Stumbling at Exactly the Wrong Time|||OpenAI 在最不該出錯的時刻接連失誤
-2026-12-08T17:45:30+00:00|||PASS|||f257e4d3416a8bd7bf88b2e8458f0fec|||1-2||||||I Went to the High Arctic as Russia's War With Ukraine Hits the Region|||
-2026-12-08T17:45:30+00:00|||PASS|||91cc2ae3dbfde5b75f828322109489bb|||1-2||||||Vol. 39, No. 9: Windmills, Turbines|||
-2026-12-08T17:45:30+00:00|||PASS|||4f9b2061b32a5c39d2c38cf4fc74b210|||3||||||Volkswagen Cuts 2026 View|||福斯汽車下調 2026 年展望
 2026-12-08T18:45:31+00:00|||JUNK|||7db4df1919d2141c88be1749076cfe71|||||||||Opinion | Buffett and Huang: The Best and Worst of American Business|||
 2026-12-08T18:45:31+00:00|||JUNK|||051ee6afe277e90544659b4b9001bcbb|||||||||Stocks Edge Higher as Tesla Continues Slide|||
 2026-12-08T18:45:31+00:00|||PASS|||d84306521bc7f8421646accb6dd92840|||3||||||Congress Has a Long Wishlist and Just Days to Go Until Shutdown|||國會待辦清單一長串，距政府關門只剩幾天
@@ -788,3 +782,8 @@
 2026-12-15T16:45:45+00:00|||PASS|||c793d82767ca9fa02d05698adfb5f331|||1-2||||||The Wild Bets Feeding the Stock-Market Frenzy|||
 2026-12-15T16:45:45+00:00|||PASS|||0b630f8fe2100d2f15a7d938aeb2a1f5|||1-2||||||Carla Gugino Abandoned Modeling for Hollywood Thanks to Her TV Star Aunt|||
 2026-12-15T16:45:45+00:00|||DUP|||7a1afe01e66a77e9ca57fe62d3047fce|||3|||TSLA|||GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape|||通用汽車拔擢前特斯拉高階主管，執行長接班計畫成形
+2026-12-15T17:45:34+00:00|||JUNK|||46eabd235a42982eabdc8847ae550fd7|||||||||Opinion | A New Prime Minister Gives Israel a Chance to Reset|||
+2026-12-15T17:45:34+00:00|||PASS|||b84dafc21903fcda369d3cf7ff750f51|||3||||||The Wild Bets Feeding the Stock-Market Frenzy | The Intelligent Investor for Dec. 15|||推升股市狂熱的瘋狂押注｜聰明投資人 12 月 15 日
+2026-12-15T17:45:34+00:00|||PASS|||759c4b0839a8d125f1905d757fda1195|||3||||||BOJ Looks Unlikely to Intervene to Support Yen|||日本央行恐不會出手干預支撐日圓
+2026-12-15T17:45:34+00:00|||PASS|||2808c53715bb0f6e03e5c2bedc9e0efc|||1-2||||||Top Trump Officials Schmoozing With Lavrov Is the G-20's Viral Moment|||
+2026-12-15T17:45:34+00:00|||SENT|||2e1b56631634a2288061804ee36901e9|||4||||||BP Charts Path Toward Resumption of Share Buybacks|||BP 規劃恢復股票回購，槓桿降至目標後每年至少回購 20 億美元
