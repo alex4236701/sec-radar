@@ -1489,3 +1489,9 @@
 2026-12-15T12:31:54+00:00|||PASS|||6b2394ec315bd1ddca79651463bfd9c4|||MRVL|||Marvell Q3 fiscal 2027 earnings
 2026-12-15T12:32:50+00:00|||PASS|||86e3410b6afd603e212ad5a2bfebaeea|||LITE|||Marvell AI chip ramp and Lumentum merger
 2026-12-15T12:34:04+00:00|||PASS|||83bc73156386b81f491d6e195ae75e7a|||VSAT|||ESA and Viasat launch ELEOSYS: D2D technology development engine for Europe
+2026-12-15T13:32:48+00:00|||PASS|||67eb3ce5111e09db472e7184a8b60b23|||TSLA|||Tesla Stock Gains After EU Approves Self-Driving Software
+2026-12-15T13:32:49+00:00|||PASS|||e7257f6b6502688efbe2284b37dbdefb|||TSLA|||Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’
+2026-12-15T13:32:50+00:00|||PASS|||490b8e318cd631c218e5ba0b86dd05ea|||TSLA|||Tesla's assisted driving gets green light from EU member states
+2026-12-15T13:32:50+00:00|||PASS|||b6c62960dafb439eb9249373f75f0b63|||TSLA|||Tesla Wins EU Approval for Assisted Driving Rollout
+2026-12-15T13:32:51+00:00|||PASS|||358c7b5e9bde35dc2a3e9326a2b5761e|||TSLA|||Tesla gets EU approval for ‘hands-off’ driving technology
+2026-12-15T13:35:22+00:00|||PASS|||62ff342791ea2bc39f398c412a475928|||QNT|||Quantinuum invests $40M in Monarch Quantum for photonics By Investing.com
