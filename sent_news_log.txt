@@ -1495,3 +1495,11 @@
 2026-12-15T13:32:50+00:00|||PASS|||b6c62960dafb439eb9249373f75f0b63|||TSLA|||Tesla Wins EU Approval for Assisted Driving Rollout
 2026-12-15T13:32:51+00:00|||PASS|||358c7b5e9bde35dc2a3e9326a2b5761e|||TSLA|||Tesla gets EU approval for ‘hands-off’ driving technology
 2026-12-15T13:35:22+00:00|||PASS|||62ff342791ea2bc39f398c412a475928|||QNT|||Quantinuum invests $40M in Monarch Quantum for photonics By Investing.com
+2026-12-15T14:30:51+00:00|||PASS|||435a33f305fd3ee28c4dcaa4d45310ec|||MU|||Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum?
+2026-12-15T14:31:54+00:00|||PASS|||092895741e1e45729f9cbd094e8ebbd2|||META|||Meta Fined Nearly $300 Million in France Over Online Ad Practices
+2026-12-15T14:32:06+00:00|||PASS|||9dd2ae10ae80b1fb3910465528882d0d|||TSLA|||Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software
+2026-12-15T14:32:23+00:00|||PASS|||c728ea8c745318b72ec4414a05b8b7ca|||INTC|||Leaked Table Reveals Intel Reportedly Prepares H910 Entry-Level Chipset For Nova Lake Alongside Two More Chipsets Dedicated To Mobile Platforms
+2026-12-15T14:32:24+00:00|||PASS|||5064d182228d1f96cf6381d1fc3ee681|||INTC|||Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit
+2026-12-15T14:33:18+00:00|||PASS|||093aac82c59c6b4a3c4aa7ab5e1242b5|||CRWV|||CoreWeave secures further $4.3 billion credit facility for GPU purchases
+2026-12-15T14:33:22+00:00|||PASS|||cea196b68eeb77f277bcdd4c9cd45382|||CRWV|||lenders bid $8 billion for CoreWeave debt
+2026-12-15T14:35:19+00:00|||PASS|||8bb586f3cc00b793a9d0a70122573c0b|||APP|||AppLovin To Rally Over 27%? Here Are 10 Top Analyst Forecasts For Tuesday
