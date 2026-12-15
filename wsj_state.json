@@ -1,30 +1,4 @@
 {
- "heartbeat": "2026-12-15",
- "pending": [
-  {
-   "fp": "5bf4cbeb3d449156535da76f058632a3",
-   "title": "Tesla's Future Hangs on Self-Driving. Europe Is About to Test That Bet.",
-   "url": "https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-15T21:06:00+00:00",
-   "summary": "The automaker believes subscriptions to its Full Self-Driving (Supervised) technology will be core to its business.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "TSLA"
-   ],
-   "ai": {
-    "id": 1,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "留意",
-    "zh": "特斯拉的未來押注自駕技術，歐洲即將檢驗這項賭注",
-    "why": "特斯拉把FSD訂閱視為核心業務，歐洲市場成為關鍵考驗",
-    "impact": "TSLA；受惠：自駕訂閱；風險：歐洲監管",
-    "tickers": [
-     "TSLA"
-    ]
-   }
-  }
- ]
+ "heartbeat": "2026-12-16",
+ "pending": []
 }
