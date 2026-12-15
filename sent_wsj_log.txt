@@ -1,9 +1,3 @@
-2026-12-08T18:45:31+00:00|||JUNK|||7db4df1919d2141c88be1749076cfe71|||||||||Opinion | Buffett and Huang: The Best and Worst of American Business|||
-2026-12-08T18:45:31+00:00|||JUNK|||051ee6afe277e90544659b4b9001bcbb|||||||||Stocks Edge Higher as Tesla Continues Slide|||
-2026-12-08T18:45:31+00:00|||PASS|||d84306521bc7f8421646accb6dd92840|||3||||||Congress Has a Long Wishlist and Just Days to Go Until Shutdown|||國會待辦清單一長串，距政府關門只剩幾天
-2026-12-08T18:45:31+00:00|||PASS|||08575fdb5d51eca4a43ddeb81cdb9b56|||3||||||Volkswagen Trims 2026 Sales View, Sees Job Cuts Weighing on Margin|||福斯下修2026年銷售預期，裁員拖累獲利率
-2026-12-08T18:45:31+00:00|||SENT|||19d61e8be622ada69fe3f5594d6edf81|||4||||||Bank of Japan's Governor Signals Possible December Rate Hike|||日銀總裁暗示12月可能升息
-2026-12-08T18:45:31+00:00|||SENT|||286e9c3659d3bcba66c6b594f93eab6a|||4|||NVDA|||U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips|||美國起訴中國高層，指控協助 Megaspeed 轉運輝達晶片
 2026-12-08T19:45:34+00:00|||PASS|||cf1ba8e0e095b525026955519b47fcf8|||1-2||||||Exclusive | Trump to Spend 23 Days in Florida, Longest Stretch of His Presidency|||
 2026-12-08T19:45:34+00:00|||SENT|||3fe627ddafc38fc06d1612208e1f7e77|||4||||||Senate Struggles to Pass Megabill With Just Days Until Shutdown|||參議院在政府關門倒數幾天之際，難以通過大型預算法案
 2026-12-08T20:45:29+00:00|||JUNK|||ead06533ce821128965e1cc846ceb8da|||||||||Stocks Gain as Tesla Continues Slide|||
@@ -787,3 +781,11 @@
 2026-12-15T17:45:34+00:00|||PASS|||759c4b0839a8d125f1905d757fda1195|||3||||||BOJ Looks Unlikely to Intervene to Support Yen|||日本央行恐不會出手干預支撐日圓
 2026-12-15T17:45:34+00:00|||PASS|||2808c53715bb0f6e03e5c2bedc9e0efc|||1-2||||||Top Trump Officials Schmoozing With Lavrov Is the G-20's Viral Moment|||
 2026-12-15T17:45:34+00:00|||SENT|||2e1b56631634a2288061804ee36901e9|||4||||||BP Charts Path Toward Resumption of Share Buybacks|||BP 規劃恢復股票回購，槓桿降至目標後每年至少回購 20 億美元
+2026-12-15T18:45:37+00:00|||JUNK|||9b198ff5adcaa41d664e123bc92f626b|||||||||U.S. Stocks Fall Despite Oracle Rally|||
+2026-12-15T18:45:37+00:00|||JUNK|||50c40809e5e1a80c6c31266802e0e4ec|||||||||Opinion | The West's WTO Trade Gamble With China|||
+2026-12-15T18:45:37+00:00|||JUNK|||508de86c4099633b5dda0fa852879e92|||||||||Opinion | The Remedy to Venezuela's Empty Oil Fortune|||
+2026-12-15T18:45:37+00:00|||JUNK|||60c7a5f79f1d30e00eede6ebeb62b717|||||||||Opinion | How Much Should Americans Really Fear AI?|||
+2026-12-15T18:45:37+00:00|||PASS|||af0ccef83ce37f578c832fb3d78da84f|||1-2||||||How Savvy Travelers Find Business-Class Flights for Half the Price|||
+2026-12-15T18:45:37+00:00|||PASS|||8f19c83be079bea73da0337bf6e4c2bc|||3||||||Bitcoin's Slide Brings Some Buyers Back to Gold|||比特幣下滑，部分資金回流黃金
+2026-12-15T18:45:37+00:00|||SENT|||2f867174cc23d3dbfa9393cfd7bc636d|||4|||ORCL|||The AI Spending Spree Is Biting Back|||AI 燒錢熱潮開始反噬：OpenAI 推新模型、甲骨文債務攀升
+2026-12-15T18:45:37+00:00|||SENT|||71d0a79549eb4439a881bd18c8f9d724|||4||||||New York Fed's Williams: Further Tightening Will Likely Be Appropriate Next Year|||紐約聯準銀行總裁威廉斯：明年進一步緊縮政策恐怕合適
