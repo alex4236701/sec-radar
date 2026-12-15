@@ -1,10 +1,3 @@
-2026-12-08T16:45:28+00:00|||JUNK|||ec6531639ae6dc8769d1da601d956848|||||||||Opinion | C-Suites Don't Set the Laws|||
-2026-12-08T16:45:28+00:00|||JUNK|||17b1c2fb1b15b7ad6676c5ef7c56f3ab|||||||||Opinion | Electricity Ended Chandlers|||
-2026-12-08T16:45:28+00:00|||PASS|||5ed2b9d29cb10e8ee9a1cc57b84dd462|||1-2||||||Canada's Trade Surplus Narrows in October With Drop in Aircraft, Gold Shipments|||
-2026-12-08T16:45:28+00:00|||PASS|||46e4b7ee6bf3d31ab76a0ad40864c082|||1-2||||||Nearly Two Million Fewer Children Are on Food Stamps|||
-2026-12-08T16:45:28+00:00|||PASS|||719f7d7382551225fe457a6490b9e4a7|||1-2||||||AOC Says She Is Running for Senate, Ending Speculation on Presidential Campaign|||
-2026-12-08T16:45:28+00:00|||PASS|||1e01084b3638519b3c4ae390336a5c25|||3||||||What's at Stake for Ukraine in Trump's Battle With Democrats|||川普與民主黨對峙，烏克蘭恐成附帶犧牲品
-2026-12-08T16:45:28+00:00|||PASS|||dd83d9be690980781aef45e3f280ca56|||3||||||Canada's Antitrust Watchdog Eyes GFL Deal for Secure Waste|||加拿大反壟斷機構擴大調查GFL以45億美元收購Secure Waste
 2026-12-08T17:45:30+00:00|||JUNK|||3efa1d38476e993fba7890b40e45cad5|||||||||Opinion | The Best and Worst of American Business|||
 2026-12-08T17:45:30+00:00|||PASS|||d61328efaac06cd89d77b85084313238|||1-2||||||Jane Krakowski's Vocal-Cord Polyp Helped Her Win Her First Pro Stage Role|||
 2026-12-08T17:45:30+00:00|||PASS|||eeb3fac722b80ca84aac25fa03bff958|||3||||||OpenAI Is Stumbling at Exactly the Wrong Time|||OpenAI 在最不該出錯的時刻接連失誤
@@ -790,3 +783,8 @@
 2026-12-15T15:45:33+00:00|||JUNK|||c53b706727b018143bc6676fcb3b36ac|||||||||U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data|||
 2026-12-15T15:45:33+00:00|||DUP|||62ddb2ccb62e26aeac3f400c253ac20f|||3||||||GM Reshuffles Leadership as CEO Succession Comes Into Focus|||通用汽車調整高層，執行長接班人選浮上檯面
 2026-12-15T15:45:33+00:00|||DUP|||448c54ebacb299ebcecb67d451dc3782|||3|||ORCL|||Oracle Earnings Give Nasdaq a Lift|||甲骨文財報帶動那斯達克上揚
+2026-12-15T16:45:45+00:00|||JUNK|||8e8a7d58d2939041e5cf6dfed9a37c97|||||||||The Chinese Fashion Brands Building Cult Followings Abroad|||
+2026-12-15T16:45:45+00:00|||JUNK|||0ba88b807bb43292bc3a95d5fb8048f3|||||||||Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks|||
+2026-12-15T16:45:45+00:00|||PASS|||c793d82767ca9fa02d05698adfb5f331|||1-2||||||The Wild Bets Feeding the Stock-Market Frenzy|||
+2026-12-15T16:45:45+00:00|||PASS|||0b630f8fe2100d2f15a7d938aeb2a1f5|||1-2||||||Carla Gugino Abandoned Modeling for Hollywood Thanks to Her TV Star Aunt|||
+2026-12-15T16:45:45+00:00|||DUP|||7a1afe01e66a77e9ca57fe62d3047fce|||3|||TSLA|||GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape|||通用汽車拔擢前特斯拉高階主管，執行長接班計畫成形
