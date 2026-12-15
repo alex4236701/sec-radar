@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-15",
- "pending": [
-  {
-   "fp": "39696790dddbabf16223cce2dac716df",
-   "title": "China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-   "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology",
-   "time": "2026-12-15T05:49:00+00:00",
-   "summary": "Chinese artificial-intelligence startup DeepSeek has upgraded its workhorse model using Nvidia and Huawei Technologies chips.",
-   "section": "科技",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 1,
-    "score": 4,
-    "dup": false,
-    "category": "產業",
-    "direction": "留意",
-    "zh": "中國 DeepSeek 發表升級版 AI 模型，以輝達與華為晶片訓練",
-    "why": "顯示中國 AI 同時採用輝達與華為晶片，牽動輝達中國業務與出口管制議題。",
-    "impact": "輝達、AI 晶片族群；華為晶片陣營",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

@@ -1,6 +1,3 @@
-2026-12-08T07:45:33+00:00|||PASS|||2b77ef6af3bf5316f11c6022861b838b|||3||||||Thyssenkrupp Slips to Net Loss Despite Flat Sales|||蒂森克虜伯雖銷售持平，全年轉為淨虧損
-2026-12-08T07:45:33+00:00|||PASS|||9ca68be56889d71de57638aa1cd6da28|||1-2||||||U.S. Treasury Yields Little Changed as Market Ponders Fed's Rate Path Beyond Expected Hike|||
-2026-12-08T07:45:33+00:00|||PASS|||2e39c70ce925602e9c2d6f5d22a285df|||1-2||||||Dollar Might Be Open to Pullbacks as Fed Looms|||
 2026-12-08T08:34:42+00:00|||JUNK|||50322560bc6946dad42b93f720e462b8|||||||||Oil Prices Slip as Supply-Surplus Concerns Outweigh Middle East Shipping Risks|||
 2026-12-08T08:34:42+00:00|||JUNK|||41565b436c7ee87544bfb00d01e6da40|||||||||European Stock Indexes All Higher as Tech, Banks Gain|||
 2026-12-08T08:34:42+00:00|||PASS|||2cd05b95573af443c12c291a718f89e4|||3||||||LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors|||倫敦證交所集團入股新創Reflexivity，推動AI代理進入交易室
@@ -786,3 +783,10 @@
 2026-12-15T05:39:32+00:00|||SENT|||70e2f0dbd307b8b2d95bff1a0602a26b|||4||||||U.S. and India Sign Trade Deal, With Tariff Details Still Unclear|||美印簽署貿易協議，關稅細節仍不明朗
 2026-12-15T06:45:33+00:00|||PASS|||894db34f612f7ea8410cf23978d35f02|||1-2||||||See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago|||
 2026-12-15T06:45:33+00:00|||PASS|||fe0f572c420044dc9d9dba50ae328770|||3||||||LA Times Owner's Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks|||洛杉磯時報老闆旗下金融科技公司，取得美股區塊鏈交易場所首度核准
+2026-12-15T07:45:38+00:00|||JUNK|||9f59f6f55af2c84e42a6dbd9413b8b5d|||||||||Sterling Falls Sharply After U.K. Jobs Data|||
+2026-12-15T07:45:38+00:00|||JUNK|||a4356a43d21339898e62a2bf4c226454|||||||||U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals|||
+2026-12-15T07:45:38+00:00|||PASS|||96bf9b367db40a9decf858567d57dc6c|||1-2||||||Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves|||
+2026-12-15T07:45:38+00:00|||PASS|||cd45e9d885565de1b00034d096c64f87|||3||||||Copper Briefly Touches One-Year Low, While Gold Stays Defiant|||銅價一度觸及一年低點，黃金逆勢上漲
+2026-12-15T07:45:38+00:00|||PASS|||8550e7a1a8af38ebc3b90e7e52c5bf79|||3||||||U.K. Unemployment Rises as BOE Mulls Rate Decision|||英國失業率意外上升，英國央行週四將決議利率
+2026-12-15T07:45:38+00:00|||SENT|||39696790dddbabf16223cce2dac716df|||4|||NVDA|||China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips|||中國 DeepSeek 發表升級版 AI 模型，以輝達與華為晶片訓練
+2026-12-15T07:45:38+00:00|||SENT|||64ab7bfc2a865768b4fa83fe23a4f601|||4||||||AstraZeneca to Buy Rhythm for Up to $11.2 Billion|||阿斯特捷利康擬以最高112億美元收購Rhythm
