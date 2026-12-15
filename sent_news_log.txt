@@ -1480,3 +1480,12 @@
 2026-12-15T11:33:23+00:00|||PASS|||eeff48ffb72c6dbc519513cebca6a9df|||HPE|||AI server price hikes driving Dell HPE revenue
 2026-12-15T11:33:27+00:00|||PASS|||3c397b769c5e2c52910dc8ffccd2644e|||ORCL|||Oracle's AI boom comes with a $24.4 billion cash flow nightmare
 2026-12-15T11:33:29+00:00|||PASS|||cc899ecb86c1333277a658ac279d9ef1|||CRWV|||CoreWeave's Immediate Bankruptcy Fears May Be Overblown, Strategist Says
+2026-12-15T12:30:47+00:00|||PASS|||de999372555e307adeed16cff46c18d2|||CRUS|||xMEMS and Cirrus Logic Deliver Integrated Semiconductor Audio Platform Optimized for AI-enabled Smart Glasses and Wearables with INVENTVM Drive IC and xMEMS PulseAir Speakers
+2026-12-15T12:31:38+00:00|||SENT|||60dcc057c7573f53a022671889e06d6f|||META|||Meta Hit With €275M French Antitrust Fine Over Ad Verification Rules — Watchdog Finds Discriminatory Treatment Of Adloox|||Meta 遭法國反壟斷機構開罰 €275M，因廣告驗證規則被認定歧視 Adloox
+2026-12-15T12:31:45+00:00|||PASS|||97e5a390ad13464dc2115c5e60bac642|||TSLA|||Tesla Stock Rises After EU Approves Full Self-Driving Software
+2026-12-15T12:31:46+00:00|||PASS|||1bf43757776eb876227479237f443ad6|||TSLA|||Tesla Secures Approval to Launch Assisted Driving Across the EU (TSLA)
+2026-12-15T12:31:46+00:00|||PASS|||98388c3e5d2b084862442bef30fe18c3|||TSLA|||EU countries approve Tesla-assisted driving across Europe
+2026-12-15T12:31:49+00:00|||PASS|||7e123c1ffb28366260a9acdf30c02503|||NVDA|||Nvidia Reportedly Suspends Shipments of US-Approved AI Chips to China Amid Regulatory Scrutiny
+2026-12-15T12:31:54+00:00|||PASS|||6b2394ec315bd1ddca79651463bfd9c4|||MRVL|||Marvell Q3 fiscal 2027 earnings
+2026-12-15T12:32:50+00:00|||PASS|||86e3410b6afd603e212ad5a2bfebaeea|||LITE|||Marvell AI chip ramp and Lumentum merger
+2026-12-15T12:34:04+00:00|||PASS|||83bc73156386b81f491d6e195ae75e7a|||VSAT|||ESA and Viasat launch ELEOSYS: D2D technology development engine for Europe

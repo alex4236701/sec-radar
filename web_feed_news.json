@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-15T19:32:20+08:00",
+ "updated_at": "2026-12-15T20:31:41+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-f45a67c475a6cc4b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-15 20:06",
+   "ts": "2026-12-15T20:31:38+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Meta 遭法國反壟斷機構開罰 €275M，因廣告驗證規則被認定歧視 Adloox",
+   "title_en": "Meta Hit With €275M French Antitrust Fine Over Ad Verification Rules — Watchdog Finds Discriminatory Treatment Of Adloox",
+   "summary": "• **【核心要點】**：法國競爭監管機構對 Meta 開出 €275M 的反壟斷罰款，認定 Meta 在廣告驗證規則上對 Adloox 有歧視性待遇。這和先前推播的英國調查是不同事件。\n• **【財務影響】**：罰款 €275M 相對 Meta 的營收與現金規模占比很小，財務上可承受。但這是正式裁罰，可能增加歐洲對廣告業務的監管壓力，標題未提及是否有其他限制條款。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDRTa1o3MDJLQnFRbU1QcWdyMVhWVWFWVlpCcmtsU1RjNmVYYndWVGw0N0dQWlRsdzZuWHdEYUtqSmg3YW5OTGU0RXNDa2pTRGdCRTZQZ0ZaMlVoQVBlQ2h4WEw3TWk0QlhfV3VwckJFSWdxcmtUX0liRGMtbzR1aHh2Vl9DVTRMSFNVSFB1eFRhWXFDOWxlWHl1OGRETkU?oc=5"
+  },
   {
    "id": "news-1f33b83447d22da3",
    "kind": "news",
