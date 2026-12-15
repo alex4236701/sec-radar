@@ -1,10 +1,3 @@
-2026-12-08T11:45:39+00:00|||DUP|||52a972219997675ad15b8cf3b9dc9933|||4|||AMZN,MSFT|||Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software|||微軟、亞馬遜的雲端軟體業務面臨歐盟更嚴格審查
-2026-12-08T11:45:39+00:00|||PASS|||6e0bfc4e31125595be5d266d97c94fe4|||3||||||Will Warsh Backstop the Market?|||沃許會成為市場的後盾嗎？
-2026-12-08T11:45:39+00:00|||PASS|||fbc351c9499bf70eba5ecbdece29858c|||1-2||||||How CEOs Should Define Geopolitical Risk Now|||
-2026-12-08T11:45:39+00:00|||PASS|||d0fca90ac9b0d3d9ec545de75e71f9d7|||1-2||||||Why the 1% of the 1% Keeps Coming Back to St. Barts|||
-2026-12-08T11:45:39+00:00|||PASS|||e128d2021abd009971a996992b906f6c|||3||||||Fed Chairman Warsh's Strategy of Saying Less|||聯準會主席沃許少說話的溝通策略
-2026-12-08T11:45:39+00:00|||PASS|||024c787d9c22cef741f8bc67e89aed38|||1-2||||||Gold Can Glitter Again, but Be Careful What You Wish For|||
-2026-12-08T11:45:39+00:00|||PASS|||2e9f5a65641ec56a52d3ffd48062841c|||3||||||Johnson & Johnson Raises Long-Term Sales Growth View|||嬌生調高長期銷售成長預期
 2026-12-08T12:45:39+00:00|||JUNK|||682b786e3866d203cc18a6f213ce4d03|||||||||Why Musk's Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen | The 10-Point for Dec. 8|||
 2026-12-08T12:45:39+00:00|||PASS|||0a6e06e0ccaea9c3b492cb15de435e41|||3||||||It's Beginning to Look a Lot Like…a Government Shutdown|||政府關門風險升溫，氣氛愈來愈像又要關門
 2026-12-08T12:45:39+00:00|||PASS|||1b2405ab6728c721d47e53b35bdcf47e|||3||||||China's Industrial Spending Is Stoking a Costly 'Arms Race' for Everyone|||中國工業投資引發代價高昂的全球「軍備競賽」
@@ -788,3 +781,15 @@
 2026-12-15T10:45:34+00:00|||PASS|||735c8149ba05f39cca9a463d012224de|||1-2||||||Manhattan's High-End Office Market Is Entering a New Golden Era|||
 2026-12-15T10:45:34+00:00|||PASS|||765db080ee13b78261c5afaefe13b921|||1-2||||||The 20-Somethings Who Hang Out at the Senior Living Facility|||
 2026-12-15T10:45:34+00:00|||SENT|||23a9dc8d07bac38da8a3cd4bb54ffe78|||4||||||Risky Loans to Software Companies Are Getting Battered|||軟體公司的高風險貸款遭重創
+2026-12-15T11:45:40+00:00|||JUNK|||67bf6ae8055e973eb7ad6e57aa68f45a|||||||||Global Bond Yields Fall as Investors Await Europe's Central-Bank Meetings|||
+2026-12-15T11:45:40+00:00|||JUNK|||6678312966659d089a783c924693c220|||||||||Opinion | An Israeli Ambassador Will Return to Ireland|||
+2026-12-15T11:45:40+00:00|||PASS|||fb47744d99ab0420ce0cd452961e8e66|||1-2||||||Two Planes Collide on Taxiway at JFK Airport|||
+2026-12-15T11:45:40+00:00|||PASS|||7705c8caed52e239a54caf19552f1450|||3||||||Corporate power was everywhere at the G-20 summit in Miami. Read more in today's WSJ Economics newsletter:|||邁阿密G-20峰會企業影響力無所不在，關稅或趨穩
+2026-12-15T11:45:40+00:00|||PASS|||62c11705c0bc6aff04c94d37832c727e|||3||||||At G-20, It's Business Over Diplomacy|||G-20峰會上商業利益凌駕外交
+2026-12-15T11:45:40+00:00|||PASS|||46d75db20af0e550fabb223daba843ef|||1-2||||||Books Became His Mentors. As CEO, He Still Turns to One Author.|||
+2026-12-15T11:45:40+00:00|||PASS|||4021722e28c3994f18c612e1f7886431|||3||||||Eurozone Industrial Production Rises on Jump in Irish Output|||歐元區工業生產受愛爾蘭產出大增帶動上升
+2026-12-15T11:45:40+00:00|||PASS|||3f34f3592e83a90cd79cd7ba3c3da0ca|||1-2||||||More Americans Are Raiding 401(k) Piggy Banks|||
+2026-12-15T11:45:40+00:00|||PASS|||7e83be006245fbabf6c9724b892c56a2|||3||||||Stock Volatility Forces a Rethink on Retirement Portfolios|||股市波動迫使退休投資組合重新檢討
+2026-12-15T11:45:40+00:00|||PASS|||7195320628a61ec01fb5511ab79d29ff|||1-2||||||Eurozone Industrial Production Gains on Irish, French Output|||
+2026-12-15T11:45:40+00:00|||SENT|||b3495903a2b1786c09e77b95b806c7d3|||4|||ORCL|||Oracle Sits on an AI Knife-Edge|||甲骨文的AI布局走在鋼索上
+2026-12-15T11:45:40+00:00|||SENT|||3cad85b8fd3c0918d7211fd4a7088cde|||4||||||The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz|||荷莫茲海峽油輪遇襲，船上驚魂12小時
