@@ -74,6 +74,7 @@ jobs:
           # 等待併入每日通知的例行申報、代號對照存檔（有產生才加入）
           if [ -f sec_daily_digest.json ]; then git add sec_daily_digest.json; fi
           if [ -f cik_cache.json ]; then git add cik_cache.json; fi
+          if [ -f web_feed_sec.json ]; then git add web_feed_sec.json; fi
           if git diff --cached --quiet; then
             echo "無新 SEC 申報紀錄需更新。"
             exit 0

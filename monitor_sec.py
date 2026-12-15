@@ -20,6 +20,9 @@ SEC_USER_AGENT = (os.environ.get("SEC_USER_AGENT") or "").strip()
 
 HISTORY_FILE = "sent_sec_log.txt"          # 已處理的申報案號（推播、併入每日通知、略過都會記）
 DIGEST_FILE = "sec_daily_digest.json"      # 等待併入每日通知的例行申報
+WEB_FEED_FILE = "web_feed_sec.json"        # 供網頁儀表板讀取的精簡 SEC 動態
+WEB_FEED_KEEP_DAYS = 30
+WEB_FEED_MAX_ITEMS = 500
 CIK_CACHE_FILE = "cik_cache.json"          # 代號對 CIK 的存檔，SEC 名單下載失敗時使用
 TICKERS_FILE = "tickers.txt"
 HOLDINGS_FILE = "holdings.txt"
@@ -1175,8 +1178,29 @@ def plain_summary(summary, limit=400):
     return t[:limit]
 
 
+def append_web_feed_sec(entry):
+    """將已推播或併入每日摘要的 SEC 申報寫入給網頁儀表板讀取的精簡 JSON（容錯，不影響主推播流程）。"""
+    try:
+        data = load_json(WEB_FEED_FILE, {})
+        items = data.get("items", []) if isinstance(data, dict) else []
+        if not isinstance(items, list):
+            items = []
+        items = [x for x in items if x.get("id") != entry["id"]]
+        items.insert(0, entry)
+        cutoff = (datetime.now(TW_TZ) - timedelta(days=WEB_FEED_KEEP_DAYS)).isoformat(timespec="seconds")
+        items = [x for x in items if (x.get("ts") or "") >= cutoff][:WEB_FEED_MAX_ITEMS]
+        save_json(WEB_FEED_FILE, {
+            "updated_at": datetime.now(TW_TZ).isoformat(timespec="seconds"),
+            "source": "sec",
+            "items": items,
+        })
+    except Exception as e:
+        print(f"      ⚠️ [web_feed_sec] 寫入略過：{e}", flush=True)
+
+
 def send_filing_card(ticker, f, cik, intel):
-    now_tw_str = datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M")
+    now_tw_dt = datetime.now(TW_TZ)
+    now_tw_str = now_tw_dt.strftime("%Y-%m-%d %H:%M")
     payload = {
         "username": "SEC EDGAR Intelligence",
         "avatar_url": "https://cdn-icons-png.flaticon.com/512/2620/2620578.png",
@@ -1209,7 +1233,26 @@ def send_filing_card(ticker, f, cik, intel):
             f"連結：{filing_view_url(cik, f['accessionNumber'], f['primaryDocument'])}",
             f"案號：{f['accessionNumber']}",
         ])
-    return post_to_discord(payload)
+    ok = post_to_discord(payload)
+    if ok:
+        clean_kind = intel["title"].rsplit("｜", 1)[-1].rsplit("：", 1)[0]
+        clean_kind = re.sub(r"^[^\w【]+", "", clean_kind).strip() or intel["tag"][:120]
+        append_web_feed_sec({
+            "id": f"sec-{f['accessionNumber']}",
+            "kind": "sec",
+            "tier": "alert",
+            "ticker": ticker,
+            "time": f"{f['filingDate']} {now_tw_dt.strftime('%H:%M')}",
+            "ts": now_tw_dt.isoformat(timespec="seconds"),
+            "direction": intel.get("direction", "留意"),
+            "tag": (intel.get("tag") or f.get("form", "")).strip()[:120],
+            "title_zh": clean_kind,
+            "title_en": "",
+            "summary": (intel.get("summary") or "").strip()[:1000],
+            "source_name": f"SEC {f.get('form', '').upper()}".strip(),
+            "url": filing_view_url(cik, f["accessionNumber"], f["primaryDocument"]),
+        })
+    return ok
 
 
 def chunk_lines(lines, limit=3800):
@@ -1395,6 +1438,26 @@ def add_digest(item):
     items = load_json(DIGEST_FILE, [])
     items.append(item)
     save_json(DIGEST_FILE, items)
+    now_tw_dt = datetime.now(TW_TZ)
+    d_url = (item.get("url") or "").strip()
+    d_date = item.get("date") or now_tw_dt.strftime("%Y-%m-%d")
+    d_form = (item.get("form") or "").upper()
+    d_text = (item.get("text") or "").strip()
+    append_web_feed_sec({
+        "id": f"sec-digest-{d_url or (d_date + '|' + item.get('ticker', '') + '|' + d_text[:40])}",
+        "kind": "sec",
+        "tier": "digest",
+        "ticker": item.get("ticker", ""),
+        "time": f"{d_date} {now_tw_dt.strftime('%H:%M')}",
+        "ts": now_tw_dt.isoformat(timespec="seconds"),
+        "direction": "留意",
+        "tag": f"Form {d_form} 例行申報" if d_form else "例行申報",
+        "title_zh": d_text[:200],
+        "title_en": "",
+        "summary": "",
+        "source_name": f"SEC {d_form}".strip(),
+        "url": d_url,
+    })
 
 
 # ==================== 清單與 CIK ====================

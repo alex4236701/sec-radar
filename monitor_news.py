@@ -19,6 +19,9 @@ SEC_USER_AGENT = (os.environ.get("SEC_USER_AGENT") or "").strip()
 
 HISTORY_FILE = "sent_news_log.txt"
 WEEKEND_RUN_LOG = "weekend_last_run.txt"
+WEB_FEED_FILE = "web_feed_news.json"
+WEB_FEED_KEEP_DAYS = 30
+WEB_FEED_MAX_ITEMS = 500
 
 TW_TZ = timezone(timedelta(hours=8))
 UTC_TZ = timezone.utc
@@ -1397,9 +1400,36 @@ def plain_summary(summary, limit=400):
     return t[:limit]
 
 
+def append_web_feed_news(entry):
+    """將已推播的重要新聞寫入給網頁儀表板讀取的精簡 JSON（容錯，不影響主推播流程）。"""
+    try:
+        items = []
+        if os.path.exists(WEB_FEED_FILE):
+            with open(WEB_FEED_FILE, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, dict) and isinstance(data.get("items"), list):
+                    items = data["items"]
+        items = [x for x in items if x.get("id") != entry["id"]]
+        items.insert(0, entry)
+        cutoff = (datetime.now(TW_TZ) - timedelta(days=WEB_FEED_KEEP_DAYS)).isoformat(timespec="seconds")
+        items = [x for x in items if (x.get("ts") or "") >= cutoff][:WEB_FEED_MAX_ITEMS]
+        payload = {
+            "updated_at": datetime.now(TW_TZ).isoformat(timespec="seconds"),
+            "source": "news",
+            "items": items,
+        }
+        tmp = WEB_FEED_FILE + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=1)
+        os.replace(tmp, WEB_FEED_FILE)
+    except Exception as e:
+        print(f"      ⚠️ [web_feed_news] 寫入略過：{e}", flush=True)
+
+
 def send_news_embed(ticker, title, event_type, summary, news_url, pub_date_str, source_name, title_zh="",
                     direction=""):
-    now_tw_str = datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M")
+    now_tw_dt = datetime.now(TW_TZ)
+    now_tw_str = now_tw_dt.strftime("%Y-%m-%d %H:%M")
     cfg = TYPE_CONFIGS.get(event_type, TYPE_CONFIGS["ORDER"])
     # 稀釋與重大利空一律紅色；其他照 AI 判的方向，AI 沒給時照事件類型的預設
     if event_type in ("DILUTION", "CRISIS"):
@@ -1444,7 +1474,26 @@ def send_news_embed(ticker, title, event_type, summary, news_url, pub_date_str, 
             f"標題：{title[:300]}",
             f"中文：{title_zh[:200]}" if title_zh and title_zh != title else "",
         ])
-    return post_to_discord(payload)
+    ok = post_to_discord(payload)
+    if ok:
+        clean_tag = cfg["label"].split(" ", 1)[-1].strip()
+        uid = hashlib.md5(f"{ticker}|{news_url or title}".encode("utf-8")).hexdigest()[:16]
+        append_web_feed_news({
+            "id": f"news-{uid}",
+            "kind": "news",
+            "tier": "alert",
+            "ticker": ticker,
+            "time": pub_date_str or now_tw_str,
+            "ts": now_tw_dt.isoformat(timespec="seconds"),
+            "direction": word,
+            "tag": clean_tag,
+            "title_zh": (title_zh or "").strip() or title[:200],
+            "title_en": (title or "").strip()[:240],
+            "summary": (summary or "").strip()[:1000],
+            "source_name": (source_name or "").strip()[:100],
+            "url": (news_url or "").strip(),
+        })
+    return ok
 
 
 def send_run_summary(stats, total, is_alert, ai_alert=False):
@@ -1502,7 +1551,26 @@ def send_run_summary(stats, total, is_alert, ai_alert=False):
             "footer": {"text": f"Market Radar • {now_tw_str}"}
         }]
     }
-    return post_to_discord(payload)
+    ok = post_to_discord(payload)
+    if ok:
+        clean_tag = cfg["label"].split(" ", 1)[-1].strip()
+        uid = hashlib.md5(f"{ticker}|{news_url or title}".encode("utf-8")).hexdigest()[:16]
+        append_web_feed_news({
+            "id": f"news-{uid}",
+            "kind": "news",
+            "tier": "alert",
+            "ticker": ticker,
+            "time": pub_date_str or now_tw_str,
+            "ts": now_tw_dt.isoformat(timespec="seconds"),
+            "direction": word,
+            "tag": clean_tag,
+            "title_zh": (title_zh or "").strip() or title[:200],
+            "title_en": (title or "").strip()[:240],
+            "summary": (summary or "").strip()[:1000],
+            "source_name": (source_name or "").strip()[:100],
+            "url": (news_url or "").strip(),
+        })
+    return ok
 
 
 # ==================== AI 判讀 ====================

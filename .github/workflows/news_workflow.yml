@@ -69,6 +69,7 @@ jobs:
           git add sent_news_log.txt weekend_last_run.txt
           # 新代號自動產生的公司新聞名稱（有新增代號時才會出現這個檔案）
           if [ -f auto_aliases.json ]; then git add auto_aliases.json; fi
+          if [ -f web_feed_news.json ]; then git add web_feed_news.json; fi
           if git diff --cached --quiet; then
             echo "無新紀錄或時間戳需更新。"
             exit 0
