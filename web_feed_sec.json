@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/319201/000195917326008829/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "KLAC",
+   "tier": "digest",
+   "time": "2026-12-15 04:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：WALLACE RICHARD P（高階主管、董事），101,665 股（佔總股數 0.008%），約 $13.95M，依 11/19/2025 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-16T04:05:35+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/319201/000195917326008829/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-0001969223-26-001271",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -3842,5 +3857,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-16T01:05:32+08:00"
+ "updated_at": "2026-12-16T04:05:35+08:00"
 }
