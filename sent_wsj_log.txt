@@ -1,5 +1,3 @@
-2026-12-08T19:45:34+00:00|||PASS|||cf1ba8e0e095b525026955519b47fcf8|||1-2||||||Exclusive | Trump to Spend 23 Days in Florida, Longest Stretch of His Presidency|||
-2026-12-08T19:45:34+00:00|||SENT|||3fe627ddafc38fc06d1612208e1f7e77|||4||||||Senate Struggles to Pass Megabill With Just Days Until Shutdown|||參議院在政府關門倒數幾天之際，難以通過大型預算法案
 2026-12-08T20:45:29+00:00|||JUNK|||ead06533ce821128965e1cc846ceb8da|||||||||Stocks Gain as Tesla Continues Slide|||
 2026-12-08T20:45:29+00:00|||PASS|||b1058d9c28b0ffaa8acda3f7d29dbced|||3||||||Kim Jong Un Rolls Into Beijing With More Leverage Than Ever|||金正恩訪問北京，籌碼比以往任何時候都更多
 2026-12-08T20:45:29+00:00|||PASS|||3325a2877a01f986dd50a14da34bbbaa|||1-2||||||Trump's Pugnacious Communications Director Stepping Down|||
@@ -789,3 +787,9 @@
 2026-12-15T18:45:37+00:00|||PASS|||8f19c83be079bea73da0337bf6e4c2bc|||3||||||Bitcoin's Slide Brings Some Buyers Back to Gold|||比特幣下滑，部分資金回流黃金
 2026-12-15T18:45:37+00:00|||SENT|||2f867174cc23d3dbfa9393cfd7bc636d|||4|||ORCL|||The AI Spending Spree Is Biting Back|||AI 燒錢熱潮開始反噬：OpenAI 推新模型、甲骨文債務攀升
 2026-12-15T18:45:37+00:00|||SENT|||71d0a79549eb4439a881bd18c8f9d724|||4||||||New York Fed's Williams: Further Tightening Will Likely Be Appropriate Next Year|||紐約聯準銀行總裁威廉斯：明年進一步緊縮政策恐怕合適
+2026-12-15T19:45:34+00:00|||JUNK|||2abab875bd7e16f2cf3ba671fb4f5e8e|||||||||Investing - Latest News and Analysis on Markets Data, Stock Moves and Bond Markets|||
+2026-12-15T19:45:34+00:00|||JUNK|||efc46c60048c61d9b87c9a4d2d4ce553|||||||||Gold Futures Gain as Yields, U.S. Dollar Slip|||
+2026-12-15T19:45:34+00:00|||PASS|||84147e897ad5e6a039b626e498cc5aa7|||3||||||On Trump's Own Turf, Canada, Mexico and Brazil Seek to Reduce Reliance on U.S.|||在川普的地盤上，加拿大、墨西哥與巴西尋求降低對美國依賴
+2026-12-15T19:45:34+00:00|||PASS|||7a37b40d730e7ebe89b04a49203e72c4|||1-2||||||The New Math on 'Carried Interest' Revives Democrats' Push to Raise Taxes on It|||
+2026-12-15T19:45:34+00:00|||PASS|||b3a564445a53fb825a73b67515613513|||3||||||First-Ever Blood Test That Looks for Dozens of Cancers Gets U.S. Approval|||史上首款可檢測數十種癌症的血液檢測獲美國核准
+2026-12-15T19:45:34+00:00|||PASS|||98268cba5f9d25db625994a430624ee2|||1-2||||||The Biotech Company Bringing Magic Mushrooms to Big Pharma|||
