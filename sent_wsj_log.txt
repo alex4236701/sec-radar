@@ -1,6 +1,3 @@
-2026-12-08T00:45:29+00:00|||PASS|||8bc7265c6813d2c20e82b18cc743e022|||3||||||Twitchy Trading Strategies Are Fueling Market Volatility|||神經質的交易策略正在加劇市場波動
-2026-12-08T00:45:29+00:00|||PASS|||93a7f70f8d0479d88dadd7d5b753fbd5|||1-2||||||Nikkei Falls 1.1%, Dragged by Electronics Makers, Trading Houses|||
-2026-12-08T00:45:29+00:00|||SENT|||fc53c581d2e311d382334c7dde4347ce|||4||||||Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in Event of Shutdown|||獨家｜赫格塞斯起草命令：若政府關門，停止援助烏克蘭並從歐洲撤軍
 2026-12-08T01:45:28+00:00|||JUNK|||10693297b3fc7c83eb8bef1b86bec486|||||||||Treasury Yields Fall Slightly|||
 2026-12-08T01:45:28+00:00|||PASS|||6dc5723e227cfd08ba6688e3c41a5b25|||1-2||||||Aussie Dollar Down, But Not Out as RBA Looms|||
 2026-12-08T01:45:28+00:00|||PASS|||3da7ad50156a0052098d6bec58c911ef|||3||||||Australian Dollar Slumps on Data Showing Economy Has Slowed|||澳洲企業景氣跌至2009年以來新低（疫情除外），澳幣下滑
@@ -796,3 +793,7 @@
 2026-12-14T23:45:35+00:00|||PASS|||6539aaf4ca9ef13e899ca6a44844754a|||1-2||||||Five Takeaways From the First Day of the G-20 Summit|||
 2026-12-14T23:45:35+00:00|||PASS|||cdd19a4508b40abad6be72aa0a23b9b3|||3||||||Attorneys General Sue CFTC Over Sports Betting Rule|||多州檢察長就體育博彩規則控告商品期貨交易委員會
 2026-12-14T23:45:35+00:00|||DUP|||bc87d8bbd3bc81bb0836fd3bf8361133|||3||||||State Attorneys General Sue CFTC Over Sports Betting Rule|||州檢察長就體育博彩規則控告商品期貨交易委員會
+2026-12-15T00:45:33+00:00|||PASS|||dce069e67e2c4f7494f0453a183ba17d|||3||||||The New Fast-Food War: McDonald's vs. Its Own Franchisees|||速食新戰爭：麥當勞對上自家加盟主
+2026-12-15T00:45:33+00:00|||PASS|||fa1399685c1337f710284a32f6bd69a2|||3||||||Why Vance's Call to Hand More Stock to Workers Divides CEOs and Investors|||范斯主張讓員工多持股，企業執行長與投資人意見分歧
+2026-12-15T00:45:33+00:00|||PASS|||dadf1ea52d9f63c2360877ab7386032c|||1-2||||||Nikkei Falls 0.6%, Tracking Wall Street's Losses|||
+2026-12-15T00:45:33+00:00|||PASS|||a9e31398d98561f2f7aef03fc08642b5|||1-2||||||JGBs Rise, Tracking Gains in U.S. Treasurys|||
