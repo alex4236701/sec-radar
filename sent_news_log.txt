@@ -1453,3 +1453,4 @@
 2026-12-15T03:35:07+00:00|||SENT|||155ba1d088ce8dffb2dad737bc19a80b|||APP|||AppLovin Wins Dismissal of Investor Lawsuit Over AI Advertising|||AppLovin 贏得駁回有關 AI 廣告的投資人訴訟
 2026-12-15T04:33:16+00:00|||PASS|||b1f8a5d9dcf30f60628de6b6e19d7a53|||FTNT|||Fortinet Unveils Three AI and Cloud Security Features
 2026-12-15T04:34:34+00:00|||SENT|||a38426c14d973e4b240e9f62b1947270|||UNH|||UnitedHealth Defeats DOJ’s $2.1 Billion Medicare Fraud Case|||UnitedHealth 擊敗 DOJ 提出的 $2.1 Billion Medicare 詐欺案
+2026-12-15T05:32:45+00:00|||PASS|||8becffe24b9822f3cedcc92a9c020e99|||CRWV|||CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand
