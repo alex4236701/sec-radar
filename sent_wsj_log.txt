@@ -1,6 +1,3 @@
-2026-12-08T23:45:31+00:00|||JUNK|||960448e79c795f115bff8808f0e24652|||||||||Opinion | Is Your A-Minus From AI?|||
-2026-12-08T23:45:31+00:00|||PASS|||cb6ee76efcef42576333dfa660a147e9|||1-2||||||The WSJ Dollar Index Rises 0.09% to 99.43|||
-2026-12-08T23:45:31+00:00|||SENT|||d2453ebbd537a3f66bc0176f882863f0|||4||||||Samsung to Buy Modexus Solutions|||三星以約145億美元現金收購Modexus Solutions
 2026-12-09T00:45:38+00:00|||PASS|||8f8c26b7ac1ee222ae144d720c121df3|||3||||||U.S. 10-Year Treasury Auction Shows Strong Demand|||美國10年期公債標售顯示需求強勁
 2026-12-09T00:45:38+00:00|||PASS|||9b0b1977ba8785081ccde114e82bff82|||1-2||||||Asian Stocks Lower on AI Doubts, Tariff Jitters|||
 2026-12-09T00:45:38+00:00|||SENT|||e76d454957fb693ee87b2b49b41e40fa|||4||||||The AI Drag on the Stock Market Is Even Worse Than It Looks|||AI概念股對股市的拖累比表面更嚴重
@@ -787,3 +784,5 @@
 2026-12-15T22:45:33+00:00|||PASS|||0cf95ba2aa1af614d28a34339718b94c|||1-2||||||Venezuelans Sense a Democratic Opening With Political Prisoner Amnesty|||
 2026-12-15T22:45:33+00:00|||SENT|||5bf4cbeb3d449156535da76f058632a3|||4|||TSLA|||Tesla's Future Hangs on Self-Driving. Europe Is About to Test That Bet.|||特斯拉的未來押注自駕技術，歐洲即將檢驗這項賭注
 2026-12-15T22:45:33+00:00|||SENT|||e63f2145d9a9a2f4b50b6e57c3f58edc|||4||||||Dow Turns Red for 2026 as Fed Fears Drag Stocks|||聯準會緊縮疑慮拖累股市，道瓊今年轉為下跌
+2026-12-15T23:45:33+00:00|||JUNK|||08baa83ca0601e8c1c308376a713a800|||||||||Opinion | Anthropic's End of the Beginning|||
+2026-12-15T23:45:33+00:00|||PASS|||1ad234749ec698c37ccbe3eae6d787ea|||3||||||Trump Defends Putin Relationship as G-20 Summit Ends|||G20 峰會落幕，川普為與普丁的關係辯護
