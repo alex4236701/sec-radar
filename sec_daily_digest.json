@@ -46,5 +46,13 @@
   "text": "Form 144 內部人預告賣股：WALLACE RICHARD P（高階主管、董事），101,665 股（佔總股數 0.008%），約 $13.95M，依 11/19/2025 採用的 10b5-1 售股計畫",
   "ticker": "KLAC",
   "url": "https://www.sec.gov/Archives/edgar/data/319201/000195917326008829/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-15",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "FEIM",
+  "url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
  }
 ]
