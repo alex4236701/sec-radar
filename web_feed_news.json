@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-15T16:34:15+08:00",
+ "updated_at": "2026-12-15T18:13:59+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-30111a3a1fa9e19d",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "PL",
+   "time": "2026-12-15 12:25",
+   "ts": "2026-12-15T18:13:58+08:00",
+   "direction": "留意",
+   "tag": "財報/財測更新",
+   "title_zh": "Planet Labs 全年展望 $430 million",
+   "title_en": "Planet Labs full-year outlook $430 million",
+   "summary": "• **【核心要點】**：Planet Labs 對外提到全年展望為 $430 million。標題沒有說明這是營收還是其他指標，也沒有說明是上調、下調或維持原預測。\n• **【財務影響】**：標題只給出全年展望 $430 million，未提及與前次預測的差異、成長率或獲利指標，標題未提及金額或條款以外的細節，需看原始財報確認方向。",
+   "source_name": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2R3BqYV9wR3ptRmxsYVpzOVVvSnhjMngxd010NVYwUWZFOElUU1NVTmhHNFNvd0pOTVZuMXR3cW1STDZOVHNneWZBc0pRMXhXRW5DeGVxT05EN05SSVptbGVVSkNHQnpNVGJocHFYZE9iclIyTVZRU3dPUWZsUQ?oc=5"
+  },
   {
    "id": "news-d82fb13cd08b913e",
    "kind": "news",
