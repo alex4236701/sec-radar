@@ -1527,3 +1527,11 @@
 2026-12-15T16:35:05+00:00|||PASS|||1090615a25a5c02ad9310c6db1f781f1|||COIN|||Nodal Clear Launches Clearing for Perpetual Single Stock Futures Contracts Listed by Coinbase Derivatives
 2026-12-15T16:35:30+00:00|||PASS|||aa566348c0845c77894c44326f40c438|||MA|||Mastercard Short Interest Rises For Third Straight Report After Q3 Results
 2026-12-15T16:35:33+00:00|||PASS|||c0d9a449c6aaa80ec380283ecbafc06f|||APP|||AppLovin Stock: A $7 Billion Free Cash Flow Machine Priced At A Steal (NASDAQ:APP)
+2026-12-15T17:30:51+00:00|||PASS|||851a49d44ae29675fb0a76aeb4287279|||GOOGL|||Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.
+2026-12-15T17:31:43+00:00|||PASS|||a28c6b55eccb1f651a32e326f32baed3|||FCEL|||Should You Invest in FCEL Stock Before Q4 Earnings Release?
+2026-12-15T17:32:14+00:00|||PASS|||894d77375c88cd9f02839386140750f7|||TSLA|||Tesla gets green light to sell its assisted driving software across the EU
+2026-12-15T17:32:15+00:00|||PASS|||00ce0663986b52c6b8ad494b65b5b9ae|||TSLA|||GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape
+2026-12-15T17:32:20+00:00|||PASS|||8a068831a8f3cf6f50cd15a8222e6359|||MRVL|||Marvell acquisition of Lumentum for AI optical components
+2026-12-15T17:32:33+00:00|||PASS|||aa4b88921183bbbc4b2b22bfb710af33|||WDC|||Western Digital Shares Plummet 55% in 6 Months: Time to Buy?
+2026-12-15T17:33:15+00:00|||PASS|||a00873b6fc20371d13fe70523aa391e4|||DELL|||Dell Technologies (DELL): AI Server Sales Double as Full-Year Revenue Guidance Boosted by $25 Billion
+2026-12-15T17:34:02+00:00|||PASS|||b2ed8cf0772c54744ff7992db55c9842|||AKAM|||Why Akamai Still Has ‘a Lot to Prove’ After Its $11.6 Billion Anthropic Deal
