@@ -1582,3 +1582,5 @@
 0001973727-26-000069|||2026-12-15|||SENT|||AVGO|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1730168/000197372726000069/xsl144X01/primary_doc.xml
 0001104659-26-137088|||2026-12-15|||SENT|||NVTS|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/tm2631838d1_8k.htm
 0001193125-26-496654|||2026-12-15|||SKIP|||SKHY|||6-K
+0001959173-26-008810|||2026-12-15|||DIGEST|||TER|||144 Form 144 內部人預告賣股：Smith Gregory Stephen（高階主管、董事），4,000 股（佔總股數 0.003%），約 $894,520，依 02/12/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/97210/000195917326008810/xsl144X01/primary_doc.xml
+0001959173-26-008807|||2026-12-15|||DIGEST|||ADI|||144 Form 144 內部人預告賣股：Puccio Richard C Jr（高階主管），1,500 股（佔總股數 0.000%），約 $494,250，依 05/21/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/6281/000195917326008807/xsl144X01/primary_doc.xml
