@@ -1,14 +1,3 @@
-2026-12-08T12:45:39+00:00|||JUNK|||682b786e3866d203cc18a6f213ce4d03|||||||||Why Musk's Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen | The 10-Point for Dec. 8|||
-2026-12-08T12:45:39+00:00|||PASS|||0a6e06e0ccaea9c3b492cb15de435e41|||3||||||It's Beginning to Look a Lot Like…a Government Shutdown|||政府關門風險升溫，氣氛愈來愈像又要關門
-2026-12-08T12:45:39+00:00|||PASS|||1b2405ab6728c721d47e53b35bdcf47e|||3||||||China's Industrial Spending Is Stoking a Costly 'Arms Race' for Everyone|||中國工業投資引發代價高昂的全球「軍備競賽」
-2026-12-08T12:45:39+00:00|||DUP|||695b437d4145f992f4f1a099962d6610|||3||||||New Chip Shortage Looms Over Automakers|||車廠面臨新一輪晶片短缺
-2026-12-08T12:45:39+00:00|||PASS|||087a8ba0b47e449ba9ea83fcc7b0c2ee|||1-2||||||A German State Has a Far-Right Government for the First Time Since World War II|||
-2026-12-08T12:45:39+00:00|||PASS|||0e06dfec777216d1eeeb3fda4b4a1cd2|||1-2||||||Lessons From My Years of Conversation With Warren Buffett|||
-2026-12-08T12:45:39+00:00|||DUP|||0f99ac55ba099c3ef4f047b41dc81c44|||3|||NVDA|||The Morning Risk Report: Nvidia's Top Lawyer Faces Congress|||晨間風險報告：輝達首席法務長面對國會
-2026-12-08T12:45:39+00:00|||PASS|||77f2904a5541597eed11710fb2df8603|||1-2||||||How Regulators and Rules Standard Bearers Are Navigating the AI Economy|||
-2026-12-08T12:45:39+00:00|||PASS|||56a00926196cf51b9e26666cb1d0dca3|||1-2||||||Thor Industries Logs Lower Sales as RV Market Remains Pressured|||
-2026-12-08T12:45:39+00:00|||PASS|||729a181b546837e6c72a915564dfef96|||1-2||||||United Natural Foods Swings to Profit Despite Lower Sales|||
-2026-12-08T12:45:39+00:00|||SENT|||3e1cb0a3bdf252f6cd6e90db1ac73120|||4|||SPCX,TSLA|||Why Musk's Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen|||馬斯克的特斯拉與SpaceX合併為何破局，為何仍可能重啟
 2026-12-08T13:45:30+00:00|||PASS|||dbc99122afb6f54d067982a337e81476|||3||||||AutoZone Profit Fueled by DIY Business as Same-Store Sales Climb|||AutoZone 獲利成長，自己動手修車業務帶動同店銷售上升
 2026-12-08T13:45:30+00:00|||PASS|||601e2ca1278f191144111fc587fbf296|||1-2||||||IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award|||
 2026-12-08T13:45:30+00:00|||PASS|||c599b1a45172ee6118ea0d6251f18f80|||1-2||||||AOC Says She Is Running for Senate, Ending Presidential Run Speculation|||
@@ -793,3 +782,11 @@
 2026-12-15T11:45:40+00:00|||PASS|||7195320628a61ec01fb5511ab79d29ff|||1-2||||||Eurozone Industrial Production Gains on Irish, French Output|||
 2026-12-15T11:45:40+00:00|||SENT|||b3495903a2b1786c09e77b95b806c7d3|||4|||ORCL|||Oracle Sits on an AI Knife-Edge|||甲骨文的AI布局走在鋼索上
 2026-12-15T11:45:40+00:00|||SENT|||3cad85b8fd3c0918d7211fd4a7088cde|||4||||||The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz|||荷莫茲海峽油輪遇襲，船上驚魂12小時
+2026-12-15T12:45:39+00:00|||PASS|||9300d74544985d7da0081140b48e7718|||3||||||AT&T Anticipates Customer Growth in Fourth Quarter|||AT&T 預期第四季客戶數成長
+2026-12-15T12:45:39+00:00|||DUP|||1d69d770e664c7b613e3b3d097298352|||3|||TSLA|||European Union Votes to Approve Tesla's Assisted-Driving Software|||歐盟投票通過特斯拉輔助駕駛軟體
+2026-12-15T12:45:39+00:00|||PASS|||848607b3601a1153943c8274f227c857|||1-2||||||Here at Trump's G-20, Tension Is Everywhere|||
+2026-12-15T12:45:39+00:00|||PASS|||d930a7eefc0c9ca7d04ae3bc99df1ade|||3||||||Hapag-Lloyd's Revised Offer for Zim Aims to Ease Israeli Concerns|||赫伯羅特修改對以星航運的收購報價以緩解以色列疑慮
+2026-12-15T12:45:39+00:00|||DUP|||f3bf3b6cea6766cce4cd2017a8955c9d|||3|||TSLA|||Tesla Wins EU Approval for Assisted Driving Rollout|||特斯拉獲歐盟批准推出輔助駕駛
+2026-12-15T12:45:39+00:00|||PASS|||6f6fc9b8e95b59b1a582f63c56470623|||1-2||||||Best Advice to Drive AI Adoption; Goldman Sets Deal Fee Record|||
+2026-12-15T12:45:39+00:00|||PASS|||acba7e05c752babc731c195a60604a22|||3||||||BP to Cut Costs, Boost Shareholder Returns Under Updated Strategy|||BP 更新策略：削減成本並提高股東回報
+2026-12-15T12:45:39+00:00|||SENT|||46017ebbdbea6e0d4bf441a8dd4c0607|||4||||||Pfizer Projects Lower 2027 Revenue, Profit|||輝瑞預估 2027 年營收與獲利下滑

@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-15",
- "pending": []
+ "pending": [
+  {
+   "fp": "7876e8020855563c8258f11ff6491bb0",
+   "title": "Behind the Nvidia Affair: How Beijing's Spies Find and Exploit Access",
+   "url": "https://www.wsj.com/world/china/behind-the-nvidia-affair-how-beijings-spies-find-and-exploit-access-d3261c50?mod=rss_worldnews",
+   "time": "2026-12-15T11:55:00+00:00",
+   "summary": "Plus, Shanghai’s chief is ousted amid an AI corruption probe and China purges hundreds of thousands of AI-generated microdramas.",
+   "section": "國際",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 4,
+    "score": 4,
+    "dup": false,
+    "category": "地緣政治",
+    "direction": "留意",
+    "zh": "輝達事件內幕：北京間諜如何尋找並利用管道",
+    "why": "涉及中國情報單位取得輝達相關管道，可能升高出口管制與美中科技緊張。",
+    "impact": "受影響：輝達、AI 晶片供應鏈；政策風險升高",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }
