@@ -1,22 +1,4 @@
 @@HEARTBEAT|||2026-12-15|||2026-10-21T13:41:10+00:00
-2026-12-01T21:31:20+00:00|||PASS|||5178fc71cec02a6837965bc501e02252|||AVGO|||Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years
-2026-12-01T21:31:21+00:00|||PASS|||8383d5ecc16f7ac5b0a7f8e0d4470e1f|||AVGO|||Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years
-2026-12-01T21:31:56+00:00|||PASS|||ff433d5311eabd11216b1e6e7d4f549a|||TSLA|||Tesla stock closes at 5-month high, fueled by SpaceX merger talk
-2026-12-01T21:31:56+00:00|||PASS|||a6b195db9935f282875c90d3f35265c5|||TSLA|||A $2,000 Bid For a 300,000-Mile Tesla Turned Into a $3,420 Bill
-2026-12-01T21:31:58+00:00|||PASS|||f4a4f38cd823b92bca326c3ace5e08df|||TSLA|||Tesla and SpaceX Are Reportedly Haggling Over the Merger Price
-2026-12-01T21:31:59+00:00|||PASS|||ad9422ce8478430cd335ce80c9a38e61|||TSLA|||A potential SpaceX merger makes Tesla a buy, says CLSA
-2026-12-01T21:32:01+00:00|||PASS|||cbe7e25b24b311c70339b8a1c49a3e73|||TSLA|||The Board Ties Complicating a Potential SpaceX-Tesla Merger
-2026-12-01T21:32:03+00:00|||PASS|||8c98602231b546c109a69b2d0ccdea48|||NVDA|||Did President Trump Just Give Another Reason to Buy Nvidia Stock?
-2026-12-01T21:32:04+00:00|||PASS|||6bb0632203890f6aad1832ff76dd1b86|||NVDA|||Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years
-2026-12-01T21:32:05+00:00|||PASS|||de379d407e553cb7507717a7b133af2e|||NVDA|||Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.
-2026-12-01T21:32:12+00:00|||SENT|||4c67602abfb93e898877014de07464c4|||MRVL|||Marvell slides amid in-line Q3 results, guidance; updates Lumentum deal (MRVL:NASDAQ)|||Marvell 因 Q3 業績與財測符合預期而下滑；更新 Lumentum 交易（MRVL:NASDAQ）
-2026-12-01T21:32:54+00:00|||SENT|||2ed682c2a4450ba3e4813231e40c1d43|||CRDO|||Credo Stock Tanks After Q2 Earnings Print: Details|||Credo 股價在 Q2 財報公布後重挫：細節
-2026-12-01T21:33:25+00:00|||PASS|||db6ca99e1e0ebe370b60061990f082ac|||CRM|||Time to Buy Salesforce or Snowflake Stock Ahead of Q3 Earnings?
-2026-12-01T21:33:27+00:00|||PASS|||4960a3e2974be350f79a5a7910b9224f|||SNOW|||Time to Buy Salesforce or Snowflake Stock Ahead of Q3 Earnings?
-2026-12-01T21:33:38+00:00|||SENT|||b234821433e68ce917d5fbcb4506c80b|||OKTA|||Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up|||Okta 隨營收成長與 AI 產品放量而上調展望
-2026-12-01T21:34:08+00:00|||SENT|||a352a495cbf2b7b0904369d566869fd3|||SPCX|||SpaceX is planning to launch $19 billion of chips into space every year|||SpaceX 計畫每年將價值 $19 billion 的晶片發射上太空
-2026-12-01T21:34:10+00:00|||PASS|||78142699522dcef0606e698a9092517e|||SPCX|||Tesla stock closes at 5-month high, fueled by SpaceX merger talk
-2026-12-01T21:34:10+00:00|||PASS|||0bd6800807e8819f78a4adc2f18f40ff|||SPCX|||Bloom Energy’s SpaceX Opportunity Could Exceed $11 Billion in Value
 2026-12-01T22:31:01+00:00|||PASS|||0b3f51eeb0f3c135561e3ddddb7627ac|||AVGO|||Broadcom Stock (AVGO) Rises as Top Analysts Say Buy Ahead of Q4 Earnings – Here’s Why
 2026-12-01T22:31:20+00:00|||PASS|||1f61588370f0a992b879221ac7c14cb4|||TSLA|||Tesla stock closes at a 5-month high, fueled by SpaceX merger talk
 2026-12-01T22:31:22+00:00|||PASS|||406daa4dd95d59651ef8f883d821ccc3|||NVDA|||Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company
@@ -1482,3 +1464,13 @@
 2026-12-15T20:34:08+00:00|||PASS|||69d261425b30816b29bf6a54a89effdf|||IRDM|||FCC approves Rocket Lab’s $8 billion acquisition of Iridium
 2026-12-15T20:34:45+00:00|||PASS|||48c7e7f3661cc4d917afd0bb49f45aa9|||COIN|||Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading
 2026-12-15T20:44:14+00:00|||PASS|||381f41262a650e8e7a6f30c0202b6620|||TSLA|||Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight
+2026-12-15T21:32:20+00:00|||PASS|||f75e10e42c51810f19fea1cc0fd5cb14|||MSFT|||'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365
+2026-12-15T21:32:25+00:00|||SENT|||90502d76bf037f8c4c5642bdf8d56abb|||META|||Michigan sues Meta over allegedly profiting from scam advertisements|||密西根州起訴 Meta，指控其從詐騙廣告中獲利
+2026-12-15T21:32:34+00:00|||SENT|||60a3577994067ba700205496e39cfd74|||META|||Meta’s $16 Billion Tax Bill Gets Pored Over in Federal Court|||Meta 的 $16 Billion 稅單在聯邦法院受審查
+2026-12-15T21:32:37+00:00|||PASS|||f060f1cb16e04a75e5a7dc543bb55fb0|||AAPL|||Apple Has $137 Billion It Doesn’t Need
+2026-12-15T21:33:39+00:00|||PASS|||e51958441425ff837dd4f07d68659e17|||CRWV|||Opinion: Neoclouds “Are Going to Default Next Year,” per Ed Elson. CoreWeave’s Shareholders Stand Behind Its Bondholders
+2026-12-15T21:33:41+00:00|||PASS|||3e279c62f5e06f33019bf5177317fcf0|||NBIS|||Nebius Lost 60% in Three Months. Its $45 Billion 2027 Plan Has to Get Funded First
+2026-12-15T21:34:20+00:00|||PASS|||8f473975252db1ea33826db33cab13b4|||SPCX|||SpaceX targets Dec. 20 Starship launch in bid for full rocket recovery (SPCX)
+2026-12-15T21:34:22+00:00|||PASS|||7806797a46a6437a1362d4605b9462d6|||RKLB|||FCC Approves Rocket Lab’s Acquisition of Iridium Communications
+2026-12-15T21:34:29+00:00|||PASS|||ab08115c8efb3a3f899cfc90d2efba7e|||IRDM|||FCC Approves Rocket Lab’s Acquisition of Iridium Communications
+2026-12-15T21:35:19+00:00|||SENT|||234d009055a10c8a259e66d311d80b02|||UNH|||UnitedHealth forecasts 2027 profit above estimates, revenue outlook falls short|||UnitedHealth 預測 2027 年獲利高於預期，營收展望低於預期

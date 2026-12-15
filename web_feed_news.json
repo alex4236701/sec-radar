@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-16T03:34:20+08:00",
+ "updated_at": "2026-12-16T05:35:19+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-d63574a0ff1f7b37",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "UNH",
+   "time": "2026-12-16 05:24",
+   "ts": "2026-12-16T05:35:19+08:00",
+   "direction": "留意",
+   "tag": "財報/財測更新",
+   "title_zh": "UnitedHealth 預測 2027 年獲利高於預期，營收展望低於預期",
+   "title_en": "UnitedHealth forecasts 2027 profit above estimates, revenue outlook falls short",
+   "summary": "• **【核心要點】**：UnitedHealth 公布 2027 年財測，獲利預測高於市場預期，但營收展望低於預期。標題未提及具體預測數字或預估區間。\n• **【財務影響】**：標題未提及金額或條款。獲利預測優於預期，對每股盈餘是正面訊號；營收展望偏弱，可能反映業務規模成長放緩，整體好壞參半。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGJKS0phQTZNblppbVI0T1VhVjJuYkJjNGJWazhnUDBqYU00X3JuQ19DMk8tQ25aeEFQM1hoTjR2R1ZWVUtDS0xQdUFFdEhQclU5d0NtS0lkdGNpZ0pIYjR5V3plb2x5clR2R1VHMWhzaHh4TV9BZnZ3cFJiQzVKMFRPZlFlMEczNlE3bVdZN2R2WUZQc0IzYUg2THNhbFFRN2ozelI4UTFkcURHVWt3NEwwM1k4eUhRcDdMX2NFZWROb2JfMGFTMDlaNA?oc=5"
+  },
+  {
+   "id": "news-85fd93050b6bf845",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-16 04:56",
+   "ts": "2026-12-16T05:32:34+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Meta 的 $16 Billion 稅單在聯邦法院受審查",
+   "title_en": "Meta’s $16 Billion Tax Bill Gets Pored Over in Federal Court",
+   "summary": "• **【核心要點】**：Meta 一筆 $16 billion 的稅務爭議正在聯邦法院審理，法院正逐項檢視這張稅單。標題沒有說明爭議的原因，也沒有提到判決時程。\n• **【財務影響】**：若最終敗訴，Meta 可能得補繳最高 $16 billion 的稅款，屬於一次性的現金支出與費用。以 Meta 的規模來看可以承受，但標題未提及判決時程或條款。",
+   "source_name": "Bloomberg Tax",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHg0dU96WTdhUGpiT245SGlXX2FacGNIQ21LVDRlYnFkbDlLc05lRGZhNlpaZE1SdmNja1lBUk1vV2gyRVpmUWYzRXJaRHk4NlYzZXZWOVpxMTlaOGRndGx6S1k2eTNZeHlVTXZQZVB1MURvTXBhVkdWWHdHbGdENC1Pd3ZHSnZYVnBHU1EycjlrZDAzX3RGUjVKbGt4VXVYTGsxd2tTTzA1STFQZ0ZvWQ?oc=5"
+  },
+  {
+   "id": "news-1473d5916e6a3ead",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-16 05:29",
+   "ts": "2026-12-16T05:32:25+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "密西根州起訴 Meta，指控其從詐騙廣告中獲利",
+   "title_en": "Michigan sues Meta over allegedly profiting from scam advertisements",
+   "summary": "• **【核心要點】**：密西根州政府對 Meta 提起訴訟，指控公司從平台上的詐騙廣告中獲利。這是州政府層級的正式法律行動，Meta 是被告。\n• **【財務影響】**：標題未提及金額或條款。以 Meta 的規模，單一州訴訟的罰款可能有限，但若更多州跟進或衍生監管壓力，廣告審核成本與法律風險可能上升。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFJjTFdyOWc2eVB1WWF6Vjk0MDU1TEg3ZTBKaTRaV3FDY1NFaEF6b0V5YjVhOHlWRTRqYmFZOGJBU3lJUmRDakM5T2U5QktBT0JZX0UtV01IMFpuX0otMHpPcjc4YUNJcEtyeVZ1RmJabm9UYVZfNVJSWkNQTzMxNUxzVGN2SkZ2eE1kc05QM09yd0d5ZDJQZzhjVnVTQ0RXTllVM0l1c2VOR3VQUUhhZXh2cFpyZmZfUW9lcDNVVQ?oc=5"
+  },
   {
    "id": "news-92cb57c25da1a362",
    "kind": "news",
