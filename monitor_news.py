@@ -1552,24 +1552,6 @@ def send_run_summary(stats, total, is_alert, ai_alert=False):
         }]
     }
     ok = post_to_discord(payload)
-    if ok:
-        clean_tag = cfg["label"].split(" ", 1)[-1].strip()
-        uid = hashlib.md5(f"{ticker}|{news_url or title}".encode("utf-8")).hexdigest()[:16]
-        append_web_feed_news({
-            "id": f"news-{uid}",
-            "kind": "news",
-            "tier": "alert",
-            "ticker": ticker,
-            "time": pub_date_str or now_tw_str,
-            "ts": now_tw_dt.isoformat(timespec="seconds"),
-            "direction": word,
-            "tag": clean_tag,
-            "title_zh": (title_zh or "").strip() or title[:200],
-            "title_en": (title or "").strip()[:240],
-            "summary": (summary or "").strip()[:1000],
-            "source_name": (source_name or "").strip()[:100],
-            "url": (news_url or "").strip(),
-        })
     return ok
 
 
