@@ -1,7 +1,3 @@
-2026-12-09T16:45:44+00:00|||PASS|||652581aeb29d2246fd85c66b0312ce2a|||3||||||Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI|||Spotify 將裁員 5%，因 AI 衝擊音樂串流產業轉型
-2026-12-09T16:45:44+00:00|||PASS|||cc2e661edd4b5ce63d7e567fab0ed804|||1-2||||||The Signs That It's Time to Dump the Office Diva, Aaron Rodgers-style|||
-2026-12-09T16:45:44+00:00|||PASS|||7d937b152c65ac49d1b5f6debe1e072b|||3|||TSLA|||See How Musk Could Hit His $1 Trillion Tesla Pay Target|||解析馬斯克如何達成特斯拉 1 兆美元薪酬目標
-2026-12-09T16:45:44+00:00|||SENT|||65f960ccc5675038a384b0a07eb0a903|||4|||NVDA|||Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China|||Megaspeed否認授權中國主管將輝達晶片轉運至中國
 2026-12-09T17:45:29+00:00|||PASS|||f199730e796276f42b552db8dba26c2e|||3||||||Home sales fell in November to their lowest level in 16 years and their second-lowest since the 1990s, a sign that an already stagnant housing market is weakening further|||11月房屋銷售降至16年來最低，房市進一步轉弱
 2026-12-09T17:45:29+00:00|||PASS|||bbea978cd1a3d9ce5df616e01018bf58|||3|||AMZN|||Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them|||亞馬遜新AI策略：開放權重模型加上專為運行它們設計的晶片
 2026-12-09T17:45:29+00:00|||PASS|||2d3641a4fa163c5f21ea90188e77660a|||3||||||Apollo Elevates John Zito in CEO Succession Plan|||阿波羅提拔約翰·齊托，納入執行長接班計畫
@@ -788,3 +784,12 @@
 2026-12-16T15:45:41+00:00|||PASS|||57e1f5c72b54195cc6fa8bdfda91aed9|||1-2||||||Euro Struggles as Markets Expect Limited ECB Rate Rises|||
 2026-12-16T15:45:41+00:00|||PASS|||ad747eb2dd3f2f843d25c31a4eac1122|||3||||||U.S., Europe Falter as Asia Prospers, Business Surveys Show|||企業調查：美歐經濟動能轉弱，亞洲受AI投資支撐
 2026-12-16T15:45:41+00:00|||DUP|||4483371bf6ae7da5e25cb15e8fab12d2|||3|||LLY|||Eli Lilly's GLP-1 Pill Receives Approval to Treat Type 2 Diabetes in Europe|||禮來GLP-1口服藥獲歐洲核准治療第二型糖尿病
+2026-12-16T16:45:36+00:00|||JUNK|||71008ef93602d332f4b730b306b85ed6|||||||||Stock Market Today: Nasdaq Gives Up Gains|||
+2026-12-16T16:45:36+00:00|||JUNK|||ab154577c126e8651a93b9cff0203691|||||||||U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall|||
+2026-12-16T16:45:36+00:00|||JUNK|||bfcf587cf779740b5c3f88e7fa88be67|||||||||U.S. Crude Oil Stockpiles Post Weekly Decline|||
+2026-12-16T16:45:36+00:00|||PASS|||9b05d8bb1ef591a009de4fccb685b5d3|||3||||||U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War|||美國特使稱戰俘交換是烏克蘭和談進展的跡象
+2026-12-16T16:45:36+00:00|||DUP|||ba48f6c1643aed5d9f04bb3af3bb4d73|||4|||MU,AAPL|||Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips|||蘋果與美光宣布數十億美元記憶體晶片合約
+2026-12-16T16:45:36+00:00|||PASS|||7d5188b1c8d795670f1be99e714212ed|||1-2||||||Workers with Bodycams Are Training AI to Do Their Jobs|||
+2026-12-16T16:45:36+00:00|||PASS|||5cf1725712b6aa915b23af11fe94ed47|||3||||||U.S. Retail Sales Gains Masked by Cheaper Gas in November|||11月美國零售銷售持平，汽油價格下跌掩蓋成長
+2026-12-16T16:45:36+00:00|||PASS|||cb788820f58cd9d12531dc8070bf9fe5|||1-2||||||A 500-Acre Napa Valley Estate Co-Owned by Chef Thomas Keller Asks $39 Million|||
+2026-12-16T16:45:36+00:00|||PASS|||35b5c8889510158985bec869b38122ba|||3||||||Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe|||沃爾特與TWG Global洽談和解刑事調查
