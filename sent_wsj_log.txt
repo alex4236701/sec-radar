@@ -1,13 +1,3 @@
-2026-12-09T10:45:27+00:00|||JUNK|||6a8e8a8e0c9a061e77f098eadaaf43d0|||||||||Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision|||
-2026-12-09T10:45:27+00:00|||PASS|||e2575c9f522249e8932fd78efa2e83df|||1-2||||||Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues|||
-2026-12-09T10:45:27+00:00|||PASS|||b4d1c59ccef9c7865c80b6290c349284|||1-2||||||Euro Could Strengthen After Fed Rate Decision|||
-2026-12-09T10:45:27+00:00|||PASS|||6d978a17e18551e2c6300c42628b8330|||3||||||Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports|||油價小幅波動，波斯灣航運風險與出口韌性並存
-2026-12-09T10:45:27+00:00|||PASS|||58dd353c8fcbf5492cdcf2ee7225fefd|||3||||||Melrose Industries Gets $11.44 Billion Takeover Offer From Advent|||Melrose 工業獲 Advent 領軍財團 114.4 億美元收購要約
-2026-12-09T10:45:27+00:00|||PASS|||b9d100fdfabaa8bbdbcc569e9394fcd4|||3||||||China's Economic Activity Remained Subdued in November|||中國 11 月經濟活動依舊疲弱
-2026-12-09T10:45:27+00:00|||DUP|||a202f19d5c71c98be9e76772c47cc04a|||3|||AAPL|||Apple Challenges EU's $2 Billion Antitrust Fine|||蘋果就歐盟 20 億美元反壟斷罰款提出上訴
-2026-12-09T10:45:27+00:00|||PASS|||2327d21aaa67043f374aec64766a83b5|||1-2||||||Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal|||
-2026-12-09T10:45:27+00:00|||PASS|||8cbbccb0fbb3be2e85e378eb2f78346d|||1-2||||||Spare Tires Are Disappearing From Cars. Too Bad Drivers Don't Know It.|||
-2026-12-09T10:45:27+00:00|||PASS|||5031de7e7976959b8fa961eb54c7755a|||1-2||||||SEB Appoints Jonas Ahlstrom as CEO|||
 2026-12-09T11:45:31+00:00|||PASS|||1e4655fe96678862057098dd1e3e58cf|||3||||||TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs|||TUI調高獲利展望，股價大漲，儘管燃油成本上升
 2026-12-09T11:45:31+00:00|||PASS|||f909f0a2da64f108eede2aab3f76d31d|||1-2||||||An Invasive Weed Is Choking Lake Austin and Costing Homeowners Thousands|||
 2026-12-09T11:45:31+00:00|||PASS|||b75dce3b9e2b0fd26cba360cedcdf0be|||3|||ORCL|||How Oracle's Leadership Triumvirate Shares Power|||甲骨文三位高層如何分掌權力
@@ -790,3 +780,16 @@
 2026-12-16T09:45:32+00:00|||PASS|||dc21ed73949876581af38d9abd10bb7e|||3||||||Sweden's Riksbank Holds Key Rate, Keeps 2027 Hike in Play|||瑞典央行按兵不動，不排除 2027 年升息
 2026-12-16T09:45:32+00:00|||DUP|||ca01020d7f65acc71f27f187240c44f0|||4|||TSM|||TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus|||台積電選定德州，興建 226 億美元晶片廠區
 2026-12-16T09:45:32+00:00|||PASS|||e997b234a37a2d4f11c515ecc1a55447|||3||||||Europe Falters as Asia Prospers, Business Surveys Show|||商業調查顯示歐洲轉弱、亞洲受 AI 投資支撐
+2026-12-16T10:45:36+00:00|||JUNK|||1aa1de1bce269d098f7dd7944728210a|||||||||Euro Falls Sharply on Stronger Dollar, Softer Eurozone PMI Data|||
+2026-12-16T10:45:36+00:00|||JUNK|||544c0acf6bcfe600e4f73cbf51c6a77e|||||||||Stock Market Today: Stock Futures Point to Positive Open After Dow Selloff|||
+2026-12-16T10:45:36+00:00|||JUNK|||bc75a7f47b8aec08b2624f200ef75a7e|||||||||U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data|||
+2026-12-16T10:45:36+00:00|||PASS|||dd83d9be690980781aef45e3f280ca56|||3||||||Canada's Antitrust Watchdog Eyes GFL Deal for Secure Waste|||加拿大反壟斷機構審查 GFL 收購 Secure Waste 一案
+2026-12-16T10:45:36+00:00|||PASS|||8592add3969c68c1a13e4883b854e148|||3||||||Volkswagen Pay Talks Fail, Increasing Risk of Strikes in January|||福斯勞資薪資談判破裂，一月恐有罷工風險
+2026-12-16T10:45:36+00:00|||PASS|||f430ecb10ac19b1552fb0373b854da73|||1-2||||||Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up.|||
+2026-12-16T10:45:36+00:00|||PASS|||87a22f676c8efcb394940f3918683bd7|||1-2||||||What Turns Americans Into Entrepreneurs|||
+2026-12-16T10:45:36+00:00|||PASS|||41d6e5c35a197eefe32e6f85824c0228|||1-2||||||Capital Account: The spirit of cooperation that drove the first Group of 20 summit in 2008 has since disintegrated|||
+2026-12-16T10:45:36+00:00|||PASS|||9652c1abc51d10f61b68f5a13f91d6ee|||1-2||||||Why some places are so good at pumping out entrepreneurs is key to understanding how to foster more of them—a group that has long been the lifeblood of the U.S. economy|||
+2026-12-16T10:45:36+00:00|||PASS|||022673a2ed225ca153c9b1bd8df27f4a|||1-2||||||Miami's G-20 Was Big on Glamour, Low on Cooperation|||
+2026-12-16T10:45:36+00:00|||PASS|||1bdc80ead30fbd83b32f5d066a3faa74|||1-2||||||Miami's Tallest Skyscraper Sends a 1,049-Foot Message About the City's Future|||
+2026-12-16T10:45:36+00:00|||PASS|||9a7a71e2e3f044546db286594fd63c86|||1-2||||||A Shortage of Radiologists Is Why You're Waiting So Long for Your Scan Results|||
+2026-12-16T10:45:36+00:00|||SENT|||60e6f82d3ca7ee32f21b19e5674af2a0|||4||||||Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report|||報導稱帝國品牌董事會拒絕奧馳亞與日本菸草的初步收購提議，股價創近十年高點
