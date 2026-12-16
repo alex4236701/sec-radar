@@ -1502,3 +1502,5 @@
 2026-12-16T04:32:10+00:00|||SENT|||8c423d3a5a9d66a7dda90bf5cb20b03f|||NVDA|||Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings|||獨家｜紐約州檢察長就黃仁勳的私人事務及與 Megaspeed 的往來調查 Nvidia
 2026-12-16T04:32:20+00:00|||PASS|||b7ac84b278105ff0caf0fb96e25be157|||TSM|||TSMC picks Texas site for US$22.6 billion chip campus
 2026-12-16T04:33:11+00:00|||PASS|||e7678e234a67f35e36ea9544be8d6c4f|||ORCL|||Oracle Holders Pay “About the Same Multiple” for 30% Growth Instead of 3%, per Tyler Radke. Time to Buy?
+2026-12-16T05:32:11+00:00|||PASS|||be4151403029415891887c48ca6169d9|||TSM|||TSMC affirms equal hiring policy amid gender bias lawsuit
+2026-12-16T05:33:22+00:00|||PASS|||faebf5a2e2f374c982b37b2128c8fb2a|||NET|||An $8.6 Billion Reason to Buy Cloudflare Stock Now
