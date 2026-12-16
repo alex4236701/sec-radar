@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-16|||2026-10-21T13:41:10+00:00
-2026-12-02T15:30:53+00:00|||PASS|||78e2eef19932dbc1945f129b92ac80f1|||GOOGL|||Democrats call for probe into Google AI amid plans to remove search for schools | Morning in America
-2026-12-02T15:31:44+00:00|||PASS|||dad328dcbbe8168845b5e72fac9869c7|||ECL|||Ecolab co-coo Darrell Brown sells $5.36 million in stock
-2026-12-02T15:32:29+00:00|||PASS|||c2ccfbfb68e98d4b62e4885b981e5ab8|||TSLA|||Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote
-2026-12-02T15:32:31+00:00|||PASS|||1f35962013f5d70855cd1a3e55e1ed0b|||NVDA|||Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
-2026-12-02T15:32:33+00:00|||PASS|||1b3dcb80b44ec2f90d6ed798d4f17caf|||NVDA|||Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal
-2026-12-02T15:33:12+00:00|||PASS|||46b96232b665950f73166b94c7d080b4|||CRDO|||Credo Technology tumbles after offering up Q2 results, outlook (CRDO:NASDAQ)
-2026-12-02T15:33:34+00:00|||PASS|||5c46c8e981e5c86305e02d1d66deedb8|||HPE|||HPE Unveils New Partner Incentives, Bonuses At HPE Discover Barcelona
-2026-12-02T15:33:57+00:00|||PASS|||371ad613aaf1b4e4c82d2db6259e351e|||ZS|||CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal
-2026-12-02T15:34:22+00:00|||PASS|||62f2858fc3731dab997042e19b5367ab|||SPCX|||Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote
-2026-12-02T15:34:24+00:00|||PASS|||3845ed30df8db5e4993717326b182039|||SPCX|||Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans
 2026-12-02T16:30:50+00:00|||SENT|||a44c48535664404896dd62671ebb1aba|||GOOGL|||Google to invest $17 billion in new data center campus in Georgia|||Google 將投資 $17 billion 於喬治亞州新資料中心園區
 2026-12-02T16:32:11+00:00|||PASS|||c42e9a81de67649c4c1aa00d28f33ebb|||MSFT|||Microsoft’s November Outage Carries a $500 Million Price Tag
 2026-12-02T16:32:15+00:00|||PASS|||a479f6b6e4d4ffc87685f2b1f5de8960|||META|||Instagram bans ‘unlabeled realistic AI content’ from recommendations
@@ -1461,3 +1451,17 @@
 2026-12-16T14:32:15+00:00|||PASS|||5dc8646cf011221da4cfb88af2462bc4|||MSFT|||Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?
 2026-12-16T14:33:25+00:00|||PASS|||7aadff4cd3a636a46fb39106e4abe641|||ORCL|||Oracle’s $42 billion AI boost: Here’s what our AI models see in beaten-down tech
 2026-12-16T14:35:27+00:00|||PASS|||5f014f732034d37d58d3afcce7b19e22|||APP|||AppLovin offers about $1.5 billion for French adtech firm Criteo
+2026-12-16T15:30:54+00:00|||PASS|||bf0b940ebfb69af4ba7af7e28f627c6f|||GOOGL|||Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble
+2026-12-16T15:30:54+00:00|||PASS|||80c6c0cfb0ffd198253bbf3f8f3b6fd1|||GOOGL|||Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?
+2026-12-16T15:31:02+00:00|||SENT|||324253d6fa7f9722d49c7151e1682b14|||MU|||Micron to Invest More Than $1 Billion in Virginia Expansion Under Apple Deal|||Micron 將在 Apple 協議下，於維吉尼亞州擴產投資超過 $1 Billion
+2026-12-16T15:32:01+00:00|||PASS|||0cb5f9168ff9f28b80b837b680ecd56c|||ECL|||Erste Group upgrades Ecolab stock rating on positive medium-term outlook
+2026-12-16T15:32:07+00:00|||PASS|||775b61af4470ba5d787ee166d2d543f2|||AMZN|||How Amazon makes speedy deliveries at the busiest time of year
+2026-12-16T15:32:11+00:00|||PASS|||0988ffc545f462b7fa94af400848b4e0|||AAPL|||Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble
+2026-12-16T15:32:12+00:00|||PASS|||33c9082c6787662c1b6d1102efe83c41|||AAPL|||Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?
+2026-12-16T15:32:13+00:00|||PASS|||be8b701e98a8d104e4978da129f7d48e|||AAPL|||Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure
+2026-12-16T15:32:34+00:00|||PASS|||c501548fa055ea6876b8e148d9e5fe29|||STX|||Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
+2026-12-16T15:33:00+00:00|||PASS|||89abb140d4ee60c9c1b41a2f06e806a4|||LITE|||11 Big Funds Bought Lumentum Last Quarter. It’s Down 41% Since. Time to Buy?
+2026-12-16T15:34:05+00:00|||PASS|||7fbd93f984c9757475575737fa3b2d9e|||RKLB|||Rocket Lab’s $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle
+2026-12-16T15:34:13+00:00|||PASS|||ebf4d75bea3732dc40a424a80c32d756|||IRDM|||Rocket Lab’s $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle
+2026-12-16T15:35:02+00:00|||SENT|||bf7274c0008cdd434a6bb7cb01d88370|||LLY|||Lilly Retracts Errant Release Announcing Foundayo’s EU Approval|||Lilly 撤回誤發的 Foundayo 獲歐盟核准新聞稿
+2026-12-16T15:35:26+00:00|||PASS|||943880d2be1f3bbcc3974c189e563164|||APP|||CRTO Stock Hits Over 16-Month High After AppLovin Makes $1.5B Takeover Offer

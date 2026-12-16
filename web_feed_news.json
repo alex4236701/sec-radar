@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-16T22:30:54+08:00",
+ "updated_at": "2026-12-16T23:35:03+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-f1c5776cb611be7e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "LLY",
+   "time": "2026-12-16 22:47",
+   "ts": "2026-12-16T23:35:02+08:00",
+   "direction": "利空",
+   "tag": "產品/技術發表",
+   "title_zh": "Lilly 撤回誤發的 Foundayo 獲歐盟核准新聞稿",
+   "title_en": "Lilly Retracts Errant Release Announcing Foundayo’s EU Approval",
+   "summary": "• **【核心要點】**：Lilly 撤回先前宣布 Foundayo 獲歐盟核准的新聞稿，稱該稿為誤發，先前推播的歐盟核准消息因此不能當作定論。\n• **【財務影響】**：標題未提及金額或條款，也沒說明實際核准狀態；若歐盟其實尚未核准，Foundayo 在歐洲的上市時程可能比先前預期延後。",
+   "source_name": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN3pGbHFBa0JJWTZ2Ni1BeEpqRFU3RExrQTkzOXk0Yk4yNkN1dG4yZk44aXo2MWNURS1pYlFjVDk1enVqeldBMnNDQkZpRlltaDFzVUM2T25FcENlVjdGY1Y2TDNySGFpVVZvYVFjbTBSd1pFNmRVVzd6MUxyWHpKVXJKMWVHXy1OZDJ6WWc5b3FDU0Zrd1BDam1Id3Zra2FDWkIxN3QwSXJjWVdNaWtTcklpOGc?oc=5"
+  },
+  {
+   "id": "news-53380e507989d715",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MU",
+   "time": "2026-12-16 22:59",
+   "ts": "2026-12-16T23:31:02+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Micron 將在 Apple 協議下，於維吉尼亞州擴產投資超過 $1 Billion",
+   "title_en": "Micron to Invest More Than $1 Billion in Virginia Expansion Under Apple Deal",
+   "summary": "• **【核心要點】**：WSJ 報導美光在與 Apple 的協議下，會在維吉尼亞州擴廠，投資金額超過 $1 billion，這是先前 Apple 美國製記憶體晶片協議的新增細節。\n• **【財務影響】**：這筆是美光要付出的資本支出，不是營收，短期會增加現金支出。相對美光整體資本支出規模占比有限，標題未提及時程與其他條款。",
+   "source_name": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeURkdlZjUkNwSURpMW1rMnk0V3ZKMFRmT000ZmNpT3BMTTFmTk9sdzFnVDIyU0VNcGUtajc4bm9DMGtvd3dmaG00dkhlODA5bEZRUG13TXNPRE9Ed1NvV3YxemxXV3hVMmsxSjJGMmlSQkg4eWptMWZMOUx5M0tvT0FOZUl4X2MxZjFMRnQxa2t0VXpnZHdyUVEtZVB5Q0dqUzRHVy1EeU9uR1pjWEE?oc=5"
+  },
   {
    "id": "news-f0ad3f9316fe7016",
    "kind": "news",
