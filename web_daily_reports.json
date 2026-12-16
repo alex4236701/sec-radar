@@ -1,6 +1,41 @@
 {
- "updated_at": "2026-12-16T08:32:12+08:00",
+ "updated_at": "2026-12-16T21:31:28+08:00",
  "items": [
+  {
+   "id": "news-20261216-2130",
+   "kind": "news",
+   "slot": "晚盤",
+   "title": "📰 26/12/16 晚盤新聞雷達日報",
+   "range": "12/16 08:30 至 12/16 21:30",
+   "time": "2026-12-16 21:30",
+   "ts": "2026-12-16T21:30:44+08:00",
+   "used": "Claude claude-sonnet-5-5",
+   "tickers": [
+    "AMKR",
+    "GEV",
+    "LLY",
+    "NVDA",
+    "RKLB",
+    "SPCX",
+    "TSM",
+    "UNH"
+   ],
+   "item_count": 13,
+   "body": "### ⚡ 一、30 秒總覽\n\n本時段持股有 2 則新聞、觀察名單有 8 則新聞、華爾街日報有 3 則大事。\n\n- 🟢 GEV 股息加倍並由執行長兼任董事長，現金回饋股東的力道升高。\n- 🟡 AMKR 說明亞利桑那 120 億美元專案的花費高峰在 2028～2029 年，短期是資本支出壓力，長期綁著 AI 封裝需求。\n- 🔴 輝達（NVDA）同時有紐約州調查、中國軍方採購兩個風險新聞，另有歐盟法院的利多判決。\n\n---\n\n### ★ 二、你的持股新聞（優先檢視）\n\n🟢 **GEV（GE Vernova，★ 持股）｜季股息加倍至 1 美元，執行長 Strazik 將兼任董事長**（新聞）\n> 季股息由 0.50 美元調高到 1.00 美元，2027 年 1 月 1 日起 Strazik 兼任董事長。\n\n- 發生什麼事：GE Vernova（電力設備與能源設備大廠）宣布把季股息加倍。同一天公告董事會領導架構調整，由執行長兼任董事長。\n\n- 關鍵細節：\n  - 季股息 1.00 美元，原為 0.50 美元，2027 年 2 月 9 日發放，登記日為 1 月 12 日。\n  - 2027 年 1 月 1 日起，執行長 Scott Strazik 兼任董事長，接替 Steve Angel；Angel 改任首席獨立董事。\n  - 這次加碼之前，10 月已把庫藏股授權上調至 200 億美元。\n  - 公司第四季初現金約 170 億美元，季內流通股數減少逾 2%。\n\n- 影響判讀：偏利多。股息加倍加上大額買回股票，代表管理層對未來現金流有信心。不過董事長與執行長由同一人擔任，有些投資人會在意公司治理的制衡，這點要留意。\n\n[原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=GE+Vernova+Doubles+Dividend+and+Appoints+CEO+Scott+Strazik+Chair+of+the+Board>)\n\n🟡 **AMKR（Amkor Technology 艾克爾科技，★ 持股）｜亞利桑那 120 億美元專案，支出高峰落在 2028～2029 年**（新聞）\n> 兩階段 120 億美元的美國先進封裝廠，花費高峰在 2028、2029 年。\n\n- 發生什麼事：Amkor（全球大型半導體封裝測試公司）執行長 Kevin Engel 在摩根士丹利半導體會議上談到亞利桑那擴廠的花費節奏。\n\n- 關鍵細節：\n  - 高峰時，第一座廠大致完工並裝機，第二座廠在興建中；第一座廠預計 2028 年開始生產。\n  - 公司今年稍早發行略高於 10 億美元的零利率可轉換公司債，第三季底流動性超過 30 億美元。\n  - Engel 表示，台積電（TSMC）在美國的擴張幫忙建立了需求與政府支持的基礎。\n  - 美國建廠與人力成本較高，但客戶理解在地封裝需要溢價才能獲利。\n\n- 影響判讀：影響待觀察，偏中性。需求面有台積電美國擴產和客戶分散供應鏈的支撐；但未來幾年資本支出重，要看獲利與現金流能否跟上。\n\n[原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=Amkor+Technology+Expects+%2412+Billion+Arizona+Project+Spending+to+Peak+in+2028%E2%80%932029>)\n\n---\n\n### 👀 三、觀察名單新聞\n\n🔴 **NVDA（輝達 Nvidia）｜紐約州檢察長調查董事會是否知情黃仁勳私事與 Megaspeed 往來**（新聞）\n> 紐約州檢察長已發出傳票，調查範圍涉及董事會監督。\n\n- 重點拆解：據報導，紐約州檢察長 Letitia James 上個月向輝達發出傳票，要了解董事與高層對黃仁勳的婚外情及客戶往來知道多少。Megaspeed 是新加坡公司，黃仁勳 11 月承認與 Megaspeed 一名中國籍高階主管 Alice Huang 有婚外情。這是此事爆發以來，第二個已知由州政府主導的重大調查。目前看是治理與出口合規風險，後續要看輝達下一份季報揭露的調查範圍有沒有擴大。\n\n[原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=Exclusive+%7C+New+York+Attorney+General+Probes+Nvidia+Over+Huang%E2%80%99s+Affairs%2C+Megaspeed+Dealings>)\n\n🟡 **NVDA（輝達 Nvidia）｜中國軍方不顧美國禁令訂購 Nvidia AI 晶片**（新聞、華爾街日報）\n> 華爾街日報兩則報導都指向中國軍方對輝達晶片需求很大。\n\n- 重點拆解：標題顯示中國軍方訂購輝達 AI 晶片，用於機器人與無人機，且是在美國禁令之下。標題未提供細節，數量與金額不明。這會增加輝達被美國政府追查出口管制的壓力，也與上一則的州政府調查形成疊加的政策風險。\n\n[原文1](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=China%E2%80%99s+Military+Orders+Nvidia+AI+Chips+for+Robots+and+Drones+Despite+U.S.+Bans>) [原文2](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=The+Chinese+Military+Has+Developed+an+Insatiable+Appetite+for+Nvidia+Chips>)\n\n🟢 **NVDA（輝達 Nvidia）｜歐盟法院在反壟斷審查 AI 新創案中支持輝達**（新聞）\n> 標題顯示歐盟法院站在輝達這一邊。\n\n- 重點拆解：標題只說歐盟法院在輝達對抗歐盟反壟斷審查某家 AI 新創一案中支持輝達，標題未提供細節，判決內容與後續影響不明。方向上對輝達偏利多，可抵銷部分監管壓力。\n\n[原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=EU+court+backs+Nvidia+in+fight+against+EU+antitrust+scrutiny+of+AI+startup>)\n\n🟢 **TSM（台積電 TSMC）｜在德州 Brazos 郡興建 226 億美元晶片廠**（新聞）\n> 德州州長 Abbott 宣布台積電新廠投資 226 億美元。\n\n- 重點拆解：路透報導，德州州長 Abbott 表示台積電選定 Brazos 郡興建新的半導體製造園區，投資額 226 億美元。該案有州政府獎勵，第一階段預計創造 2,099 個工作機會。對美國設備、封裝與供應鏈廠商是需求利多，持股 AMKR 也受惠於台積電美國擴產帶動的需求。\n\n[原文1](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=Abbott+Says+TSMC+to+Build+%2422.6+Billion+Chipmaking+Site+in+Texas>) [原文2](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=Amkor+Technology+Expects+%2412+Billion+Arizona+Project+Spending+to+Peak+in+2028%E2%80%932029>)\n\n🟢 **RKLB（Rocket Lab 火箭實驗室）｜取得 Viasat 5.91 億美元衛星合約**（新聞）\n> 為 Equatys 建造 160 顆衛星平台，合約 5.91 億美元。\n\n- 重點拆解：Rocket Lab 將為 Equatys 設計並製造 160 顆衛星平台（satellite bus）；Equatys 是 Viasat 與 Space42 成立的合資公司。Viasat 另有價值約 10 億美元的追加選擇權，但不一定會執行。屬於大額訂單，偏利多。\n\n[原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=Rocket+Lab+secures+%24591m+Viasat+contract+to+build+satellites+for+Equatys>)\n\n**其他**\n\n🔴 **SPCX（SpaceX）**｜民主黨法案擬暫停 SpaceX 聯邦資金，直到烏克蘭 Starlink 調查完成；標題未提供金額與細節 [原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=Dems%27+bill+would+pause+SpaceX%27s+federal+funding+until+Ukraine+Starlink+probes+are+complete>)\n\n🟢 **LLY（禮來 Eli Lilly）**｜歐盟執委會核准 Foundayo（orforglipron），為首款非胜肽、每日一次的 GLP-1 口服藥，適用成人體重管理與第二型糖尿病 [原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=European+Commission+approves+Lilly%27s+Foundayo+%28orforglipron%29%2C+the+first+non-peptide%2C+once-daily+GLP-1+pill+for+weight+management+and+type+2+diabetes+i>)\n\n🟡 **UNH（聯合健康 UnitedHealth）**｜12/16 宣布把藥品福利管理公司（PBM）獨立成 Optum Rx 旗下的單獨事業，並把專科藥局業務（含輸液照護）移到 Optum Health 部門；影響待觀察 [原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=UnitedHealth+to+restructure+pharmacy+benefit+manager+as+standalone+unit>)\n\n---\n\n### 🌐 四、華爾街日報大盤與產業\n\n🔴 **中國軍方對輝達晶片需求極其旺盛** [原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=The+Chinese+Military+Has+Developed+an+Insatiable+Appetite+for+Nvidia+Chips>)\n- 重點：華爾街日報報導中國軍方對輝達晶片需求很大，標題未提供細節。\n- 影響：NVDA 面臨出口管制與政治壓力；中國 AI 供應鏈相關公司也可能受牽動。\n\n🟢 **亞馬遜 AWS 與意法半導體擴大數十億美元 AI 資料中心供應協議** [原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=AWS%2C+STMicroelectronics+Expand+Multibillion-Dollar+Supply+Deal+for+AI+Data+Centers>)\n- 重點：AWS（亞馬遜雲端）與意法半導體（STMicroelectronics，歐洲晶片大廠）擴大供應協議，金額達數十億美元，標題未提供細節。\n- 影響：AI 資料中心的晶片與電源相關供應鏈需求延續，對相關半導體族群偏正面。\n\n🟡 **帝國品牌股價因奧馳亞收購報導創近十年高點** [原文](<https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=Imperial+Brands+Shares+Hit+Multiyear+Highs+on+Altria+Bid+Rejection+Report>)\n- 重點：報導稱帝國品牌（Imperial Brands，英國菸草商）董事會拒絕奧馳亞（Altria）與日本菸草的初步收購提議，股價創近十年高點。\n- 影響：與你的持股無直接關係，屬於菸草業整併的觀察訊號。"
+  },
+  {
+   "id": "sec-20261216-2130",
+   "kind": "sec",
+   "slot": "晚盤",
+   "title": "📄 26/12/16 晚盤 SEC 雷達日報",
+   "range": "12/16 08:30 至 12/16 21:30",
+   "time": "2026-12-16 21:30",
+   "ts": "2026-12-16T21:30:44+08:00",
+   "used": "",
+   "tickers": [],
+   "item_count": 0,
+   "body": "本時段（12/16 08:30 至 12/16 21:30）雷達沒有新推播。"
+  },
   {
    "id": "news-20261216-0830",
    "kind": "news",
