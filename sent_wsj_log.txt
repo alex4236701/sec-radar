@@ -1,14 +1,3 @@
-2026-12-09T19:45:33+00:00|||JUNK|||0211c5de394c2a39579462121c68549e|||||||||Opinion | What's Coming for Howard Lutnick|||
-2026-12-09T19:45:33+00:00|||JUNK|||911cb04712481d1273a6d197e67d7669|||||||||Dollar Rises on Fed Hike|||
-2026-12-09T19:45:33+00:00|||PASS|||fd8c0ca8822e7de6adf4a0cc3c235292|||1-2||||||Canada's Big Banks Set to Round Out Strong Year|||
-2026-12-09T19:45:33+00:00|||PASS|||cf583987d66cb5e813fc6e5da48a8d4f|||1-2||||||PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn't Work|||
-2026-12-09T19:45:33+00:00|||PASS|||d9dc54f3a6ca7c2cae41c3fa5a6ec2c5|||3||||||Bank of Canada Signals Wait-and-See Approach to Rate Policy|||加拿大央行對利率政策採觀望態度
-2026-12-09T19:45:33+00:00|||PASS|||5baa7a5e906ada7ef4638d7ca524123d|||1-2||||||Supreme Court Airs Concerns About Trump's Most Aggressive Deportations|||
-2026-12-09T19:45:33+00:00|||PASS|||4bee98ce340c3bec5ac15eba67f1459a|||1-2||||||FBI Director Patel Makes Unannounced Trip to Russia|||
-2026-12-09T19:45:33+00:00|||SENT|||4c768a718306c7beab263e1aa559e4f7|||4|||META|||Meta Faces U.K. Antitrust Scrutiny Over AI Agents|||Meta因AI代理人遭英國反壟斷機構調查
-2026-12-09T19:45:33+00:00|||SENT|||39626e95cce4ad4ed28e6ab9224e9fcf|||5||||||The Fed raised interest rates by a quarter point, ignoring an appeal from Trump to cut rates instead|||聯準會升息一碼，無視川普降息要求，並預告明年利率更高
-2026-12-09T19:45:33+00:00|||SENT|||067be75915365ea19836c1a41d8aef9c|||5||||||Fed Hikes Rates Again and Signals More Increases Are Likely|||聯準會再度升息，暗示未來還會繼續升
-2026-12-09T19:45:33+00:00|||SENT|||918decf847db9f8b4b47db320b9daeb8|||4||||||Stocks Slide After Fed Statement|||聯準會聲明後股市下滑
 2026-12-09T20:45:31+00:00|||JUNK|||0fd9d86161c893c3e0007e680baf64fd|||||||||Crude Oil Settles Lower Following EIA Report|||
 2026-12-09T20:45:31+00:00|||PASS|||37b4c8c9824ae55858016915e4afb445|||1-2||||||AI Boost Puts Singapore Economy on Track for Best Performance in Years|||
 2026-12-09T20:45:31+00:00|||PASS|||c495e93550b05c5d14d9b92b6c65dd53|||1-2||||||Warren Buffett's Advice for Living a Financially Savvy Life|||
@@ -797,3 +786,8 @@
 2026-12-16T18:45:35+00:00|||PASS|||a1d877ac79e3a438bf3fe34ef4b07c8c|||3||||||Giorgio Armani Sells 15% Stake to L'Oreal, EssilorLuxottica, Heirs Following Designer's Death Last Year|||亞曼尼出售15%股權給萊雅、依視路陸遜梯卡與繼承人
 2026-12-16T18:45:35+00:00|||PASS|||3bbfc25551286021e829ee77e33ec89f|||1-2||||||Democrats Prepare to Target Trump's Personal Lawyer, Boris Epshteyn|||
 2026-12-16T18:45:35+00:00|||SENT|||cef1f1820d352b20576f1b171a20a9f7|||4||||||The Dollar Is On an AI-Fueled Bull Run|||美元受AI熱潮推升，創近兩年新高，稱為「晶片美元」
+2026-12-16T19:45:31+00:00|||JUNK|||7ed248c4526597a6d415f74d36c418b4|||||||||Opinion | Europe's New Liability Regime Is a Threat to Americans|||
+2026-12-16T19:45:31+00:00|||JUNK|||9d2a63ff5378343e8f9b7a5bab587c66|||||||||Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up|||
+2026-12-16T19:45:31+00:00|||JUNK|||c45bd96e072e03d69e15594d18b9291e|||||||||U.S. Stocks Rise as Tech Bounces Back|||
+2026-12-16T19:45:31+00:00|||PASS|||f277125ccea54c3c9337133e2e963432|||1-2||||||Exoskeletons and Robotic Caregivers: Inside Japan's Bet on Age Tech|||
+2026-12-16T19:45:31+00:00|||SENT|||d1d9abbbcef2d70ce3182f6d6b0724bb|||4|||GOOGL|||Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement|||Google同意支付10億美元和解FTC，限制兒童使用AI功能
