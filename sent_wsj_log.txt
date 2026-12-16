@@ -1,14 +1,3 @@
-2026-12-09T11:45:31+00:00|||PASS|||1e4655fe96678862057098dd1e3e58cf|||3||||||TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs|||TUI調高獲利展望，股價大漲，儘管燃油成本上升
-2026-12-09T11:45:31+00:00|||PASS|||f909f0a2da64f108eede2aab3f76d31d|||1-2||||||An Invasive Weed Is Choking Lake Austin and Costing Homeowners Thousands|||
-2026-12-09T11:45:31+00:00|||PASS|||b75dce3b9e2b0fd26cba360cedcdf0be|||3|||ORCL|||How Oracle's Leadership Triumvirate Shares Power|||甲骨文三位高層如何分掌權力
-2026-12-09T11:45:31+00:00|||PASS|||f11333c600f09687e1c671a67e7094bb|||3||||||Sterling Torn Between Fed, BOE Rate-Hike Bets|||英鎊在聯準會與英國央行升息預期之間拉扯
-2026-12-09T11:45:31+00:00|||PASS|||badaeb53e7b4af6bfb2ffb46a1419fdc|||1-2||||||This Successful Index Is Due for Another Run|||
-2026-12-09T11:45:31+00:00|||PASS|||6e8afcff91e71dba749f3470c68981e7|||1-2||||||Seeking Clues in the Projections of Central-Bank Officials|||
-2026-12-09T11:45:31+00:00|||DUP|||1a4f0e99b32f6492da5c9fda39eb7f93|||4||||||Trump Presses Fed to Lower Rates in Email to Board|||川普透過電子郵件向聯準會理事會施壓要求降息
-2026-12-09T11:45:31+00:00|||SENT|||e17ed841ffa64967b7ef050c21f18539|||4|||NVDA|||Stock Futures Slide With Nvidia Filing, Fed in Focus|||股指期貨下滑，市場聚焦輝達財報文件與聯準會決議
-2026-12-09T11:45:31+00:00|||SENT|||5a3189af5551c339299a73782261e950|||4||||||Elizabeth Warren's Next Target: AI Companies|||華倫將成為參議院銀行委員會主席，提出最完整的AI監管政策，矛頭指向AI公司
-2026-12-09T11:45:31+00:00|||SENT|||0e932a1dd88321acffda501a25d5b070|||4||||||Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse|||投資人拋售最熱門的AI股，賣壓持續擴大
-2026-12-09T11:45:31+00:00|||SENT|||a63ab23be35eca34083a76c44af010c9|||5||||||A top aide to President Trump emailed the Federal Reserve's board of governors with a message from the president calling for lower interest rates ahead of this week's policy meeting|||川普高層助理寄信給聯準會理事會，轉達總統要求降息的訊息，時間就在本週政策會議前
 2026-12-09T12:45:49+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
 2026-12-09T12:45:49+00:00|||PASS|||8e5b8c9044d69ac1e8544263880a1244|||1-2||||||AOC Makes Her Move. Who Will Be Next?|||
 2026-12-09T12:45:49+00:00|||PASS|||3668644fac3990731f82bbaf941e040a|||3|||ORCL|||Oracle's CEO on Its Big AI Bet: 'The Industry's in a Bit of an Arms Race'|||甲骨文執行長談AI大舉押注：產業正陷入軍備競賽
@@ -793,3 +782,8 @@
 2026-12-16T10:45:36+00:00|||PASS|||1bdc80ead30fbd83b32f5d066a3faa74|||1-2||||||Miami's Tallest Skyscraper Sends a 1,049-Foot Message About the City's Future|||
 2026-12-16T10:45:36+00:00|||PASS|||9a7a71e2e3f044546db286594fd63c86|||1-2||||||A Shortage of Radiologists Is Why You're Waiting So Long for Your Scan Results|||
 2026-12-16T10:45:36+00:00|||SENT|||60e6f82d3ca7ee32f21b19e5674af2a0|||4||||||Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report|||報導稱帝國品牌董事會拒絕奧馳亞與日本菸草的初步收購提議，股價創近十年高點
+2026-12-16T11:45:32+00:00|||DUP|||6267578f8cbdbb4641f15dabc2954033|||3|||NVDA|||China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans|||中國軍方不顧美國禁令，訂購輝達AI晶片用於機器人與無人機
+2026-12-16T11:45:32+00:00|||PASS|||2f8c97816e5115e6fc3bb8669642bed9|||1-2||||||The Lesson a New CEO Learned Fending Off a Takeover Bid|||
+2026-12-16T11:45:32+00:00|||PASS|||f3a39e180261a182bf323d0d805f32e8|||3||||||Trillion Dollar Companies Will Be Mediocre Investments|||兆美元市值公司將成為平庸的投資標的
+2026-12-16T11:45:32+00:00|||PASS|||a91213ad8a1b9d7e5423283398bb0815|||1-2||||||JD Vance Backs Companies Giving Workers Ownership Stakes to Build Wealth|||
+2026-12-16T11:45:32+00:00|||PASS|||33791effa9b2d67a9123e19df7edda19|||1-2||||||Dangerous Gases Impede Scramble to Save Trapped Indian Miners|||
