@@ -1,10 +1,3 @@
-2026-12-09T17:45:29+00:00|||PASS|||f199730e796276f42b552db8dba26c2e|||3||||||Home sales fell in November to their lowest level in 16 years and their second-lowest since the 1990s, a sign that an already stagnant housing market is weakening further|||11月房屋銷售降至16年來最低，房市進一步轉弱
-2026-12-09T17:45:29+00:00|||PASS|||bbea978cd1a3d9ce5df616e01018bf58|||3|||AMZN|||Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them|||亞馬遜新AI策略：開放權重模型加上專為運行它們設計的晶片
-2026-12-09T17:45:29+00:00|||PASS|||2d3641a4fa163c5f21ea90188e77660a|||3||||||Apollo Elevates John Zito in CEO Succession Plan|||阿波羅提拔約翰·齊托，納入執行長接班計畫
-2026-12-09T17:45:29+00:00|||PASS|||fb073bac1a3f7c3eae739dee908aa79c|||1-2||||||A Riverfront Compound on One of Aspen's Most Exclusive Streets Asks $89 Million|||
-2026-12-09T17:45:29+00:00|||PASS|||724f9e6aaece7d0b67bd4e46243b5b09|||3|||AMZN|||Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head|||紐約市長曼達尼與亞馬遜就配送規範對決升溫
-2026-12-09T17:45:29+00:00|||PASS|||f7c44420ef16fb48dc11a1e721669c5b|||1-2||||||Major U.S. Stock Indexes Down Ahead of Fed Decision|||
-2026-12-09T17:45:29+00:00|||SENT|||553a4449e201833b0bf1d05dbbbc0f13|||4|||META|||Meta Faces U.K. Antitrust Investigation Over AI Agents|||Meta 因 AI 代理人遭英國展開反壟斷調查
 2026-12-09T18:45:47+00:00|||PASS|||d2abe0cbaeb3c1f00289c33ec9b716f8|||3||||||Oil Little Changed Amid Gulf Shipping Risks and Rising Stocks|||波斯灣油輪遭襲持續，但美國原油庫存增加，油價持平
 2026-12-09T18:45:47+00:00|||PASS|||dcf654bf5d09c4fd2abd3e9800793994|||1-2||||||She's a Top Contender to Lead the U.N., but Is Dogged by Sudan Allegations|||
 2026-12-09T19:45:33+00:00|||JUNK|||0211c5de394c2a39579462121c68549e|||||||||Opinion | What's Coming for Howard Lutnick|||
@@ -793,3 +786,12 @@
 2026-12-16T16:45:36+00:00|||PASS|||5cf1725712b6aa915b23af11fe94ed47|||3||||||U.S. Retail Sales Gains Masked by Cheaper Gas in November|||11月美國零售銷售持平，汽油價格下跌掩蓋成長
 2026-12-16T16:45:36+00:00|||PASS|||cb788820f58cd9d12531dc8070bf9fe5|||1-2||||||A 500-Acre Napa Valley Estate Co-Owned by Chef Thomas Keller Asks $39 Million|||
 2026-12-16T16:45:36+00:00|||PASS|||35b5c8889510158985bec869b38122ba|||3||||||Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe|||沃爾特與TWG Global洽談和解刑事調查
+2026-12-16T17:45:34+00:00|||JUNK|||28d425f448675921f9d67716a142c02a|||||||||Stock Market Today: Stocks Rise in Midday Trading|||
+2026-12-16T17:45:34+00:00|||JUNK|||b0879c144fde36bb14a0184d22cddf24|||||||||Opinion | The Left's Christmas List|||
+2026-12-16T17:45:34+00:00|||PASS|||dff12c1605deb0e4a90f6c68dc14aa72|||1-2||||||The 'French Milei' Disrupting the Two-Horse Presidential Race|||
+2026-12-16T17:45:34+00:00|||PASS|||641558c0f11fac7a315c66ae285b8c48|||1-2||||||Stocks Waver in Midday Trading|||
+2026-12-16T17:45:34+00:00|||PASS|||99c53ff11b512d91de6deed61f0891ca|||3||||||EU, India Sign 'Mother of All Deals' to Boost Trade|||歐盟與印度簽署貿易協議，降低多數商品關稅
+2026-12-16T17:45:34+00:00|||PASS|||293617b69a64c5d8b1c9131c28834c72|||3||||||A $10 Billion Bet on the Shale Boom's Plumbing Is Paying Off Big Time|||Tenaris百億美元押注頁岩油管材，加碼美國能源業
+2026-12-16T17:45:34+00:00|||DUP|||3b4a690177b4cc980db88eccf774c9b5|||3|||GOOGL|||Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners|||Google向特定夥伴推出Gemini資安模型
+2026-12-16T17:45:34+00:00|||SENT|||257514fc5ac3e9e03a6da67fa1975325|||4||||||Marlboro Maker Altria, Japan Tobacco Make $37 Billion Move for Britain's Imperial Brands|||奧馳亞與日本菸草提出370億美元收購英國帝國品牌
+2026-12-16T17:45:34+00:00|||SENT|||bad09f659f768e75d74af7000ff4c009|||4||||||Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion|||三星將美國半導體投資計畫提高至1,330億美元
