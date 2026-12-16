@@ -1,11 +1,3 @@
-2026-12-09T02:45:29+00:00|||JUNK|||c5c502a6b84eab8279bfe21916b813d5|||||||||Asian Stocks Fall as Markets Await Fed Rate Decision|||
-2026-12-09T02:45:29+00:00|||JUNK|||1e35016c9b8b34f9f67c1ce3dd4788fd|||||||||Gold Prices Fall Ahead of Fed Decision|||
-2026-12-09T02:45:29+00:00|||PASS|||021e497b168ae5e4822a87d01b80d16d|||3||||||Wall Street Is Searching for Allies in the Changing Mix of the Democratic Party|||舒默退休、AOC 將角逐其席位，華爾街尋找民主黨新盟友
-2026-12-09T02:45:29+00:00|||PASS|||b502a4e081998fedcbb24394138a6f2a|||1-2||||||Credit-Card Travel Insurance Doesn't Always Cover as Much as You Think|||
-2026-12-09T02:45:29+00:00|||PASS|||004bc3471f6dfce5a4ce9f59bc60bf5e|||1-2||||||Oil Flat; Middle East Flows Seem Resilient|||
-2026-12-09T02:45:29+00:00|||PASS|||b3050efa895ba3db6efe6da5d5b078dd|||1-2||||||JGB Yields Fall as Chip Stocks Drop|||
-2026-12-09T02:45:29+00:00|||SENT|||b1a8bc53d6fb2f14236d2e2ff4886adb|||4|||NVDA|||Nvidia's Auditor, PwC, Now Holds the Real Power Over Jensen Huang|||輝達的審計機構普華永道，如今握有決定黃仁勳能否重返公司的實權
-2026-12-09T02:45:29+00:00|||SENT|||c8303ff60dad626ae5b180901f86eae5|||4||||||Citi Lowers Kospi Target to 7500 on 2027 Earnings Uncertainty|||花旗將韓國 Kospi 目標價從 10000 下調至 7500，理由是 2027 年獲利不確定
 2026-12-09T03:45:39+00:00|||JUNK|||5e5bb41cb7bdb0fb530d7c207635386e|||||||||Auto & Transport Roundup: Market Talk|||
 2026-12-09T03:45:39+00:00|||PASS|||e1db391a8d507ea564be6606976e1c25|||1-2||||||A Secret Weapon for Lobbyists: Susie Wiles's Daughters|||
 2026-12-09T03:45:39+00:00|||PASS|||a12e8c82c9f7f746131abcf930a74a5f|||3||||||WSJ Got a Rare Look at Southern Lebanon's Scorched Earth|||華爾街日報實地直擊黎巴嫩南部焦土：聯合國維和部隊準備撤離
@@ -789,3 +781,11 @@
 2026-12-16T01:32:02+00:00|||PASS|||0bce812ec00fb909974a8b6696d678f8|||3||||||Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting|||日圓兌美元盤整，日銀會議前可能走強
 2026-12-16T01:32:02+00:00|||PASS|||fc5dcd92e765f4b0ccc0dfe46bcf7ced|||3||||||As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart|||川習關係拉近，美中卻在政治力量下漸行漸遠
 2026-12-16T01:32:02+00:00|||PASS|||e1fc4287b370760f6ed9a695febe3173|||1-2|||GOOGL|||When Google's AI Told a Teen to Cut Off Her Parents|||
+2026-12-16T02:45:31+00:00|||JUNK|||c4be70d4d1eaab6d64bc08a0d9a0dcfe|||||||||Automotive Industry and Car News - Latest News and Analysis|||
+2026-12-16T02:45:31+00:00|||JUNK|||e12079e81b99f28ff4b2a3ff1dd93519|||||||||Asian Stocks Fall on AI Jitters, Inflation Worries|||
+2026-12-16T02:45:31+00:00|||PASS|||92931888d86c44b93337ed8ba62fd2dc|||1-2||||||Currency - The Latest Currency Markets News, Rates and Trends|||
+2026-12-16T02:45:31+00:00|||PASS|||7e02c0c666175d3a373511de8375f054|||1-2||||||LaGuardia Air-Traffic Controllers Fired After Leaving Work Early Before Collision|||
+2026-12-16T02:45:31+00:00|||PASS|||7ab18d8d2621adc3a5a0066b35140fa4|||3||||||Hunt for Mystery 'Blue Goo' in Small Planes Grips Pilots and Regulators|||小型飛機神秘「藍色黏稠物」調查，恐與約8,000架飛機動力喪失有關
+2026-12-16T02:45:31+00:00|||PASS|||1647c2127c8da8f582df6a436d673c00|||1-2||||||The Old Fashioned Is the Cocktail King of Airport Lounges|||
+2026-12-16T02:45:31+00:00|||PASS|||33a1548f2ce64d3f653a44abdf11887f|||3||||||Lutnick's Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing|||盧特尼克政敵在國會關鍵聽證會前加大施壓
+2026-12-16T02:45:31+00:00|||PASS|||625e2f0e4c347e7b94375ef8b3493e4c|||3||||||Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost|||日本出口連續第15個月成長，但增速放緩，AI需求撐腰
