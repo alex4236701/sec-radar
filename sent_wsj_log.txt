@@ -786,3 +786,5 @@
 2026-12-16T21:45:28+00:00|||PASS|||d12c8944b80394674fc8d404621e404d|||1-2||||||The U.S.'s total healthcare spending—by the government, individuals and businesses—grew to around $16,667 per American, new data shows|||
 2026-12-16T21:45:28+00:00|||PASS|||94b89bf80e86badb8ea58ef03e7e3eb9|||1-2||||||See the Relentless Rise of America's Healthcare Spending|||
 2026-12-16T21:45:28+00:00|||SENT|||a8a89a9b4df2002b5cf719937d246e26|||4||||||House Democrats Target AI With New Taxes and Regulations|||眾議院民主黨提出對人工智慧課稅與加強監管的新方案
+2026-12-16T21:55:22+00:00|||PASS|||beda0aeb5b32596332b296e796402be2|||3||||||Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks|||川普政府官員暗示將結束對摩根大通等大型銀行的「去銀行化」調查
+2026-12-16T21:55:22+00:00|||PASS|||d0d2e58a3cecf11c1b0bf9dd7dd688d4|||1-2||||||Learjet Pilots Changed Course to Avoid Weather Before Crash|||
