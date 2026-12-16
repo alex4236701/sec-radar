@@ -1524,3 +1524,5 @@
 2026-12-16T12:34:50+00:00|||SENT|||dc2eafa746a0e140f0694f357e779f23|||RKLB|||Rocket Lab secures $591m Viasat contract to build satellites for Equatys|||Rocket Lab 取得 Viasat $591m 合約，為 Equatys 建造衛星
 2026-12-16T12:35:51+00:00|||SENT|||ebd2b1398f99286bc25de17fc02820fc|||LLY|||European Commission approves Lilly's Foundayo (orforglipron), the first non-peptide, once-daily GLP-1 pill for weight management and type 2 diabetes in adults|||歐盟執委會核准 Lilly 的 Foundayo (orforglipron)，為首款用於成人體重管理與第二型糖尿病的非胜肽、每日一次 GLP-1 口服藥
 2026-12-16T12:36:02+00:00|||SENT|||d34da34a9807083f8bd8bc8ea6aaa249|||UNH|||UnitedHealth to restructure pharmacy benefit manager as standalone unit By Reuters|||UnitedHealth 將旗下藥品福利管理公司重組為獨立單位
+2026-12-16T12:44:46+00:00|||PASS|||1595fda2dd1f8672fcc541c1c8b222c7|||META|||The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices
+2026-12-16T12:44:51+00:00|||PASS|||46c69e7aa6e7ec34c95d4780770595ce|||NVDA|||EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover
