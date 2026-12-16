@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-16T21:36:09+08:00",
+ "updated_at": "2026-12-16T21:54:03+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-ed0eb62329cbbfb7",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-16 21:31",
+   "ts": "2026-12-16T21:54:03+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Meta 在 $18bn 和解後針對美國青少年推出調整措施",
+   "title_en": "Meta launches changes for teens in US following $18bn settlement",
+   "summary": "• **【核心要點】**：Meta 在美國針對青少年用戶推出新的調整措施，標題指出這是在 $18bn 和解之後進行，代表和解後需要配合改變青少年相關做法。\n• **【財務影響】**：標題寫明 $18bn 和解，金額對 Meta 規模來說不小但可承受，可能壓低獲利；青少年限制也可能影響部分使用時間。標題未提及付款時程與條款。",
+   "source_name": "Yahoo News New Zealand",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xOWwtcUJTVkdIMUp2Y1A0bUxYZmFnVHloTkg3NlJudFo4dEs4WEtjWkIxUng4VHlnWUlzdEw3X2NQakRZY2s5enE2eHlTRVh3bkd0dEVPZjdLRDQ0TVhMcXRrVldqRHZfSm5kR3JDZHlzbERvdDNaXzVHZw?oc=5"
+  },
   {
    "id": "news-70a101f06e164915",
    "kind": "news",

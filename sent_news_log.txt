@@ -1536,3 +1536,5 @@
 2026-12-16T13:35:55+00:00|||PASS|||3aa8935cfd5983d66d2612b69771b0c4|||ELV|||Elevance Health Unveils New Health Plan Without Traditional Deductibles or Copays
 2026-12-16T13:36:08+00:00|||SENT|||d249886d14e8bbb8f8af20daf4ee2063|||APP|||AppLovin to acquire Criteo for $1.5 billion, shares rally|||AppLovin 將以 $1.5 billion 收購 Criteo，股價上漲
 2026-12-16T13:36:13+00:00|||PASS|||45e9483358648b40fdb8d7a764fd3443|||APP|||AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business
+2026-12-16T13:54:03+00:00|||SENT|||0069b73cf738ad631e3642643cbb79f0|||META|||Meta launches changes for teens in US following $18bn settlement|||Meta 在 $18bn 和解後針對美國青少年推出調整措施
+2026-12-16T13:54:14+00:00|||PASS|||aa5d53bf25d779a7571804db213141b4|||ARM|||Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?
