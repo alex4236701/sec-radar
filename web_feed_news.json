@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T04:32:07+08:00",
+ "updated_at": "2026-12-17T05:33:18+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-a5cd831e5b5807b3",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ZETA",
+   "time": "2026-12-17 05:20",
+   "ts": "2026-12-17T05:33:17+08:00",
+   "direction": "利多",
+   "tag": "財報/財測更新",
+   "title_zh": "Zeta Global 核准 $400M 庫藏股計畫，期限至 2028 年",
+   "title_en": "Zeta Global approves $400M stock buyback program through 2028 By Investing.com",
+   "summary": "• **【核心要點】**：Zeta Global 核准一項規模 $400M、期限到 2028 年的庫藏股計畫，公司可在這段期間內分批回購自家股票。\n• **【財務影響】**：回購可能減少流通股數、墊高每股盈餘，也顯示公司願意用現金回饋股東；標題未提及資金來源與實際執行節奏。",
+   "source_name": "Investing.com India",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzhCYVZrb3FEaWQxSlZpOHAxX2oyWmVJNzZ3ZzhKTDBITWloY0MwNENZOUNmSThUTXoyZnNQWWZBbTlGc0FTX19zNzBjZm9NVGVRRU9ocktmcldCYzdYNW5PVG1JVXMxdkVxQ2FNbGYzYS1SODV2YWc1S1BEWUJDLUJJdlI3cnpHbDJBSTlNekZac3ZFMDhSblM3eTIydFBiSTMwY3p0dGUxVFRjSXhPSW1PZ3hUcU1PdHJYWm9B?oc=5"
+  },
   {
    "id": "news-eb43fd87a4af089d",
    "kind": "news",
