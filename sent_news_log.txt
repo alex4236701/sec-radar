@@ -1,5 +1,4 @@
 @@HEARTBEAT|||2026-12-16|||2026-10-21T13:41:10+00:00
-2026-12-02T17:33:14+00:00|||PASS|||004080e7024a3e364ab52d64dfeb2c9b|||SNOW|||Snowflake Stock Is Primed for a Breakout After Earnings, Analysts Say
 2026-12-02T18:32:15+00:00|||PASS|||3c56f8428b4818159c90b686637cdd23|||TSLA|||A Tesla/SpaceX Merger Would Create The Dominant Force In AI Physical Infrastructure (SPCX)
 2026-12-02T18:32:16+00:00|||PASS|||5632464403744926f45a76b01acb8dff|||TSLA|||Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced
 2026-12-02T18:32:24+00:00|||PASS|||0088139b03eede4bca6c238cb8628bbf|||INTC|||Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines
@@ -1465,3 +1464,13 @@
 2026-12-16T16:34:02+00:00|||PASS|||7235db075449d0608b63adc3ccb00364|||RKLB|||Rocket Lab drops 10% alongside FCC approval of Iridium acquisition (RKLB)
 2026-12-16T16:34:08+00:00|||PASS|||422a103b5101b3bfea78a9f7ffb5bad0|||IRDM|||Rocket Lab drops 10% alongside FCC approval of Iridium acquisition (RKLB)
 2026-12-16T16:34:48+00:00|||PASS|||cf62af30710d6093ff1ef62b08a1aa7d|||COIN|||Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering
+2026-12-16T17:30:52+00:00|||PASS|||6af6ba789dd8e2b2684364c644b67d15|||GOOGL|||Nscale in talks with Google for possible equity investment - report
+2026-12-16T17:32:27+00:00|||PASS|||a2405b7597bd3eeb4a59f7c9fa8daccd|||MSFT|||Government networks hit after hackers exploit newly exposed Microsoft weakness
+2026-12-16T17:32:30+00:00|||PASS|||447e57d1c962d925fdfe599714107520|||META|||Meta outage hits thousands of U.S. users as Instagram and WhatsApp face disruptions
+2026-12-16T17:32:34+00:00|||PASS|||d271d7b28884f7c49ecc4df101ce133b|||TSLA|||Can Tesla's EU-Wide FSD Approval Fuel Its Growth Ambitions?
+2026-12-16T17:32:37+00:00|||SENT|||cdec70a3daed847dbd079df76d1e833a|||NVDA|||Anthropic in talks to buy $17 billion in Nvidia chips|||Anthropic 洽談購買 $17 billion 的 Nvidia 晶片
+2026-12-16T17:32:39+00:00|||PASS|||dbb7c9ec9dabca82f347b948f70ed7de|||NVDA|||Nvidia, EU Both Get to Claim Court Wins Over Probe Blunder
+2026-12-16T17:33:17+00:00|||PASS|||959c5a24f159b6c50c9855a49aed4477|||CRDO|||Credo Soars 8% as Jabil Sees AI Revenue of $27.6 Billion, “Up an Impressive 92%”
+2026-12-16T17:34:29+00:00|||PASS|||9d304fed65c39a144f81047818bf30f4|||RKLB|||FCC approves Rocket Lab's $8bn deal to buy Iridium
+2026-12-16T17:34:31+00:00|||PASS|||425f8fd51b8129df250c2c755641de49|||PL|||Planet Labs PBC (PL) Upgraded to Buy: Here's Why
+2026-12-16T17:34:36+00:00|||PASS|||d16a33abcff4a6c9f93aec51302584fa|||IRDM|||FCC approves Rocket Lab's $8bn deal to buy Iridium

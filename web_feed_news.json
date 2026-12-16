@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T00:31:10+08:00",
+ "updated_at": "2026-12-17T01:32:38+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-539294c622aa2d2e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-17 01:13",
+   "ts": "2026-12-17T01:32:37+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Anthropic 洽談購買 $17 billion 的 Nvidia 晶片",
+   "title_en": "Anthropic in talks to buy $17 billion in Nvidia chips",
+   "summary": "• **【核心要點】**：Anthropic 正與 Nvidia 洽談採購價值 $17 billion 的晶片。標題寫的是洽談中，尚未正式簽約，也沒有交付時程或付款條款。\n• **【財務影響】**：若談成，Nvidia 可能增加約 $17 billion 的晶片營收，金額對超大型公司算顯著；但目前仍在洽談，成交與否、分幾年交貨標題未提及。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5"
+  },
   {
    "id": "news-ed4e6feed0eaa0a9",
    "kind": "news",
