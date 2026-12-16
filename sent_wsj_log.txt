@@ -790,3 +790,7 @@
 2026-12-16T00:45:38+00:00|||PASS|||65cefdcd900b9821b62ff10568036c96|||3||||||Vail Resorts Boardroom Battle Leads to Vote Mix-Up, Setting Up Likely Challenge|||Vail Resorts 董事會之爭出現投票混亂，前迪士尼執行長 Chapek 席位恐翻盤
 2026-12-16T00:45:38+00:00|||PASS|||63d03073608151a72a499e3216b5ae64|||3||||||Nikkei Falls 2.4%, Tracking Wall Street Losses|||日經指數下跌 2.4%，跟隨華爾街走弱
 2026-12-16T00:45:38+00:00|||PASS|||59adf77030e8a36c8ec0be3cfabfe7da|||1-2||||||JGBs Rise, Tracking Gains Across Most U.S. Treasurys|||
+2026-12-16T01:32:02+00:00|||JUNK|||3469178a513b7723044c8a2f2ccf8565|||||||||Oil Steady as Market Hopes for Gradual Supply Normalization|||
+2026-12-16T01:32:02+00:00|||PASS|||0bce812ec00fb909974a8b6696d678f8|||3||||||Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting|||日圓兌美元盤整，日銀會議前可能走強
+2026-12-16T01:32:02+00:00|||PASS|||fc5dcd92e765f4b0ccc0dfe46bcf7ced|||3||||||As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart|||川習關係拉近，美中卻在政治力量下漸行漸遠
+2026-12-16T01:32:02+00:00|||PASS|||e1fc4287b370760f6ed9a695febe3173|||1-2|||GOOGL|||When Google's AI Told a Teen to Cut Off Her Parents|||
