@@ -1,10 +1,3 @@
-2026-12-09T12:45:49+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
-2026-12-09T12:45:49+00:00|||PASS|||8e5b8c9044d69ac1e8544263880a1244|||1-2||||||AOC Makes Her Move. Who Will Be Next?|||
-2026-12-09T12:45:49+00:00|||PASS|||3668644fac3990731f82bbaf941e040a|||3|||ORCL|||Oracle's CEO on Its Big AI Bet: 'The Industry's in a Bit of an Arms Race'|||甲骨文執行長談AI大舉押注：產業正陷入軍備競賽
-2026-12-09T12:45:49+00:00|||PASS|||69d97b8e5587b42bc70370e6f1180e7a|||3||||||Nscale Cans Planned Purchase of AI-Software Startup Anyscale|||Nscale取消收購AI軟體新創Anyscale，將先推動IPO
-2026-12-09T12:45:49+00:00|||SENT|||3cef81bc5943900a3edf77cc2109778a|||4|||NVDA|||How Nvidia CEO Jensen Huang and His Top Lawyer Differed in Their Testimony|||輝達執行長黃仁勳與首席法律顧問的證詞出現分歧
-2026-12-09T12:45:49+00:00|||SENT|||31343849706a303c497e9d02da3f501a|||4||||||Wing Delays Drag on Boeing's 737 Max Output|||機翼延遲拖累波音737 Max產量
-2026-12-09T12:45:49+00:00|||SENT|||07c3bd86e540b4e38c291ed14c8ede28|||4||||||Melrose Considering $11.44 Billion Takeover Proposal From Advent|||Melrose考慮Advent提出的114.4億美元收購提案
 2026-12-09T13:45:30+00:00|||PASS|||af7a35d2e4d14482d89ea118c1cef099|||1-2||||||Exclusive | Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion|||
 2026-12-09T13:45:30+00:00|||PASS|||028d1fd869639ecc415f1bf1a3cf9636|||1-2||||||Exclusive | Authorities Probe Suspicious Package at U.K. Air Base After Positive Test|||
 2026-12-09T13:45:30+00:00|||DUP|||40825c1cd7e80b9cd13ba28aae790eaa|||4||||||Trump Pressed Fed to Lower Rates in Email to Board|||川普在電子郵件中向聯準會理事會施壓要求降息
@@ -787,3 +780,14 @@
 2026-12-16T11:45:32+00:00|||PASS|||f3a39e180261a182bf323d0d805f32e8|||3||||||Trillion Dollar Companies Will Be Mediocre Investments|||兆美元市值公司將成為平庸的投資標的
 2026-12-16T11:45:32+00:00|||PASS|||a91213ad8a1b9d7e5423283398bb0815|||1-2||||||JD Vance Backs Companies Giving Workers Ownership Stakes to Build Wealth|||
 2026-12-16T11:45:32+00:00|||PASS|||33791effa9b2d67a9123e19df7edda19|||1-2||||||Dangerous Gases Impede Scramble to Save Trapped Indian Miners|||
+2026-12-16T12:45:36+00:00|||PASS|||c12dbb43d872973e115085d208bc07b6|||1-2||||||Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe|||
+2026-12-16T12:45:36+00:00|||PASS|||a17b0481dfdef7a3185f25a683a2e0e5|||1-2||||||Three Tips for CFOs Seeking the CEO Role|||
+2026-12-16T12:45:36+00:00|||PASS|||7b9477a8dfbcb9460acd74eb5dd078b5|||1-2||||||Lutnick's Biggest Risk: A 'Code Red' Moment in the Senate|||
+2026-12-16T12:45:36+00:00|||PASS|||7d62fdf9d367085dd107ab11e2b1e80d|||3||||||First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal|||First Majestic Silver 以 26 億美元全股票收購 Endeavour Silver
+2026-12-16T12:45:36+00:00|||PASS|||0a4f6985ca3909e6a420f2492bf41e28|||1-2||||||U.S. Envoys Decline to Call War in Ukraine an Invasion|||
+2026-12-16T12:45:36+00:00|||PASS|||10f6408f10eb31a9567db34d99d58d5b|||3||||||Canada, Mexico and Brazil to Launch Trade Group to Curb Dependence on U.S.|||加拿大、墨西哥與巴西將成立貿易集團，降低對美國依賴
+2026-12-16T12:45:36+00:00|||PASS|||aa6fddb1b5909b29a0321c92a44dcbf1|||1-2||||||EU Accepts AliExpress Plan to Adapt to Online Content Rulebook|||
+2026-12-16T12:45:36+00:00|||PASS|||43117bb207d40f13f4ff46113abc129c|||3||||||Volkswagen Approves New Audi Plant in U.S.|||福斯核准在美國興建新 Audi 工廠
+2026-12-16T12:45:36+00:00|||PASS|||5b0b261bb09d1e8be8e2ecc8b17f36c9|||3|||NVDA|||EU Court Annuls Decision to Probe Nvidia's Run:ai Takeover|||歐盟法院撤銷調查輝達收購 Run:ai 的決定
+2026-12-16T12:45:36+00:00|||PASS|||a4fbbd3f8a359b4c7b6864f226c2bf9d|||3||||||CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks|||財務長預期 2027 年漲價 4.4%，通膨黏著
+2026-12-16T12:45:36+00:00|||PASS|||62e49eb1800c73d11a670f0646f63894|||1-2||||||The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices|||
