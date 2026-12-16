@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T01:32:38+08:00",
+ "updated_at": "2026-12-17T03:33:39+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-b50a82b5ef7b5422",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ORCL",
+   "time": "2026-12-17 02:52",
+   "ts": "2026-12-17T03:33:39+08:00",
+   "direction": "利空",
+   "tag": "財報/財測更新",
+   "title_zh": "Oracle 股價上漲 5.39%，儘管申報文件揭露 $13.3 billion 客戶退款",
+   "title_en": "Oracle Stocks Climb 5.39% Even as Filing Reveals $13.3 Billion Customer Refunds",
+   "summary": "• **【核心要點】**：Oracle 最新申報文件揭露涉及客戶的 $13.3 billion 退款，股價同日上漲 5.39%。標題沒有說明退款的原因、對象與時程。\n• **【財務影響】**：$13.3 billion 相對 Oracle 的營收規模不小，若是實際退還現金，可能壓縮現金與自由現金流，也可能影響營收認列；標題未提及金額以外的條款。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVlvOUdEZll2RGdoWmw2b0JwMkFNRHV2N2NadG9CNXpsNVJDRzJsT0NMNWt0RnB6emdWbmhhZS1udERrWWVGSC1KaTVfNW03al9QVFhGTTQycmpfU19sMlh5bW5HclMwbHFQaHR4M3RFX1JITER6bWVqc3NwNVNjb1JRdEhFNmJWdGx6c1RWN3k3NjQ?oc=5"
+  },
   {
    "id": "news-539294c622aa2d2e",
    "kind": "news",
