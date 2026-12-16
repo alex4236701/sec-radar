@@ -1,17 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-02T23:07:42+00:00|||PASS|||33b1de3689f95708129704d61b76cc31|||AMZN|||Amazon Leo invests $2 billion in Washington satellite facilities, adding 1,400 jobs
-2026-12-02T23:07:49+00:00|||PASS|||dd43486a32907a0bb44f48af1c20ef0f|||NVDA|||Nvidia’s Huang Feted at GTC While Top Company Lawyer Gets Probed
-2026-12-02T23:07:55+00:00|||SENT|||e285a1eb1b490529b1bafde1a10b0cf4|||NVDA|||Nvidia’s Revenue Disclosures Probed by Key Senate Democrats|||Nvidia 的營收揭露遭參議院關鍵民主黨議員調查
-2026-12-02T23:07:57+00:00|||PASS|||62f4d70efcdb07ea380f0c19980578ba|||NVDA|||Nvidia’s Teter Pressed Over Compliance With Chip-Export Controls
-2026-12-02T23:08:10+00:00|||PASS|||a02a65fb4ff76dbe8ded7ef57d1edc36|||SKHY|||NASDAQ: SKHY Investigation Reminder: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
-2026-12-02T23:08:44+00:00|||PASS|||8e6d3f89d590d70fa29be5cd0f822bb6|||CSCO|||Transportation Secretary Sean Duffy’s Hardest-Hitting Comments On FAA Network Shutdown: L3Harris, HPE Juniper, Cisco
-2026-12-02T23:09:00+00:00|||PASS|||dc63d21295d852900fbde2517300c817|||HPE|||Transportation Secretary Sean Duffy’s Hardest-Hitting Comments On FAA Network Shutdown: L3Harris, HPE Juniper, Cisco
-2026-12-02T23:09:19+00:00|||PASS|||299a96bc738c3aa5eb5eb31d180c5c99|||SNOW|||Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise
-2026-12-02T23:09:32+00:00|||PASS|||1bdb08eaa0ac72b4f7b19c3531758820|||NET|||Cloudflare (NET) Acquires Secret Management Tool For AI Coding Agents
-2026-12-02T23:10:53+00:00|||SENT|||7d55ab1d338eeead79df0d7fe637a490|||UNH|||Patria expands in Colombia and Chile with $1 billion UnitedHealth deal - Bloomberg|||Patria 透過與 UnitedHealth 的 $1 billion 交易擴張哥倫比亞與智利業務 - Bloomberg
-2026-12-02T23:10:56+00:00|||PASS|||7b64fb2bb524722ee872b9556253833d|||UNH|||Brazil’s Patria Buys UnitedHealth Assets in $1 Billion Deal
-2026-12-02T23:31:49+00:00|||PASS|||023194939065f74de0d786baf4de0a3e|||TSLA|||SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.
-2026-12-02T23:33:41+00:00|||PASS|||9605c53ba50b69900495fd41f7cbe8ee|||SPCX|||SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.
 2026-12-03T00:36:26+00:00|||SENT|||e1c2010eb5c1cd9010611c96b9cac82f|||UNH|||Brazil's Patria completes acquisition of UnitedHealth assets in Chile, Colombia|||Brazil's Patria 完成收購 UnitedHealth 在智利與哥倫比亞的資產
 2026-12-03T02:31:27+00:00|||PASS|||4b8a018a94a25537191c892af59e18f6|||NVDA|||Nvidia’s Huang Feted at GTC While Company Lawyer Gets Probed
 2026-12-03T02:31:31+00:00|||PASS|||72226db079a8c5d7c228c85be6965806|||MRVL|||Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity
@@ -1463,3 +1450,11 @@
 2026-12-16T22:32:58+00:00|||PASS|||7e0e187569c94b6080bcff2180158b43|||PLTR|||Billionaire CEO Alex Karp says that at his $425 billion firm, Palantir, he likes to hire the ‘unusually jagged’ talent that often gets fired elsewhere
 2026-12-16T22:33:35+00:00|||PASS|||61d033dcbd3781285a56c33296fa3dc7|||SPCX|||Bernstein Says SpaceX Will Generate $792 Billion in Revenue by 2031. Here's What a $5,000 Investment Could Be Worth if That's Even Half Right.
 2026-12-16T22:34:26+00:00|||SENT|||18c03fa21dba0b6810d1212492b06302|||HOOD|||Robinhood seeks US regulatory approval for national trust bank|||Robinhood 尋求美國監管機關核准設立 national trust bank
+2026-12-16T23:30:56+00:00|||PASS|||8d9ecaf90f48e440572225c03e15570d|||OUST|||Ex-Proskauer Partner Sues Firm to Avoid Arbitration Over Ouster
+2026-12-16T23:31:36+00:00|||PASS|||91e67945a57b7f7924371254c573f6f9|||AAPL|||This might be your last chance to buy a Vision Pro — one of Apple's biggest flops
+2026-12-16T23:31:43+00:00|||SENT|||ebf702db24057cfb7d982c64ba0ce3bc|||TSLA|||Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service|||Tesla 在德州 Round Rock 的 Robotaxi 上線僅 2 週，發生車禍後暫停服務
+2026-12-16T23:31:53+00:00|||SENT|||786c21e2524c744f018264ced469d1a8|||NVDA|||Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work|||Apollo、Goldman 設計新穎結構，讓 $500 Billion 的 Nvidia 晶片計畫得以運作
+2026-12-16T23:32:01+00:00|||PASS|||cf0062f404f589ce5f5ee69b4a96b16e|||INTC|||Intel Nova Lake Die Shot Reveals Next-Gen 28-Core Chip With BFC Cache, Mixing Up Intel & TSMC Nodes For Peak Desktop Performance
+2026-12-16T23:32:02+00:00|||PASS|||114d7f35461b9be66e41a39bc7f86389|||TSM|||Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand”
+2026-12-16T23:33:00+00:00|||PASS|||85f7904743c523934ca887fabfa16e5f|||PLTR|||Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere
+2026-12-16T23:34:17+00:00|||SENT|||57aca70720e56d6f78e189ad10479983|||IONQ|||Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”|||Trump 計劃對量子技術實施出口管制，IonQ 執行長已稱其研發為「國家資產」

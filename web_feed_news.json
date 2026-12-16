@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-17T06:34:26+08:00",
+ "updated_at": "2026-12-17T07:34:17+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-949cf26f94d6a04b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "IONQ",
+   "time": "2026-12-17 06:05",
+   "ts": "2026-12-17T07:34:17+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Trump 計劃對量子技術實施出口管制，IonQ 執行長已稱其研發為「國家資產」",
+   "title_en": "Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”",
+   "summary": "• **【核心要點】**：標題指出 Trump 計劃對量子技術祭出出口管制，IonQ 執行長則已把公司的研發稱為「國家資產」。目前只是計劃，細節與時程標題都沒寫。\n• **【財務影響】**：標題未提及金額或條款。出口管制可能限制 IonQ 對海外客戶的銷售，也可能因被視為國家戰略資產而受政策扶持，實際影響要看管制範圍。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDNZcEotOXlQQ1BuR2NHZHBOWlZrZy1fc1N2QTNTQWdPQnplWVdVZ2wyekhCbUk3cUkxZ3dzY2pxOWtNU1hQSkNpSGtqMnZBejhsV3o2MGNuUi1LM01Ga1p3MmJZNE8wblcwVTVkVTl3eFRlUURDNFFSZlBPaGs4V1E2eXdOandkbVJJcllkTi1ya0VCTl9hS2NaRm0?oc=5"
+  },
+  {
+   "id": "news-de8ab44cce876be6",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-17 06:34",
+   "ts": "2026-12-17T07:31:53+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Apollo、Goldman 設計新穎結構，讓 $500 Billion 的 Nvidia 晶片計畫得以運作",
+   "title_en": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work",
+   "summary": "• **【核心要點】**：The Information 報導，Apollo 與 Goldman 正設計一種新的融資結構，要讓一項規模 $500 Billion 的 Nvidia 晶片計畫可以落實執行。\n• **【財務影響】**：標題未提及買方、期限與條款。若計畫落實，$500 Billion 的晶片需求可能轉為 Nvidia 營收，但 Nvidia 是否參與融資或承擔風險，標題未提及。",
+   "source_name": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaktjcHR5V2JMWXZndWtvTFJISVc0TmhNaFREcmY0enVuRl9rY2lqMDRIZXpHVkxmYVhmUlNmMVNXbjhlU3NnNlZSN1VWZS0tUUxXM0JHVDlQMnNqNEk4LU1UTmpuUk1TS3g3MFdhbFgtVk5UYlExWVdTN2s2UzFEa183OGhXa2psNndzdWRLQmZueEJuVE91anY0R2ZOQjBoUVUzQ2xESGQ0M3RkVkM2NUptQmdUZw?oc=5"
+  },
+  {
+   "id": "news-2549f14467d8313d",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSLA",
+   "time": "2026-12-17 07:10",
+   "ts": "2026-12-17T07:31:43+08:00",
+   "direction": "利空",
+   "tag": "產品/技術發表",
+   "title_zh": "Tesla 在德州 Round Rock 的 Robotaxi 上線僅 2 週，發生車禍後暫停服務",
+   "title_en": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+   "summary": "• **【核心要點】**：Tesla 在德州 Round Rock 的 Robotaxi 服務上線才約兩週，發生車禍後就暫停營運。標題未說明事故細節，也沒說何時恢復。\n• **【財務影響】**：標題未提及金額或條款。Robotaxi 目前規模小，短期營收影響可能有限，但安全事件可能拖慢擴張進度，也可能引來監管關注。",
+   "source_name": "Electrek",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3BoT0t3QnlxNXVGTGFCMWpiMGxpVDU4dDRUX2RpVlU3QTNpRHk2YXJuZFg5SUJQUkRUc2RXdFlUVEdIT2pSdEZXWXRwQzdfaV8tbHZ0cE1DSkt5aFdORHhrRUFQb0I1RUY1R1lzUk56dkNIc1NvLU9Wa2EwQTc1OUVMNWV5aUlCMmdpcU9nSWl0SXVITDR3bEVqcW1nb3J2MW11TTVPWkJRamtfbkJR?oc=5"
+  },
   {
    "id": "news-de08b12be1e16623",
    "kind": "news",
