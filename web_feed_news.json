@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-16T21:54:03+08:00",
+ "updated_at": "2026-12-16T22:30:54+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-f0ad3f9316fe7016",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MU",
+   "time": "2026-12-16 22:20",
+   "ts": "2026-12-16T22:30:54+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Micron、Apple 簽署 $8.5 billion 美國製記憶體晶片協議",
+   "title_en": "Micron, Apple sign $8.5 billion deal for US-made memory chips",
+   "summary": "• **【核心要點】**：Micron 與 Apple 簽下 $8.5 billion 的協議，供應美國製造的記憶體晶片。Micron 是供貨方，Apple 是客戶，消息來自 Reuters。\n• **【財務影響】**：Micron 是收錢的一方，$8.5 billion 可能轉為營收。標題未提及合約年限與毛利條款，無法判斷每年貢獻多少。以 Micron 的營收規模看，金額不小，且出現在財報前一天。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5"
+  },
   {
    "id": "news-ed0eb62329cbbfb7",
    "kind": "news",

@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-16|||2026-10-21T13:41:10+00:00
-2026-12-02T14:31:19+00:00|||PASS|||99f9d67dca55eb9e908b2119278b200a|||AMZN|||Cerebras: Amazon Just Fired A $100 Billion Warning Shot (NASDAQ:CBRS)
-2026-12-02T14:31:24+00:00|||PASS|||e8216f7e394edb25cfbfb35122ac6153|||TSLA|||Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms
-2026-12-02T14:33:50+00:00|||PASS|||f503e5810858b19366ad796a1ba38731|||SPCX|||Elon Musk’s Terafab Blurs the Line Between SpaceX and Tesla as Merger Looms
 2026-12-02T15:30:53+00:00|||PASS|||78e2eef19932dbc1945f129b92ac80f1|||GOOGL|||Democrats call for probe into Google AI amid plans to remove search for schools | Morning in America
 2026-12-02T15:31:44+00:00|||PASS|||dad328dcbbe8168845b5e72fac9869c7|||ECL|||Ecolab co-coo Darrell Brown sells $5.36 million in stock
 2026-12-02T15:32:29+00:00|||PASS|||c2ccfbfb68e98d4b62e4885b981e5ab8|||TSLA|||Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote
@@ -1458,3 +1455,9 @@
 2026-12-16T13:36:13+00:00|||PASS|||45e9483358648b40fdb8d7a764fd3443|||APP|||AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business
 2026-12-16T13:54:03+00:00|||SENT|||0069b73cf738ad631e3642643cbb79f0|||META|||Meta launches changes for teens in US following $18bn settlement|||Meta 在 $18bn 和解後針對美國青少年推出調整措施
 2026-12-16T13:54:14+00:00|||PASS|||aa5d53bf25d779a7571804db213141b4|||ARM|||Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?
+2026-12-16T14:30:54+00:00|||SENT|||82633ca9dff7842450ae74190c99eeca|||MU|||Micron, Apple sign $8.5 billion deal for US-made memory chips|||Micron、Apple 簽署 $8.5 billion 美國製記憶體晶片協議
+2026-12-16T14:30:57+00:00|||PASS|||5b395754ef1e0efb9f7909eb753ddf11|||MU|||Micron and Apple Expand Partnership with American-made Memory
+2026-12-16T14:32:07+00:00|||PASS|||05d37ec0cfdd16126379e3e655f8d912|||GEV|||No AI Slowdown Here. GE Vernova Just Doubled Its Dividend.
+2026-12-16T14:32:15+00:00|||PASS|||5dc8646cf011221da4cfb88af2462bc4|||MSFT|||Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?
+2026-12-16T14:33:25+00:00|||PASS|||7aadff4cd3a636a46fb39106e4abe641|||ORCL|||Oracle’s $42 billion AI boost: Here’s what our AI models see in beaten-down tech
+2026-12-16T14:35:27+00:00|||PASS|||5f014f732034d37d58d3afcce7b19e22|||APP|||AppLovin offers about $1.5 billion for French adtech firm Criteo
