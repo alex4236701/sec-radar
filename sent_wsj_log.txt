@@ -1,9 +1,3 @@
-2026-12-09T09:45:36+00:00|||JUNK|||4ed10a4aa2656fbf653066a3aba0819b|||||||||U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike|||
-2026-12-09T09:45:36+00:00|||PASS|||724bd2601927b768686a45ad43264f91|||3||||||European Indexes Rise as AI Stocks Fall|||歐股開高，但AI概念股走弱
-2026-12-09T09:45:36+00:00|||PASS|||af4267923706e81af067e33cd2cd269e|||1-2||||||Volkswagen Offers Cash Bonuses to Tempt Workers to Quit|||
-2026-12-09T09:45:36+00:00|||PASS|||cb503edc544f61819b70cca08610178b|||1-2||||||Gold Little Changed, With All Eyes on Fed Guidance|||
-2026-12-09T09:45:36+00:00|||DUP|||20d588adf2cd3dc755cad85221ffb4ad|||3||||||Nexans Shares Fall After $4.4 Billion Deal to Buy Cable Maker Viakable|||Nexans宣布44億美元收購Viakable後股價下跌
-2026-12-09T09:45:36+00:00|||SENT|||b80cd53d0bc9242a542032cc099dfcf1|||4||||||Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push|||三星以145億美元收購Modexus，加碼AI基礎建設
 2026-12-09T10:45:27+00:00|||JUNK|||6a8e8a8e0c9a061e77f098eadaaf43d0|||||||||Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision|||
 2026-12-09T10:45:27+00:00|||PASS|||e2575c9f522249e8932fd78efa2e83df|||1-2||||||Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues|||
 2026-12-09T10:45:27+00:00|||PASS|||b4d1c59ccef9c7865c80b6290c349284|||1-2||||||Euro Could Strengthen After Fed Rate Decision|||
@@ -787,3 +781,12 @@
 2026-12-16T08:45:33+00:00|||PASS|||b83f02051de8dff25f5fd33ecb0eee8f|||1-2||||||Gold Down More Than 1% on Strong Dollar, Fed Rate-Hike Bets|||
 2026-12-16T08:45:33+00:00|||SENT|||7f896b9ffed3fc8bc968b07e8f884c60|||4|||NVDA|||The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips|||中國軍方對輝達晶片需求極其旺盛
 2026-12-16T08:45:33+00:00|||SENT|||196989d533187015116b2d04a0eaf982|||4|||AMZN|||AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers|||亞馬遜AWS與意法半導體擴大數十億美元AI資料中心供應協議
+2026-12-16T09:45:32+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
+2026-12-16T09:45:32+00:00|||JUNK|||44a6cb763e049521b0d5b985db468fde|||||||||Oil Rebounds After Tuesday's Losses Amid Gulf Shipping Threats|||
+2026-12-16T09:45:32+00:00|||JUNK|||0aee68c41874917c7336d9b890e080e1|||||||||U.S. Futures Rebound as Investor Sentiment Remains Mixed|||
+2026-12-16T09:45:32+00:00|||PASS|||bd630a4f6ed488cfff035416e48006ca|||3||||||Bayer Partners With China's Ribo in Up to $1 Billion Deal for Heart Drugs|||拜耳與中國 Ribo 簽下最高 10 億美元心臟藥物合作案
+2026-12-16T09:45:32+00:00|||PASS|||a45c7369f1b861a102f6b9dd69eb84b5|||3||||||Ten-Year Bund Yield Pulls Lower, Euro Hits 21-Month Low Vs Dollar After German PMI Data|||德國 PMI 不如預期，歐元兌美元跌至 21 個月低點
+2026-12-16T09:45:32+00:00|||PASS|||eb24fa98d0288c7e3c284d118d391ce2|||3||||||Samsung Freezes Pay for Executives in Struggling Units|||三星凍結苦戰部門高層薪資，晶片業務仍強勁
+2026-12-16T09:45:32+00:00|||PASS|||dc21ed73949876581af38d9abd10bb7e|||3||||||Sweden's Riksbank Holds Key Rate, Keeps 2027 Hike in Play|||瑞典央行按兵不動，不排除 2027 年升息
+2026-12-16T09:45:32+00:00|||DUP|||ca01020d7f65acc71f27f187240c44f0|||4|||TSM|||TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus|||台積電選定德州，興建 226 億美元晶片廠區
+2026-12-16T09:45:32+00:00|||PASS|||e997b234a37a2d4f11c515ecc1a55447|||3||||||Europe Falters as Asia Prospers, Business Surveys Show|||商業調查顯示歐洲轉弱、亞洲受 AI 投資支撐
