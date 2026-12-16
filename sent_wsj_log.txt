@@ -1,11 +1,3 @@
-2026-12-09T14:45:31+00:00|||JUNK|||0abd16e770b7e1b691055232ebe5ef8d|||||||||Fed Meeting Today: Tech Stocks Slip Ahead of Rate Decision|||
-2026-12-09T14:45:31+00:00|||JUNK|||94885882e95c81d3a19394e73aeec5e6|||||||||Tech, Media & Telecom Roundup: Market Talk|||
-2026-12-09T14:45:31+00:00|||JUNK|||e2681d0daaec60c61de02afebe0a066c|||||||||Treasury Yields Fall as Markets Wait for Fed Outlook|||
-2026-12-09T14:45:31+00:00|||JUNK|||29c3ab8c17a8491325687babb06ada24|||||||||Bitcoin Jumps as ETF Investors Buy the Dip|||
-2026-12-09T14:45:31+00:00|||PASS|||aa374c8b99313baace562f21731d69eb|||3||||||Campbell's Says Its Turnaround Is Starting to Take Hold|||金寶湯稱轉型開始見效
-2026-12-09T14:45:31+00:00|||PASS|||75376bbac75e4a4af44db4fd5c01f019|||1-2||||||Yes, a Smart Home Can Be Worth the Grief|||
-2026-12-09T14:45:31+00:00|||PASS|||f3ef6b21f2e2475cbc720ff6615ca7d1|||3||||||Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay|||阿波羅任命佐托為資產管理執行長，並全面改革高階主管薪酬
-2026-12-09T14:45:31+00:00|||PASS|||987807517e10745c74dea66e9b2addb7|||1-2||||||The AI Backlash Builds|||
 2026-12-09T15:45:48+00:00|||JUNK|||2c42e31f983dbee82cf60bf426e0a7b4|||||||||Fed Meeting Today: Investors Await Rate Decision, With Focus on 2027 Path|||
 2026-12-09T15:45:48+00:00|||JUNK|||a45f3b593722eaa4e79f468189c64597|||||||||Stocks Up Slightly as Tech Names Slip Ahead of Rate Decision|||
 2026-12-09T15:45:48+00:00|||JUNK|||f4594cff066250c08880a6fc9bdca83b|||||||||Natural Gas Higher Even With Weaker Fundamentals|||
@@ -788,3 +780,14 @@
 2026-12-16T13:45:37+00:00|||PASS|||bce89fde2a17882950283325e5c023b0|||3||||||Gold Weighed Down by Interest-Rates Outlook|||金價受升息預期壓抑續跌
 2026-12-16T13:45:37+00:00|||SENT|||20b0bfa602d5c3b95956702a3cc8acf9|||4||||||Databricks Hits $236 Billion Valuation With New Investment|||Databricks 新一輪募資估值達 2360 億美元
 2026-12-16T13:45:37+00:00|||SENT|||082e47dfa15e45715befb2df1baebbb3|||4||||||Akzo Nobel, Axalta Outline Leadership, Structure Ahead of $25 Billion Merger|||阿克蘇諾貝爾與艾仕得公布 250 億美元合併後的領導團隊與架構
+2026-12-16T14:45:49+00:00|||JUNK|||30dc4c2c807bd8960c993db138102ab0|||||||||Stock Market Today: Nasdaq Jumps on Chip Hopes|||
+2026-12-16T14:45:49+00:00|||PASS|||fb505169304d6a9ed2a8992832ab06c1|||3||||||Brunello Cucinelli Hit by Possible Cyberattack|||Brunello Cucinelli疑遭網路攻擊並被勒索
+2026-12-16T14:45:49+00:00|||PASS|||3c5bfb53c1a1764672d554f8d1b517a4|||1-2||||||Three Things I Learned Living With AI Devices|||
+2026-12-16T14:45:49+00:00|||PASS|||67c900d47bfd8e2c2b6555b8e586d016|||3||||||States Sue AI Developers Over 'Increasingly Dangerous' Models|||多州起訴AI開發商，指模型日益危險
+2026-12-16T14:45:49+00:00|||PASS|||abad68c9dcd2587d9612a8e6a42534b5|||1-2||||||American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder|||
+2026-12-16T14:45:49+00:00|||PASS|||5b7a9e354b2d65f2674c4ce6284ca566|||3||||||U.S. Retail Sales Remained Stable in November|||美國11月零售銷售持平，符合預期
+2026-12-16T14:45:49+00:00|||PASS|||65e7653e0a2e32da3edbbe00993732f0|||1-2||||||Business Software As We Know It Is Changing Forever|||
+2026-12-16T14:45:49+00:00|||PASS|||7c8c72c0b9597d4e5d1e6da26dac0e88|||1-2||||||U.S. Envoys Oversee Largest Ukraine-Russia Prisoner Swap|||
+2026-12-16T14:45:49+00:00|||PASS|||e1d48d617b95354207a49827c2a60e79|||3||||||Oil Futures Pick Up From Four-Month Lows|||油價期貨自四個月低點反彈
+2026-12-16T14:45:49+00:00|||PASS|||70709176efae7d6a2a2724a11d1f2f2a|||1-2||||||Genesis's Latest Luxury Car Campaign Just Got Shortlisted for an Oscar|||
+2026-12-16T14:45:49+00:00|||SENT|||4d08e9441ce889a0618301c5a79edb72|||4||||||Fed's Bowman: I Am More Focused on Upside Risks to Inflation|||聯準會鮑曼：更關注通膨上行風險
