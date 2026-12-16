@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T05:33:18+08:00",
+ "updated_at": "2026-12-17T06:34:26+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-de08b12be1e16623",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "HOOD",
+   "time": "2026-12-17 05:19",
+   "ts": "2026-12-17T06:34:26+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Robinhood 尋求美國監管機關核准設立 national trust bank",
+   "title_en": "Robinhood seeks US regulatory approval for national trust bank",
+   "summary": "• **【核心要點】**：Robinhood 向美國監管機關申請設立全國性信託銀行，目前只是提出申請，尚未獲得核准，標題也沒有說明申請用途或時程。\n• **【財務影響】**：標題未提及金額或條款。若日後獲准，可能讓 Robinhood 自行處理部分託管業務，但目前仍待監管審查，結果不確定。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2ZxRDNocjlwZW9qVjdMb0k5RGxtNlgzYnRER0NCbTRwR3BfdGdscjZ3WGdHV1dTbDlGeXpEdzRoYTJRemtDZVhScmk2c3l3Y0lZZ1pPNnhQTkdlYW5kOEhaNnJ6UGh5OHpnMEdkSUtKcTAyX2U2d3R1YldyRENoN1ZSRjZrYkFSa1N4WjRrRjBWSm9OSU41ZVlYV016Um9temNKa21MOGJWREVOSFF4bA?oc=5"
+  },
   {
    "id": "news-a5cd831e5b5807b3",
    "kind": "news",
