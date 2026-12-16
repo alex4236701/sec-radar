@@ -1496,3 +1496,4 @@
 2026-12-16T00:32:03+00:00|||SENT|||a7f4a0ccb0a733dc30e1ed0523a7d70e|||TSM|||Abbott Says TSMC to Build $22.6 Billion Chipmaking Site in Texas|||Abbott 表示 TSMC 將在德州興建 $22.6 Billion 晶片製造廠
 2026-12-16T00:33:11+00:00|||PASS|||2d227e140527b2e78de3e655ca1d15c5|||PLTR|||Palantir CEO says only trade workers or those with neurodivergence will succeed in the AI era
 2026-12-16T01:32:28+00:00|||PASS|||a20d1a2c4d1d12529d8129ea3c7f85f9|||INTC|||Intel to Develop Korean-Made Servers Using Next-Generation AI GPU
+2026-12-16T02:33:32+00:00|||PASS|||c8a7a444863095aeed5a4f536d715d92|||CRWV|||CoreWeave Just Borrowed $4.3 Billion at Half Its Junk-Bond Rate
