@@ -30,5 +30,101 @@
   "text": "Form 144 內部人預告賣股：KATRIN SUSANNE SUDER（董事），800 股（佔總股數 0.000%），約 $285,608，依 08/17/2026 採用的 10b5-1 售股計畫",
   "ticker": "NET",
   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000195004726012339/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "10-K",
+  "holding": true,
+  "text": "10-K 年報",
+  "ticker": "AVGO",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ANN CHAPLIN（高階主管），8,210 股（佔總股數 0.001%），約 $1.24M，依 03/13/2026 採用的 10b5-1 售股計畫",
+  "ticker": "QCOM",
+  "url": "https://www.sec.gov/Archives/edgar/data/804328/000195004726012340/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ALEXANDER H ROGERS（高階主管），17,013 股（佔總股數 0.002%），約 $2.57M，依 02/07/2024 採用的 10b5-1 售股計畫",
+  "ticker": "QCOM",
+  "url": "https://www.sec.gov/Archives/edgar/data/804328/000195004726012337/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：DENISE DIGNAM（董事），3,030 股（佔總股數 0.006%），約 $178,659",
+  "ticker": "KLIC",
+  "url": "https://www.sec.gov/Archives/edgar/data/56978/000195004726012341/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：MATZ MARILYN（董事），800 股（佔總股數 0.001%），約 $192,000，依 02/13/2026 採用的 10b5-1 售股計畫",
+  "ticker": "TER",
+  "url": "https://www.sec.gov/Archives/edgar/data/97210/000195917326008876/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：LAWRENCE CHI FUNG CHENG（高階主管、董事），19,846 股（佔總股數 0.010%），約 $1.78M",
+  "ticker": "CRDO",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807794/000195004726012338/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：BRETT TIGHE（高階主管），57,000 股（佔總股數 0.034%），約 $11.77M，依 07/15/2026 採用的 10b5-1 售股計畫",
+  "ticker": "OKTA",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/000195004726012382/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：AMAN JOSHI（高階主管），3,551 股（佔總股數 0.001%），約 $667,754",
+  "ticker": "BE",
+  "url": "https://www.sec.gov/Archives/edgar/data/1664703/000195004726012384/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：MACIEJ KURZYMSKI（高階主管），8,036 股（佔總股數 0.003%），約 $1.51M",
+  "ticker": "BE",
+  "url": "https://www.sec.gov/Archives/edgar/data/1664703/000195004726012380/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：SHAWN SODERBERG（高階主管），2,851 股（佔總股數 0.001%），約 $507,934，依 05/22/2026 採用的 10b5-1 售股計畫",
+  "ticker": "BE",
+  "url": "https://www.sec.gov/Archives/edgar/data/1664703/000195004726012366/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：SATISH PRABHU CHITOORI（高階主管），2,851 股（佔總股數 0.001%），約 $507,934，依 08/31/2026 採用的 10b5-1 售股計畫",
+  "ticker": "BE",
+  "url": "https://www.sec.gov/Archives/edgar/data/1664703/000195004726012365/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "4",
+  "holding": false,
+  "text": "Form 4 內部人小額買進：Miller Joseph（高階主管（VP & Controller））：1 股，均價 $115.87，約 $112",
+  "ticker": "ED",
+  "url": "https://www.sec.gov/Archives/edgar/data/1047862/000104786226000159/xslF345X06/form4.xml"
  }
 ]
