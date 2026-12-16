@@ -1,6 +1,3 @@
-2026-12-09T00:45:38+00:00|||PASS|||8f8c26b7ac1ee222ae144d720c121df3|||3||||||U.S. 10-Year Treasury Auction Shows Strong Demand|||美國10年期公債標售顯示需求強勁
-2026-12-09T00:45:38+00:00|||PASS|||9b0b1977ba8785081ccde114e82bff82|||1-2||||||Asian Stocks Lower on AI Doubts, Tariff Jitters|||
-2026-12-09T00:45:38+00:00|||SENT|||e76d454957fb693ee87b2b49b41e40fa|||4||||||The AI Drag on the Stock Market Is Even Worse Than It Looks|||AI概念股對股市的拖累比表面更嚴重
 2026-12-09T01:45:27+00:00|||JUNK|||85c5a2cbf101ec7ab3ed982716c38eb1|||||||||Dollar Gains Appear Limited Ahead of Fed|||
 2026-12-09T01:45:27+00:00|||PASS|||bc14bb1e3bf1f16877716aa779cf37bf|||3||||||Why Boeing Can't Make Wings Fast Enough to Keep Up With 737 MAX Orders|||波音機翼產能跟不上737 MAX訂單，老廠精密鑽孔出現瓶頸
 2026-12-09T01:45:27+00:00|||PASS|||db2aad15feb8c7b01510d74995c19db7|||1-2||||||Robot Soldiers, Satellites Help China Push Boundaries of Military Tech|||
@@ -786,3 +783,10 @@
 2026-12-15T22:45:33+00:00|||SENT|||e63f2145d9a9a2f4b50b6e57c3f58edc|||4||||||Dow Turns Red for 2026 as Fed Fears Drag Stocks|||聯準會緊縮疑慮拖累股市，道瓊今年轉為下跌
 2026-12-15T23:45:33+00:00|||JUNK|||08baa83ca0601e8c1c308376a713a800|||||||||Opinion | Anthropic's End of the Beginning|||
 2026-12-15T23:45:33+00:00|||PASS|||1ad234749ec698c37ccbe3eae6d787ea|||3||||||Trump Defends Putin Relationship as G-20 Summit Ends|||G20 峰會落幕，川普為與普丁的關係辯護
+2026-12-16T00:45:38+00:00|||JUNK|||9fefd8c8cefc8901d65266ddff4e27af|||||||||Gold Falls as Data Firms Fed Rate-Hike Case|||
+2026-12-16T00:45:38+00:00|||PASS|||ca877b8c6c7d6babf969fd44a86cefbe|||3||||||The Real AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze|||AI 真正衝擊就業的不是大裁員，而是無聲的凍結招聘
+2026-12-16T00:45:38+00:00|||PASS|||468c2c9bd6a034a960dc12ffde278761|||1-2||||||Dinnertime Is Hard Enough. Second Dinner Is Driving Parents to Despair.|||
+2026-12-16T00:45:38+00:00|||PASS|||c8ee6c7bf3499da85b4973620391178b|||1-2||||||The G-20 Summit Was the Trump Show—But Some World Leaders Tuned Out|||
+2026-12-16T00:45:38+00:00|||PASS|||65cefdcd900b9821b62ff10568036c96|||3||||||Vail Resorts Boardroom Battle Leads to Vote Mix-Up, Setting Up Likely Challenge|||Vail Resorts 董事會之爭出現投票混亂，前迪士尼執行長 Chapek 席位恐翻盤
+2026-12-16T00:45:38+00:00|||PASS|||63d03073608151a72a499e3216b5ae64|||3||||||Nikkei Falls 2.4%, Tracking Wall Street Losses|||日經指數下跌 2.4%，跟隨華爾街走弱
+2026-12-16T00:45:38+00:00|||PASS|||59adf77030e8a36c8ec0be3cfabfe7da|||1-2||||||JGBs Rise, Tracking Gains Across Most U.S. Treasurys|||
