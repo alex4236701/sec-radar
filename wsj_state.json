@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-16",
- "pending": []
+ "pending": [
+  {
+   "fp": "d1d9abbbcef2d70ce3182f6d6b0724bb",
+   "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+   "url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology",
+   "time": "2026-12-16T18:09:00+00:00",
+   "summary": "Tech giant said it will let schools and parents use a version of Google Search without AI overviews or AI mode.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "GOOGL"
+   ],
+   "ai": {
+    "id": 4,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "Google同意支付10億美元和解FTC，限制兒童使用AI功能",
+    "why": "大型科技公司與FTC達成鉅額和解，AI產品對兒童的使用受限，可能成為產業先例。",
+    "impact": "GOOGL；其他AI與社群平台公司",
+    "tickers": [
+     "GOOGL"
+    ]
+   }
+  }
+ ]
 }
