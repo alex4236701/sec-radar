@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-16T20:36:02+08:00",
+ "updated_at": "2026-12-16T21:36:09+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-70a101f06e164915",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "APP",
+   "time": "2026-12-16 21:19",
+   "ts": "2026-12-16T21:36:08+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "AppLovin 將以 $1.5 billion 收購 Criteo，股價上漲",
+   "title_en": "AppLovin to acquire Criteo for $1.5 billion, shares rally",
+   "summary": "• **【核心要點】**：AppLovin 宣布將以 $1.5 billion 收購 Criteo，標題同時提到消息公布後 AppLovin 股價走高。這是本公司擔任買方的正式收購。\n• **【財務影響】**：$1.5 billion 是 AppLovin 的現金或股票支出，不是營收；標題未提及付款方式與條款。相對其市值規模屬可承受，Criteo 的營收貢獻與整合效果標題未說明。",
+   "source_name": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ19YN1FHR0ZpV3cxTWRDTm1LS3RsREdMaVBOTU8tajFxMmtIS3B0TGk5QWl0ODF1eFVYc29FUkJzdjdkM3VSbVgxb2o0MTBnVmtEaUZmTU9rUmxoR1daa01WZnhwblFqTXNEdjJZZU5tNEN3a3RnSDlIUXVXa3dxQUdIcmNyaUllUjJzR3I1Vlk3YVR4Sms1MnRfblBncUFacFZrTWlxQlRmU081OVF6cA?oc=5"
+  },
+  {
+   "id": "news-4f572b51adee6ef5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SKHY",
+   "time": "2026-12-16 21:10",
+   "ts": "2026-12-16T21:32:49+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "SK Hynix 評估最多 $3.1 billion 興建日本首座晶片封裝廠與研發中心，因技術轉移疑慮放棄完整晶圓廠",
+   "title_en": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub — memory giant passed on a full wafer fab over tech-transfer concerns",
+   "summary": "• **【核心要點】**：報導指 SK hynix 評估投入最多 $3.1 billion 在日本設首座封裝廠與研發中心，未選擇建完整晶圓廠，考量點是技術轉移疑慮。\n• **【財務影響】**：這是 SK hynix 付出的資本支出，不是營收。最多 $3.1 billion，相對公司規模占比有限。標題未提及時程與產能，且仍在評估階段。",
+   "source_name": "Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPN21jajVWb3ZqSlBvY2dJRW5NSENvRXNtenkySU9aTm5nRVdzRXFZUTJVZUFMR25LM0hMVzAyUFhLQ0VMcXA1U2xEbFV5a2tfNHRvLXBYaXYzS2l6d09rZk1zZThoNWFCek5aMTZld2tpc1NwYVRJeWtCZFZQNGFNUTVsMlhQZHNwZGl5Wk1DdG9KUFE0U2dQUFlrUU1MSXdjVkNOUVdwOXkzY0RJTVNWU2VmNnM0ejRYTVIwMzNfNUJQRTRDajF5YTJfSnJ2Mm9IazBJaGNCS0xBaGU0Um52aXBkWWJzUy1vSmFQMUxrQk5SODVEdHhDTU0zcDJtdXgwS3pCb1FSaExWM282RWhCNDJBU19paEhCRWw0OFNjMlZ0Um4xOG93VUJ3ZlJsenVpajJZRjBWVGl5VzhiMFFwTWZR?oc=5"
+  },
   {
    "id": "news-7a53d380da7bd69a",
    "kind": "news",

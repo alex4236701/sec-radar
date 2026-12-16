@@ -1526,3 +1526,13 @@
 2026-12-16T12:36:02+00:00|||SENT|||d34da34a9807083f8bd8bc8ea6aaa249|||UNH|||UnitedHealth to restructure pharmacy benefit manager as standalone unit By Reuters|||UnitedHealth 將旗下藥品福利管理公司重組為獨立單位
 2026-12-16T12:44:46+00:00|||PASS|||1595fda2dd1f8672fcc541c1c8b222c7|||META|||The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices
 2026-12-16T12:44:51+00:00|||PASS|||46c69e7aa6e7ec34c95d4780770595ce|||NVDA|||EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover
+2026-12-16T13:30:50+00:00|||PASS|||bfa7864f9ff6e3732eb9b5f6997066d9|||GOOGL|||Discovery Loop, founded by ex-Google exec, targeting $22B valuation: report (GOOG)
+2026-12-16T13:32:26+00:00|||PASS|||1e2cbedee28d958dd72e148e265504eb|||NVDA|||Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day
+2026-12-16T13:32:33+00:00|||PASS|||3ce3a0db7721f312693cb2e04330f008|||QCOM|||Qualcomm wraps up acquisition of aiMotive from Stellantis
+2026-12-16T13:32:49+00:00|||SENT|||5a43e5bec30e3aa0430e76c68f3d9fc0|||SKHY|||SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub — memory giant passed on a full wafer fab over tech-transfer concerns|||SK Hynix 評估最多 $3.1 billion 興建日本首座晶片封裝廠與研發中心，因技術轉移疑慮放棄完整晶圓廠
+2026-12-16T13:33:47+00:00|||PASS|||ef27bbd6022eaba0fee297511f666784|||CRM|||Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software
+2026-12-16T13:34:31+00:00|||PASS|||cdc5322a10ad6baa65f70785b76c7ed2|||SPCX|||Public interest groups call on incoming Congress to overturn SpaceX orbital data center approval
+2026-12-16T13:35:36+00:00|||PASS|||9063f6944d4e3119258d1c82ffa70929|||COIN|||Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base
+2026-12-16T13:35:55+00:00|||PASS|||3aa8935cfd5983d66d2612b69771b0c4|||ELV|||Elevance Health Unveils New Health Plan Without Traditional Deductibles or Copays
+2026-12-16T13:36:08+00:00|||SENT|||d249886d14e8bbb8f8af20daf4ee2063|||APP|||AppLovin to acquire Criteo for $1.5 billion, shares rally|||AppLovin 將以 $1.5 billion 收購 Criteo，股價上漲
+2026-12-16T13:36:13+00:00|||PASS|||45e9483358648b40fdb8d7a764fd3443|||APP|||AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business
