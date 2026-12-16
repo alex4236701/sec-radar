@@ -1,17 +1,4 @@
 @@HEARTBEAT|||2026-12-16|||2026-10-21T13:41:10+00:00
-2026-12-02T20:30:47+00:00|||PASS|||c475b6f9596d9d7020333056f984e539|||GOOGL|||Groq names ex-Google Cloud executive Sachin Gupta CEO
-2026-12-02T20:31:57+00:00|||PASS|||233cedb24172300ecb69ea000c282dc8|||AMZN|||Amazon's Twitch CEO plans to leave livestreaming site after nearly four years
-2026-12-02T20:31:57+00:00|||PASS|||06c8cfb2da7a9fc2798b80c9c363cbad|||AMZN|||Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway
-2026-12-02T20:31:58+00:00|||PASS|||59502261d82790a9d895508afbafd33d|||AMZN|||Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
-2026-12-02T20:32:02+00:00|||PASS|||d184c6796092f88394b7a1a4c1cc5d5a|||TSLA|||Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping
-2026-12-02T20:32:03+00:00|||PASS|||09414209f45297e756a6734b523e1837|||TSLA|||A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way
-2026-12-02T20:32:14+00:00|||PASS|||365acdc511fe45e05d18415c4e01461c|||NVDA|||Nvidia’s Jensen Huang faces a widening probe as livid lawmakers demand answers
-2026-12-02T20:32:18+00:00|||PASS|||dcd21c9d685062f0d19cd131e0e47bdc|||MRVL|||How Marvell’s Merger Plan Is Rattling AI Chip and Networking Stocks
-2026-12-02T20:32:29+00:00|||PASS|||e95c8f85cff06fa5ae660541c288ac1c|||SNDK|||Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness”
-2026-12-02T20:33:21+00:00|||PASS|||a16a90d38eedf4f4f2a0baaac2f3ea0c|||PLTR|||Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS
-2026-12-02T20:33:24+00:00|||PASS|||c78178027c065275759d8e6ca0dbb8e9|||CRM|||Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch
-2026-12-02T20:33:57+00:00|||PASS|||216c8534b332ab8eeb4cc9b68b0aed4d|||SPCX|||Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping
-2026-12-02T20:33:57+00:00|||PASS|||3abe17d2c667f8a2b1b56ed90b5c3e24|||SPCX|||A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way
 2026-12-02T21:32:16+00:00|||PASS|||564db992e2a878147c9a06ae9dad1056|||MSFT|||Snowflake expands Microsoft Azure deal, names new CFO
 2026-12-02T21:32:17+00:00|||PASS|||47c001dbedfcf8735d303d646e96fcab|||AMZN|||Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree
 2026-12-02T21:32:19+00:00|||PASS|||19b3e3a503dc849f8929333ae4a70f87|||META|||Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
@@ -1472,3 +1459,7 @@
 2026-12-16T19:33:23+00:00|||PASS|||1f809539df2ff6fd3d9fd7b4e8184d1f|||ORCL|||Oracle: Great Quarter, Wrong Time To Buy (NYSE:ORCL)
 2026-12-16T19:33:39+00:00|||SENT|||29ecdc8f6ca6455963992291bf513827|||ORCL|||Oracle Stocks Climb 5.39% Even as Filing Reveals $13.3 Billion Customer Refunds|||Oracle 股價上漲 5.39%，儘管申報文件揭露 $13.3 billion 客戶退款
 2026-12-16T19:34:23+00:00|||PASS|||a8a77306efe146f47324d0ff473667cb|||RKLB|||Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval
+2026-12-16T20:30:53+00:00|||PASS|||0f249cec61fc954c4f70bffd72864942|||GOOGL|||Piper Sandler Sees Google’s Hardware Business Growing “From $8 Billion” to $100 Billion-Plus. Watch Out, Nvidia
+2026-12-16T20:32:06+00:00|||SENT|||8dca141908e7cff458ba446319f474f4|||TSLA|||Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst|||Tesla 向加州申請測試完全無人駕駛 Robotaxi：分析師稱願意接受與 Waymo 相同的「公眾審查」
+2026-12-16T20:32:10+00:00|||PASS|||24aaf366a2aae67fee8c8bf3eb31f392|||NVDA|||Will Nvidia Be a $5 Trillion Stock Again in 2027?
+2026-12-16T20:32:16+00:00|||PASS|||2120da97f55eae4bff536925d4cabea8|||ARM|||BTG, J&F Among Bidders Looking at Raizen’s $8 Billion Fuel Arm

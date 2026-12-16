@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T03:33:39+08:00",
+ "updated_at": "2026-12-17T04:32:07+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-eb43fd87a4af089d",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSLA",
+   "time": "2026-12-17 01:06",
+   "ts": "2026-12-17T04:32:06+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Tesla 向加州申請測試完全無人駕駛 Robotaxi：分析師稱願意接受與 Waymo 相同的「公眾審查」",
+   "title_en": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst",
+   "summary": "• **【核心要點】**：Tesla 向加州申請測試完全無人駕駛的 Robotaxi，分析師認為 Tesla 願意接受和 Waymo 一樣的公眾審查。目前只是申請階段，尚未獲得核准。\n• **【財務影響】**：標題未提及金額或條款。若加州核准，可能讓 Robotaxi 業務往前推進，但目前只是申請，營收貢獻與時程都還不確定。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3h3WU1XNF9FdmVEN1lsTWtrMjRjWTgwSlUwU2F3Q0RtV0gzcnpDbXY0akpDZC1xMDdxZmp0ZUZmdkVySWxSMTFvcy1vczBXaEhzYUdsVTJnc0I3OHowRndNaktGWG9ZcGhsOTdURGxZRnNkOF9YakhFVm9Jcl9xei1NZ3UxRDFzTFNiUWRhZTd1X2ZtUXdVWnFsdVk1QQ?oc=5"
+  },
   {
    "id": "news-b50a82b5ef7b5422",
    "kind": "news",
