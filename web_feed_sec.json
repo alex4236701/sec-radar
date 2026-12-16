@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1327567/000195824426000802/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "PANW",
+   "tier": "digest",
+   "time": "2026-12-15 08:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Lee Klarich（高階主管），47,197 股（佔總股數 0.006%），約 $20.75M，依 09/13/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-16T08:05:45+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000195824426000802/xsl144X01/primary_doc.xml"
+  },
+  {
    "direction": "利多",
    "id": "sec-0000731766-26-000288",
    "kind": "sec",
@@ -4112,5 +4127,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-16T06:06:30+08:00"
+ "updated_at": "2026-12-16T08:05:45+08:00"
 }
