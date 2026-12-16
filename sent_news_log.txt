@@ -1512,3 +1512,5 @@
 2026-12-16T09:32:27+00:00|||SENT|||c9fd980cae35d1cef4c2f6e8edffe0c8|||NVDA|||EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup|||EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup（歐盟法院在 Nvidia 對抗歐盟反壟斷審查 AI 新創一案中支持 Nvidia）
 2026-12-16T09:32:43+00:00|||PASS|||4d0bdf8d809143d352f4a1485ab66864|||SKHY|||Samsung, SK Hynix await US decisions on tariffs and export licenses after G20 summit
 2026-12-16T09:33:34+00:00|||PASS|||7ca41f96b035e764ae0c9660bd7ba07b|||NOW|||ServiceNow’s AI ACV Started “at a Billion” This Year and Is Headed for $1.7 Billion. Time to Buy?
+2026-12-16T10:32:07+00:00|||PASS|||36f6a4b3e0c651b6d90fd621ff4f6a2d|||NVDA|||Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books
+2026-12-16T10:32:07+00:00|||PASS|||4eefe42c478a1d0a3d91f1bf2ff92c49|||NVDA|||Nvidia, EU Both Get to Claim Court Wins Over Deal-Probe Blunder
