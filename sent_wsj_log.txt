@@ -1,12 +1,3 @@
-2026-12-09T23:45:39+00:00|||JUNK|||c3739023df7286eaf3863561b981511f|||||||||Opinion | It's True: Canada Needs to Beef Up Its Military|||
-2026-12-09T23:45:39+00:00|||PASS|||8d9fe3a3c0e14e6dd7089100d045b304|||1-2||||||'Melania' Director Taps Trump Ties for New Series|||
-2026-12-09T23:45:39+00:00|||DUP|||024eb8e82029850511d4f1a01d00316e|||3||||||Fed Signals a Longer Inflation Fight With Another Rate Hike|||聯準會再度升息，暗示通膨戰將持續更久
-2026-12-09T23:45:39+00:00|||DUP|||c81399c15d1c60778f8d47dd81be6152|||3||||||The Fed signaled a longer inflation fight with another rate hike, and the American Bar Association was stripped of its authority to accredit law schools. Read more in today's What's News newsletter:|||聯準會升息暗示通膨戰拉長；美國律師協會喪失法學院認證權
-2026-12-09T23:45:39+00:00|||PASS|||47bf50bbb2d33e4ccef95813c7729251|||1-2||||||Five Takeaways From Marco Rubio's Marathon End-of-Year Briefing|||
-2026-12-09T23:45:39+00:00|||PASS|||749e4dbe990589fccea750b751528969|||3||||||The Houthis Are Destabilizing the Middle East. Who Are They?|||葉門青年運動日益大膽攻擊沙烏地，使美國對伊朗的對抗更複雜
-2026-12-09T23:45:39+00:00|||NEWSDUP|||d8f696cc835d7477b9729f00224d6162|||4|||AVGO|||Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue|||博通獲200億美元庫藏股授權，AI需求推升營收
-2026-12-09T23:45:39+00:00|||SENT|||95aad404873f60a8f713f835ca3e72b0|||4|||NVDA|||Nvidia Files Its Delayed Quarterly Financial Report|||輝達提交延遲的季度財報
-2026-12-09T23:45:39+00:00|||SENT|||4d740b941d76ed29625bd59dce01f5a9|||5|||NVDA|||Nvidia Cuts Jensen Huang's Pay to $1, Gives Retention Bonuses to Other Executives|||輝達將黃仁勳薪酬降至1美元，並發放高階主管留任獎金
 2026-12-10T00:45:28+00:00|||JUNK|||b5be70764a00f868ec31523d59991a3b|||||||||Energy & Utilities Roundup: Market Talk|||
 2026-12-10T00:45:28+00:00|||JUNK|||a3fddc7fab5ef7f8eea2751556776495|||||||||Asian Markets Rise as AI Sentiment Stabilizes|||
 2026-12-10T00:45:28+00:00|||DUP|||8fe37588fb7329385c26f3a4e1913bfc|||3||||||The Signature Warren Buffett Bets That Made Him the 'Oracle of Omaha'|||造就「奧馬哈先知」之名的巴菲特標誌性投資
@@ -789,3 +780,6 @@
 2026-12-16T22:45:35+00:00|||PASS|||0b450111aba2b9941875a4a7f721a38a|||3||||||Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market|||萊納第四季獲利、營收下滑，房市疲弱
 2026-12-16T22:45:35+00:00|||DUP|||0aaf267d38d2491beb6e05c5e92811a3|||4|||GOOGL|||Google Agrees to Record $1 Billion Settlement Over AI for Kids|||Google 同意以創紀錄10億美元和解兒童AI案
 2026-12-16T22:45:35+00:00|||SENT|||8f0eb568b0662b88e6232b551326bcaf|||3|||MU|||Tech Stocks Bounce Back as Micron Jumps While Dollar Strengthens on AI | Markets P.M. for Dec. 16|||美光大漲帶動科技股反彈，美元因 AI 題材走強
+2026-12-16T23:45:30+00:00|||JUNK|||68f4a15b185e1570fb3f231875d5a1eb|||||||||Opinion | Congressional Sanity on Chip Exports|||
+2026-12-16T23:45:30+00:00|||JUNK|||3b90898a0fbb2b202b1c59f642ab1b8d|||||||||Opinion | There's Gold—and Violence—in Balochistan's Hills|||
+2026-12-16T23:45:30+00:00|||PASS|||98a8d85448f9f129ee06078305101edb|||3||||||New Zealand Economy Weaker Than Expected in Third Quarter|||紐西蘭第三季經濟成長低於預期
