@@ -1,7 +1,3 @@
-2026-12-09T04:45:29+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
-2026-12-09T04:45:29+00:00|||PASS|||2a824bdb0a3fe842d0d97acb3a3510bb|||3||||||China's Inflationary Momentum Fades as Domestic Demand Stays Subdued|||中國通膨動能減弱，內需持續疲弱
-2026-12-09T04:45:29+00:00|||SENT|||e43b5d85b7abe2abd92f05e4a838573e|||4||||||Houthis Strike Landmark Skyscraper in Riyadh, Wounding 13|||青年運動武裝攻擊利雅德地標摩天大樓，造成13人受傷
-2026-12-09T04:45:29+00:00|||SENT|||92d633063fa30c848b767f69ccc528e3|||4||||||Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply|||力拓砸29億美元押注，強化美國銅供應
 2026-12-09T05:45:38+00:00|||DUP|||2fcbbb5f2e374f70a5e82962f12a6e74|||3||||||Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13|||青年運動武裝攻擊沙烏地利雅德地標摩天大樓，13 人受傷
 2026-12-09T05:45:38+00:00|||SENT|||2b629ff144679e241798674a699a47ae|||4||||||Morgan Stanley Trims Oil Forecasts on Expected Surplus|||摩根士丹利下調油價預測，預期供過於求
 2026-12-09T06:08:06+00:00|||SENT|||42372fd336d1194432be44019583908a|||5||||||Warren Buffett, the 'Oracle of Omaha,' Dies at 96|||「奧馬哈先知」華倫·巴菲特辭世，享壽96歲
@@ -783,3 +779,5 @@
 2026-12-16T02:45:31+00:00|||PASS|||1647c2127c8da8f582df6a436d673c00|||1-2||||||The Old Fashioned Is the Cocktail King of Airport Lounges|||
 2026-12-16T02:45:31+00:00|||PASS|||33a1548f2ce64d3f653a44abdf11887f|||3||||||Lutnick's Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing|||盧特尼克政敵在國會關鍵聽證會前加大施壓
 2026-12-16T02:45:31+00:00|||PASS|||625e2f0e4c347e7b94375ef8b3493e4c|||3||||||Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost|||日本出口連續第15個月成長，但增速放緩，AI需求撐腰
+2026-12-16T04:45:32+00:00|||JUNK|||a42cf6d09256842be7eeb48a0ac44a19|||||||||Energy, Oil, Gas, Nuclear & Renewables - Latest News and Analysis|||
+2026-12-16T04:45:32+00:00|||DUP|||10c5a55cefdfd5c5428e5b32b4bf5ba3|||5|||NVDA|||New York Attorney General Probes Nvidia Over Huang's Affairs, Megaspeed Dealings|||紐約州檢察長調查輝達：黃仁勳私人關係與 Megaspeed 交易
