@@ -1,5 +1,3 @@
-2026-12-09T06:08:06+00:00|||SENT|||42372fd336d1194432be44019583908a|||5||||||Warren Buffett, the 'Oracle of Omaha,' Dies at 96|||「奧馬哈先知」華倫·巴菲特辭世，享壽96歲
-2026-12-09T06:45:32+00:00|||JUNK|||fea0cfc58c7ada2f9d611ad434c906ae|||||||||Markets & Finance|||
 2026-12-09T07:45:34+00:00|||JUNK|||241e2b482b62fcb820ec865ce42ba327|||||||||U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike|||
 2026-12-09T07:45:34+00:00|||PASS|||cbc4643f2ebd11b8140a90ba9478c677|||3||||||Gold Trades Cautiously Ahead of Fed|||聯準會決議前夕，黃金謹慎交易
 2026-12-09T07:45:34+00:00|||PASS|||04284728c934c9cea98087b74607d9cc|||3||||||TUI Forecasts Higher Earnings Despite Challenging Geopolitical Landscape|||TUI預期獲利成長，儘管地緣政治局勢嚴峻
@@ -780,3 +778,5 @@
 2026-12-16T04:45:32+00:00|||JUNK|||a42cf6d09256842be7eeb48a0ac44a19|||||||||Energy, Oil, Gas, Nuclear & Renewables - Latest News and Analysis|||
 2026-12-16T04:45:32+00:00|||DUP|||10c5a55cefdfd5c5428e5b32b4bf5ba3|||5|||NVDA|||New York Attorney General Probes Nvidia Over Huang's Affairs, Megaspeed Dealings|||紐約州檢察長調查輝達：黃仁勳私人關係與 Megaspeed 交易
 2026-12-16T05:45:31+00:00|||PASS|||41f8f071eda24dea9820733ab155fecd|||1-2||||||Singapore Dollar Edges Lower Amid Risk-Off Sentiment|||
+2026-12-16T06:45:32+00:00|||JUNK|||f250d0e42ddaf066bb45cadff7634568|||||||||Asian Stocks Mixed as Investors Weigh Fed's Next Move|||
+2026-12-16T06:45:32+00:00|||PASS|||df4aadbfbc0e443bbd6d43b9e32490f4|||3||||||Guggenheim, Walter Insurers Are Told They Are No Longer Target, Subject in Criminal Probe|||Guggenheim、Walter 旗下保險公司獲告知不再是刑事調查的目標或對象
