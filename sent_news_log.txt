@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-16|||2026-10-21T13:41:10+00:00
-2026-12-02T16:30:50+00:00|||SENT|||a44c48535664404896dd62671ebb1aba|||GOOGL|||Google to invest $17 billion in new data center campus in Georgia|||Google 將投資 $17 billion 於喬治亞州新資料中心園區
-2026-12-02T16:32:11+00:00|||PASS|||c42e9a81de67649c4c1aa00d28f33ebb|||MSFT|||Microsoft’s November Outage Carries a $500 Million Price Tag
-2026-12-02T16:32:15+00:00|||PASS|||a479f6b6e4d4ffc87685f2b1f5de8960|||META|||Instagram bans ‘unlabeled realistic AI content’ from recommendations
-2026-12-02T16:32:23+00:00|||PASS|||21bd989a8404d94361da4d7e1d8a2a13|||MRVL|||Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL)
-2026-12-02T16:32:28+00:00|||PASS|||faa1c3c1a14c5f296b3f8fed278b432d|||INTC|||Elon Musk’s Terafab Weighs A Stunning $40 Billion ASML Order — With Intel On Standby
-2026-12-02T16:32:47+00:00|||SENT|||ef1184b1369f1dc20cb56e31e3ddedfa|||ASML|||Elon Musk’s Terafab Weighs A Stunning $40 Billion ASML Order — With Intel On Standby|||Elon Musk 的 Terafab 考慮向 ASML 下達驚人的 $40 Billion 訂單，Intel 為備選
-2026-12-02T16:32:50+00:00|||PASS|||83faf2a6330274b2d66a669336a220cc|||ASML|||Dutch Premier Calls Proposed US Export Curbs on ASML ‘Extremely Unwise’
-2026-12-02T16:33:14+00:00|||PASS|||b8e2a730ebea65112d4e2158c729eabb|||LITE|||Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL)
 2026-12-02T17:33:14+00:00|||PASS|||004080e7024a3e364ab52d64dfeb2c9b|||SNOW|||Snowflake Stock Is Primed for a Breakout After Earnings, Analysts Say
 2026-12-02T18:32:15+00:00|||PASS|||3c56f8428b4818159c90b686637cdd23|||TSLA|||A Tesla/SpaceX Merger Would Create The Dominant Force In AI Physical Infrastructure (SPCX)
 2026-12-02T18:32:16+00:00|||PASS|||5632464403744926f45a76b01acb8dff|||TSLA|||Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced
@@ -1465,3 +1457,11 @@
 2026-12-16T15:34:13+00:00|||PASS|||ebf4d75bea3732dc40a424a80c32d756|||IRDM|||Rocket Lab’s $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle
 2026-12-16T15:35:02+00:00|||SENT|||bf7274c0008cdd434a6bb7cb01d88370|||LLY|||Lilly Retracts Errant Release Announcing Foundayo’s EU Approval|||Lilly 撤回誤發的 Foundayo 獲歐盟核准新聞稿
 2026-12-16T15:35:26+00:00|||PASS|||943880d2be1f3bbcc3974c189e563164|||APP|||CRTO Stock Hits Over 16-Month High After AppLovin Makes $1.5B Takeover Offer
+2026-12-16T16:31:01+00:00|||SENT|||f53c920e56fa77022fab7b601c179b0a|||GOOGL|||Google launches its most powerful cyber AI model as rival labs weigh hacking risks|||Google 推出其最強大的資安 AI 模型，同業實驗室正權衡駭客風險
+2026-12-16T16:31:09+00:00|||SENT|||fcec8047e75578708d95b38ed2f0ce20|||GOOGL|||Google weighs equity stake in Nscale if the cloud firm buys its TPU chips|||Google 評估若 Nscale 購買其 TPU 晶片，將入股這家雲端業者
+2026-12-16T16:32:08+00:00|||PASS|||f6116116a8fe9e2a0fb37ff0b8faa750|||AMZN|||Amazon Loses Courthouse Challenge to NLRB’s Captive Audience Ban
+2026-12-16T16:33:00+00:00|||PASS|||bf0cb39abd3a2e1b9785ee2fca6fc2d4|||AAOI|||Applied Optoelectronics Is the Real Loser in Amazon’s Multibillion-Dollar Laser Deal With STMicro
+2026-12-16T16:33:24+00:00|||PASS|||1c322e57a50d624f64e0209aa6c91599|||PLTR|||Palantir CEO Alex Karp says hires ‘unusually jagged’ talent that oftentimes get fired elsewhere
+2026-12-16T16:34:02+00:00|||PASS|||7235db075449d0608b63adc3ccb00364|||RKLB|||Rocket Lab drops 10% alongside FCC approval of Iridium acquisition (RKLB)
+2026-12-16T16:34:08+00:00|||PASS|||422a103b5101b3bfea78a9f7ffb5bad0|||IRDM|||Rocket Lab drops 10% alongside FCC approval of Iridium acquisition (RKLB)
+2026-12-16T16:34:48+00:00|||PASS|||cf62af30710d6093ff1ef62b08a1aa7d|||COIN|||Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering

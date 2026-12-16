@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-16T23:35:03+08:00",
+ "updated_at": "2026-12-17T00:31:10+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-ed4e6feed0eaa0a9",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-16 23:54",
+   "ts": "2026-12-17T00:31:09+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Google 評估若 Nscale 購買其 TPU 晶片，將入股這家雲端業者",
+   "title_en": "Google weighs equity stake in Nscale if the cloud firm buys its TPU chips",
+   "summary": "• **【核心要點】**：Google 正在考慮，若雲端業者 Nscale 採購其 TPU 晶片，就同時取得 Nscale 的股權。目前只是評估階段，尚未正式宣布。\n• **【財務影響】**：標題未提及金額或條款。若成真，TPU 外售可能增加 Google 營收，但入股是 Google 的投資支出，也帶有用投資換訂單的意味。",
+   "source_name": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV2RVanRrdmJQVGZBeEV2dS1acUpxMHJRdGJrNF95U19hYUJLQ2h5Rm9SNjZ2cTJLR1hoSVhkUkhMR0JYaTFDT3dnQ2hiRENGSlI5MGkyUV9FYWNIdWxTanBrNXJGYlJ1MV8xVGdhenJTc1d2RG45a1hvVjZOUXpGTmVZeVNpMFFoTkNhWlBjLUZwREtERi1fVF9VN0swdTFGLVpr?oc=5"
+  },
+  {
+   "id": "news-ebbf1fda6cee83ae",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-17 00:00",
+   "ts": "2026-12-17T00:31:01+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Google 推出其最強大的資安 AI 模型，同業實驗室正權衡駭客風險",
+   "title_en": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "summary": "• **【核心要點】**：Google 推出其目前最強大的資安 AI 模型，同時其他 AI 實驗室正在權衡這類模型可能被用於駭客攻擊的風險。\n• **【財務影響】**：標題未提及金額或條款，也沒有定價與客戶資訊。短期對 Alphabet 營收的影響可能有限，後續要看雲端資安業務的採用情況。",
+   "source_name": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5"
+  },
   {
    "id": "news-f1c5776cb611be7e",
    "kind": "news",
