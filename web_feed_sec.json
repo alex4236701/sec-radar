@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1477333/000195004726012339/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "NET",
+   "tier": "digest",
+   "time": "2026-12-16 05:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：KATRIN SUSANNE SUDER（董事），800 股（佔總股數 0.000%），約 $285,608，依 08/17/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-17T05:05:43+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000195004726012339/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1640147/000195917326008854/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -4172,5 +4187,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-17T00:05:40+08:00"
+ "updated_at": "2026-12-17T05:05:43+08:00"
 }
