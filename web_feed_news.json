@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-16T08:32:04+08:00",
+ "updated_at": "2026-12-16T12:32:10+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-c91b0f3ca63d92c3",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-16 11:53",
+   "ts": "2026-12-16T12:32:10+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "獨家｜紐約州檢察長就黃仁勳的私人事務及與 Megaspeed 的往來調查 Nvidia",
+   "title_en": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+   "summary": "• **【核心要點】**：WSJ 獨家報導，紐約州檢察長正在調查 Nvidia，焦點是執行長黃仁勳的個人事務，以及公司與 Megaspeed 之間的交易往來。\n• **【財務影響】**：標題未提及金額或條款。州檢察長調查可能帶來罰款、揭露要求與治理疑慮，也可能牽動出口管制審視，但結果要看後續進展。",
+   "source_name": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5"
+  },
   {
    "id": "news-dbbff7ab57db00b5",
    "kind": "news",
