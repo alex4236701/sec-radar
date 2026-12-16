@@ -1490,3 +1490,8 @@
 2026-12-15T23:33:51+00:00|||PASS|||4be3eded205e027c927c1b56709493a5|||RKLB|||RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover
 2026-12-15T23:33:57+00:00|||PASS|||355781c43082acf175d70c349fbf1c6d|||IRDM|||FCC OKs Rocket Lab’s $8B acquisition of Iridium
 2026-12-15T23:34:25+00:00|||PASS|||36700e83bd6b0c524629c0230b0d5986|||DUK|||Exelon Corporation (EXC) vs. AEP and DUK: Can a $41.7 Billion Grid Investment Turn Into Sustainable Earnings Growth?
+2026-12-16T00:31:14+00:00|||SENT|||b379bc64e8829b33a397f76b73e306e6|||GEV|||GE Vernova Doubles Dividend and Appoints CEO Scott Strazik Chair of the Board|||GE Vernova 將股息加倍，並任命執行長 Scott Strazik 兼任董事會主席
+2026-12-16T00:31:31+00:00|||PASS|||a4f821b6ad1330c2c1df8e0d9b487d18|||HON|||Honeywell Technologies and Borouge International to deploy AI technologies across global sites
+2026-12-16T00:31:34+00:00|||PASS|||0a6855908a63cabca3a2d6c296009b10|||MSFT|||Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top
+2026-12-16T00:32:03+00:00|||SENT|||a7f4a0ccb0a733dc30e1ed0523a7d70e|||TSM|||Abbott Says TSMC to Build $22.6 Billion Chipmaking Site in Texas|||Abbott 表示 TSMC 將在德州興建 $22.6 Billion 晶片製造廠
+2026-12-16T00:33:11+00:00|||PASS|||2d227e140527b2e78de3e655ca1d15c5|||PLTR|||Palantir CEO says only trade workers or those with neurodivergence will succeed in the AI era

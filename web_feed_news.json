@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-16T06:32:39+08:00",
+ "updated_at": "2026-12-16T08:32:04+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-dbbff7ab57db00b5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSM",
+   "time": "2026-12-16 08:07",
+   "ts": "2026-12-16T08:32:03+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Abbott 表示 TSMC 將在德州興建 $22.6 Billion 晶片製造廠",
+   "title_en": "Abbott Says TSMC to Build $22.6 Billion Chipmaking Site in Texas",
+   "summary": "• **【核心要點】**：德州州長 Abbott 透露，TSMC 將在德州興建一座投資額 $22.6 Billion 的晶片製造廠。標題未提及廠區位置、製程節點與動工或量產時程。\n• **【財務影響】**：這是 TSMC 的資本支出，不是營收。可能拉高未來資本支出與折舊壓力，但也擴大美國產能。標題未提及是否為既有計畫的一部分，也未提及補貼或客戶承諾。",
+   "source_name": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenV4aUlZMVIwN1U5cFN0OUsxekRRWkNxajJFNTUxbUFTSFNwQ1d6R3lfZDZ5aWNIYmU4UTljVnpJdGI1UHU4WHRfTlBiV2FSX3ZkWmI0bE5fRWxZR0dvMm9zdS0yeFliNUJVYk1HdlItYVBnX1NMNXhmSUVYWUY0RVBQR08ya0NjRXh4M3BRdVhWaFBtcTIzVDNmbnNsMk9LTm14NnZqXzJNcGE5clB6YWQ2ckQ?oc=5"
+  },
+  {
+   "id": "news-adb04331187cc47e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GEV",
+   "time": "2026-12-16 07:50",
+   "ts": "2026-12-16T08:31:14+08:00",
+   "direction": "利多",
+   "tag": "高層異動",
+   "title_zh": "GE Vernova 將股息加倍，並任命執行長 Scott Strazik 兼任董事會主席",
+   "title_en": "GE Vernova Doubles Dividend and Appoints CEO Scott Strazik Chair of the Board",
+   "summary": "• **【核心要點】**：GE Vernova 宣布把股息調高一倍，同時由執行長 Scott Strazik 兼任董事會主席，執行長與董事長改由同一人擔任。\n• **【財務影響】**：股息加倍代表每年對股東的現金回饋可能增加，但標題未提及每股金額或實施時間。執行長兼任董事長會讓權力更集中，治理上有利有弊。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdWtWaEdrdS03ZUtFTjYxTENfRmFHNTJZelRLd1lTZ05jcUZqZTlLNDBIVGxDUGdJQmpFWGZTLUliMEJza1NPVDJBbmUxdHVjYzU2SXhpMjJBRl93OE9MUzRubVB5dUpmdEgxM2FPNEthYzg5cFZXaURkRTNRSlQyUGV2YVNDWjJULS0xb1dBTnJnSExVTzM3Mw?oc=5"
+  },
   {
    "id": "news-feff87369f8058ea",
    "kind": "news",
