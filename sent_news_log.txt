@@ -1519,3 +1519,8 @@
 2026-12-16T11:32:24+00:00|||PASS|||3a8f6d5b23e11cd395759c55fe985684|||TSLA|||EU approves Tesla’s self-driving system
 2026-12-16T11:32:31+00:00|||SENT|||c7e7b2e66899ab2b13ff5135aa712d53|||NVDA|||China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans|||中國軍方不顧美國禁令，訂購 Nvidia AI 晶片用於機器人與無人機
 2026-12-16T11:32:45+00:00|||PASS|||95550ed79b822671660829aff64c0c23|||TSM|||[News] TSMC Accelerates U.S. Buildout with $22.6 Billion Texas Campus for 2nm or Beyond, Eyes 2031 Launch
+2026-12-16T12:32:24+00:00|||PASS|||9eb87bcb0f8793b7ba566c175831bd8c|||NVDA|||EU General Court Rules in Nvidia’s Favour Over Antitrust Review of Run:ai Acquisition
+2026-12-16T12:34:41+00:00|||SENT|||d80f04d9aea22d0722576803b26a21bb|||SPCX|||Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete|||民主黨法案擬暫停 SpaceX 聯邦資金，直到烏克蘭 Starlink 調查完成
+2026-12-16T12:34:50+00:00|||SENT|||dc2eafa746a0e140f0694f357e779f23|||RKLB|||Rocket Lab secures $591m Viasat contract to build satellites for Equatys|||Rocket Lab 取得 Viasat $591m 合約，為 Equatys 建造衛星
+2026-12-16T12:35:51+00:00|||SENT|||ebd2b1398f99286bc25de17fc02820fc|||LLY|||European Commission approves Lilly's Foundayo (orforglipron), the first non-peptide, once-daily GLP-1 pill for weight management and type 2 diabetes in adults|||歐盟執委會核准 Lilly 的 Foundayo (orforglipron)，為首款用於成人體重管理與第二型糖尿病的非胜肽、每日一次 GLP-1 口服藥
+2026-12-16T12:36:02+00:00|||SENT|||d34da34a9807083f8bd8bc8ea6aaa249|||UNH|||UnitedHealth to restructure pharmacy benefit manager as standalone unit By Reuters|||UnitedHealth 將旗下藥品福利管理公司重組為獨立單位
