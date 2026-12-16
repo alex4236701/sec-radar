@@ -1508,3 +1508,7 @@
 2026-12-16T06:04:43+00:00|||PASS|||fb1d7f83923f0fca41355dfb80034181|||NET|||Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal
 2026-12-16T06:32:32+00:00|||PASS|||3343c49a24e4e47080aa53430a41ba1d|||TSM|||TSMC to build $22 billion AI chip factory in Texas
 2026-12-16T07:32:19+00:00|||PASS|||64723613343c301672ddf2927bdbcb25|||STX|||Form 4 Seagate Technology Holdings plc: Ban Seng Teh (EVP & Chief Commercial Officer) For: 11 December
+2026-12-16T09:30:58+00:00|||SENT|||4cdfac410d55e69ba77d7cc1c831d19d|||AMKR|||Amkor Technology Expects $12 Billion Arizona Project Spending to Peak in 2028–2029|||Amkor Technology 預期 $12 Billion 亞利桑那專案支出將在 2028–2029 年達到高峰
+2026-12-16T09:32:27+00:00|||SENT|||c9fd980cae35d1cef4c2f6e8edffe0c8|||NVDA|||EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup|||EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup（歐盟法院在 Nvidia 對抗歐盟反壟斷審查 AI 新創一案中支持 Nvidia）
+2026-12-16T09:32:43+00:00|||PASS|||4d0bdf8d809143d352f4a1485ab66864|||SKHY|||Samsung, SK Hynix await US decisions on tariffs and export licenses after G20 summit
+2026-12-16T09:33:34+00:00|||PASS|||7ca41f96b035e764ae0c9660bd7ba07b|||NOW|||ServiceNow’s AI ACV Started “at a Billion” This Year and Is Headed for $1.7 Billion. Time to Buy?

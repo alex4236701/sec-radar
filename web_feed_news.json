@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-16T12:32:10+08:00",
+ "updated_at": "2026-12-16T17:32:27+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-838a1c081c10d0d0",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-16 16:45",
+   "ts": "2026-12-16T17:32:27+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup（歐盟法院在 Nvidia 對抗歐盟反壟斷審查 AI 新創一案中支持 Nvidia）",
+   "title_en": "EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup",
+   "summary": "• **【核心要點】**：歐盟法院在 Nvidia 與歐盟執委會的爭議中支持 Nvidia，對象是歐盟針對某家 AI 新創交易的反壟斷審查。標題未說明是哪家新創，也沒寫判決細節。\n• **【財務影響】**：標題未提及金額或條款。就一般常識，這可能降低 Nvidia 投資或收購 AI 新創時被歐盟審查的監管風險，但實際影響範圍要看判決內容。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXhrMEJJNDd3R0ozdEZYWWRZQUFkdUg5bzlPd2lyenlCaXBrY2hWNTlpX016akRKb2o3UDZveVpXNUNhd2xfRGxLZEFZaFFMWHBaLXNwN2xNd2JwUHNkand4Xzh4MUVLSldud051cExGcUV2MnE4angwUjFkNlJtaldPU1JNZDYta3pRck1WTUhmV0tjNEFwZXZmeENFSGRSbER4TFNkYnhXd1RQRS13?oc=5"
+  },
+  {
+   "id": "news-ac80ecb4643f27c2",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AMKR",
+   "time": "2026-12-16 16:12",
+   "ts": "2026-12-16T17:30:58+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Amkor Technology 預期 $12 Billion 亞利桑那專案支出將在 2028–2029 年達到高峰",
+   "title_en": "Amkor Technology Expects $12 Billion Arizona Project Spending to Peak in 2028–2029",
+   "summary": "• **【核心要點】**：Amkor 表示，亞利桑那先進封裝專案總計 $12 Billion 的支出，預期會在 2028 到 2029 年達到高峰，點出資本支出最吃重的時間。\n• **【財務影響】**：這是 Amkor 要付出的資本支出，不是營收。高峰期可能壓縮自由現金流、增加舉債需求，標題未提及補助、融資或投產後的營收條款。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdFE0VnZTbnNlSDE3Z0U5QTRVZEU5RUVGM2ZIQTN5UFJtZVh6b3pvOFFMSnBtekc3UlZUcXVJVU9lZW00UEdERklENGo5Y1pRdUU3RUQzb3A3eEJld0dQb1llakJOblJoXzlWR2VjLVpTRkRfRmtSWFgzZTgtZWlWX29tdjkycENTaE50V2pjNEUtQXcyQnlwTFJVNlY?oc=5"
+  },
   {
    "id": "news-c91b0f3ca63d92c3",
    "kind": "news",
