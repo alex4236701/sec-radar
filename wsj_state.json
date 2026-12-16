@@ -1,30 +1,4 @@
 {
- "heartbeat": "2026-12-16",
- "pending": [
-  {
-   "fp": "8f0eb568b0662b88e6232b551326bcaf",
-   "title": "Tech Stocks Bounce Back as Micron Jumps While Dollar Strengthens on AI | Markets P.M. for Dec. 16",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OYUp4d3E4QjlrNnhIVFJnQUYtWjlraTFUWlJIT2JRNm92Y2cxd0hOYk1ReTdqa3ZlNk11NzJOa1BiTkc3Q05xR2V4NndTVUpMME1mV2NueWFXSEZEMS1oc3Ewb3J2cElmSGxBdkNIM1RtenZGWU81QlhZOA?oc=5",
-   "time": "2026-12-16T21:13:00+00:00",
-   "summary": "",
-   "section": "金融市場",
-   "exclusive": false,
-   "tracked": [
-    "MU"
-   ],
-   "ai": {
-    "id": 7,
-    "score": 3,
-    "dup": false,
-    "category": "市場",
-    "direction": "利多",
-    "zh": "美光大漲帶動科技股反彈，美元因 AI 題材走強",
-    "why": "科技股止跌回升，反映 AI 資金面仍強，但美元走強可能壓抑海外營收。",
-    "impact": "受惠：科技股、記憶體股；承壓：跨國企業海外獲利",
-    "tickers": [
-     "MU"
-    ]
-   }
-  }
- ]
+ "heartbeat": "2026-12-17",
+ "pending": []
 }

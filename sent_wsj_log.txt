@@ -1,10 +1,3 @@
-2026-12-09T22:45:29+00:00|||JUNK|||71a3065b95013344473169f1affe08f9|||||||||Opinion | Iran's Regime Isn't Dead, but Neither Is It 'Resilient'|||
-2026-12-09T22:45:29+00:00|||JUNK|||50c493e22e56ac4bc1edabfd8f74b516|||||||||Opinion | AI Will Help Your Doctor Sort His Faxes|||
-2026-12-09T22:45:29+00:00|||JUNK|||d635b1079cc4d0e60d6d797ea60a7a0d|||||||||Opinion | Spain's Tax Turnaround Opportunity|||
-2026-12-09T22:45:29+00:00|||DUP|||e172a5591b82a23cc6c3712df64df0bf|||4||||||U.S. Stocks Flat After Fed Hikes Rates, Hints at More '27 Increases|||聯準會升息並暗示2027年還會再升，美股收平
-2026-12-09T22:45:29+00:00|||PASS|||7263b99b1625ec69087681b9a977dbc7|||1-2||||||China's Censors Tackle Billionaire Romance and Other 'Vulgar' Microdrama Tropes|||
-2026-12-09T22:45:29+00:00|||DUP|||24feebd29b47cffbe510c62e50063901|||4||||||Fed's Hawkish Message Sends Stocks on Roller-Coaster Ride|||聯準會鷹派訊號讓股市大幅震盪
-2026-12-09T22:45:29+00:00|||PASS|||749fa15861ee52ff6265276deabc02f7|||1-2||||||The WSJ Dollar Index Falls 0.10% to 99.33|||
 2026-12-09T23:45:39+00:00|||JUNK|||c3739023df7286eaf3863561b981511f|||||||||Opinion | It's True: Canada Needs to Beef Up Its Military|||
 2026-12-09T23:45:39+00:00|||PASS|||8d9fe3a3c0e14e6dd7089100d045b304|||1-2||||||'Melania' Director Taps Trump Ties for New Series|||
 2026-12-09T23:45:39+00:00|||DUP|||024eb8e82029850511d4f1a01d00316e|||3||||||Fed Signals a Longer Inflation Fight With Another Rate Hike|||聯準會再度升息，暗示通膨戰將持續更久
@@ -788,3 +781,11 @@
 2026-12-16T21:45:28+00:00|||SENT|||a8a89a9b4df2002b5cf719937d246e26|||4||||||House Democrats Target AI With New Taxes and Regulations|||眾議院民主黨提出對人工智慧課稅與加強監管的新方案
 2026-12-16T21:55:22+00:00|||PASS|||beda0aeb5b32596332b296e796402be2|||3||||||Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks|||川普政府官員暗示將結束對摩根大通等大型銀行的「去銀行化」調查
 2026-12-16T21:55:22+00:00|||PASS|||d0d2e58a3cecf11c1b0bf9dd7dd688d4|||1-2||||||Learjet Pilots Changed Course to Avoid Weather Before Crash|||
+2026-12-16T22:45:35+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
+2026-12-16T22:45:35+00:00|||JUNK|||94885882e95c81d3a19394e73aeec5e6|||||||||Tech, Media & Telecom Roundup: Market Talk|||
+2026-12-16T22:45:35+00:00|||JUNK|||6acb8c57eba0b25a764303eaef0a411e|||||||||Opinion | AI Makes Mathematicians Useful, Not Obsolete|||
+2026-12-16T22:45:35+00:00|||JUNK|||56293f157ead556832e150fb5618a456|||||||||Opinion | The Legal Fight Over Prediction Markets|||
+2026-12-16T22:45:35+00:00|||PASS|||31644f1eac513b5f5a367f88657dc3db|||3||||||Canada Says Shooting on U.S. Consulate Bears 'Hallmarks of Iranian Tradecraft'|||加拿大：美國領事館遭槍擊帶有伊朗情報作業特徵
+2026-12-16T22:45:35+00:00|||PASS|||0b450111aba2b9941875a4a7f721a38a|||3||||||Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market|||萊納第四季獲利、營收下滑，房市疲弱
+2026-12-16T22:45:35+00:00|||DUP|||0aaf267d38d2491beb6e05c5e92811a3|||4|||GOOGL|||Google Agrees to Record $1 Billion Settlement Over AI for Kids|||Google 同意以創紀錄10億美元和解兒童AI案
+2026-12-16T22:45:35+00:00|||SENT|||8f0eb568b0662b88e6232b551326bcaf|||3|||MU|||Tech Stocks Bounce Back as Micron Jumps While Dollar Strengthens on AI | Markets P.M. for Dec. 16|||美光大漲帶動科技股反彈，美元因 AI 題材走強
