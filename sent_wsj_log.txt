@@ -1,15 +1,3 @@
-2026-12-09T15:45:48+00:00|||JUNK|||2c42e31f983dbee82cf60bf426e0a7b4|||||||||Fed Meeting Today: Investors Await Rate Decision, With Focus on 2027 Path|||
-2026-12-09T15:45:48+00:00|||JUNK|||a45f3b593722eaa4e79f468189c64597|||||||||Stocks Up Slightly as Tech Names Slip Ahead of Rate Decision|||
-2026-12-09T15:45:48+00:00|||JUNK|||f4594cff066250c08880a6fc9bdca83b|||||||||Natural Gas Higher Even With Weaker Fundamentals|||
-2026-12-09T15:45:48+00:00|||JUNK|||9210b99876f20483cad6b9e3ab285ac9|||||||||Opinion | Will Gazans Reject Hamas?|||
-2026-12-09T15:45:48+00:00|||JUNK|||2e9ba7885a76460a6b77393c18d243e6|||||||||Opinion | 'Trust, but Verify' Should Apply to Azerbaijan|||
-2026-12-09T15:45:48+00:00|||JUNK|||e025ef1c5eddc682e8544dae55abbabd|||||||||Opinion | Closing the Racial Gap in Accredited Investing|||
-2026-12-09T15:45:48+00:00|||JUNK|||5982fb78fd541299643578da0e72677e|||||||||Crude Oil Extends Trend Higher|||
-2026-12-09T15:45:48+00:00|||PASS|||c873af8a06de9c9fc5014fbdd2f7fd35|||1-2||||||AI Has Put Tech on the Defensive|||
-2026-12-09T15:45:48+00:00|||DUP|||df268e5970335f15ccf0b1b76e2f7a3e|||4||||||Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent|||梅爾羅斯工業考慮接受私募基金Advent 114.4億美元收購提議
-2026-12-09T15:45:48+00:00|||PASS|||40e893604d5ebdded941471bb711e137|||1-2||||||Landlords' Debt Woes Claim a Banking Victim|||
-2026-12-09T15:45:48+00:00|||PASS|||afcd9308b444c86a7397039e74618145|||3||||||Homes sales in November plunged to their lowest level since 2010|||11月成屋銷售暴跌至2010年以來最低
-2026-12-09T15:45:48+00:00|||PASS|||4971ff3f0dd464a26f9ebfba97b1f554|||3||||||Trump's Calls For Rate Cuts Could Have Limited Impact on Dollar|||川普喊降息對美元影響可能有限
 2026-12-09T16:45:44+00:00|||PASS|||652581aeb29d2246fd85c66b0312ce2a|||3||||||Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI|||Spotify 將裁員 5%，因 AI 衝擊音樂串流產業轉型
 2026-12-09T16:45:44+00:00|||PASS|||cc2e661edd4b5ce63d7e567fab0ed804|||1-2||||||The Signs That It's Time to Dump the Office Diva, Aaron Rodgers-style|||
 2026-12-09T16:45:44+00:00|||PASS|||7d937b152c65ac49d1b5f6debe1e072b|||3|||TSLA|||See How Musk Could Hit His $1 Trillion Tesla Pay Target|||解析馬斯克如何達成特斯拉 1 兆美元薪酬目標
@@ -791,3 +779,12 @@
 2026-12-16T14:45:49+00:00|||PASS|||e1d48d617b95354207a49827c2a60e79|||3||||||Oil Futures Pick Up From Four-Month Lows|||油價期貨自四個月低點反彈
 2026-12-16T14:45:49+00:00|||PASS|||70709176efae7d6a2a2724a11d1f2f2a|||1-2||||||Genesis's Latest Luxury Car Campaign Just Got Shortlisted for an Oscar|||
 2026-12-16T14:45:49+00:00|||SENT|||4d08e9441ce889a0618301c5a79edb72|||4||||||Fed's Bowman: I Am More Focused on Upside Risks to Inflation|||聯準會鮑曼：更關注通膨上行風險
+2026-12-16T15:45:41+00:00|||JUNK|||5abb22748cb676b60d4a3dfe3bf8f474|||||||||China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16|||
+2026-12-16T15:45:41+00:00|||JUNK|||593644b2b2d55f440dc3ac74fa12a1fa|||||||||Nasdaq Jumps on Chip Hopes|||
+2026-12-16T15:45:41+00:00|||PASS|||10c88140f9082427dec7da5f79731549|||1-2||||||This G-20 May Mark a Low for Global Cooperation|||
+2026-12-16T15:45:41+00:00|||DUP|||185369c0a098ba586b7176f470986bcc|||3||||||Akzo Nobel, Axalta Outline $25 Billion Merger Details|||阿克蘇諾貝爾與艾仕得公布250億美元合併細節
+2026-12-16T15:45:41+00:00|||PASS|||28232dd2436075f1869e0b6fc4013b60|||1-2||||||The Sky's the Limit for Manhattan's Trophy Offices|||
+2026-12-16T15:45:41+00:00|||DUP|||dd46f56b69dfe7403574a8098f22cad1|||3|||MU,AAPL|||Micron to Invest More Than $1 Billion in Virginia Expansion Under Apple Deal|||美光依蘋果協議投資逾10億美元擴建維吉尼亞廠
+2026-12-16T15:45:41+00:00|||PASS|||57e1f5c72b54195cc6fa8bdfda91aed9|||1-2||||||Euro Struggles as Markets Expect Limited ECB Rate Rises|||
+2026-12-16T15:45:41+00:00|||PASS|||ad747eb2dd3f2f843d25c31a4eac1122|||3||||||U.S., Europe Falter as Asia Prospers, Business Surveys Show|||企業調查：美歐經濟動能轉弱，亞洲受AI投資支撐
+2026-12-16T15:45:41+00:00|||DUP|||4483371bf6ae7da5e25cb15e8fab12d2|||3|||LLY|||Eli Lilly's GLP-1 Pill Receives Approval to Treat Type 2 Diabetes in Europe|||禮來GLP-1口服藥獲歐洲核准治療第二型糖尿病
