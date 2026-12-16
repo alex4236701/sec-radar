@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-0001193125-26-498548",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：AppLovin 與 Criteo 簽下賣權協議，Criteo 可在法國 CSE 諮詢完成後行使，迫使 AppLovin 簽併購協議，每股 27.50 美元現金，股權價值約 15 億美元，對應 7/2 前 30 日 VWAP 溢價約 55%。\n\n• **【財務影響】**：以手上現金支付，不涉新增債務與股本稀釋。股權價值約 15 億美元，扣除現金及有價證券後淨額約 12 億美元，資金壓力可控。原文未提供 Criteo 營收與獲利貢獻，整合效益尚難量化。",
+   "tag": "8-K (核心項目: 1.01,7.01,9.01)",
+   "ticker": "APP",
+   "tier": "alert",
+   "time": "2026-12-16 22:06",
+   "title_en": "",
+   "title_zh": "【8-K 重大申報】",
+   "ts": "2026-12-16T22:06:14+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1327567/000195824426000802/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -4127,5 +4142,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-16T08:05:45+08:00"
+ "updated_at": "2026-12-16T22:06:14+08:00"
 }
