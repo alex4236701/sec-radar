@@ -1,10 +1,3 @@
-2026-12-09T13:45:30+00:00|||PASS|||af7a35d2e4d14482d89ea118c1cef099|||1-2||||||Exclusive | Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion|||
-2026-12-09T13:45:30+00:00|||PASS|||028d1fd869639ecc415f1bf1a3cf9636|||1-2||||||Exclusive | Authorities Probe Suspicious Package at U.K. Air Base After Positive Test|||
-2026-12-09T13:45:30+00:00|||DUP|||40825c1cd7e80b9cd13ba28aae790eaa|||4||||||Trump Pressed Fed to Lower Rates in Email to Board|||川普在電子郵件中向聯準會理事會施壓要求降息
-2026-12-09T13:45:30+00:00|||PASS|||72c66788e1274b17dd483bfe576c455e|||3||||||Chewy Sales Grow on Strength of Core Business, New Growth Areas|||Chewy 核心業務與新成長領域帶動營收成長，並上調全年財測
-2026-12-09T13:45:30+00:00|||PASS|||cd43462afcefff54f68f75baad4f947d|||3||||||Lowe's Targets Market Share Gains, Technology-Driven Cost Savings|||Lowe's 公布五大策略，鎖定搶攻市占與科技降本
-2026-12-09T13:45:30+00:00|||PASS|||7bd3dd53048f53daabdaed6864afee1a|||3||||||Campbell's Says Turnaround Is Taking Hold Despite Lower Sales|||金寶湯稱轉型見成效，但首季獲利較去年同期大減
-2026-12-09T13:45:30+00:00|||SENT|||67bd158514d8e1539840bf3dfe69afc8|||4||||||Europe Readies 'Kill Switch' to Counter Chinese Imports|||歐盟備妥「緊急開關」機制，可迅速對中國進口品課徵關稅
 2026-12-09T14:45:31+00:00|||JUNK|||0abd16e770b7e1b691055232ebe5ef8d|||||||||Fed Meeting Today: Tech Stocks Slip Ahead of Rate Decision|||
 2026-12-09T14:45:31+00:00|||JUNK|||94885882e95c81d3a19394e73aeec5e6|||||||||Tech, Media & Telecom Roundup: Market Talk|||
 2026-12-09T14:45:31+00:00|||JUNK|||e2681d0daaec60c61de02afebe0a066c|||||||||Treasury Yields Fall as Markets Wait for Fed Outlook|||
@@ -791,3 +784,7 @@
 2026-12-16T12:45:36+00:00|||PASS|||5b0b261bb09d1e8be8e2ecc8b17f36c9|||3|||NVDA|||EU Court Annuls Decision to Probe Nvidia's Run:ai Takeover|||歐盟法院撤銷調查輝達收購 Run:ai 的決定
 2026-12-16T12:45:36+00:00|||PASS|||a4fbbd3f8a359b4c7b6864f226c2bf9d|||3||||||CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks|||財務長預期 2027 年漲價 4.4%，通膨黏著
 2026-12-16T12:45:36+00:00|||PASS|||62e49eb1800c73d11a670f0646f63894|||1-2||||||The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices|||
+2026-12-16T13:45:37+00:00|||JUNK|||5591e574afbc4b9e575f638a030b3575|||||||||Stock Market Today: Nasdaq Futures Point to Positive Open After Selloff|||
+2026-12-16T13:45:37+00:00|||PASS|||bce89fde2a17882950283325e5c023b0|||3||||||Gold Weighed Down by Interest-Rates Outlook|||金價受升息預期壓抑續跌
+2026-12-16T13:45:37+00:00|||SENT|||20b0bfa602d5c3b95956702a3cc8acf9|||4||||||Databricks Hits $236 Billion Valuation With New Investment|||Databricks 新一輪募資估值達 2360 億美元
+2026-12-16T13:45:37+00:00|||SENT|||082e47dfa15e45715befb2df1baebbb3|||4||||||Akzo Nobel, Axalta Outline Leadership, Structure Ahead of $25 Billion Merger|||阿克蘇諾貝爾與艾仕得公布 250 億美元合併後的領導團隊與架構
