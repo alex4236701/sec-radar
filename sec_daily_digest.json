@@ -6,5 +6,21 @@
   "text": "Form 144 內部人預告賣股：Lee Klarich（高階主管），47,197 股（佔總股數 0.006%），約 $20.75M，依 09/13/2026 採用的 10b5-1 售股計畫",
   "ticker": "PANW",
   "url": "https://www.sec.gov/Archives/edgar/data/1327567/000195824426000802/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Slootman Frank（董事），8,300 股（佔總股數 0.002%），約 $2.35M，依 09/19/2025 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008855/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-16",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Kleinerman Christian（高階主管），2,986 股（佔總股數 0.001%），約 $843,694，依 12/26/2025 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008854/xsl144X01/primary_doc.xml"
  }
 ]
