@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-16T17:32:27+08:00",
+ "updated_at": "2026-12-16T19:32:33+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-9a275e590a2bfafa",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-16 18:50",
+   "ts": "2026-12-16T19:32:31+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "中國軍方不顧美國禁令，訂購 Nvidia AI 晶片用於機器人與無人機",
+   "title_en": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans",
+   "summary": "• **【核心要點】**：WSJ 報導中國軍方不顧美國禁令，訂購 Nvidia AI 晶片，用在機器人與無人機上。這是出口管制被規避的新指控。\n• **【財務影響】**：標題未提及金額或條款。軍事用途可能促使美方加強出口管制與執法審查，Nvidia 恐面臨更大的監管壓力，中國業務也更不確定。",
+   "source_name": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYi1EdUY0bm8xMjh2MmhoTWE5SThfbG9iMWFlTXRhcHIzTFhjY0xINlVJak54aUQ3aGhtaUNSZ2hkalBTVlZWaTllcXU3eVAtZDBfc2N1YTNmVURRNUZ5eXB5eENYTHcyWElmc2RzNWdCdlNCZnlWNGxhZ3lwVGlQSWR2SndmT1NnWWNLNUpKQ3lfUTNNb2JLeFJiUWgySkJoSU1kcm1SNWRadFZ4b0I1SmZB?oc=5"
+  },
   {
    "id": "news-838a1c081c10d0d0",
    "kind": "news",
