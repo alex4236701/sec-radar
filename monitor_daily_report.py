@@ -385,7 +385,7 @@ COMMON_RULES = """你是投資人的雷達日報編輯。使用者沒有程式�
 5. 不寫超過 100 字的段落，用短句、條列、換行。粗體少用。
 5-1. 但內容要完整、有料：每則都要交代「誰、做了什麼、多少錢或多少股、什麼時候、為什麼重要」，資料裡有的數字一定要寫出來。
      整份報告可以很長，Discord 會自動分段，不要為了精簡而省略細節或把好幾件事擠成一行。
-6. 不要自己寫網址。每一則（包括一行的短則）最後面加上用到的項目編號，格式固定「〔來源：新聞-3、新聞-7〕」或「〔來源：SEC-2〕」，程式會換成可以點的「原文」連結。
+6. 不要寫任何網址、原文連結、超連結或〔來源：…〕標記，保持版面乾淨。
 7. 方向判讀要保守：說明偏利多／利空／中性的原因；不知道就寫「影響待觀察」。
 8. 「背景參考」區的內容不要另外列成項目。
 8-1. 方向燈號：每則標題最前面放一個燈號。🟢 偏利多、🔴 偏利空、🟡 要留意但方向不明、⚪ 例行事務。判斷不了就用 🟡。
@@ -409,14 +409,13 @@ SEC_PROMPT = COMMON_RULES + """9. SEC 項目有原文節錄時，從節錄裡抓
 ---
 ### ★ 二、你的持股申報（優先檢視）
 持股相關申報全部列出；沒有就寫「本時段持股沒有 SEC 申報」。
-持股有 10-Q／10-K／20-F 等定期財報時，用 ⚪ 一行提醒，例如「⚪ **代號**｜已發布最新 10-Q 季報，可準備季度追蹤〔來源：…〕」。
+持股有 10-Q／10-K／20-F 等定期財報時，用 ⚪ 一行提醒，例如「⚪ **代號**｜已發布最新 10-Q 季報，可準備季度追蹤」。
 每則格式：
 🟢 **代號（中文名稱，★ 持股）｜精準事件標題**（新聞／SEC 申報）
 > 一句話副標（最核心的數字或影響）
 - 發生什麼事：2～3 句白話交代來龍去脈
 - 關鍵細節：2～4 個短條列，寫具體數字（金額、股數、價格、佔比、日期、人名職稱、交易對象）
 - 影響判讀：1～2 句，說明偏利多／利空／中性和原因，必要時寫接下來要觀察什麼
-〔來源：…〕
 ---
 ### 👀 三、觀察名單重大申報
 非持股的申報全部列出（合併同一件事）。
@@ -425,9 +424,8 @@ A. 最重要的前 5 檔（金額大、影響大、內部人大額買進、併�
 🔴 **代號（中文名稱）｜精準事件標題**（新聞／SEC 申報）
 > 一句話副標（點出最核心的數字）
 - 重點拆解：2～3 句，包含核心數字、背景和可能影響
-〔來源：…〕
 B. 其餘的放在「**其他**」小標底下，每檔只寫一行，依 🔴、🟢、🟡、⚪ 的順序排：
-🔴 **代號（中文名稱）**｜一句重點（含最核心的數字）〔來源：…〕
+🔴 **代號（中文名稱）**｜一句重點（含最核心的數字）
 總共不超過 5 檔時就全部用 A 的寫法。
 ---
 最後一行用「-# 」開頭寫：已自動略過的非持股例行申報數（數字以我給的統計為準）。"""
@@ -448,7 +446,6 @@ NEWS_PROMPT = COMMON_RULES + """9. 新聞和華爾街日報只有標題；沒搜
 - 發生什麼事：2～3 句白話交代來龍去脈
 - 關鍵細節：2～4 個短條列，寫具體數字（金額、股數、價格、佔比、日期、人名職稱、交易對象）
 - 影響判讀：1～2 句，說明偏利多／利空／中性和原因，必要時寫接下來要觀察什麼
-〔來源：…〕
 ---
 ### 👀 三、觀察名單新聞
 非持股的實質新聞全部列出（合併同一件事），純觀點評論文章可略過。
@@ -457,13 +454,12 @@ A. 最重要的前 5 檔（金額大、影響大、內部人大額買進、併�
 🔴 **代號（中文名稱）｜精準事件標題**（新聞／SEC 申報）
 > 一句話副標（點出最核心的數字）
 - 重點拆解：2～3 句，包含核心數字、背景和可能影響
-〔來源：…〕
 B. 其餘的放在「**其他**」小標底下，每檔只寫一行，依 🔴、🟢、🟡、⚪ 的順序排：
-🔴 **代號（中文名稱）**｜一句重點（含最核心的數字）〔來源：…〕
+🔴 **代號（中文名稱）**｜一句重點（含最核心的數字）
 總共不超過 5 檔時就全部用 A 的寫法。
 ---
 ### 🌐 四、華爾街日報大盤與產業
-挑最重要的 3～6 則，每則：燈號＋**中文標題**〔來源：WSJ-n〕，下一行「- 重點：」1～2 句說明發生什麼事，再一行「- 影響：」哪些產業或持股可能受影響。沒有就寫「本時段無」。"""
+挑最重要的 3～6 則，每則：燈號＋**中文標題**，下一行「- 重點：」1～2 句說明發生什麼事，再一行「- 影響：」哪些產業或持股可能受影響。沒有就寫「本時段無」。"""
 
 STYLE_EXAMPLE = """
 
@@ -475,10 +471,9 @@ STYLE_EXAMPLE = """
   - 買進 100,000 股，均價 9.92 美元，總計約 99.2 萬美元。
   - 交易後個人直接持股增至 265,491 股。
 - 影響判讀：偏利多。高層大額自掏腰包買股，通常代表內部人認為股價有吸引力；但金額相對公司市值不大，要看後續是否有其他高層跟進。
-〔來源：SEC-1〕
 
 觀察名單「其他」的一行寫法：
-🔴 **YYYY（範例公司二）**｜財務長預告賣出 5 萬股，約 320 萬美元，佔總股數 0.02%〔來源：SEC-4〕"""
+🔴 **YYYY（範例公司二）**｜財務長預告賣出 5 萬股，約 320 萬美元，佔總股數 0.02%"""
 
 SEC_PROMPT += STYLE_EXAMPLE
 NEWS_PROMPT += STYLE_EXAMPLE
@@ -629,48 +624,18 @@ def plain_report(kind, data, holdings, stats):
     return "\n".join(out)
 
 
-# ==================== 原文連結 ====================
-SOURCE_TAG = re.compile(r"[〔\[]來源[:：]\s*([^〕\]]*)[〕\]]")
-MAX_LINKS_PER_ITEM = 3
+# ==================== 清除原文連結與來源標記 ====================
+SOURCE_TAG = re.compile(r"\s*[〔\[]來源[:：][^〕\]]*[〕\]]")
+ORIG_LINK_TAG = re.compile(r"\s*\[原文\d*\]\([^)]*\)")
 
 
-def item_url(kind, data, label):
-    """把「新聞-3」「SEC-2」「SEC例行-1」「WSJ-4」換成網址；新聞和華爾街日報的紀錄沒有網址，改用 Google 新聞搜尋這則標題"""
-    m = re.match(r"\s*(SEC例行|SEC|新聞|WSJ)\s*-\s*(\d+)\s*$", label)
-    if not m:
-        return ""
-    group = {"SEC": "sec_cards", "SEC例行": "sec_hold_digest", "新聞": "news", "WSJ": "wsj"}[m.group(1)]
-    rows = data.get(group, [])
-    if group == "wsj":
-        rows = rows[:MAX_WSJ_ITEMS]
-    i = int(m.group(2)) - 1
-    if not 0 <= i < len(rows):
-        return ""
-    r = rows[i]
-    if r.get("url", "").startswith("http"):
-        return r["url"]
-    if r.get("title"):
-        title = re.sub(r"\s+(?:By|by)\s+[\w.\- ]{2,30}$|\s+-\s+[^-]{2,40}$", "", r["title"]).strip()
-        return "https://news.google.com/search?hl=en-US&gl=US&ceid=US:en&q=" + quote_plus(title[:150])
-    return ""
-
-
-def link_sources(text, kind, data):
-    """AI 在每則後面寫〔來源：新聞-3、新聞-7〕，這裡換成可以點的「原文」連結（找不到就拿掉）"""
-    def repl(m):
-        urls = []
-        for label in re.split(r"[、,，\s]+", m.group(1)):
-            u = item_url(kind, data, label)
-            if u and u not in urls:
-                urls.append(u)
-        urls = urls[:MAX_LINKS_PER_ITEM]
-        if not urls:
-            return ""
-        if len(urls) == 1:
-            return f" [原文](<{urls[0]}>)"
-        return " " + " ".join(f"[原文{i}](<{u}>)" for i, u in enumerate(urls, 1))
-    text = SOURCE_TAG.sub(repl, text)
-    return re.sub(r"(?m)^ +(\[原文)", r"\1", text)
+def strip_sources(text):
+    """移除報告內任何殘留的〔來源：…〕標記與 [原文](...) 連結，保持版面乾淨"""
+    text = SOURCE_TAG.sub("", text)
+    text = ORIG_LINK_TAG.sub("", text)
+    text = re.sub(r"(?m)[ \t]+$", "", text)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip()
 
 
 # ==================== Discord ====================
@@ -828,10 +793,10 @@ def run_one(kind, state, holdings, now):
             report = plain_report(kind, data, holdings, stats)
             used = f"程式清單（AI 失敗：{mn.CLAUDE_STATE.get('last_error') or '未知原因'}）"
 
-        web_body = link_sources(report.strip(), kind, data)
+        web_body = strip_sources(report.strip())
         web_used = used
         chunks = split_for_discord(f"## {title}\n" + web_body)
-        chunks.append(f"-# 本時段 {range_text}｜撰寫：{used}｜點「原文」可開原始網頁，完整清單見附檔")
+        chunks.append(f"-# 本時段 {range_text}｜撰寫：{used}｜完整原始清單見附檔")
         ok = True
         for i, c in enumerate(chunks):
             if i == len(chunks) - 1:
