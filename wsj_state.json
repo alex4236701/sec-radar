@@ -1,4 +1,31 @@
 {
  "heartbeat": "2026-12-16",
- "pending": []
+ "pending": [
+  {
+   "fp": "196989d533187015116b2d04a0eaf982",
+   "title": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3MwN0lRRVN4SUY4ak8talk3SjBxUjR1T0RMVWZuZnlLTWw5NzhPSmItQUxkWDA1MVJrdGdzeF80RUlqeDNDVENGSXV3bGZoY1BXQWNBS19lQ3haZ1NpaTR1bnA2MklfYzBQVTAwYkg3cWFyREVweG1hRXJIYThfR2J1V01RZVNOa054Q2kwdkZzRnhGZGFPTjBSekNLdW1ySkY5eU1JSVNaRF9fUXNjR0VLc2lBdw?oc=5",
+   "time": "2026-12-16T07:17:00+00:00",
+   "summary": "",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "AMZN"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "產業",
+    "direction": "利多",
+    "zh": "亞馬遜AWS與意法半導體擴大數十億美元AI資料中心供應協議",
+    "why": "AI基礎建設供應鏈出現數十億美元級大單，顯示雲端巨頭資本支出仍強。",
+    "impact": "受惠：STM、AMZN、AI晶片供應鏈",
+    "tickers": [
+     "AMZN",
+     "STM"
+    ]
+   }
+  }
+ ]
 }
