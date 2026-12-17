@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T08:31:02+00:00|||PASS|||68dd7719bec5973434dda960fcbdaff9|||MU|||Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares
-2026-12-03T08:32:02+00:00|||PASS|||13b45755ddf867a002f01c6b300ab469|||MSFT|||Xbox’s ‘reset’: all the news about Microsoft’s layoffs and studio changes
-2026-12-03T08:33:18+00:00|||PASS|||3ae46262f8352a2a9f6108d4a749d6b4|||SNOW|||Snowflake Appoints Brad Floering as Chief Financial Officer
-2026-12-03T08:34:44+00:00|||PASS|||ac5c0027e14ace18430962a9579ec6d8|||LLY|||Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo
 2026-12-03T10:31:31+00:00|||SENT|||06c7def08023971372bd8c977f0a38b9|||QCOM|||Qualcomm faces supply limits in US$5 billion data center push|||Qualcomm 在 US$5 billion 資料中心布局中面臨供應限制
 2026-12-03T10:31:44+00:00|||PASS|||4d2ad82816e4bb209d560d798c54f87d|||SKHY|||SK hynix Names New CTO, Creates US Unit for Big Tech Clients
 2026-12-03T10:33:06+00:00|||PASS|||179e7ee3235b1f4d893437adcd8ae006|||HPE|||AMD Expands Rack-Scale AI Partnership With HPE
@@ -1472,3 +1468,5 @@
 2026-12-17T07:32:14+00:00|||PASS|||a9970425124adb855f430946eb03ac89|||AMZN|||Amazon Pay's India CEO resigns
 2026-12-17T07:32:15+00:00|||PASS|||26827a5906cf0cff7f2d44a7212ab5c7|||AMZN|||Amazon CEO Andy Jassy Sees Two $1 Trillion Businesses as AI Changes Everything - Amazon.com (NASDAQ:AMZN)
 2026-12-17T07:32:16+00:00|||PASS|||e1a10df2d4c8195bc6b61983b60359ce|||AMZN|||STMicro acquires tech and R&D from Almae, signs deal with AWS
+2026-12-17T08:32:31+00:00|||PASS|||5681349460ebd603f33bceb5a516c40d|||AMZN|||New York City Is Set to Approve Sweeping Changes for Amazon Deliveries
+2026-12-17T08:34:22+00:00|||PASS|||b1bf026c136862e2633edf618e22bff4|||IRDM|||Regulatory approvals completed for Rocket Lab merger with Iridium Communications By Investing.com
