@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T11:31:53+00:00|||PASS|||324c10cfaef61e80679402583f40f607|||GEV|||GE Vernova Inc. stock rises Wednesday, outperforms market
-2026-12-03T11:31:53+00:00|||PASS|||b722eec00eddd797119382bd6807958d|||GEV|||GE Vernova (GEV) Lifted Guidance Following Permitting Progress, Is It Fully Valued?
-2026-12-03T11:32:32+00:00|||PASS|||08005c8dc72e130c99add6311c13ad02|||AMZN|||Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites
-2026-12-03T11:32:35+00:00|||SENT|||4a63d37379e996e8683bd821831d6be7|||META|||EU Escalates Meta Probe Over AI Scams on Facebook, Instagram|||歐盟升級對 Meta 的調查，針對 Facebook、Instagram 上的 AI 詐騙
-2026-12-03T11:32:46+00:00|||SENT|||3bf5384296fbd39d431c807976511080|||TSLA|||What next for SpaceX and Tesla’s mega-merger?|||SpaceX 與 Tesla 的超大型合併案，接下來會如何？
-2026-12-03T11:34:25+00:00|||PASS|||f58ba8005b5705e86048f2d709c01ae6|||SPCX|||Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger
 2026-12-03T12:32:15+00:00|||PASS|||edb10391a8a2eabbe337c94cb8f6275f|||TSLA|||Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger
 2026-12-03T12:33:31+00:00|||PASS|||f50a1ee99b921476b9485985bb2ccf43|||ZETA|||Needham reiterates Zeta Global stock Buy after Tealium acquisition By Investing.com
 2026-12-03T14:32:47+00:00|||PASS|||6a5ff2c72ef8f6dd3ffe08c2949735c3|||MSFT|||Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely
@@ -1472,3 +1466,6 @@
 2026-12-17T10:31:42+00:00|||PASS|||de0527a609e74d9eb21b2bd8bb9da3d5|||AMZN|||How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.
 2026-12-17T10:31:47+00:00|||PASS|||5e6b631d2baffc590c63b6a1c54ef3ef|||TSLA|||Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned
 2026-12-17T10:31:54+00:00|||SENT|||37504b26027f761a12928a02618c26d2|||NVDA|||Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case|||資深民主黨議員調查 DOJ、FBI 是否在晶片走私案中包庇 Nvidia 執行長
+2026-12-17T11:31:43+00:00|||PASS|||2c60ed462a0a4fed066ff978cb8fab6c|||MSFT|||Microsoft And Amazon Join Trump's AI Pact Amid Cyberattack Warnings
+2026-12-17T11:31:49+00:00|||PASS|||cc5c522c5cf3357cb03a8e735afc4875|||AMZN|||Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first
+2026-12-17T11:32:15+00:00|||SENT|||c909782ef6252432ad7805cdb6871dab|||TSM|||TSMC announces a $22.6 billion 2nm-capable fab in Texas — third TSMC US facility is around 30 miles from Elon Musk's Terafab|||TSMC 宣布在德州興建 $22.6 billion 可生產 2nm 的晶圓廠，為其第三座美國廠，距馬斯克 Terafab 約 30 英里

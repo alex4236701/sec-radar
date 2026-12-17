@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T18:31:54+08:00",
+ "updated_at": "2026-12-17T19:32:16+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-674ad9164de9f966",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSM",
+   "time": "2026-12-17 19:25",
+   "ts": "2026-12-17T19:32:15+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "TSMC 宣布在德州興建 $22.6 billion 可生產 2nm 的晶圓廠，為其第三座美國廠，距馬斯克 Terafab 約 30 英里",
+   "title_en": "TSMC announces a $22.6 billion 2nm-capable fab in Texas — third TSMC US facility is around 30 miles from Elon Musk's Terafab",
+   "summary": "• **【核心要點】**：TSMC 正式宣布在德州投資 $22.6 billion 興建可生產 2nm 製程的晶圓廠，這是在美國的第三處設施，位置離馬斯克的 Terafab 約 30 英里。\n• **【財務影響】**：這 $22.6 billion 是 TSMC 付出的資本支出，不是營收，短期會增加資本開支與折舊壓力。標題未提及投產時程、補貼或客戶條款，實際獲利貢獻要看後續。",
+   "source_name": "Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeko0anFsNEw4dlVvdlV5VWczWEdEUnZYOURGNFNSVjJNVFpNTzFiNEhuR2NfbWdfTUpNUW5uRVR1MzdEQmdyejVuOEw5YkYxWThKZDJNaF9JSXE2ZmNyT3E2ZGl3WkYyRzIxRFAwOTRrTDlYMEpjcFM3YklpOHVHck9ncDN4b0J5a0owMFlJaTYwc1I3THh2Z2NqT3FGMExSdW9JX1FVajl4M3NSTS1YQUJhWUg0OU9rLVpySkVzTlhWdW5ZNElKLVU5Wmg3SEp0MnVNY25wQlJUOE8wbjlNblBBTjhnenNzZDVONmdzQmpsQkw2WWk3al84SXhTcWxiQ0tfWGstcVZKM2RwN1E?oc=5"
+  },
   {
    "id": "news-4f44d2c7fb1f3145",
    "kind": "news",
