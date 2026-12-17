@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-18T02:34:17+08:00",
+ "updated_at": "2026-12-18T03:32:38+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-17f15232dab0946a",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-18 02:43",
+   "ts": "2026-12-18T03:32:36+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Nvidia 在 Huang 受審視之際宣傳與 Hugging Face 的 $13 Billion 交易",
+   "title_en": "Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny",
+   "summary": "• **【核心要點】**：Bloomberg 報導，Nvidia 在 Huang 受到外界審視的同時，對外強調與 Hugging Face 的 $13 Billion 交易，標題沒有說明交易的形式。\n• **【財務影響】**：標題未提及金額以外的條款，也沒說明 Nvidia 是收款或付款的一方。$13 Billion 對 Nvidia 的規模影響有限，但標題把交易與 Huang 受審視並列，後續細節值得追蹤。",
+   "source_name": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjd5dDEzaWpSbGYtNXNGQ1l2Z3poTjJFUE1qMGdOYmFrZGxxbWVENWhuaWdEZ09zb2FYNUlURWVsclMzR01QY1hvS3FVOWx4STRwTGFyc3JKaDZMRjRvVmhQbnR5NkZSQ0lZQ3BqRmhMTmVhQW1vZlo5RzRaM2VSQlU5Mm9aaVJ4emE2d09tWUhseXR2SmFwb1ZPUGxoRVlVeFRzWGFSYUNKaFVEOUFmaUxB?oc=5"
+  },
   {
    "id": "news-f0b6845060838197",
    "kind": "news",

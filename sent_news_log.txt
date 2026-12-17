@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T19:32:15+00:00|||PASS|||06629f64881a22fa115db91b4384f20d|||TSM|||Taiwan's National Development Fund eyes NT$50 billion income from TSMC investment in 2027
-2026-12-03T19:33:38+00:00|||PASS|||4068e79f537d0ebda587c1f0abf46850|||NET|||Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027
 2026-12-03T20:30:49+00:00|||SENT|||b4584fb86a84750ee12b0c53307e00f1|||GOOGL|||Waymo in Talks for About $140 Billion Value in Tender Offer|||Waymo 就以約 $140 billion 估值進行要約收購（tender offer）洽談中
 2026-12-03T20:30:53+00:00|||PASS|||e71cc936b2b7850a31248e7fafd03b9b|||MU|||Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine
 2026-12-03T20:31:34+00:00|||PASS|||7b1f9a89543ff84f3db52c54e516282e|||TSLA|||How Many SpaceX Shares Could Tesla Investors Get in a Merger?
@@ -1461,3 +1459,7 @@
 2026-12-17T17:59:10+00:00|||PASS|||e560fc5f555267fab43a6e8ec3d17065|||NVDA|||Is Trump Negotiating US Stake in Nvidia? Expert Says ‘Jensen Gets Protection, Washington Gets a Piece’ as
 2026-12-17T18:00:17+00:00|||PASS|||abb0ec715723b349d1521de24123f1a2|||NOW|||Naitiv Acquires MavenNext For ServiceNow Delivery Scale, Nearshore Capacity: CEO
 2026-12-17T18:34:16+00:00|||SENT|||635f93d1fb44b5f21373bed74e6a21a8|||IRDM|||Iridium Communications (IRDM) Completes Acquisition That Creates A Fully Integrated Satellite Company|||Iridium Communications (IRDM) 完成收購，打造完整整合的衛星公司
+2026-12-17T19:32:06+00:00|||PASS|||ffc6aa6a9b4c0495f827a9701fca0f84|||AVGO|||Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T19:32:23+00:00|||PASS|||dec19bd33ee2d6cbcab6666322b4f440|||AMZN|||New York City due to pass safety bill regulating Amazon package deliveries By Reuters
+2026-12-17T19:32:36+00:00|||SENT|||8cb3a231dc6b5e1f185014096a003200|||NVDA|||Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny|||Nvidia 在 Huang 受審視之際宣傳與 Hugging Face 的 $13 Billion 交易
+2026-12-17T19:34:27+00:00|||PASS|||22e4f9cbc86d47888f10578dfe1b76d1|||SPCX|||SpaceX: A Potential $10 Billion Trump Account Giveaway Changes Little (NASDAQ:SPCX)
