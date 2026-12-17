@@ -1,16 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T14:35:52+00:00|||PASS|||824efaf90410fa1b108f515797762b1e|||ELV|||Brightline Wins Anthem Award for Social Impact for Statewide Youth Mental Health Collaboration
-2026-12-03T15:10:36+00:00|||SENT|||085b62c9d41da1f23653066b951181ce|||GEV|||GE Vernova sees backlog topping $250 billion in 2027, CEO says|||GE Vernova 執行長表示，預計 2027 年在手訂單將突破 $250 billion
-2026-12-03T15:10:50+00:00|||PASS|||228eaf22d1ca534bb34813f14091774e|||TSLA|||Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?
-2026-12-03T15:12:27+00:00|||PASS|||922c68a59f213f69b9f6f86a5daf1896|||OKTA|||Exclusive: Yardstik launches Embedded background checks for platforms, names former Okta exec CTO
-2026-12-03T15:12:44+00:00|||PASS|||c6a21d178d017be071f524103c187a8b|||AVAV|||AeroVironment (AVAV) Q2 Earnings on the Horizon: Analysts' Insights on Key Performance Measures
-2026-12-03T15:12:50+00:00|||PASS|||90d9813111086d4d679bad5437561c75|||SPCX|||Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?
-2026-12-03T15:13:48+00:00|||PASS|||a9f6510c12a4fde6caffd6076bdc7b4c|||LLY|||FDA Signs Off On Novo's New Pill, But Lilly's Lead Is Ironclad
-2026-12-03T15:32:29+00:00|||PASS|||437922e0302e4d6d434396d4ae004f22|||TSLA|||Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger
-2026-12-03T15:32:30+00:00|||PASS|||b20f774c49d9b7b63b1a652cc9ece79a|||NVDA|||Steve Eisman Fears Nvidia’s AI Financing More Than Data Center Bans - NVIDIA (NASDAQ:NVDA)
-2026-12-03T15:33:43+00:00|||PASS|||7c107fd8dd218b9c105b59fa3c649c92|||NBIS|||How Trump’s GPU ban could impact Nebius, IREN, other neoclouds
-2026-12-03T15:33:59+00:00|||PASS|||a7245f1c2d205d76f9e5e59cd1489aca|||OKTA|||Yardstik Launches Embedded to Put Background Checks Inside Platforms, Names Former Okta and LinkedIn Engineering Leader Adam Trachtenberg CTO
-2026-12-03T15:34:30+00:00|||PASS|||983f79e7087dd148f8c8c209d8b1f4f3|||SPCX|||Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger
 2026-12-03T15:35:19+00:00|||PASS|||81f2d4229af07a447535c5f58ebebd5d|||LLY|||FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad
 2026-12-03T16:31:02+00:00|||PASS|||a9c9bf6fb3caff58d4d82437cc73675a|||VSH|||Vishay launches thin film resistor for RF and microwave use
 2026-12-03T16:31:03+00:00|||PASS|||01671256d18fbb0a150125315ff292f1|||VSH|||Vishay Intertechnology Launches Ultra Compact 02016 Thin Film Termination Resistor for Applications Up to 70 GHz
@@ -1474,3 +1462,10 @@
 2026-12-17T14:35:41+00:00|||PASS|||25bae7bb9271d8098b9619119128b9bb|||RSG|||ASUS Republic of Gamers Announces Explore the ROG Lab Virtual Launch Event for CES 2027
 2026-12-17T14:35:46+00:00|||PASS|||fe2164533eb9322e5523714037436da1|||MA|||Spectrum’s Community Impact Initiative Grants Over $2.1M to 220 MA Organizations
 2026-12-17T14:35:49+00:00|||PASS|||01e1637effe401cd2039bc0e550f5b8d|||APP|||AppLovin's Move To Buy Criteo Opens The Door To Value Creation (NASDAQ:APP)
+2026-12-17T15:30:59+00:00|||SENT|||ccb4cb9408f90adce9bbc651ae62fd33|||MU|||Micron stock gains after unveiling $25 billion investment in New York manufacturing|||Micron 宣布在紐約製造業務投資 $25 billion，股價走高
+2026-12-17T15:31:22+00:00|||PASS|||620952d629cf697ed8171bf49e50dc81|||CIEN|||Ciena Raises Its 2027 Outlook as Secured Supply Opens More Capacity
+2026-12-17T15:31:36+00:00|||PASS|||09863f134ed3e5b11108e2abbd7b8b05|||AMZN|||NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries
+2026-12-17T15:32:54+00:00|||PASS|||45b755877deea678032c5e8302dc8ac1|||CRDO|||Credo Is Down 69% Since June as Rivals Chase Its “93% or Maybe 99%” Cable Share. Time to Buy?
+2026-12-17T15:34:57+00:00|||PASS|||fbbd1f262c5d3da2bc1a1b1f6c30ea88|||UNH|||“I Would Be Disappointed” if UnitedHealth Can’t Beat 13% to 16% Growth, Says Its CEO. Time to Buy?
+2026-12-17T15:35:07+00:00|||PASS|||607a0ec71033b945066f78e1fc1b84f1|||RSG|||Former Airbus U.S. satellite business debuts as Republic Space
+2026-12-17T15:35:15+00:00|||PASS|||56bbf1829603451a14569ef609d49d27|||APP|||AppLovin (APP) Posts Strong Q3 2026 Results And Expands $3.6 Billion Buyback

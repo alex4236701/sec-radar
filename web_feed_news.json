@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T22:34:37+08:00",
+ "updated_at": "2026-12-17T23:31:00+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-12687c6cd9f1ea83",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MU",
+   "time": "2026-12-17 23:19",
+   "ts": "2026-12-17T23:30:59+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Micron 宣布在紐約製造業務投資 $25 billion，股價走高",
+   "title_en": "Micron stock gains after unveiling $25 billion investment in New York manufacturing",
+   "summary": "• **【核心要點】**：Micron 宣布在紐約州的製造業務投資 $25 billion，消息帶動股價上揚。標題沒有說明投資的分期、時程或資金來源。\n• **【財務影響】**：這是 Micron 自己要付的資本支出，不是營收，可能加重現金流出與未來折舊壓力。長期可能擴大產能，但標題未提及時程與產能細節。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnU0NG9CanI3UGVNOGxhTDZ0RDFXUEM5NUoyd0tWaURVYzlLMG5uRXgzM0RaT2JJS1dYTGpMYjAzSWJKSzU3MTQwWldhUzNMaVc1QWVfY0FyV0hKRllua3V3a3lUUmV0bGxnd09xOG03V3BwcDcyZkpLaUpuUjJEY2tzUFkxUVhObDhqU01tRVN3QnBLTmRVOWJmNGR6SXRNZXFHR3JQU0JJbXpLSDlPbzF0Nm5DSEdERlh2RG1WTlhpLUJzdFhYVUF5VU5Kdml3SUVXQnFVcTFFMC1DWm44?oc=5"
+  },
   {
    "id": "news-6b0b12f3195f8b4c",
    "kind": "news",
