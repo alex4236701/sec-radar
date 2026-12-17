@@ -1,7 +1,3 @@
-2026-12-10T17:45:37+00:00|||PASS|||81467df35437b144432b8bfdcf1f0c81|||1-2||||||Time to Scoop Up Losing Stocks | Markets A.M. for Dec. 10|||
-2026-12-10T17:45:37+00:00|||DUP|||213d86778e70229c1b6b144b1dad62e1|||3||||||Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike|||通膨與聯準會升息衝擊，美債殖利率曲線趨於平坦
-2026-12-10T17:45:37+00:00|||PASS|||87bb009d436b37aeb6430a35cf945bd2|||1-2||||||Kim Jong Un's Invisible Army: How North Korea Hacks the World|||
-2026-12-10T17:45:37+00:00|||DUP|||7e0488899844994364e8b152db2b0f7b|||4||||||The Fed Finalizes Bank Capital Rules Over Rare Dissent|||聯準會在罕見異議下定案銀行資本規則
 2026-12-10T18:45:30+00:00|||JUNK|||fc1052e2eae31cdf4393206d3632b432|||||||||U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data|||
 2026-12-10T18:45:30+00:00|||JUNK|||21e8e2c6a2d90b24e4ce7f4c1d9624ff|||||||||Opinion | The AfD Breaches Germany's 'Political Firewall'|||
 2026-12-10T18:45:30+00:00|||PASS|||27d8232315b07359130749e4ba303161|||1-2||||||The Long and Messy Quest to Make an Electric Spoon That Tastes Like Salt|||
@@ -797,3 +793,11 @@
 2026-12-17T16:55:36+00:00|||JUNK|||f32e8421aa5dd9140074d07450500f97|||||||||Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up | The 10-Point for Dec. 17|||
 2026-12-17T16:55:36+00:00|||PASS|||f3ef6b21f2e2475cbc720ff6615ca7d1|||3||||||Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay|||阿波羅全球管理任命約翰·齊托為資產管理執行長，並全面改革高階主管薪酬
 2026-12-17T16:55:36+00:00|||PASS|||ea7f859ec99758267b794bffe469720e|||3||||||Canada's Bank Regulator Maintains Capital Buffer for Country's Big Banks|||加拿大銀行監管機構維持大型銀行資本緩衝不變
+2026-12-17T17:45:33+00:00|||JUNK|||d121bfe568425b6bd6bd021fc18f8e2a|||||||||Gold Futures Gain as U.S. Dollar Pulls Back|||
+2026-12-17T17:45:33+00:00|||DUP|||f93c043d0114d3a87f29b162d1441ace|||3|||MU|||Micron to Invest $25 Billion in Advanced Packing Site in New York|||美光將投資250億美元在紐約興建先進封裝廠
+2026-12-17T17:45:33+00:00|||PASS|||c4a42f5919388412cf70a79942eeb449|||1-2||||||Experienced Workers Are Winning in America's AI Economy|||
+2026-12-17T17:45:33+00:00|||PASS|||e3bff1d42a3e763e2bbe33d7753fa5c4|||1-2||||||GOP-Led House Votes to Override Trump's Veto of Epstein Files Bill|||
+2026-12-17T17:45:33+00:00|||PASS|||60381efacf20e7c4819b30ce5a7fc2d8|||1-2||||||International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials|||
+2026-12-17T17:45:33+00:00|||PASS|||31f662384d68a0a8c206385cb5468b83|||3||||||Grok's Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.|||Grok 賭博建議致用戶破產輕生，首起相關過失致死訴訟
+2026-12-17T17:45:33+00:00|||PASS|||844335b691c110065bb2f54e9f7f910c|||3||||||AT&T to Pay $59 Million to Settle Allegations It Failed to Protect Customer Data|||AT&T 支付5900萬美元和解客戶資料保護指控
+2026-12-17T17:45:33+00:00|||PASS|||f26737bcc5e7c69e54426f6508082eb9|||1-2||||||The New Generation Turning Palm Beach From a Retirement Haven Into a Hot Spot|||
