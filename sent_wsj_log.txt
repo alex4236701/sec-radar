@@ -1,11 +1,3 @@
-2026-12-10T15:45:38+00:00|||JUNK|||b780cfde4673843820058d34ef97134c|||||||||Stock Market Today: Stocks Slide After November Inflation Cements Expectations of Fed Hikes|||
-2026-12-10T15:45:38+00:00|||JUNK|||3dcc1ce3ca7c2a463580b8933af50062|||||||||Dollar Rises to 21-Month High on Rate-Rise Prospects|||
-2026-12-10T15:45:38+00:00|||JUNK|||6ddfe901a66ca78e01a35d977ac05190|||||||||Natural Gas Jumps to Nearly $4/mmBtu|||
-2026-12-10T15:45:38+00:00|||PASS|||c6554e7e4749a3c3cc2e30774cb1547b|||3||||||Harley-Davidson Electric Motorcycle Spinoff LiveWire Files for Bankruptcy|||哈雷機車分拆的電動機車公司 LiveWire 申請破產
-2026-12-10T15:45:38+00:00|||PASS|||2e72ee1787519898c472c56041082f2b|||3||||||Empire Pulls Profit Outlook Amid Economic Volatility, Tariff Risks|||Empire 因經濟波動與關稅風險撤回獲利預期
-2026-12-10T15:45:38+00:00|||PASS|||24c2b2f75864b395cb35ff118d93cd47|||1-2||||||See JPMorgan's Proposed Pyramid-Shaped London Skyscraper|||
-2026-12-10T15:45:38+00:00|||PASS|||dad46d5a422ddf0d4f095044b9ab327e|||1-2||||||See the Designs for JPMorgan's Pyramid-Shaped London Skyscraper|||
-2026-12-10T15:45:38+00:00|||SENT|||4b5f018d9c27dec566c2a54e0b5993e5|||4||||||The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent|||聯準會在罕見異議下將定案銀行資本新規
 2026-12-10T16:45:34+00:00|||JUNK|||fb30b6ecc47d8f280350b5de703186ef|||||||||Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data|||
 2026-12-10T16:45:34+00:00|||PASS|||73743233893bd284bc79f00e7751319c|||3|||NVDA|||Time to Scoop Up Losing Stocks|||是時候撿拾下跌的股票了？另談輝達的壓哨表現
 2026-12-10T16:45:34+00:00|||PASS|||86a133a2659877681940ef79c6d60a0c|||3||||||Novo Nordisk, NIH to Study GLP-1 Drug as Treatment for Long Covid|||諾和諾德與美國國衛院合作研究以GLP-1藥物治療長新冠
@@ -800,3 +792,12 @@
 2026-12-17T14:45:32+00:00|||PASS|||1c1935954850d1a93ee803e5c216becf|||1-2||||||Clean Cooking Eclipses Climate Change for World Leaders|||
 2026-12-17T14:45:32+00:00|||PASS|||ac3f4cf682e71fe379f79edbc4dd8416|||1-2||||||Canada Producer Prices Drop 2.9% in November|||
 2026-12-17T14:45:32+00:00|||SENT|||2c076898b21352d6bedcfe8ced7a092f|||4||||||Oil Climbs 3% as Shipping Attacks Threaten Resilient Gulf Flows|||航運遭攻擊威脅波灣供應，油價上漲3%
+2026-12-17T15:45:37+00:00|||PASS|||439d6dfcbd1a48aa310baedbf751a3b5|||1-2||||||Underlying Technology Demand Remains Strong|||
+2026-12-17T15:45:37+00:00|||PASS|||189529f6c0f6fcba21b160e4a93ba857|||3||||||Adobe Reports Higher Profit in First Release Under New CEO|||Adobe在新任執行長下首度財報，獲利優於前期
+2026-12-17T15:45:37+00:00|||DUP|||9ad06242693a6ec66533b80721a446d1|||3|||MU|||Micron to Invest $25B in Advanced Packing Site in New York|||美光將投資250億美元興建紐約先進封裝廠
+2026-12-17T15:45:37+00:00|||PASS|||4523663f35445f3bed93c57565b43346|||1-2||||||Why Co-Branded Credit Cards Are So Hard for Big Brands to Keep|||
+2026-12-17T15:45:37+00:00|||PASS|||56016be8d1147105e48032c9c4313591|||1-2||||||Israel Debates Its Position in Syria After Errant Strike Kills U.N. Troops|||
+2026-12-17T15:45:37+00:00|||PASS|||a3e184efdc728de13ab9eb4e21ac4d1c|||1-2||||||The U.S. population just grew at the slowest pace in more than a century|||
+2026-12-17T15:45:37+00:00|||PASS|||94bfbc59d003d80a69859add8c948936|||3||||||U.S. Population Growth Stalls as More People Leave Nation Than Arrive|||美國人口成長停滯，離境人數多於入境
+2026-12-17T15:45:37+00:00|||PASS|||d0e4165d9d33fed82f3f5dca2eafd0f0|||3||||||Accenture Revenue Rises on Continued AI, Cybersecurity Demand|||埃森哲營收成長，受惠AI與資安需求
+2026-12-17T15:45:37+00:00|||SENT|||d0a940e809c0c0283f31800bb2f8656b|||4||||||Euro Firms as ECB Hikes Rates, Raises Inflation Forecasts|||歐洲央行升息並上調通膨預測，歐元走強
