@@ -1,11 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T18:31:31+00:00|||PASS|||56958bd51f5d7e8cb0223fdcd81ab8bf|||MSFT|||Xbox acquires Methodical Games to lead development of new ‘Halo’ title (MSFT:NASDAQ)
-2026-12-03T18:31:41+00:00|||PASS|||189914996f2a8e221501a8c49ed06ce0|||AMZN|||Amazon invests $13M in Texas to replenish nearly 1B gallons of water
-2026-12-03T18:31:46+00:00|||PASS|||fbfacc5236f06d28b75b59a3fdafa904|||TSLA|||Why SpaceX Stockholders Won’t Like a Tesla Merger
-2026-12-03T18:31:57+00:00|||PASS|||8ca1b24c4829f5e12a1d8894d014b98d|||NVDA|||Trump Says Nvidia Investigation Should End If ‘Nothing Is Found’
-2026-12-03T18:32:05+00:00|||SENT|||4931ac8963ed43b6a046f2d9f5c89076|||NVDA|||A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO|||Jensen Huang 離開與重返 Nvidia 執行長職位的時間軸
-2026-12-03T18:32:59+00:00|||PASS|||f420501e66e9d385974f34ee65056679|||ASML|||ASML to cut 441 jobs Dutch tech unit, not 1,300 as was earlier announced
-2026-12-03T18:34:22+00:00|||PASS|||ff30276994804766de7f88469f8f8146|||SPCX|||Why SpaceX Stockholders Won’t Like a Tesla Merger
 2026-12-03T19:32:15+00:00|||PASS|||06629f64881a22fa115db91b4384f20d|||TSM|||Taiwan's National Development Fund eyes NT$50 billion income from TSMC investment in 2027
 2026-12-03T19:33:38+00:00|||PASS|||4068e79f537d0ebda587c1f0abf46850|||NET|||Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027
 2026-12-03T20:30:49+00:00|||SENT|||b4584fb86a84750ee12b0c53307e00f1|||GOOGL|||Waymo in Talks for About $140 Billion Value in Tender Offer|||Waymo 就以約 $140 billion 估值進行要約收購（tender offer）洽談中
@@ -1467,3 +1460,4 @@
 2026-12-17T17:59:08+00:00|||PASS|||34743b3d34779a8ee393de59c652c17f|||NVDA|||Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs
 2026-12-17T17:59:10+00:00|||PASS|||e560fc5f555267fab43a6e8ec3d17065|||NVDA|||Is Trump Negotiating US Stake in Nvidia? Expert Says ‘Jensen Gets Protection, Washington Gets a Piece’ as
 2026-12-17T18:00:17+00:00|||PASS|||abb0ec715723b349d1521de24123f1a2|||NOW|||Naitiv Acquires MavenNext For ServiceNow Delivery Scale, Nearshore Capacity: CEO
+2026-12-17T18:34:16+00:00|||SENT|||635f93d1fb44b5f21373bed74e6a21a8|||IRDM|||Iridium Communications (IRDM) Completes Acquisition That Creates A Fully Integrated Satellite Company|||Iridium Communications (IRDM) 完成收購，打造完整整合的衛星公司
