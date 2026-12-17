@@ -1,8 +1,3 @@
-2026-12-10T01:45:31+00:00|||JUNK|||875f48417b0063d10d97289ee64ecb86|||||||||Treasury Yields Gain As U.S. Equities Rally|||
-2026-12-10T01:45:31+00:00|||PASS|||2bf101d5a804bc2918923463e2bacaa6|||3||||||Nikkei Rises 1.4%, Led by Chip Stocks|||日經指數上漲1.4%，晶片股領軍
-2026-12-10T01:45:31+00:00|||PASS|||6ac069c05342f4f06bd70431e3171ac8|||1-2||||||Ukraine's Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons|||
-2026-12-10T01:45:31+00:00|||DUP|||ff90371bb81e89543f8972d2e7458021|||4|||NVDA|||Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges|||輝達將黃仁勳薪酬降至1美元，並揭露新的法律挑戰
-2026-12-10T01:45:31+00:00|||PASS|||6883cdf7d39e53eb62d635f5312d1fda|||3||||||Too Early to Bet Against the Dollar|||現在押注美元走弱還太早
 2026-12-10T02:45:28+00:00|||JUNK|||d0f62bddd7b31258474624e861eed2ce|||||||||Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions|||
 2026-12-10T02:45:28+00:00|||JUNK|||0c9decae0c50098ea6cc1a34122861bb|||||||||Asian Stock Markets Rise Post-Fed as AI Gains|||
 2026-12-10T02:45:28+00:00|||PASS|||0454df2c8b28697d6a55fdc8a8269060|||1-2||||||Sen. Bill Cassidy Has No Regrets for Trying to Remove Trump|||
@@ -783,3 +778,8 @@
 2026-12-17T00:45:42+00:00|||PASS|||977c93e409e66619a8ed59febe1546f3|||1-2||||||Chattanooga's Signature Mountains Are Drawing Million-Dollar Home Buyers|||
 2026-12-17T00:45:42+00:00|||PASS|||5d2052c2ff9ac22dfeb3ffa44261e9ad|||1-2||||||Nikkei Rises 1.3%, Tracking Wall Street Gains|||
 2026-12-17T00:45:42+00:00|||SENT|||4aee49aa8ca076bb1c304718c3936d29|||4||||||Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat|||警告被忽視、監督鬆散，讓盧特尼克陷入風口浪尖
+2026-12-17T01:45:32+00:00|||JUNK|||1545e617b3100f99739accf4c4eee93a|||||||||Oil Rises; Recent Selling Appears Overdone|||
+2026-12-17T01:45:32+00:00|||JUNK|||e26c684c5e6e714bc4657ced145de843|||||||||Gold Rises in Likely Technical Rebound|||
+2026-12-17T01:45:32+00:00|||PASS|||f555775a7803811a74db913cdf0d2992|||3||||||JGB Futures Fall, Tracking Declines in Treasurys|||日本公債期貨下跌，跟隨美債走弱
+2026-12-17T01:45:32+00:00|||PASS|||70ca11f7855d0a4164b570b4b8ab7451|||3|||AMZN|||How Mamdani's Amazon Delivery Bill Could Reverberate Across America|||紐約市長曼達尼的亞馬遜配送法案，恐引發全美效仿
+2026-12-17T01:45:32+00:00|||SENT|||c51241b3f3e6df4d3e4fe34c9b36b29d|||4||||||Yen Consolidates as BOJ's Two-Day Meeting Kicks Off|||日圓盤整，市場聚焦日本央行兩天會議
