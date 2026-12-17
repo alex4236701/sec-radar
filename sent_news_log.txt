@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T20:30:49+00:00|||SENT|||b4584fb86a84750ee12b0c53307e00f1|||GOOGL|||Waymo in Talks for About $140 Billion Value in Tender Offer|||Waymo 就以約 $140 billion 估值進行要約收購（tender offer）洽談中
-2026-12-03T20:30:53+00:00|||PASS|||e71cc936b2b7850a31248e7fafd03b9b|||MU|||Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine
-2026-12-03T20:31:34+00:00|||PASS|||7b1f9a89543ff84f3db52c54e516282e|||TSLA|||How Many SpaceX Shares Could Tesla Investors Get in a Merger?
-2026-12-03T20:31:39+00:00|||PASS|||01f8ce286cfb77d64226551780bab11a|||MRVL|||Marvell Stock Has Halved. Too Early To Buy?
-2026-12-03T20:32:14+00:00|||PASS|||c19a1611f90ba4805efb8498aae11438|||ASML|||ASML revises Dutch job cut plan down to 441 from 1,300
-2026-12-03T20:33:46+00:00|||PASS|||9867e8a1f640896ddbba3b3ffb4af989|||SPCX|||How Many SpaceX Shares Could Tesla Investors Get in a Merger?
 2026-12-03T21:30:58+00:00|||PASS|||e20ead0d206f91a7ed027085795ac497|||GOOGL|||Waymo eyes $140 billion valuation in $500 million employee share sale - Bloomberg
 2026-12-03T21:32:07+00:00|||SENT|||df9c44ba2082de29ba5b20b82d1e8551|||TSLA|||Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’|||Tesla 董事長談 SpaceX 合併談判：「我們尚未達成協議」
 2026-12-03T21:32:09+00:00|||PASS|||ae90ee2be03aaa2a66329499bbdfbecd|||TSLA|||SpaceX and Tesla Are Both Betting Big on This $100 Billion Business
@@ -1463,3 +1457,6 @@
 2026-12-17T19:32:23+00:00|||PASS|||dec19bd33ee2d6cbcab6666322b4f440|||AMZN|||New York City due to pass safety bill regulating Amazon package deliveries By Reuters
 2026-12-17T19:32:36+00:00|||SENT|||8cb3a231dc6b5e1f185014096a003200|||NVDA|||Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny|||Nvidia 在 Huang 受審視之際宣傳與 Hugging Face 的 $13 Billion 交易
 2026-12-17T19:34:27+00:00|||PASS|||22e4f9cbc86d47888f10578dfe1b76d1|||SPCX|||SpaceX: A Potential $10 Billion Trump Account Giveaway Changes Little (NASDAQ:SPCX)
+2026-12-17T20:31:38+00:00|||PASS|||c318e39030db78837614ce147a35253e|||AVGO|||Broadcom faces $1.5 billion exposure under $72 billion AI rack guarantees: Baird
+2026-12-17T20:31:53+00:00|||PASS|||c8400b1f72166b180268ffc825d341c0|||GEV|||GE Vernova’s Dividend Hike Was Strategically Brilliant. Here’s Why.
+2026-12-17T20:32:13+00:00|||PASS|||6708c4aa3c794d015f75cad1c202014f|||AMZN|||New York City moves to regulate Amazon deliveries as company threatens new fees
