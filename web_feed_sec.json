@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1601046/000195917326008886/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "KEYS",
+   "tier": "digest",
+   "time": "2026-12-17 00:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Dhanasekaran Satish（高階主管），3,000 股（佔總股數 0.002%），約 $975,565",
+   "ts": "2026-12-18T00:05:44+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601046/000195917326008886/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1970622/000206018826000011/xslF345X06/wk-form4_1797516992.xml",
    "kind": "sec",
    "source_name": "SEC 4",
@@ -4637,5 +4652,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-17T23:06:32+08:00"
+ "updated_at": "2026-12-18T00:05:44+08:00"
 }

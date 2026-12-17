@@ -1695,3 +1695,6 @@
 0000950103-26-019386|||2026-12-17|||SENT|||IRDM|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm
 0002060188-26-000011|||2026-12-17|||DIGEST|||USAR|||4 Form 4 內部人小額買進：Steele William Robert Jr（高階主管（Chief Financial Officer））：5,000 股，均價 $4.40，約 $22,000|||https://www.sec.gov/Archives/edgar/data/1970622/000206018826000011/xslF345X06/wk-form4_1797516992.xml
 0002107272-26-000009|||2026-12-17|||SKIP|||HUM|||4
+0001959173-26-008886|||2026-12-17|||DIGEST|||KEYS|||144 Form 144 內部人預告賣股：Dhanasekaran Satish（高階主管），3,000 股（佔總股數 0.002%），約 $975,565|||https://www.sec.gov/Archives/edgar/data/1601046/000195917326008886/xsl144X01/primary_doc.xml
+0001768291-26-000010|||2026-12-17|||SKIP|||HUM|||4
+0001969331-26-000009|||2026-12-17|||SKIP|||HUM|||4
