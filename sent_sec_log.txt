@@ -1,37 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-17
-@@AI|||2026-12-16|||6
-0001062993-26-006018|||2026-11-16|||SENT|||UUUU|||留意｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/1385849/000106299326006018/form8k.htm
-0001049502-26-000124|||2026-11-16|||SKIP|||MKSI|||4
-0001628280-26-074023|||2026-11-16|||SENT|||CIEN|||留意｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/936395/000162828026074023/cien-20261116.htm
-0001193125-26-462340|||2026-11-16|||SENT|||AMD|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm
-0000950103-26-017523|||2026-11-16|||SKIP|||ASX|||4
-0001193125-26-461909|||2026-11-16|||SENT|||SKHY|||留意｜【外國公司重大公告 6-K】|||https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm
-0001193125-26-462318|||2026-11-16|||SENT|||ONTO|||留意｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/704532/000119312526462318/onto-20261116.htm
-0001959173-26-008014|||2026-11-16|||DIGEST|||TER|||144 Form 144 內部人預告賣股：Smith Gregory Stephen（高階主管、董事），4,000 股，約 $942,880|||https://www.sec.gov/Archives/edgar/data/97210/000195917326008014/xsl144X01/primary_doc.xml
-0001193125-26-462514|||2026-11-16|||DIGEST|||AEIS|||SCHEDULE 13G/A 13G 修正：AMERIPRISE FINANCIAL INC，持股 5.50%|||https://www.sec.gov/Archives/edgar/data/927003/000119312526462514/xslSCHEDULE_13G_X02/primary_doc.xml
-0000080255-26-000687|||2026-11-16|||DIGEST|||ENTG|||SCHEDULE 13G/A 13G 修正：PRICE T ROWE ASSOCIATES INC /MD/，持股 9.50%|||https://www.sec.gov/Archives/edgar/data/1101302/000008025526000687/xslSCHEDULE_13G_X02/primary_doc.xml
-0001969223-26-001184|||2026-11-16|||DIGEST|||MPWR|||144 Form 144 內部人預告賣股：Kuo Wei Chang（董事），100 股，約 $135,000|||https://www.sec.gov/Archives/edgar/data/1280452/000196922326001184/xsl144X01/primary_doc.xml
-0000902219-26-000393|||2026-11-16|||DIGEST|||POWI|||SCHEDULE 13G/A 13G 修正：WELLINGTON MANAGEMENT GROUP LLP，持股 7.60%|||https://www.sec.gov/Archives/edgar/data/833640/000090221926000393/xslSCHEDULE_13G_X02/primary_doc.xml
-0001959173-26-008013|||2026-11-16|||DIGEST|||ALGM|||144 Form 144 內部人預告賣股：Kent Ian（高階主管），1,356 股，約 $38,849|||https://www.sec.gov/Archives/edgar/data/866291/000195917326008013/xsl144X01/primary_doc.xml
-0001959173-26-008028|||2026-11-16|||DIGEST|||NOW|||144 Form 144 內部人預告賣股：Canney Jacqueline P（高階主管），2,475 股，約 $250,049|||https://www.sec.gov/Archives/edgar/data/1373715/000195917326008028/xsl144X01/primary_doc.xml
-0000938206-26-000058|||2026-11-16|||DIGEST|||BAND|||SCHEDULE 13G 13G 被動型持股超過 5%：DRIEHAUS CAPITAL MANAGEMENT LLC，持股 9.00%|||https://www.sec.gov/Archives/edgar/data/1514416/000093820626000058/xslSCHEDULE_13G_X02/primary_doc.xml
-0000080255-26-000725|||2026-11-16|||DIGEST|||IOT|||SCHEDULE 13G/A 13G 修正：PRICE T ROWE ASSOCIATES INC /MD/，持股 10.60%|||https://www.sec.gov/Archives/edgar/data/1642896/000008025526000725/xslSCHEDULE_13G_X02/primary_doc.xml
-0001495115-26-000067|||2026-11-16|||DIGEST|||BB|||SCHEDULE 13G/A 13G 修正：Legal & General Group Plc，持股 2.60%（已降到 5% 以下）|||https://www.sec.gov/Archives/edgar/data/1070235/000149511526000067/xslSCHEDULE_13G_X02/primary_doc.xml
-0000080255-26-000697|||2026-11-16|||DIGEST|||AMBA|||SCHEDULE 13G/A 13G 修正：PRICE T ROWE ASSOCIATES INC /MD/，持股 7.60%|||https://www.sec.gov/Archives/edgar/data/1280263/000008025526000697/xslSCHEDULE_13G_X02/primary_doc.xml
-0000080255-26-000700|||2026-11-16|||DIGEST|||KEYS|||SCHEDULE 13G/A 13G 修正：PRICE T ROWE ASSOCIATES INC /MD/，持股 3.90%（已降到 5% 以下）|||https://www.sec.gov/Archives/edgar/data/1601046/000008025526000700/xslSCHEDULE_13G_X02/primary_doc.xml
-0000080255-26-000685|||2026-11-16|||DIGEST|||VIAV|||SCHEDULE 13G 13G 被動型持股超過 5%：PRICE T ROWE ASSOCIATES INC /MD/，持股 5.10%|||https://www.sec.gov/Archives/edgar/data/912093/000008025526000685/xslSCHEDULE_13G_X02/primary_doc.xml
-0000938206-26-000054|||2026-11-16|||DIGEST|||FEIM|||SCHEDULE 13G/A 13G 修正：DRIEHAUS CAPITAL MANAGEMENT LLC，持股 5.31%|||https://www.sec.gov/Archives/edgar/data/39020/000093820626000054/xslSCHEDULE_13G_X02/primary_doc.xml
-0000080255-26-000683|||2026-11-16|||DIGEST|||UAMY|||SCHEDULE 13G/A 13G 修正：PRICE T ROWE ASSOCIATES INC /MD/，持股 0.10%（已降到 5% 以下）|||https://www.sec.gov/Archives/edgar/data/101538/000008025526000683/xslSCHEDULE_13G_X02/primary_doc.xml
-0001213900-26-120101|||2026-11-16|||SENT|||TE|||留意｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/1992243/000121390026120101/ea0312116-8k_t1energy.htm
-0001213900-26-120098|||2026-11-16|||SENT|||TE|||利空｜【ATM 市價增發股票】|||https://www.sec.gov/Archives/edgar/data/1992243/000121390026120098/ea0311901-424b5_t1energy.htm
-0001225208-26-009014|||2026-11-16|||SKIP|||CMI|||4
-0001959173-26-008041|||2026-11-16|||DIGEST|||APD|||144 Form 144 內部人預告賣股：Lefevere Kurt（高階主管），450 股，約 $142,585|||https://www.sec.gov/Archives/edgar/data/2969/000195917326008041/xsl144X01/primary_doc.xml
-0001140361-26-044139|||2026-11-16|||SKIP|||VST|||8-K
-0001974078-26-000418|||2026-11-16|||SENT|||NRG|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1013871/000197407826000418/xsl144X01/primary_doc.xml
-0001193125-26-462726|||2026-11-16|||SKIP|||ED|||8-K
-0001628280-26-074068|||2026-11-16|||DIGEST|||MOH|||144 Form 144 內部人預告賣股：Steven Orlando（董事），702 股，約 $146,700|||https://www.sec.gov/Archives/edgar/data/1179929/000162828026074068/xsl144X01/primary_doc.xml
-0001568651-26-000098|||2026-11-16|||SKIP|||OSCR|||8-K
+@@AI|||2026-12-17|||0
 0000919574-26-008119|||2026-11-17|||SENT|||WULF|||例行｜【被動型大股東 13G】|||https://www.sec.gov/Archives/edgar/data/1083301/000091957426008119/xslSCHEDULE_13G_X02/primary_doc.xml
 0001104659-26-128302|||2026-11-17|||SENT|||WULF|||例行｜【被動型大股東 13G】|||https://www.sec.gov/Archives/edgar/data/1083301/000110465926128302/xslSCHEDULE_13G_X02/primary_doc.xml
 0001193125-26-464050|||2026-11-17|||SKIP|||GOOGL|||4
@@ -1694,3 +1663,8 @@
 0001193125-26-499701|||2026-12-16|||SKIP|||PL|||4
 0001193125-26-499688|||2026-12-16|||SKIP|||PL|||4
 0001897970-26-000014|||2026-12-16|||SKIP|||ISRG|||4
+0001385849-26-000046|||2026-12-17|||SKIP|||UUUU|||4
+0001193125-26-499731|||2026-12-17|||SKIP|||OUST|||4
+0001193125-26-499719|||2026-12-17|||SKIP|||OUST|||4
+0001104659-26-137966|||2026-12-17|||SKIP|||TSLA|||4
+0001193125-26-499726|||2026-12-17|||SKIP|||PL|||4
