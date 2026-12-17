@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T19:32:16+08:00",
+ "updated_at": "2026-12-17T20:34:34+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-34e55ea104c89fc4",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TE",
+   "time": "2026-12-17 20:16",
+   "ts": "2026-12-17T20:34:33+08:00",
+   "direction": "利空",
+   "tag": "資本融資與稀釋警報",
+   "title_zh": "T1 Energy 以每股 $1.08 公開發行定價，募資 $80.25M",
+   "title_en": "T1 Energy prices $80.25M public offering at $1.08 per share",
+   "summary": "• **【核心要點】**：T1 Energy 宣布公開增資發行定價，每股 $1.08，總募資規模 $80.25M，屬於股權融資，會對現有股東造成股權稀釋。\n• **【財務影響】**：新發行股份將稀釋現有股東持股比例；$80.25M 對小型公司而言金額不小，可補充資金，但標題未提及資金用途與發行股數，每股 $1.08 的低價也顯示稀釋幅度可能偏大。",
+   "source_name": "Investing.com India",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEhaS0tvY191V3ZtWFc3Vjd5WUNiOXdIM05wQVpEOXZnVXpPTGtaR0thdXNKd2pmLWlvMmdYWlNvWUpHZUZ1Q215SUFkTTlVWTRwRTN6UDMwUkRfWUF5Qnh5S0VKOFNSOW56cmQ1YUw0YVBYSUNKdUYxQlhoLWVYVnczYmZsOHN3RmpXYmxXSTFIOXZvN0Z6djhINXpRci0zZGpXdFRtV0g5Q2NldE92cUxLS1VoTVU?oc=5"
+  },
   {
    "id": "news-674ad9164de9f966",
    "kind": "news",

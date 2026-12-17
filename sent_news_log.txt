@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T12:32:15+00:00|||PASS|||edb10391a8a2eabbe337c94cb8f6275f|||TSLA|||Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger
-2026-12-03T12:33:31+00:00|||PASS|||f50a1ee99b921476b9485985bb2ccf43|||ZETA|||Needham reiterates Zeta Global stock Buy after Tealium acquisition By Investing.com
 2026-12-03T14:32:47+00:00|||PASS|||6a5ff2c72ef8f6dd3ffe08c2949735c3|||MSFT|||Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely
 2026-12-03T14:32:54+00:00|||PASS|||8287c9aec092f73e0b9b39939a12bf60|||TSLA|||Why SpaceX Investors Don’t Want a Tesla Merger
 2026-12-03T14:32:54+00:00|||PASS|||5e47a2da82d916bf96dd3bb88638d69c|||TSLA|||Tesla-SpaceX Merger Odds on Kalshi Top 75%. Here's Why Investors Might Love It.
@@ -1469,3 +1467,6 @@
 2026-12-17T11:31:43+00:00|||PASS|||2c60ed462a0a4fed066ff978cb8fab6c|||MSFT|||Microsoft And Amazon Join Trump's AI Pact Amid Cyberattack Warnings
 2026-12-17T11:31:49+00:00|||PASS|||cc5c522c5cf3357cb03a8e735afc4875|||AMZN|||Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first
 2026-12-17T11:32:15+00:00|||SENT|||c909782ef6252432ad7805cdb6871dab|||TSM|||TSMC announces a $22.6 billion 2nm-capable fab in Texas — third TSMC US facility is around 30 miles from Elon Musk's Terafab|||TSMC 宣布在德州興建 $22.6 billion 可生產 2nm 的晶圓廠，為其第三座美國廠，距馬斯克 Terafab 約 30 英里
+2026-12-17T12:33:07+00:00|||PASS|||bd8107d1dcb8bacbe96f669b32f59f5c|||ORCL|||At a 10 Multiple, Oracle’s “$20 of Earnings Power” Means $200 a Share, per Brent Thill. Time to Buy?
+2026-12-17T12:33:50+00:00|||PASS|||5aa41af17f6409132be8c57e142f5aa1|||SPCX|||Gwynne Shotwell Reveals When SpaceX Could Launch Rockets From $100 Billion Louisiana Site — and How Many
+2026-12-17T12:34:33+00:00|||SENT|||c62986c0e94ebc82255b6e1cc70a485f|||TE|||T1 Energy prices $80.25M public offering at $1.08 per share|||T1 Energy 以每股 $1.08 公開發行定價，募資 $80.25M
