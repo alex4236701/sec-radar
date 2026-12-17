@@ -2,6 +2,51 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/912093/000195004726012401/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "VIAV",
+   "tier": "digest",
+   "time": "2026-12-17 05:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：ILAN DASKAL（高階主管），115,361 股（佔總股數 0.047%），約 $4.13M",
+   "ts": "2026-12-18T05:05:59+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726012401/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-0001969223-26-001286",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "• **【申報人】**：Ronald Verkleeren（高階主管）\n• **【預計賣出】**：24,060 股（佔總股數 0.003%），約 $2.68M，預計日期 12/17/2026\n• **【解讀】**：Form 144 是內部人「預告」要賣股，實際成交會在之後的 Form 4 揭露；常見原因包含既定的 10b5-1 售股計畫或股票獎酬變現。",
+   "tag": "144 (擬出售證券通知)",
+   "ticker": "GLW",
+   "tier": "alert",
+   "time": "2026-12-17 05:05",
+   "title_en": "",
+   "title_zh": "【內部人預告賣股 Form 144】",
+   "ts": "2026-12-18T05:05:43+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000196922326001286/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "利多",
+   "id": "sec-0000723125-26-000042",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：美光 FQ1-27 營收 636.1 億美元，季增 17%、年增約 366%，GAAP EPS 41.19 美元；下季營收指引 680 億美元，另追加 360 億美元買回授權。\n\n• **【財務影響】**：GAAP 毛利率 86.7%（去年同期 56.0%），調整後自由現金流 365 億美元，帳上現金 1,191.5 億美元；下季毛利率指引約 87%，獲利仍在擴張。",
+   "tag": "8-K (核心項目: 2.02,9.01)",
+   "ticker": "MU",
+   "tier": "alert",
+   "time": "2026-12-17 05:05",
+   "title_en": "",
+   "title_zh": "【8-K 重大申報】",
+   "ts": "2026-12-18T05:05:39+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1601046/000195917326008886/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -4652,5 +4697,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-18T00:05:44+08:00"
+ "updated_at": "2026-12-18T05:05:59+08:00"
 }

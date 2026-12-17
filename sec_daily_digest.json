@@ -46,5 +46,13 @@
   "text": "Form 144 內部人預告賣股：Dhanasekaran Satish（高階主管），3,000 股（佔總股數 0.002%），約 $975,565",
   "ticker": "KEYS",
   "url": "https://www.sec.gov/Archives/edgar/data/1601046/000195917326008886/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ILAN DASKAL（高階主管），115,361 股（佔總股數 0.047%），約 $4.13M",
+  "ticker": "VIAV",
+  "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726012401/xsl144X01/primary_doc.xml"
  }
 ]
