@@ -1,4 +1,3 @@
-2026-12-10T09:58:17+00:00|||PASS|||1d780b45efcd099fee6ddcd51ab99c11|||3||||||French Broadcasters TF1, M6 Shares Climb on Plan to Revive Tie-Up|||法國電視台TF1與M6擬重啟合併，股價上揚
 2026-12-10T10:45:33+00:00|||JUNK|||2fb20547ddb53b54d4d13bb142cdd8df|||||||||Stock Market Today: Stock Futures Fall After Data-Center Firm Flags Financing Holdup|||
 2026-12-10T10:45:33+00:00|||DUP|||634e78b5082c77e58c22b105148726c0|||3||||||Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment|||AI疑慮加上聯準會鷹派，美股期貨下滑
 2026-12-10T10:45:33+00:00|||DUP|||04954523fa9de50b138bfe3a54c56d7b|||3||||||Dollar Firms as Fed Hikes Rates, Signals Further Tightening|||聯準會升息並暗示續緊，美元走強
@@ -782,3 +781,12 @@
 2026-12-17T09:45:34+00:00|||PASS|||556259bade9c258ea1b5dedc9e06e209|||3||||||Taiwan's Central Bank Raises Rates for First Time in Over Two Years|||台灣央行兩年多來首度升息
 2026-12-17T09:45:34+00:00|||PASS|||f26ff52ea75d2f5af37d26b1e1b016c0|||1-2||||||German Business Sentiment Edges Up Despite Dimmer Outlook for 2027|||
 2026-12-17T09:45:34+00:00|||SENT|||b0077ee4a62794af13ba22a87fa17836|||4|||NVDA|||Nvidia Shares Extend Losses as Accounts, Huang Future in Focus|||輝達股價續跌，帳目疑慮與黃仁勳去留成焦點
+2026-12-17T10:31:35+00:00|||JUNK|||41913adeb18a473fdf046e0ca4fa9c62|||||||||Oil Prices to Trend Lower as Supplies Grow|||
+2026-12-17T10:31:35+00:00|||JUNK|||9e6946d51bc7d850bd9a5d7d9c8cfe7f|||||||||Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions|||
+2026-12-17T10:31:35+00:00|||JUNK|||f6771f827a522c8650f50e7865621c52|||||||||Stock Market Today: Nasdaq Futures Jump on Tech Optimism|||
+2026-12-17T10:31:35+00:00|||JUNK|||1340bc06808817e79ed9f4f8cc142dbc|||||||||Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows|||
+2026-12-17T10:31:35+00:00|||PASS|||66ea86572f45f568655e21a99d0417ca|||3||||||Australia's Zip Plans Nasdaq Listing for U.S. Payments Business|||澳洲支付公司 Zip 規劃以美國支付業務在那斯達克上市
+2026-12-17T10:31:35+00:00|||PASS|||b6a5dd04d765ce40f681297ddfc0a927|||3||||||Potential BOE Rate Hike Could Provide Limited Support to Sterling|||英國央行可能升息，對英鎊支撐有限
+2026-12-17T10:31:35+00:00|||SENT|||75c3349b203508fd3535df095ee05a8e|||4||||||Rubio's National Security Council Wrote Memo to Crack Down on Chip Smuggling|||魯比歐主導的國安會擬備忘錄，加強打擊晶片走私
+2026-12-17T10:31:35+00:00|||SENT|||69d5db740bb776cba38d2d5f97e64467|||4||||||Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals|||2026 年全球併購總值攀升至 5.6 兆美元，AI 超大型交易領軍
+2026-12-17T10:31:35+00:00|||SENT|||eaa0d92b24ea8c4cd2a73d5e027863a6|||4||||||Taiwan Raises Interest Rates for First Time Since 2024|||台灣央行兩年多來首度升息
