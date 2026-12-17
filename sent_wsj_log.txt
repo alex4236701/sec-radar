@@ -1,9 +1,3 @@
-2026-12-10T18:45:30+00:00|||JUNK|||fc1052e2eae31cdf4393206d3632b432|||||||||U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data|||
-2026-12-10T18:45:30+00:00|||JUNK|||21e8e2c6a2d90b24e4ce7f4c1d9624ff|||||||||Opinion | The AfD Breaches Germany's 'Political Firewall'|||
-2026-12-10T18:45:30+00:00|||PASS|||27d8232315b07359130749e4ba303161|||1-2||||||The Long and Messy Quest to Make an Electric Spoon That Tastes Like Salt|||
-2026-12-10T18:45:30+00:00|||PASS|||85dc4aec5fbcb598f85045dc287456be|||1-2||||||How Lego Trounced the Rest of the Toy Industry|||
-2026-12-10T18:45:30+00:00|||PASS|||94f59394f02e9141bb51719ca7b7b145|||1-2||||||Waves Are Crashing Into California's Most Coveted Coastal Real Estate|||
-2026-12-10T18:45:30+00:00|||PASS|||62836ce752e6950f30dc146c978e805b|||3||||||Law Firm Cahill Gordon to Merge With Hogan Lovells Cadwalader|||Cahill Gordon 將與 Hogan Lovells Cadwalader 合併
 2026-12-10T19:45:33+00:00|||JUNK|||12930df54f8f0d1e583f0fa88a31ae48|||||||||Opinion | Will China Slow Down AI if America Does? Not a Chance|||
 2026-12-10T19:45:33+00:00|||PASS|||e85ba56b2b6f6ca91067859cc4b65c99|||3||||||Comex Gold Settles 1.43% Lower at $3722.20|||Comex黃金收跌1.43%至每盎司3722.20美元
 2026-12-10T19:45:33+00:00|||PASS|||b79d785f75670b85849bfa7e09135905|||1-2||||||Hollywood Presses Lawmakers for Federal Film Tax Credit|||
@@ -801,3 +795,12 @@
 2026-12-17T17:45:33+00:00|||PASS|||31f662384d68a0a8c206385cb5468b83|||3||||||Grok's Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.|||Grok 賭博建議致用戶破產輕生，首起相關過失致死訴訟
 2026-12-17T17:45:33+00:00|||PASS|||844335b691c110065bb2f54e9f7f910c|||3||||||AT&T to Pay $59 Million to Settle Allegations It Failed to Protect Customer Data|||AT&T 支付5900萬美元和解客戶資料保護指控
 2026-12-17T17:45:33+00:00|||PASS|||f26737bcc5e7c69e54426f6508082eb9|||1-2||||||The New Generation Turning Palm Beach From a Retirement Haven Into a Hot Spot|||
+2026-12-17T18:45:32+00:00|||JUNK|||cae73cb8c6e4f3b8b6a85c9b700f9cb0|||||||||U.S. Treasury Yields Higher As Import Prices Rise, Housing Starts Remain Weak|||
+2026-12-17T18:45:32+00:00|||JUNK|||42d80a7541332395d430914b0f928fd8|||||||||Opinion | JD Vance Wants to Europeanize the GOP|||
+2026-12-17T18:45:32+00:00|||PASS|||b47f53cc889fa64f58934e9d8f806d60|||1-2||||||Errant Strike Inflames Debate Over Israel's Controversial Presence in Syria|||
+2026-12-17T18:45:32+00:00|||PASS|||e6c011909ec3576b27c799185599dfe6|||1-2||||||The Gentle Parenting Backlash Has Arrived|||
+2026-12-17T18:45:32+00:00|||PASS|||5168d242b08c6c1ff0d13af55267eefa|||1-2||||||Essay | The Gentle Parenting Backlash Has Arrived|||
+2026-12-17T18:45:32+00:00|||PASS|||8cdf4659dea6b66acfa40ff614959acb|||1-2||||||GOP-Led House Votes 415-5 to Override Trump's Veto of Epstein Files Bill|||
+2026-12-17T18:45:32+00:00|||PASS|||4837bd834c445f801ff60dc899b71f79|||3||||||Five Key Takeaways From Lutnick's Fiery Senate Hearing|||盧特尼克參議院聽證會火藥味濃厚，五大重點整理
+2026-12-17T18:45:32+00:00|||SENT|||17f0b939d1463b0767a2214eee4e4058|||4||||||Oil Extends Rally as Iran Steps Up Attacks on Shipping|||伊朗加強攻擊航運，油價延續漲勢，WTI 重回每桶 80 美元上方
+2026-12-17T18:45:32+00:00|||SENT|||703cf4caebf9ad4431d40342c678d28f|||4||||||Jeep Maker Stellantis Was in Disarray. Now It's Getting Even Worse.|||Jeep 母公司 Stellantis 陷入混亂且持續惡化，經銷商庫存堆積、將停工減產
