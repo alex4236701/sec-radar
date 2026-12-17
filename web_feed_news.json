@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-18T03:32:38+08:00",
+ "updated_at": "2026-12-18T05:33:44+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-06685dd43758abf9",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-18 04:40",
+   "ts": "2026-12-18T05:33:44+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "參議員調查 SpaceX 在寬頻計畫中獲『優待』",
+   "title_en": "Senators Probe ‘Favored’ SpaceX Treatment in Broadband Program",
+   "summary": "• **【核心要點】**：美國參議員對 SpaceX 在政府寬頻計畫中是否受到偏袒的情形展開調查，標題以「Favored」形容其待遇，屬國會層級的監督調查。\n• **【財務影響】**：標題未提及金額或條款。若調查動搖 SpaceX 在該寬頻計畫的資格或補助，可能影響 Starlink 的政府相關收入，目前僅是調查階段。",
+   "source_name": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVDQ2R0xodzhrUVB4WmpVdHVwNGxPQW5SZmJSbUFjT1dadWllcW9zLVh4ek9UOVkxNFoxSGR0Z3J4aG5zLTBJRlRIVDBiYU8xY1NsOW02a1pJQmtBclEtcmJHeDBYdkpSempRY2VtalZkdFp2dG93UV84RUctb0ZjVGNpbEpZVHF5MlJ0azduWldHNHZ5ei1aZFpWZFRuQkpjLVc3cXRkX2ZpSDB1elVkZw?oc=5"
+  },
   {
    "id": "news-17f15232dab0946a",
    "kind": "news",
