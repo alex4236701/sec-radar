@@ -2,6 +2,66 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1868275/000195824426000815/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CEG",
+   "tier": "digest",
+   "time": "2026-12-17 07:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Andrew Novotny（高階主管），9,909 股（佔總股數 0.003%），約 $2.66M，依 05/18/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-18T07:06:14+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000195824426000815/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-0001213900-26-130568",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "• **【申報人】**：Peter V. Anania（Chief Executive Officer）\n• **【預計賣出】**：285,000 股（佔總股數 0.930%），約 $5.46M，預計日期 12/17/2026\n• **【解讀】**：Form 144 是內部人「預告」要賣股，實際成交會在之後的 Form 4 揭露；常見原因包含既定的 10b5-1 售股計畫或股票獎酬變現。",
+   "tag": "144 (擬出售證券通知)",
+   "ticker": "ELMT",
+   "tier": "alert",
+   "time": "2026-12-17 07:06",
+   "title_en": "",
+   "title_zh": "【內部人預告賣股 Form 144】",
+   "ts": "2026-12-18T07:06:11+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026130568/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/912093/000195004726012451/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "VIAV",
+   "tier": "digest",
+   "time": "2026-12-17 07:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：KEVIN SIEBERT（高階主管），14,000 股（佔總股數 0.006%），約 $510,679",
+   "ts": "2026-12-18T07:06:08+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726012451/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-0001070235-26-000164",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心",
+   "tag": "8-K (核心項目: 2.02,9.01)",
+   "ticker": "BB",
+   "tier": "alert",
+   "time": "2026-12-17 07:06",
+   "title_en": "",
+   "title_zh": "【8-K 重大申報】",
+   "ts": "2026-12-18T07:06:06+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/bbry-20261217.htm"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1783879/000195004726012431/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -4832,5 +4892,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-18T06:06:35+08:00"
+ "updated_at": "2026-12-18T07:06:14+08:00"
 }
