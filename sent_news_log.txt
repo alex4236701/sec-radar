@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T10:31:31+00:00|||SENT|||06c7def08023971372bd8c977f0a38b9|||QCOM|||Qualcomm faces supply limits in US$5 billion data center push|||Qualcomm 在 US$5 billion 資料中心布局中面臨供應限制
-2026-12-03T10:31:44+00:00|||PASS|||4d2ad82816e4bb209d560d798c54f87d|||SKHY|||SK hynix Names New CTO, Creates US Unit for Big Tech Clients
-2026-12-03T10:33:06+00:00|||PASS|||179e7ee3235b1f4d893437adcd8ae006|||HPE|||AMD Expands Rack-Scale AI Partnership With HPE
 2026-12-03T11:31:53+00:00|||PASS|||324c10cfaef61e80679402583f40f607|||GEV|||GE Vernova Inc. stock rises Wednesday, outperforms market
 2026-12-03T11:31:53+00:00|||PASS|||b722eec00eddd797119382bd6807958d|||GEV|||GE Vernova (GEV) Lifted Guidance Following Permitting Progress, Is It Fully Valued?
 2026-12-03T11:32:32+00:00|||PASS|||08005c8dc72e130c99add6311c13ad02|||AMZN|||Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites
@@ -1472,3 +1469,6 @@
 2026-12-17T08:34:22+00:00|||PASS|||b1bf026c136862e2633edf618e22bff4|||IRDM|||Regulatory approvals completed for Rocket Lab merger with Iridium Communications By Investing.com
 2026-12-17T09:34:35+00:00|||PASS|||11eb2af0053023b036b92d48bd6c0bd8|||DHR|||Digital Pathology Market Forecast to Grow from $1.58 Billion (2026) to $2.86 Billion by 2031, Profiling Danaher, Roche, Philips & 22 Other Key Players
 2026-12-17T09:34:38+00:00|||PASS|||9d9de52b711fb78b3f6146172f056b0e|||LLY|||Lilly Retracts, Reissues Release on Obesity Pill’s EU Approval
+2026-12-17T10:31:42+00:00|||PASS|||de0527a609e74d9eb21b2bd8bb9da3d5|||AMZN|||How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.
+2026-12-17T10:31:47+00:00|||PASS|||5e6b631d2baffc590c63b6a1c54ef3ef|||TSLA|||Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned
+2026-12-17T10:31:54+00:00|||SENT|||37504b26027f761a12928a02618c26d2|||NVDA|||Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case|||資深民主黨議員調查 DOJ、FBI 是否在晶片走私案中包庇 Nvidia 執行長

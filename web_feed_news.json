@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T14:32:15+08:00",
+ "updated_at": "2026-12-17T18:31:54+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-4f44d2c7fb1f3145",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-17 17:59",
+   "ts": "2026-12-17T18:31:54+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "資深民主黨議員調查 DOJ、FBI 是否在晶片走私案中包庇 Nvidia 執行長",
+   "title_en": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+   "summary": "• **【核心要點】**：一位資深民主黨議員正在調查美國司法部和 FBI，是否在晶片走私案中對 Nvidia 執行長有所包庇。標題未說明議員是誰，也沒說有哪些具體指控。\n• **【財務影響】**：標題未提及金額或條款。被調查的是政府機構，不是 Nvidia 本身，但事件牽涉執行長與出口管制案，可能加重監管與治理風險，後續要看調查是否擴及公司。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5"
+  },
   {
    "id": "news-82e0d0b3e9d49159",
    "kind": "news",
