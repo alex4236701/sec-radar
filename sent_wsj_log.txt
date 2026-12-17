@@ -1,14 +1,3 @@
-2026-12-10T14:45:40+00:00|||JUNK|||7a8bddb682eac574eba5d31d6b808675|||||||||Stock Market Today: Dow Drops at Open After November Inflation Remains High|||
-2026-12-10T14:45:40+00:00|||JUNK|||4c71d742bac6f4f565974c230df781b0|||||||||Gold Turns Lower Following Cooler CPI|||
-2026-12-10T14:45:40+00:00|||PASS|||2897e31d0b271d2eb254bf027851f173|||1-2||||||Dollar Struggles For Direction After U.S. Inflation Data|||
-2026-12-10T14:45:40+00:00|||PASS|||6844f8fa70ccc03131bd240d9d70ddcd|||1-2||||||Treasury Yields Choppy Following Unsurprising U.S. Inflation Data|||
-2026-12-10T14:45:40+00:00|||PASS|||bb81cc4a79ddf6af3640df881e732a6b|||3||||||U.S. Jobless Claims Rise but Remain Low|||美國初領失業救濟金人數升至19.3萬人，仍處低檔
-2026-12-10T14:45:40+00:00|||PASS|||9527fa67e8002841b93fe6279b078f9d|||1-2||||||A White Christmas Is the Last Thing Europe Needs|||
-2026-12-10T14:45:40+00:00|||PASS|||77bbbad6b82d16b33478f9e3dc207fdc|||1-2|||UNH|||UnitedHealth Bets on AI to Reshape Litigation|||
-2026-12-10T14:45:40+00:00|||PASS|||377ca3ab943b2088214658d9e7428498|||3||||||Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants|||雀巢資料外洩，成為近期企業巨頭遭網路攻擊的最新案例
-2026-12-10T14:45:40+00:00|||PASS|||2d0b1757c6a8227fa4e227b1097b0de1|||1-2||||||How Top Leaders Keep Corporate Strategy From Becoming Just a T-Shirt|||
-2026-12-10T14:45:40+00:00|||PASS|||5bbbdecd948d411e96a4844794522b6d|||1-2||||||Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed's Hawkish Shift, CPI Data|||
-2026-12-10T14:45:40+00:00|||SENT|||a25e756f66fc0e24f9c0302fea18e0ab|||4||||||Putin Uses Fake Call to Justify Adding Weapons on NATO's Border|||普丁以所謂假電話為由，在北約邊境增加武器部署
 2026-12-10T15:45:38+00:00|||JUNK|||b780cfde4673843820058d34ef97134c|||||||||Stock Market Today: Stocks Slide After November Inflation Cements Expectations of Fed Hikes|||
 2026-12-10T15:45:38+00:00|||JUNK|||3dcc1ce3ca7c2a463580b8933af50062|||||||||Dollar Rises to 21-Month High on Rate-Rise Prospects|||
 2026-12-10T15:45:38+00:00|||JUNK|||6ddfe901a66ca78e01a35d977ac05190|||||||||Natural Gas Jumps to Nearly $4/mmBtu|||
@@ -798,3 +787,16 @@
 2026-12-17T13:45:32+00:00|||PASS|||d954bdd680331ec8bdbca76171ba8091|||3||||||Congress Approves New Air-Safety Mandates After Deadly D.C. Midair Crash|||國會通過新航空安全規定，要求2031年前裝設防撞技術
 2026-12-17T13:45:32+00:00|||PASS|||b07b7b597de48673894f15f884110e5a|||3||||||Why Europe's Central Banks Are Cooling on Rate Hikes|||歐洲央行為何對升息轉趨降溫
 2026-12-17T13:45:32+00:00|||SENT|||cdfc3fac6d6605ecb7dc99a3867ecb4a|||4||||||The Bank of England held rates steady, while the ECB delivered what many expected to be the last rate rise of its cycle|||英國央行維持利率不變，歐洲央行升息並被預期為本輪最後一次
+2026-12-17T14:45:32+00:00|||JUNK|||08d140875827e95a4050344fff71f53f|||||||||Stock Market Today: Nasdaq Jumps on Tech Optimism|||
+2026-12-17T14:45:32+00:00|||JUNK|||a8e5aa24ac08ceb345bfe599d5f2020f|||||||||11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider|||
+2026-12-17T14:45:32+00:00|||JUNK|||0b212d1fe76cb0b5f0b1f75774a2aec4|||||||||Best High-Yield Savings Accounts of December 2026: Up to 5.00%|||
+2026-12-17T14:45:32+00:00|||JUNK|||aa14aec3186d0ba968fb83c7a1774206|||||||||Current Home Equity Loan Rates|||
+2026-12-17T14:45:32+00:00|||JUNK|||046e014582efc8aea8db3a4474710da6|||||||||Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions|||
+2026-12-17T14:45:32+00:00|||PASS|||0fe573c2b59692eccbb76419f7bc34a4|||1-2||||||Blackstone's Most Secret Deal of the Year Isn't a Buyout. It's a Holiday Video.|||
+2026-12-17T14:45:32+00:00|||PASS|||8d31b630f812cd2fbaef1409e9cab1d8|||3||||||U.S. Housing Starts Fall More Than Expected|||美國11月新屋開工年減9.7%，降幅大於預期
+2026-12-17T14:45:32+00:00|||PASS|||45ec707cdca0642623f79d521203c5d8|||3||||||U.S. Import Prices Increased in November|||美國11月進口物價上漲0.8%
+2026-12-17T14:45:32+00:00|||PASS|||19a46fd5936b8887668de6e400f7a3ce|||1-2||||||Stellantis Recalls Nearly 88,000 Chrysler Vehicles Over Air Bag, Brake Issues, NHTSA Says|||
+2026-12-17T14:45:32+00:00|||PASS|||59c9c973e4d34053056c5f043656bcc4|||3||||||U.S. Jobless Claims Drop|||美國初領失業救濟金降至18.1萬人，優於預期
+2026-12-17T14:45:32+00:00|||PASS|||1c1935954850d1a93ee803e5c216becf|||1-2||||||Clean Cooking Eclipses Climate Change for World Leaders|||
+2026-12-17T14:45:32+00:00|||PASS|||ac3f4cf682e71fe379f79edbc4dd8416|||1-2||||||Canada Producer Prices Drop 2.9% in November|||
+2026-12-17T14:45:32+00:00|||SENT|||2c076898b21352d6bedcfe8ced7a092f|||4||||||Oil Climbs 3% as Shipping Attacks Threaten Resilient Gulf Flows|||航運遭攻擊威脅波灣供應，油價上漲3%
