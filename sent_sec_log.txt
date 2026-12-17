@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-17
-@@AI|||2026-12-17|||2
+@@AI|||2026-12-17|||3
 0000919574-26-008119|||2026-11-17|||SENT|||WULF|||例行｜【被動型大股東 13G】|||https://www.sec.gov/Archives/edgar/data/1083301/000091957426008119/xslSCHEDULE_13G_X02/primary_doc.xml
 0001104659-26-128302|||2026-11-17|||SENT|||WULF|||例行｜【被動型大股東 13G】|||https://www.sec.gov/Archives/edgar/data/1083301/000110465926128302/xslSCHEDULE_13G_X02/primary_doc.xml
 0001193125-26-464050|||2026-11-17|||SKIP|||GOOGL|||4
@@ -1688,3 +1688,4 @@
 0001193125-26-500255|||2026-12-17|||SKIP|||SKHY|||6-K
 0001458423-26-000014|||2026-12-17|||SENT|||USAR|||利多｜【內部人公開市場買進】|||https://www.sec.gov/Archives/edgar/data/1970622/000145842326000014/xslF345X06/wk-form4_1797505660.xml
 0001213900-26-130244|||2026-12-17|||SENT|||TE|||利空｜【增發新股】|||https://www.sec.gov/Archives/edgar/data/1992243/000121390026130244/ea0315572-02.htm
+0001104659-26-138076|||2026-12-17|||SENT|||FCEL|||利空｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-20261217x8k.htm
