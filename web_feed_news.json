@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-18T00:00:04+08:00",
+ "updated_at": "2026-12-18T00:34:37+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-dbd93d369568500b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ETN",
+   "time": "2026-12-18 00:24",
+   "ts": "2026-12-18T00:34:36+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Eaton 推出 NeoCore 中壓固態變壓器系統",
+   "title_en": "Eaton launches NeoCore medium-voltage solid state transformer system",
+   "summary": "• **【核心要點】**：Eaton 發表名為 NeoCore 的中壓固態變壓器系統。報導來自 Data Center Dynamics，產品可能是針對資料中心電力設備的新品線。\n• **【財務影響】**：標題未提及金額、訂單或出貨時程，短期營收貢獻無法判斷。新產品可能擴充資料中心電力產品線，但仍要看後續客戶採用。",
+   "source_name": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMUxzWkZxNU1sWUZYWWdRWHViLVRQc0loelRvR25WblRpYllHa1ZrSFNsTVF2djBfaHkyMWtOMFJCS3VWUGk4bHNCSmxUVTdXVmw4VjZLbW1xSGFRZWxoYnY4eDBCam4td0RBNHo0T01UaHQzRHB2Z2VCTmVKSzlpZUc5MzRZR012akp6bUtaZU15ejE0ajM1QlVldGlZTWwzb2poNkR5UzBGOE94RHg2UW93?oc=5"
+  },
   {
    "id": "news-375a4d3a9e3c6dec",
    "kind": "news",

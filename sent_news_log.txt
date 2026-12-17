@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T16:31:02+00:00|||PASS|||a9c9bf6fb3caff58d4d82437cc73675a|||VSH|||Vishay launches thin film resistor for RF and microwave use
-2026-12-03T16:31:03+00:00|||PASS|||01671256d18fbb0a150125315ff292f1|||VSH|||Vishay Intertechnology Launches Ultra Compact 02016 Thin Film Termination Resistor for Applications Up to 70 GHz
-2026-12-03T16:31:21+00:00|||PASS|||f438b9d40645ea0e65ff33c8336705cb|||AMZN|||Amazon bans AI toys that taught kids about bondage and finding knives
-2026-12-03T16:31:30+00:00|||SENT|||07ac09719818e726e61d749373555145|||TSLA|||Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC|||Tesla 與 SpaceX 目標在聖誕節前完成合併，消息人士告訴 CNBC
-2026-12-03T16:31:32+00:00|||PASS|||05864f35f162b6018b45e538b6b62eea|||TSLA|||Tesla shareholders set to meet as SpaceX merger talks loom
-2026-12-03T16:31:48+00:00|||PASS|||69d00b8994166be3446730a7c6929963|||SNDK|||Sandisk: A $94 Billion AI Reckoning Is Coming (NASDAQ:SNDK)
-2026-12-03T16:32:26+00:00|||PASS|||32cdf6b532eb2dcde352ae064d09248b|||AEIS|||Double the Power, Half the Size: Advanced Energy Launches 1100 W Half-Brick DC-DC Converter
-2026-12-03T16:33:08+00:00|||PASS|||90fc83a26f01635c75c5bdd05ae96d9c|||ZETA|||Needham reiterates Zeta Global stock Buy after Tealium acquisition
-2026-12-03T16:33:38+00:00|||PASS|||b3b1be4c66930d9f0516d768a7481791|||SPCX|||Tesla shareholders set to meet as SpaceX merger talks loom
-2026-12-03T16:34:06+00:00|||PASS|||4f0451913543fbb4ce815fab9034c7b2|||CEG|||Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse
 2026-12-03T17:31:03+00:00|||PASS|||84f6c454219cc4b86a12cc446ecbcd4c|||AVGO|||Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone
 2026-12-03T17:31:10+00:00|||PASS|||a89eaad111daf60267fd1cbd6f8fe3c7|||GEV|||GE Vernova sees 5-10 year window for getting SMR costs down: CEO
 2026-12-03T17:32:46+00:00|||PASS|||607350dcafffd8b102ada5f2acaffc0b|||TSLA|||Tesla shareholders set to meet as SpaceX merger talks loom By Reuters
@@ -1474,3 +1464,9 @@
 2026-12-17T16:00:04+00:00|||SENT|||40c8604ab0378337091f995f3c10b85e|||BKSY|||BlackSky’s Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch|||BlackSky 最新 Gen-3 衛星於發射後 36 小時內傳回首批影像
 2026-12-17T16:00:43+00:00|||PASS|||c8ec46951f9eff85b2943c5627df72b6|||IONQ|||IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy?
 2026-12-17T16:00:54+00:00|||PASS|||204179bfc591dee47e79afe74ea76414|||LLY|||Edison Scientific Announces Collaboration with Lilly to Accelerate Discovery and Development of New Medicines
+2026-12-17T16:31:31+00:00|||PASS|||953b757429684994aef1dd9ac19fab43|||AVGO|||Broadcom cuts 122 jobs at Palo Alto headquarters, state filing shows
+2026-12-17T16:32:21+00:00|||PASS|||56c32f636d5e8e4d12b236c0816d1226|||AMZN|||Amazon CEO thinks AI will help AWS clear $1 trillion in annual revenue
+2026-12-17T16:32:27+00:00|||PASS|||1c41c3451eb0d50c01b7fc832438cfbc|||NVDA|||Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear
+2026-12-17T16:32:36+00:00|||PASS|||e66301deb323b985861d2c8b1f3be249|||TSM|||TSMC acquires land, starts off-site prep for Texas fab
+2026-12-17T16:33:29+00:00|||PASS|||2a479745cfaeedf3016d8483c21d66a0|||ORCL|||Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval
+2026-12-17T16:34:36+00:00|||SENT|||dcb69461dfcfd64a67fd3ae563ad6572|||ETN|||Eaton launches NeoCore medium-voltage solid state transformer system|||Eaton 推出 NeoCore 中壓固態變壓器系統
