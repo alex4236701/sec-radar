@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1713683/000171368326000284/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "ZS",
+   "tier": "digest",
+   "time": "2026-12-16 09:18",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Ross Tackett（高階主管），2,850 股（佔總股數 0.002%），約 $744,656",
+   "ts": "2026-12-17T09:18:13+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000284/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1713683/000171368326000276/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -4502,5 +4517,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-17T09:05:48+08:00"
+ "updated_at": "2026-12-17T09:18:13+08:00"
 }
