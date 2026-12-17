@@ -30,5 +30,13 @@
   "text": "Form 144 內部人預告賣股：Ross Tackett（高階主管），2,850 股（佔總股數 0.002%），約 $744,656",
   "ticker": "ZS",
   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000284/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "4",
+  "holding": false,
+  "text": "Form 4 內部人小額買進：Steele William Robert Jr（高階主管（Chief Financial Officer））：5,000 股，均價 $4.40，約 $22,000",
+  "ticker": "USAR",
+  "url": "https://www.sec.gov/Archives/edgar/data/1970622/000206018826000011/xslF345X06/wk-form4_1797516992.xml"
  }
 ]

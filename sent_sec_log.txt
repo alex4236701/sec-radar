@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-17
-@@AI|||2026-12-17|||3
+@@AI|||2026-12-17|||6
 0000919574-26-008119|||2026-11-17|||SENT|||WULF|||例行｜【被動型大股東 13G】|||https://www.sec.gov/Archives/edgar/data/1083301/000091957426008119/xslSCHEDULE_13G_X02/primary_doc.xml
 0001104659-26-128302|||2026-11-17|||SENT|||WULF|||例行｜【被動型大股東 13G】|||https://www.sec.gov/Archives/edgar/data/1083301/000110465926128302/xslSCHEDULE_13G_X02/primary_doc.xml
 0001193125-26-464050|||2026-11-17|||SKIP|||GOOGL|||4
@@ -1690,3 +1690,8 @@
 0001213900-26-130244|||2026-12-17|||SENT|||TE|||利空｜【增發新股】|||https://www.sec.gov/Archives/edgar/data/1992243/000121390026130244/ea0315572-02.htm
 0001104659-26-138076|||2026-12-17|||SENT|||FCEL|||利空｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-20261217x8k.htm
 0001444157-26-000034|||2026-12-17|||SKIP|||CIEN|||4
+0001193125-26-500457|||2026-12-17|||SENT|||WOLF|||利多｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/d77365d8k.htm
+0001753926-26-002444|||2026-12-17|||SENT|||RKLB|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm
+0000950103-26-019386|||2026-12-17|||SENT|||IRDM|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm
+0002060188-26-000011|||2026-12-17|||DIGEST|||USAR|||4 Form 4 內部人小額買進：Steele William Robert Jr（高階主管（Chief Financial Officer））：5,000 股，均價 $4.40，約 $22,000|||https://www.sec.gov/Archives/edgar/data/1970622/000206018826000011/xslF345X06/wk-form4_1797516992.xml
+0002107272-26-000009|||2026-12-17|||SKIP|||HUM|||4
