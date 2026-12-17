@@ -1,13 +1,3 @@
-2026-12-10T12:45:41+00:00|||JUNK|||7ad0a38f2842f167ae7d3ef665fd7f9d|||||||||The Fed's New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10|||
-2026-12-10T12:45:41+00:00|||DUP|||653887608a0b679fcd736979cb429492|||3|||NVDA|||Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup|||輝達投資的 Nscale 因融資卡關，暫停為 Anthropic 興建的資料中心工程
-2026-12-10T12:45:41+00:00|||DUP|||604d1125d12ce7aa340420163a4b96d4|||3||||||Fed Attempts to Slow Inflation Without Upsetting the Job Market|||聯準會試圖在不傷及就業市場下壓低通膨
-2026-12-10T12:45:41+00:00|||DUP|||e95cc6e00ba586134c80da0e87c286b6|||3|||NVDA|||Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus|||輝達提交延遲的 10-Q，並發給財務長 1,500 萬美元留任獎金
-2026-12-10T12:45:41+00:00|||PASS|||c775a69ff376d9812d7feadabf166256|||1-2||||||Natalie Harp Returns to Center Stage in Trump's Fed Drama|||
-2026-12-10T12:45:41+00:00|||DUP|||4cb6c47430dabb8736f9c0e2b4e10ac3|||3|||AMZN|||New York Advances Bill to Regulate Amazon Deliveries|||紐約推進規範亞馬遜配送業務的法案
-2026-12-10T12:45:41+00:00|||PASS|||f0dda270b5ec6567636302d7124bd566|||1-2||||||LiveWire Files for Bankruptcy After Going Concern Warning|||
-2026-12-10T12:45:41+00:00|||PASS|||73dbf8d4f288aee65ef57e7576afe6a2|||3||||||The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI|||華倫將監管矛頭對準大型 AI 公司
-2026-12-10T12:45:41+00:00|||PASS|||0b0d5eb98e8815cc8942643a29fd0e77|||1-2||||||Dollarama Lifts Full-Year Canadian Outlook as Profit, Sales Rise|||
-2026-12-10T12:45:41+00:00|||SENT|||37448d5914c87d1f615c10e7fb8d960b|||4||||||Bristol Myers to Buy Halia Therapeutics for $1.8 Billion|||必治妥施貴寶以 18 億美元收購 Halia Therapeutics
 2026-12-10T13:45:32+00:00|||JUNK|||1e79c22ca61c0a4c1376a7157b4ea876|||||||||CPI Report Today: Stock Futures Fall as November Inflation Remains High|||
 2026-12-10T13:45:32+00:00|||PASS|||2988230e8ddfece55fbaaae4f8c91de5|||1-2||||||These Are the 12 Fed Officials Who Are Voting on Interest Rates This Week|||
 2026-12-10T13:45:32+00:00|||PASS|||e6d6d00c79f4c22cbabcf57659a5a856|||3||||||Bausch Health Submits Bid to Buy Vanda Pharmaceuticals|||Bausch Health 提議以每股7美元收購 Vanda Pharmaceuticals
@@ -792,3 +782,19 @@
 2026-12-17T11:45:34+00:00|||PASS|||3ca72cdf29c21fcd04dd247bd71f6056|||3||||||CarMax Profit Gains as Turnaround Continues|||CarMax 獲利成長，轉型持續見效
 2026-12-17T11:45:34+00:00|||SENT|||4d09cfbb94a8b3aa67c00ca7441948c6|||4||||||Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up|||盧特尼克在警告不斷湧現之際仍擱置對中國晶片管制
 2026-12-17T11:45:34+00:00|||SENT|||db73a42593818dab5d573cf8c660430f|||4||||||TikTok Hit by Record $2 Billion EU Fine|||TikTok 因成癮性設計遭歐盟創紀錄 20 億美元罰款
+2026-12-17T12:45:30+00:00|||JUNK|||2bdd3ce1f077d85233773b6c747c8090|||||||||Sterling Falls After BOE Leaves Rates Steady|||
+2026-12-17T12:45:30+00:00|||PASS|||d2cee19b1912885a66fe7d3c98fbd938|||1-2||||||Daily Briefing: iHeartMedia Rehires Advisers as Debt Comes Under Strain|||
+2026-12-17T12:45:30+00:00|||PASS|||89131712c080ab4d4bc550b548e48776|||3||||||Steelmaker Raises Bet on U.S. Oil Patch|||鋼鐵商加碼美國油田市場；賓士集團計畫在喬治亞州設奧迪廠
+2026-12-17T12:45:30+00:00|||PASS|||f1330a4a726aadc97d77d78ef29d95c3|||3||||||Optimum Communications Files for Chapter 11 Bankruptcy|||Optimum Communications聲請破產保護第11章
+2026-12-17T12:45:30+00:00|||PASS|||9ba7f2ff888ec782544d42c52f9050d9|||1-2||||||Automatic Military Draft Registration Is Set to Start Friday. The Plan Is Unclear.|||
+2026-12-17T12:45:30+00:00|||PASS|||5cd6a54e45117f22086b5f3d5deb4c2f|||1-2||||||Private-Equity Firms Back Volume I to Invest in the 'Culture Economy'|||
+2026-12-17T12:45:30+00:00|||PASS|||69a80713385fa139cd52eae721985e1d|||3||||||CGI Agrees to Buy French IT Services Firm Aubay in $1 Billion Deal|||CGI同意以約10億美元收購法國IT服務商Aubay
+2026-12-17T12:45:30+00:00|||PASS|||aa8c3931c4aef63c67a07a22357217fb|||1-2||||||CGI Agrees to Buy French IT Services Firm Aubay in Roughly €1 Billion|||
+2026-12-17T12:45:30+00:00|||PASS|||b32d8867c19e80b8fe7537350a5f408a|||3||||||Companies Are Revising Price Forecasts More Often, Contributing to Inflation's Stickiness|||企業更頻繁調整價格預期，加深通膨黏性
+2026-12-17T12:45:30+00:00|||DUP|||f3824a9efb94fff3f08e5470720b3f60|||4||||||The Bank of England left its key interest rate unchanged but officials said a rate rise early next year is possible|||英國央行維持利率不變，官員稱明年初可能升息
+2026-12-17T12:45:30+00:00|||PASS|||d1971b3d09f4b25f2a07dcf82ad37a4d|||3||||||Accenture Posts Higher Revenue as Bookings Climb|||埃森哲營收成長、訂單量攀升
+2026-12-17T12:45:30+00:00|||PASS|||aa24cf807c9bcc521dfbeacb73e12937|||1-2||||||U.K.'s Burnham Plans to Abolish 700-Year-Old House of Lords|||
+2026-12-17T12:45:30+00:00|||PASS|||c4b51abc27675ce7abbe5c39e6b0ec45|||3||||||Currys Shares Plunge on Subdued Sales Growth Ahead of Festive Shopping Rush|||Currys銷售成長放緩，股價重挫
+2026-12-17T12:45:30+00:00|||PASS|||e0d5670156c8a9011a672efbafaed8c7|||3||||||General Mills Logs Lower Sales Amid Ongoing Turnaround|||通用磨坊銷售下滑，轉型仍在進行
+2026-12-17T12:45:30+00:00|||SENT|||9ff8c02c7e84e140f0737fe5eb9246eb|||4||||||Bank of England Holds Rates Steady|||英國央行維持利率不變，暗示明年初可能升息
+2026-12-17T12:45:30+00:00|||SENT|||49ada8cdfcc617ce09333887e52c5453|||4||||||Merck, Moderna See Positive Results for Cancer Vaccine in Bladder-Cancer Study|||默沙東、莫德納癌症疫苗在膀胱癌研究中取得正面結果
