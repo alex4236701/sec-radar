@@ -1,11 +1,3 @@
-2026-12-10T00:45:28+00:00|||JUNK|||b5be70764a00f868ec31523d59991a3b|||||||||Energy & Utilities Roundup: Market Talk|||
-2026-12-10T00:45:28+00:00|||JUNK|||a3fddc7fab5ef7f8eea2751556776495|||||||||Asian Markets Rise as AI Sentiment Stabilizes|||
-2026-12-10T00:45:28+00:00|||DUP|||8fe37588fb7329385c26f3a4e1913bfc|||3||||||The Signature Warren Buffett Bets That Made Him the 'Oracle of Omaha'|||造就「奧馬哈先知」之名的巴菲特標誌性投資
-2026-12-10T00:45:28+00:00|||PASS|||4a7acdd55ab09c2a2ec52bed866fe8f5|||3||||||Brazil's Central Bank Keeps Rates Steady|||巴西央行維持利率不變，Selic 基準利率仍為 13.75%
-2026-12-10T00:45:28+00:00|||PASS|||fe3afdf7bbd3e22cae0d8c9a6330d164|||1-2||||||Exclusive | Retiring GOP Senator Warns of 'Hollowing Out' of Pentagon Under Pete Hegseth|||
-2026-12-10T00:45:28+00:00|||PASS|||c6f962ecec10b0b39290d334fc5929b5|||1-2||||||GOP Sen. Bill Cassidy Has No Regrets for Trying to Remove Trump|||
-2026-12-10T00:45:28+00:00|||PASS|||92a01e4b372556220114c12be429d83c|||1-2||||||Cesar Chavez Accused of Sexual Misconduct Involving Children|||
-2026-12-10T00:45:28+00:00|||SENT|||0f05a48a8a2d8008307217adf503dada|||4||||||Treasury Yield Curve Flashes Recession Warning|||美國公債殖利率曲線發出衰退警訊
 2026-12-10T01:45:31+00:00|||JUNK|||875f48417b0063d10d97289ee64ecb86|||||||||Treasury Yields Gain As U.S. Equities Rally|||
 2026-12-10T01:45:31+00:00|||PASS|||2bf101d5a804bc2918923463e2bacaa6|||3||||||Nikkei Rises 1.4%, Led by Chip Stocks|||日經指數上漲1.4%，晶片股領軍
 2026-12-10T01:45:31+00:00|||PASS|||6ac069c05342f4f06bd70431e3171ac8|||1-2||||||Ukraine's Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons|||
@@ -783,3 +775,11 @@
 2026-12-16T23:45:30+00:00|||JUNK|||68f4a15b185e1570fb3f231875d5a1eb|||||||||Opinion | Congressional Sanity on Chip Exports|||
 2026-12-16T23:45:30+00:00|||JUNK|||3b90898a0fbb2b202b1c59f642ab1b8d|||||||||Opinion | There's Gold—and Violence—in Balochistan's Hills|||
 2026-12-16T23:45:30+00:00|||PASS|||98a8d85448f9f129ee06078305101edb|||3||||||New Zealand Economy Weaker Than Expected in Third Quarter|||紐西蘭第三季經濟成長低於預期
+2026-12-17T00:45:42+00:00|||PASS|||eee0a00049c8a2bb22941723242453e2|||3||||||iHeartMedia Taps Restructuring Advisers as Its Debt Prices Plunge|||iHeartMedia 債券價格重挫，聘請重組顧問
+2026-12-17T00:45:42+00:00|||PASS|||fb073bac1a3f7c3eae739dee908aa79c|||1-2||||||A Riverfront Compound on One of Aspen's Most Exclusive Streets Asks $89 Million|||
+2026-12-17T00:45:42+00:00|||PASS|||601e2ca1278f191144111fc587fbf296|||1-2||||||IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award|||
+2026-12-17T00:45:42+00:00|||PASS|||59602443b3b83c4eb6fa2a7661886525|||1-2||||||German Factory Orders Tumbled in October|||
+2026-12-17T00:45:42+00:00|||PASS|||7bc8c6a59223c934fea760302e03477e|||1-2||||||A Ukrainian Lieutenant's Choice: Brave the Kill Zone, or Watch Two Men Die|||
+2026-12-17T00:45:42+00:00|||PASS|||977c93e409e66619a8ed59febe1546f3|||1-2||||||Chattanooga's Signature Mountains Are Drawing Million-Dollar Home Buyers|||
+2026-12-17T00:45:42+00:00|||PASS|||5d2052c2ff9ac22dfeb3ffa44261e9ad|||1-2||||||Nikkei Rises 1.3%, Tracking Wall Street Gains|||
+2026-12-17T00:45:42+00:00|||SENT|||4aee49aa8ca076bb1c304718c3936d29|||4||||||Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat|||警告被忽視、監督鬆散，讓盧特尼克陷入風口浪尖
