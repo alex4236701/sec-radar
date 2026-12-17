@@ -1469,3 +1469,6 @@
 2026-12-17T05:32:14+00:00|||PASS|||dc0d960f53be0c3c7bbe06f1b7c0c47c|||TSM|||[News] Samsung Raises Texas Chip Bet to US$133B with Three New Fabs as TSMC, Terafab Turn Up the Heat
 2026-12-17T05:33:26+00:00|||PASS|||46bd5782e0d4d612480dca32e725451d|||IBM|||IBM cuts 230 jobs in Costa Rica, shifts management responsibilities to India: Report
 2026-12-17T05:33:57+00:00|||PASS|||397268c14f81bab2a9c223b2a5dc687e|||RKLB|||Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions
+2026-12-17T06:32:15+00:00|||SENT|||4f2a757820c81c5c3ddb17c7a8e4f23c|||MSFT|||Microsoft’s Azure cloud stumbled across six continents overnight, but it wasn’t a cyberattack|||Microsoft 的 Azure 雲端昨夜在六大洲出現故障，但並非網路攻擊
+2026-12-17T06:32:30+00:00|||PASS|||2b1824902edae836ee92b28b0bc547a5|||TSM|||Samsung triples Texas chip investment to $133b in 2nm race with TSMC
+2026-12-17T06:34:21+00:00|||PASS|||2a5ff460e761796d916cdfd368be770e|||IRDM|||Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions

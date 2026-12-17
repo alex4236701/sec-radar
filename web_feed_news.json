@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T07:34:17+08:00",
+ "updated_at": "2026-12-17T14:32:15+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-82e0d0b3e9d49159",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MSFT",
+   "time": "2026-12-17 13:14",
+   "ts": "2026-12-17T14:32:15+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Microsoft 的 Azure 雲端昨夜在六大洲出現故障，但並非網路攻擊",
+   "title_en": "Microsoft’s Azure cloud stumbled across six continents overnight, but it wasn’t a cyberattack",
+   "summary": "• **【核心要點】**：Microsoft Azure 雲端服務昨夜在六大洲出現故障，標題明確指出這次並非網路攻擊，排除了遭駭造成當機的疑慮。\n• **【財務影響】**：標題未提及金額或條款。排除網攻代表較不像資料外洩，但雲端大範圍中斷可能引發客戶要求補償與信任疑慮，實際影響待官方說明。",
+   "source_name": "Yahoo Tech",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDY2TnpFYnJZMks2M0ZTaGhwcUtwdXU2Q3lMVEpYU0Qxb3lNWGJRQzhRUzAxTTVCQncxVUcyWHNSZHo4RmhlU1h5RkZxaGdtTloxbFpCMXpRTVZtdl83ZnBJMlZTNUc5UVFaaTk5aFhVaVJGSkNxbFYyOEpzdFVRM0FTdE13UkFsQmpoTFFIQTNWSFFyWmFJSnhB?oc=5"
+  },
   {
    "id": "news-949cf26f94d6a04b",
    "kind": "news",
