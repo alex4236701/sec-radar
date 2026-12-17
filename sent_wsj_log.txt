@@ -794,3 +794,6 @@
 2026-12-17T16:45:33+00:00|||PASS|||87b9f8d530755c07e65fae556cb53734|||1-2||||||New York Investor Emerges as the New King of San Francisco Hotels|||
 2026-12-17T16:45:33+00:00|||PASS|||0fc7ea637c807799dac58fa678a5d1d2|||3||||||Audi to Build 'Rugged' SUV in South Carolina in Bid for American Buyers|||奧迪將在南卡羅來納州生產「硬派」SUV，爭取美國買家
 2026-12-17T16:45:33+00:00|||SENT|||5c7971646ef86bec4ca7e101d59eee31|||4|||SPCX,TSLA|||The Tesla-SpaceX Merger Is Put on Ice|||特斯拉與SpaceX合併案暫時擱置
+2026-12-17T16:55:36+00:00|||JUNK|||f32e8421aa5dd9140074d07450500f97|||||||||Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up | The 10-Point for Dec. 17|||
+2026-12-17T16:55:36+00:00|||PASS|||f3ef6b21f2e2475cbc720ff6615ca7d1|||3||||||Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay|||阿波羅全球管理任命約翰·齊托為資產管理執行長，並全面改革高階主管薪酬
+2026-12-17T16:55:36+00:00|||PASS|||ea7f859ec99758267b794bffe469720e|||3||||||Canada's Bank Regulator Maintains Capital Buffer for Country's Big Banks|||加拿大銀行監管機構維持大型銀行資本緩衝不變
