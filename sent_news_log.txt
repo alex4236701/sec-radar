@@ -1,5 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T00:36:26+00:00|||SENT|||e1c2010eb5c1cd9010611c96b9cac82f|||UNH|||Brazil's Patria completes acquisition of UnitedHealth assets in Chile, Colombia|||Brazil's Patria 完成收購 UnitedHealth 在智利與哥倫比亞的資產
 2026-12-03T02:31:27+00:00|||PASS|||4b8a018a94a25537191c892af59e18f6|||NVDA|||Nvidia’s Huang Feted at GTC While Company Lawyer Gets Probed
 2026-12-03T02:31:31+00:00|||PASS|||72226db079a8c5d7c228c85be6965806|||MRVL|||Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity
 2026-12-03T02:33:08+00:00|||PASS|||f8e51075dfb6064614addf1c89898d2c|||AKAM|||Akamai to Launch AI Agent Security Solution in First Quarter of 2027
@@ -1458,3 +1457,9 @@
 2026-12-16T23:32:02+00:00|||PASS|||114d7f35461b9be66e41a39bc7f86389|||TSM|||Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand”
 2026-12-16T23:33:00+00:00|||PASS|||85f7904743c523934ca887fabfa16e5f|||PLTR|||Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere
 2026-12-16T23:34:17+00:00|||SENT|||57aca70720e56d6f78e189ad10479983|||IONQ|||Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”|||Trump 計劃對量子技術實施出口管制，IonQ 執行長已稱其研發為「國家資產」
+2026-12-17T00:30:49+00:00|||PASS|||ed9049623bb90dcb1c3f4b68b443ed1f|||MU|||Apple commits US$8.5 billion to Micron's Virginia fab for first US-made LPDDR5X
+2026-12-17T00:30:50+00:00|||PASS|||fef81f1a5cb4e7def53ab5deea3db16e|||MU|||Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?
+2026-12-17T00:30:59+00:00|||PASS|||179695fcfa3e1bc650e94e8511bc564d|||OUST|||Ex-Proskauer Partner Sues to Avoid Arbitration Over Ouster (1)
+2026-12-17T00:32:47+00:00|||PASS|||af09bdcd6e1d8103849319152d145f56|||TSM|||Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan
+2026-12-17T00:32:50+00:00|||PASS|||9ab7b864b9f78355452236e8e0d05ab0|||TSM|||Texas offers TSMC $261M in grants for $23B Aggieland chip plant
+2026-12-17T00:34:24+00:00|||PASS|||3ba97a47bf93d8af4243eb3fd86c9260|||ORCL|||Oracle: 146% Cloud Growth Can't Mask A $24.4 Billion Free Cash Flow Hole (NYSE:ORCL)
