@@ -809,3 +809,10 @@
 2026-12-17T20:45:31+00:00|||PASS|||d4d880c71014ab94c68c84e57574238d|||3||||||Shipping Giant CMA CGM Plans $1 Billion Upgrade at Port of Los Angeles|||法國達飛輪船計畫投資10億美元升級洛杉磯港
 2026-12-17T20:45:31+00:00|||PASS|||367ca94bf005de89af5683a2ac158b1e|||1-2||||||The Los Angeles Rams Are Supercharging This Overlooked California Enclave|||
 2026-12-17T20:45:31+00:00|||PASS|||09eb30d217db0c25e1fe8ce20cd9407d|||3||||||Vail Resorts Seeks to Include Shareholder Votes to Give Chapek Board Seat|||Vail Resorts爭取納入大股東票數，讓Chapek取得董事席位
+2026-12-17T21:29:26+00:00|||PASS|||e85ba56b2b6f6ca91067859cc4b65c99|||1-2||||||Comex Gold Settles 1.43% Lower at $3722.20|||
+2026-12-17T21:29:26+00:00|||PASS|||61bb935c79e9c958cb70ea504896f97e|||3||||||Kevin Warsh Opens Up About the Economy|||華許談美國經濟現況
+2026-12-17T21:29:26+00:00|||PASS|||ff08f821ca20ff81173b86f01c84e84b|||1-2||||||Tech Stocks Surge|||
+2026-12-17T21:29:26+00:00|||PASS|||ce1933efea9f30c4e00de9748b898dc1|||1-2||||||Tech Stocks Surge and Oil Gains | Markets P.M. for Dec. 17|||
+2026-12-17T21:29:26+00:00|||PASS|||2f57a76ec9510ef6c9f199be7da92606|||3|||AMZN|||NYC Council Passes Law That Changes How Amazon Delivers Packages|||紐約市議會通過法案，改變亞馬遜包裹配送方式
+2026-12-17T21:29:26+00:00|||PASS|||0d3e43058ba8228a4ea5e17f6eb4fa83|||3||||||U.S. Stocks Surge as AI Optimism Rekindles|||美股大漲，AI 樂觀情緒重燃
+2026-12-17T21:29:26+00:00|||SENT|||9b482639f89a4b3996d6c46410f8c1a9|||4||||||Activist Investor Elliott Ramps Up Pressure on PepsiCo|||活躍投資人 Elliott 加大對百事可樂施壓
