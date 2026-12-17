@@ -1,11 +1,4 @@
 @@HEARTBEAT|||2026-12-18|||2026-10-21T13:41:10+00:00
-2026-12-03T23:30:46+00:00|||PASS|||616bcddd6d03570ee5103ced67cec012|||GOOGL|||Twitch Hires Former Google Exec Stephen Gillett as New CEO
-2026-12-03T23:30:50+00:00|||SENT|||5dfa69871011fc2c3f67314793e46ed1|||MU|||Micron settles Netlist patent dispute for $600 million|||Micron 以 $600 million 和解 Netlist 專利糾紛
-2026-12-03T23:30:52+00:00|||PASS|||92a1b0fb6740fa1e726d62592060b343|||MU|||Attention Micron Stock Fans: Mark Your Calendars for December 9. A Massive $35 Billion Catalyst Is About to Kick In.
-2026-12-03T23:31:57+00:00|||PASS|||1ec0158182d4615da8dee7320f63a631|||TSLA|||Tesla leaves shareholders in the dark on potential SpaceX merger
-2026-12-03T23:32:07+00:00|||PASS|||a56b0843b76b5c75b5a01daf49e8ecf4|||NVDA|||China export controls front and center at Nvidia CEO hearing
-2026-12-03T23:32:28+00:00|||PASS|||b84365a44494834dc7ca1fb64c70e9be|||SKHY|||SKC Names Former SK hynix Executive as ISC CEO
-2026-12-03T23:33:57+00:00|||PASS|||26426e419d51ec1ac210b2ba995d048c|||SPCX|||Tesla leaves shareholders in the dark on potential SpaceX merger
 2026-12-04T00:32:37+00:00|||SENT|||c5ce585ea88031a009921c6b8da3b11a|||NVDA|||Trump backs congressional investigation into Nvidia CEO Jensen Huang|||Trump 支持國會對 Nvidia 執行長 Jensen Huang 展開調查
 2026-12-04T00:33:42+00:00|||SENT|||367c2e5d8dffb30a20eb684539e5786a|||DELL|||Dell Technologies Sees $60 Billion in AI Orders as Supply Crunch Looms in 2027|||Dell Technologies 預期 $60 Billion 的 AI 訂單，2027 年供給吃緊隱現
 2026-12-04T00:33:50+00:00|||PASS|||afef67f75bb08660a7bbef57479503f7|||ORCL|||Oracle’s Credit Default Swap Spreads Hit Record Highs. What It Means for ORCL Stock.
@@ -1460,3 +1453,6 @@
 2026-12-17T22:22:32+00:00|||PASS|||4383ed1c0846cfdfe284b2bbf017a1d2|||APP|||AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo
 2026-12-17T22:32:10+00:00|||PASS|||f8bbf70ea7132ee0d869206878ddbbf3|||AMZN|||New York City approves safety bill regulating Amazon package deliveries By Reuters
 2026-12-17T22:33:52+00:00|||SENT|||a93ed96333a17d94afb1d41a2b311d4e|||BB|||BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue|||BlackBerry 上調財測，需求推動獲利與營收躍升
+2026-12-17T23:33:13+00:00|||PASS|||a76c2a66b2e21c40849a5e1007ccb6af|||NET|||Cloudflare: New $8.6 Billion AI Deal Adds Additional Backing To My Door Fee Thesis
+2026-12-17T23:34:24+00:00|||PASS|||00b20bd4f3392dc52b2e33d53dd0f7f2|||CRCL|||As Saddletowne Circle bus crash investigation continues, council approves $7 million to expedite safety upgrades
+2026-12-17T23:34:32+00:00|||PASS|||ef2e07792eb442598d9992f705d7a9a2|||LLY|||Novo gets US approval for next-gen obesity drug in race with Lilly
