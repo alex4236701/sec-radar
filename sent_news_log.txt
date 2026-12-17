@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T07:31:59+00:00|||PASS|||1629d1d15a1dcdf62c3b48c7679dcfdf|||TSLA|||TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: ‘Just Merge and
-2026-12-03T07:32:03+00:00|||PASS|||dd286cc2834d17115ee98cee14cf9ebe|||NVDA|||Nvidia lawyer's comments show no one oversaw export controls, US lawmakers say
-2026-12-03T07:33:42+00:00|||PASS|||1fa84ccdcc052947cb19b434a1d8d58c|||SPCX|||TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: ‘Just Merge and
-2026-12-03T07:34:27+00:00|||PASS|||3ce4b5d7e04129898ea66b1565eb8948|||COIN|||Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing
 2026-12-03T08:31:02+00:00|||PASS|||68dd7719bec5973434dda960fcbdaff9|||MU|||Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares
 2026-12-03T08:32:02+00:00|||PASS|||13b45755ddf867a002f01c6b300ab469|||MSFT|||Xbox’s ‘reset’: all the news about Microsoft’s layoffs and studio changes
 2026-12-03T08:33:18+00:00|||PASS|||3ae46262f8352a2a9f6108d4a749d6b4|||SNOW|||Snowflake Appoints Brad Floering as Chief Financial Officer
@@ -1472,3 +1468,7 @@
 2026-12-17T06:32:15+00:00|||SENT|||4f2a757820c81c5c3ddb17c7a8e4f23c|||MSFT|||Microsoft’s Azure cloud stumbled across six continents overnight, but it wasn’t a cyberattack|||Microsoft 的 Azure 雲端昨夜在六大洲出現故障，但並非網路攻擊
 2026-12-17T06:32:30+00:00|||PASS|||2b1824902edae836ee92b28b0bc547a5|||TSM|||Samsung triples Texas chip investment to $133b in 2nm race with TSMC
 2026-12-17T06:34:21+00:00|||PASS|||2a5ff460e761796d916cdfd368be770e|||IRDM|||Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions
+2026-12-17T07:30:48+00:00|||PASS|||582cd3728ec2437901fd8aaac4551dec|||MU|||Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys
+2026-12-17T07:32:14+00:00|||PASS|||a9970425124adb855f430946eb03ac89|||AMZN|||Amazon Pay's India CEO resigns
+2026-12-17T07:32:15+00:00|||PASS|||26827a5906cf0cff7f2d44a7212ab5c7|||AMZN|||Amazon CEO Andy Jassy Sees Two $1 Trillion Businesses as AI Changes Everything - Amazon.com (NASDAQ:AMZN)
+2026-12-17T07:32:16+00:00|||PASS|||e1a10df2d4c8195bc6b61983b60359ce|||AMZN|||STMicro acquires tech and R&D from Almae, signs deal with AWS
