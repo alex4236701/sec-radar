@@ -1,5 +1,4 @@
 @@HEARTBEAT|||2026-12-17|||2026-10-21T13:41:10+00:00
-2026-12-03T15:35:19+00:00|||PASS|||81f2d4229af07a447535c5f58ebebd5d|||LLY|||FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad
 2026-12-03T16:31:02+00:00|||PASS|||a9c9bf6fb3caff58d4d82437cc73675a|||VSH|||Vishay launches thin film resistor for RF and microwave use
 2026-12-03T16:31:03+00:00|||PASS|||01671256d18fbb0a150125315ff292f1|||VSH|||Vishay Intertechnology Launches Ultra Compact 02016 Thin Film Termination Resistor for Applications Up to 70 GHz
 2026-12-03T16:31:21+00:00|||PASS|||f438b9d40645ea0e65ff33c8336705cb|||AMZN|||Amazon bans AI toys that taught kids about bondage and finding knives
@@ -1469,3 +1468,9 @@
 2026-12-17T15:34:57+00:00|||PASS|||fbbd1f262c5d3da2bc1a1b1f6c30ea88|||UNH|||“I Would Be Disappointed” if UnitedHealth Can’t Beat 13% to 16% Growth, Says Its CEO. Time to Buy?
 2026-12-17T15:35:07+00:00|||PASS|||607a0ec71033b945066f78e1fc1b84f1|||RSG|||Former Airbus U.S. satellite business debuts as Republic Space
 2026-12-17T15:35:15+00:00|||PASS|||56bbf1829603451a14569ef609d49d27|||APP|||AppLovin (APP) Posts Strong Q3 2026 Results And Expands $3.6 Billion Buyback
+2026-12-17T15:57:26+00:00|||SENT|||530d9619879d1a918f480e49865091cc|||WULF|||Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus|||Anthropic 將為 TeraWulf 肯塔基 AI 園區 $5.25bn 貸款補貼利息
+2026-12-17T15:57:55+00:00|||SENT|||b7a7875e08bf3866e2a634d29ce25375|||FCEL|||FuelCell Energy (FCEL) Reports Q4 Loss, Beats Revenue Estimates|||FuelCell Energy (FCEL) 公布第四季虧損，營收優於預期
+2026-12-17T15:59:55+00:00|||PASS|||86dd524f75fb57d6bacb5100b83009ce|||SPCX|||Is Space Exploration Technologies (SPCX) Fully Priced After Its $51.3 Billion AI Lease?
+2026-12-17T16:00:04+00:00|||SENT|||40c8604ab0378337091f995f3c10b85e|||BKSY|||BlackSky’s Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch|||BlackSky 最新 Gen-3 衛星於發射後 36 小時內傳回首批影像
+2026-12-17T16:00:43+00:00|||PASS|||c8ec46951f9eff85b2943c5627df72b6|||IONQ|||IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy?
+2026-12-17T16:00:54+00:00|||PASS|||204179bfc591dee47e79afe74ea76414|||LLY|||Edison Scientific Announces Collaboration with Lilly to Accelerate Discovery and Development of New Medicines

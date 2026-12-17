@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-17T23:31:00+08:00",
+ "updated_at": "2026-12-18T00:00:04+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-375a4d3a9e3c6dec",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "BKSY",
+   "time": "2026-12-17 21:48",
+   "ts": "2026-12-18T00:00:04+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "BlackSky 最新 Gen-3 衛星於發射後 36 小時內傳回首批影像",
+   "title_en": "BlackSky’s Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch",
+   "summary": "• **【核心要點】**：BlackSky 最新一顆 Gen-3 衛星在發射後 36 小時內就傳回首批影像（first-light），顯示新衛星已順利入軌並開始運作。\n• **【財務影響】**：標題未提及金額或條款。多一顆 Gen-3 衛星可能增加拍攝容量，有助後續承接影像訂單，但對短期營收的貢獻標題未說明。",
+   "source_name": "Business Wire",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlVMRDRkNVNpOGVYbWQ1Uk5JQXRFLVpvcy1PMl9TUEJ3R3pmYUpxQnhDVjV1UjhPTlFPZFhiU3N2NTdPcmt0MjdyU1NpWVVvS2lDdmI4TXBnM3pCU1Y1bUpHYWcwZnhacUk5aHNURUFMNjFrMUx3amJDY1Vpd3BiY0YyZ0JIR0ZkZG0tdWlZalJlanJ5UkNXSElHNXp5RkFkdUtORnRqVFg3b1l3MXBrcGU4ZzdhTFRkRTdmR2NGdWdUTE1Mcm94UEpvX0xzUk14YlZrU3hNLVVteDNm?oc=5"
+  },
+  {
+   "id": "news-005166b639182956",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "FCEL",
+   "time": "2026-12-17 22:15",
+   "ts": "2026-12-17T23:57:55+08:00",
+   "direction": "留意",
+   "tag": "財報/財測更新",
+   "title_zh": "FuelCell Energy (FCEL) 公布第四季虧損，營收優於預期",
+   "title_en": "FuelCell Energy (FCEL) Reports Q4 Loss, Beats Revenue Estimates",
+   "summary": "• **【核心要點】**：FuelCell Energy 公布第四季財報，結果仍為虧損，但營收高於市場預期。標題只說明營收優於預期，沒有給出實際營收、虧損或財測數字。\n• **【財務影響】**：營收優於預期對營運動能偏正面，但仍在虧損。標題未提及金額或條款，實際虧損幅度、毛利與現金消耗要看完整財報才能判斷。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXJ4ZDU0SnRiTW5uMnRBdDFYZVBKQVJOSlNVcDdNUkdYUEx6T2pkNnJMTlhSX1BCSTBqeTc1T1FXRG9NTzhjRVhVdkdVdTdjekxrV3NqMUVfZE5fVno1R1ZrYmFNbkZmRnZQV2hETXZkMWpBZm00OER6THIyY1hxdUVzVGNrakFvMXJvNzdBRkhHZk4wU0VWdTh0TVU?oc=5"
+  },
+  {
+   "id": "news-d7da8f642f7c6da3",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "WULF",
+   "time": "2026-12-16 17:57",
+   "ts": "2026-12-17T23:57:26+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Anthropic 將為 TeraWulf 肯塔基 AI 園區 $5.25bn 貸款補貼利息",
+   "title_en": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
+   "summary": "• **【核心要點】**：Anthropic 將替 TeraWulf 位於肯塔基的 AI 園區補貼一筆 $5.25bn 貸款的利息。標題顯示 Anthropic 與該園區專案有直接的資金關係，並由它承擔部分融資成本。\n• **【財務影響】**：TeraWulf 是借款方，貸款本身增加負債，但 Anthropic 補貼利息，可能降低其利息支出與融資壓力。標題未提及補貼比例、期限或租約條款，實際影響待確認。",
+   "source_name": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjlLc1FtU2F2WXFMZXJJWTZVNlV5d0wzLTZnRWd4TXVqTzFfdld3cVJVVXRxSElYaFkyVnAxazhDYm1fVlcwMFpoZEExMkFGc1llWjlKUFdHTDlqYkpiNk4wTHNpXzltRUdmQ3dlWXY2WnBuaDhZOEloazlCMVRSM2ZHSVh2cVNCWjZVYTRqUVlTUTVYN3N4X2ZIYXRsMFl3TTI5OHk2bmlGY1E0eWs2MXFEZzFmNmhhaDBlZ1RB?oc=5"
+  },
   {
    "id": "news-12687c6cd9f1ea83",
    "kind": "news",
