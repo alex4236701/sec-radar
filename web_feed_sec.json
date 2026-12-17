@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-0001046179-26-000878",
+   "kind": "sec",
+   "source_name": "SEC 6-K",
+   "summary": "• **【核心要點】**：台積電宣布在德州布拉索斯郡新建2奈米晶圓廠，總資本支出約226億美元，已啟動購地，並向供應商訂購客製化設備與長交期廠務零件。\n\n• **【財務影響】**：226億美元資本支出會墊高未來自由現金流壓力與折舊負擔，海外廠成本結構也可能稀釋毛利；原文未揭露補助金額、量產時程與分年支出。",
+   "tag": "6-K (外國發行人重大備案)",
+   "ticker": "TSM",
+   "tier": "alert",
+   "time": "2026-12-17 19:05",
+   "title_en": "",
+   "title_zh": "【外國公司重大公告 6-K】",
+   "ts": "2026-12-17T19:05:39+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1713683/000171368326000284/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -4517,5 +4532,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-17T09:18:13+08:00"
+ "updated_at": "2026-12-17T19:05:39+08:00"
 }
