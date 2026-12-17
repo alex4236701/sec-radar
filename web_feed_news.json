@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-17T21:31:20+08:00",
+ "updated_at": "2026-12-17T22:34:37+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-6b0b12f3195f8b4c",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "RKLB",
+   "time": "2026-12-17 22:06",
+   "ts": "2026-12-17T22:34:37+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Rocket Lab 完成收購 Iridium，新增 2.62M 名用戶",
+   "title_en": "Rocket Lab completes Iridium acquisition, adds 2.62M subscribers By Investing.com",
+   "summary": "• **【核心要點】**：Rocket Lab 正式完成對 Iridium 的收購，Iridium 的 2.62M 名用戶併入旗下。先前 FCC 才剛核准，這次是交易正式交割。\n• **【財務影響】**：標題未提及金額或條款。Iridium 的用戶可能帶來經常性服務營收，但 Rocket Lab 是買方，對價與融資方式可能增加現金支出或稀釋，實際影響要看條款。",
+   "source_name": "Investing.com UK",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUJqeDVwZzB5cElJbmwzbTZ0QlBDU3dmbFJWYVl3d3F3OU9LOWV0MTVXOGVYeGU5UnViWGZNeTZqY3pCR3phSGZGSVFmWm1WNXBFRXVoeklfeG94blljaGxzZFFvZC1uNXRjRWxVcmx6RnRJbkJBemVPYmJSQjhaZkxFeEhKYTdCS05COVBCMnVJb2RVZkpwRTlnc3Z1STBTRTUtWENsaXJNbmpDeWpUR3Znc09xSTV1RW1lU092Wng?oc=5"
+  },
+  {
+   "id": "news-4f04f06d98e61206",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "WOLF",
+   "time": "2026-12-17 22:28",
+   "ts": "2026-12-17T22:31:38+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Micron、Wolfspeed 達成 $600M 策略協議 (MU)",
+   "title_en": "Micron, Wolfspeed enter $600M strategic pact (MU)",
+   "summary": "• **【核心要點】**：Micron 與 Wolfspeed 宣布達成一項價值 $600M 的策略協議，標題只提到金額，沒有說明合作內容或雙方的權利義務。\n• **【財務影響】**：標題未提及金額流向與條款，無法判斷 Wolfspeed 是收款或付款方；但 $600M 相對 Wolfspeed 的規模可能不小，需看後續細節。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONkhiQjgtNzI2MFFQQmNQSnhTb3BvVnlhXzJMUElYZ0M3M3NoMkRveGdvc1ZvbWctV1luellpX1dYNTJZQXNPNTdrZVNpQ2ZqNVFyT2tLc3hlWnVjYzNrV3ZocERoTS1GZGxTTUNPeEc4VzBDNUJXZkFuTTUwR1RVcVZUeUZXS00?oc=5"
+  },
   {
    "id": "news-7437cd60b438619c",
    "kind": "news",
