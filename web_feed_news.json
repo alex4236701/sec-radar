@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-17T20:34:34+08:00",
+ "updated_at": "2026-12-17T21:31:20+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-7437cd60b438619c",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MKSI",
+   "time": "2026-12-17 18:12",
+   "ts": "2026-12-17T21:31:20+08:00",
+   "direction": "利多",
+   "tag": "財報/財測更新",
+   "title_zh": "MKS 目標 2031 年營收達 $9.5 Billion，AI 帶動晶片設備需求",
+   "title_en": "MKS Targets $9.5 Billion in Revenue by 2031 as AI Fuels Chip Equipment Demand",
+   "summary": "• **【核心要點】**：MKS 提出 2031 年營收 $9.5 Billion 的長期目標，標題指出成長動能來自 AI 帶動的晶片設備需求。\n• **【財務影響】**：這是公司自訂的長期目標，不是已實現業績。標題未提及現有營收基期、獲利目標或條款，能否達成要看 AI 設備需求能否延續。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVE1iZ2pXdk41cWVlTlBYcUNDUlVkUFNnMjF6NXk4cVBQRVZydG1vd1ItcTJjU3JrSVNuT2NTd0tlZzRYVjA3cHVLNklyaVpYV1BoTks0bG44UmkyX3BSQTF6dndtOFI0d2pSb1R2WlhwTVJidGV2b1VjcUVBSEtzeXNDbnRtYjlleWRaM0otT1E?oc=5"
+  },
   {
    "id": "news-34e55ea104c89fc4",
    "kind": "news",

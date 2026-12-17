@@ -1470,3 +1470,10 @@
 2026-12-17T12:33:07+00:00|||PASS|||bd8107d1dcb8bacbe96f669b32f59f5c|||ORCL|||At a 10 Multiple, Oracle’s “$20 of Earnings Power” Means $200 a Share, per Brent Thill. Time to Buy?
 2026-12-17T12:33:50+00:00|||PASS|||5aa41af17f6409132be8c57e142f5aa1|||SPCX|||Gwynne Shotwell Reveals When SpaceX Could Launch Rockets From $100 Billion Louisiana Site — and How Many
 2026-12-17T12:34:33+00:00|||SENT|||c62986c0e94ebc82255b6e1cc70a485f|||TE|||T1 Energy prices $80.25M public offering at $1.08 per share|||T1 Energy 以每股 $1.08 公開發行定價，募資 $80.25M
+2026-12-17T13:30:49+00:00|||PASS|||66e8f02f641870c5f64cd58e01c254c9|||WULF|||WULF vs IREN: comparing dilution risk, growth estimates, and valuation
+2026-12-17T13:31:20+00:00|||SENT|||c7fdc2298f3e20b9933a39f78c53dc0f|||MKSI|||MKS Targets $9.5 Billion in Revenue by 2031 as AI Fuels Chip Equipment Demand|||MKS 目標 2031 年營收達 $9.5 Billion，AI 帶動晶片設備需求
+2026-12-17T13:32:21+00:00|||PASS|||331097f06f1c92e6b9d7069555cad7d0|||AMZN|||The best last-minute gifts to buy during Amazon's Super Saturday sale, according to a gifting expert
+2026-12-17T13:33:40+00:00|||PASS|||ea8fdbed1e0a8175eeb7833842a0f9f1|||IBM|||Generative AI in Financial Services - A $32.8 Billion Market Opportunity by 2032 - Track AWS, Google Cloud, IBM, and Accenture
+2026-12-17T13:34:27+00:00|||PASS|||136826c9dbff0bc033ebd7a958f7f8b5|||TE|||Lennar Posts Downbeat Q4 Results, Joins MillerKnoll, T1 Energy And Other Big Stocks Moving Lower In Thurs
+2026-12-17T13:34:53+00:00|||PASS|||3e185e4af0e1f27ce2a1c966f3810200|||CRCL|||Exclusive: Circle cofounder's startup Catena hires first CFO to help build a bank for AI agents
+2026-12-17T13:35:01+00:00|||PASS|||4490b41f9eb0b975056dffcef90fb0e4|||LLY|||PeptiDream Announces Expansion of PDPS® Technology Transfer Partnership with Lilly
