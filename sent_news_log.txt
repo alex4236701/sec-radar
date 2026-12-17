@@ -1463,3 +1463,7 @@
 2026-12-17T17:34:44+00:00|||PASS|||722caae5881d916c25dda19ca0d8fd29|||ETN|||Eaton Receives UL Certification for Data Center Transformers
 2026-12-17T17:35:08+00:00|||PASS|||2852e68f0d844c73ba8e7813480e006c|||DUK|||Duke Energy commits additional $1 million to help North Carolina customers with energy bills
 2026-12-17T17:35:46+00:00|||PASS|||33d2eb278831f97ddf7dc54c3c56d81a|||APP|||AppLovin's proposed Criteo acquisition to boost customer base: Needham
+2026-12-17T17:58:26+00:00|||SENT|||e0e0fe76a7281a1e97d01936743fd299|||WULF|||TeraWulf Inc. Announces Pricing of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus|||TeraWulf Inc. 宣布 $5.25 Billion 優先擔保票據定價，用於 Justified Data Campus 融資
+2026-12-17T17:59:08+00:00|||PASS|||34743b3d34779a8ee393de59c652c17f|||NVDA|||Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs
+2026-12-17T17:59:10+00:00|||PASS|||e560fc5f555267fab43a6e8ec3d17065|||NVDA|||Is Trump Negotiating US Stake in Nvidia? Expert Says ‘Jensen Gets Protection, Washington Gets a Piece’ as
+2026-12-17T18:00:17+00:00|||PASS|||abb0ec715723b349d1521de24123f1a2|||NOW|||Naitiv Acquires MavenNext For ServiceNow Delivery Scale, Nearshore Capacity: CEO

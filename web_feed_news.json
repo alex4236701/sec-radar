@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-18T00:34:37+08:00",
+ "updated_at": "2026-12-18T01:58:27+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-f856ca4d7cc75886",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "WULF",
+   "time": "2026-12-17 05:40",
+   "ts": "2026-12-18T01:58:26+08:00",
+   "direction": "利空",
+   "tag": "資本融資與稀釋警報",
+   "title_zh": "TeraWulf Inc. 宣布 $5.25 Billion 優先擔保票據定價，用於 Justified Data Campus 融資",
+   "title_en": "TeraWulf Inc. Announces Pricing of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus",
+   "summary": "• **【核心要點】**：TeraWulf 正式宣布 $5.25 Billion 優先擔保票據完成定價，這筆資金要用來替 Justified Data Campus 的興建融資，先前只是報導，現在轉為正式公告。\n• **【財務影響】**：這是債務融資，負債可能增加 $5.25 Billion，標題沒有提到發行新股，股權不會被直接稀釋；票面利率、到期日與其他條款標題未提及。",
+   "source_name": "GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTE9WYUhEWkNGNWM3ZDBGeVNMVUJHZ0daQmJYRlplcFFHQllueWFNSng2ZWpibHJpZmtDN3VjQ0ZFWG1Zd2xxMkJjQjJGZ2gyWEdyV0tXaGVxXy1US0kxLTBvNjFOQUpGa3NpWjFETnNWYTdXdHpINHZkemhBVGlVY3RoZTJGLUxWZzdQYlpMdFNMd2VzRU93NW1IVnNaYmV1N0wyOHRXOTVRcHZEaGZEZlVjOXJtdjVNNXZDSzhIUVJlM2Z6Zjd5ZDBEb0JqaWk3aE1zRWFjbmE5NnE1YkYwM053cF9FMHB6NGw2T2hRMXkxZmVxZWJVT3hoaF9tTjVYWkJ5aTdn?oc=5"
+  },
   {
    "id": "news-dbd93d369568500b",
    "kind": "news",
