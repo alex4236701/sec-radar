@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-18",
- "pending": [
-  {
-   "fp": "7cab6e982d110ce31880ec8bda5f75c5",
-   "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
-   "url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-17T21:34:00+00:00",
-   "summary": "Micron Technology reported a profit of $47.21 billion for the fiscal first quarter and said its board authorized a $36 billion increase to its share repurchase program.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "MU"
-   ],
-   "ai": {
-    "id": 2,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利多",
-    "zh": "美光營收強勁成長，庫藏股授權再增加360億美元",
-    "why": "美光財報營收大增並擴大庫藏股，反映AI記憶體需求強勁。",
-    "impact": "美光、記憶體與AI供應鏈、費城半導體股",
-    "tickers": [
-     "MU"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

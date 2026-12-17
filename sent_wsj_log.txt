@@ -1,12 +1,3 @@
-2026-12-10T23:45:33+00:00|||JUNK|||1d2daed1bd3c91ca931aece2811acd1f|||||||||Opinion | Israel Has a Shaky New Government|||
-2026-12-10T23:45:33+00:00|||PASS|||939ca07a615f4ab08937cc13d5fcc82c|||1-2||||||Who Is Gadi Eisenkot? Meet the Man Who Unseated Israel's Longest-Serving Leader|||
-2026-12-10T23:45:33+00:00|||PASS|||f6c555f7784c19ee265eddb8e0d7bd8e|||3||||||The WSJ Dollar Index Rises 0.80% to 100.12|||華爾街日報美元指數升0.80%至100.12，創2025年3月以來收盤新高
-2026-12-10T23:45:33+00:00|||PASS|||9a348a832996f20df20e02013f9561eb|||3||||||Live Nation Rival AEG Hires Bankers to Explore IPO|||Live Nation對手AEG聘請銀行團，研究IPO，估值約200億美元
-2026-12-10T23:45:33+00:00|||PASS|||ba74fef00030956f38c7078b5cea2ef4|||1-2||||||Mamdani's Pied-à-Terre Tax Hasn't Made a Dent in New York's Luxury Market|||
-2026-12-10T23:45:33+00:00|||PASS|||e218ce5ec860dfe16d32db0d698e3dfe|||1-2||||||How to Do Rio de Janeiro Like the Locals|||
-2026-12-10T23:45:33+00:00|||SENT|||36343eca3669aa23c590432506461eba|||4|||NVDA|||U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears|||通膨居高不下、輝達風波與AI融資疑慮，美股下滑
-2026-12-10T23:45:33+00:00|||SENT|||f9d23de2230034a6a58a28e10d1f6b1a|||5||||||U.S. Stocks Tumble on Fears Fed Might Break Bull Market|||美股重挫，市場擔心聯準會升息過頭終結牛市
-2026-12-10T23:45:33+00:00|||SENT|||5c12f4174dd907979f9487fb7ed85041|||4||||||Birkenstock's CEO Said the Shoe-Maker Is Too Popular. Its Shares Tanked 20%.|||勃肯鞋執行長稱品牌太受歡迎，股價重挫20%
 2026-12-11T00:45:35+00:00|||JUNK|||e1e88aa2879a535b41f2692e7b1d65f6|||||||||Opinion | AI's 'Three Mile Island' Is Coming in 2027|||
 2026-12-11T00:45:35+00:00|||PASS|||3be425f8e1d95141e2ea1603aa2bea04|||1-2||||||Can't Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt|||
 2026-12-11T00:45:35+00:00|||PASS|||ce91ac07ef7b4f3777d93b58df7f9144|||3||||||BAE Systems to Service U.K. Typhoon Fleet Under New $5 Billion Contract|||BAE 系統取得英國颱風戰機機隊維修新合約，價值 50 億美元
@@ -813,3 +804,13 @@
 2026-12-17T22:45:32+00:00|||DUP|||7e14f8faddf5dd6a0b1efd00a1319cd9|||3|||BB|||BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue|||黑莓上調財測，車用與工業軟體需求推升獲利與營收
 2026-12-17T22:45:32+00:00|||PASS|||34210664ad22655ccf768063a936ef3f|||3||||||Novo Nordisk's Next Big Weight-Loss Bet Is Here|||諾和諾德下一個減重藥大賭注登場
 2026-12-17T22:45:32+00:00|||SENT|||76c0b61150191688b0d05b2aa38d344a|||4||||||Tech Stocks Soar as Investors Rush Back in to AI|||科技股強勢飆升，投資人回頭搶進AI，那斯達克大漲4.1%
+2026-12-17T23:45:43+00:00|||JUNK|||78deed9ea67da096d5916e5349b0ca2a|||||||||Financial Services Roundup: Market Talk|||
+2026-12-17T23:45:43+00:00|||JUNK|||be85eb6efbf1b0f61690eac569eb570f|||||||||Opinion | Two Cheers for the House of Lords|||
+2026-12-17T23:45:43+00:00|||JUNK|||9a180b060b03abbba93353ecca1a676d|||||||||Opinion | Amazon, Mamdani and the Socialist Method|||
+2026-12-17T23:45:43+00:00|||JUNK|||636b42e50e10d64dd5d67be18f0c7ed6|||||||||Opinion | All Howard Lutnick's Chip Diversions|||
+2026-12-17T23:45:43+00:00|||JUNK|||02044fc971afc2824ce00ac5a7cc7f99|||||||||Opinion | Sam Altman Can Save Us From Himself|||
+2026-12-17T23:45:43+00:00|||PASS|||e78bb3946c699a99be6d0fcfbe5b4847|||1-2||||||The U.N. ​Is About to Be Leaderless, Reflecting Its Broader Paralysis|||
+2026-12-17T23:45:43+00:00|||PASS|||fef95be7bac337449c2775851a1b3409|||1-2||||||WSJ Dollar Index Falls 0.39% to 100.47|||
+2026-12-17T23:45:43+00:00|||DUP|||eb3462160ab6032b60cd2efca4493951|||4|||NVDA|||Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips|||盧特尼克在參議院聽證會上迴避究責，輝達晶片管制爭議延燒
+2026-12-17T23:45:43+00:00|||NEWSDUP|||7cab6e982d110ce31880ec8bda5f75c5|||4|||MU|||Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion|||美光營收強勁成長，庫藏股授權再增加360億美元
+2026-12-17T23:45:43+00:00|||SENT|||c0f75619712c2802f82b417ad10ebcb6|||4||||||Nscale's Data-Center Pause Sparks AI Selloff|||Nscale 暫停資料中心計畫，引爆 AI 概念股賣壓
