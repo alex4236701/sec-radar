@@ -1,14 +1,3 @@
-2026-12-10T22:45:39+00:00|||JUNK|||78deed9ea67da096d5916e5349b0ca2a|||||||||Financial Services Roundup: Market Talk|||
-2026-12-10T22:45:39+00:00|||JUNK|||a296c3fd55cd706f192e1bbcc2834b76|||||||||Opinion | China's WTO Accession Was Good for America|||
-2026-12-10T22:45:39+00:00|||JUNK|||e76054cc5b08b07f31d8b84665ccca8e|||||||||Opinion | Post-Quantum Cryptography—Now|||
-2026-12-10T22:45:39+00:00|||JUNK|||1fec33368bed49d505d23233d5233a2b|||||||||Opinion | An Old-Fashioned Christmas With the Kinks|||
-2026-12-10T22:45:39+00:00|||JUNK|||2a5ed300e5c2f1c488762dd0f9f9316e|||||||||Opinion | Hasan Akbar Awaits His Execution Date|||
-2026-12-10T22:45:39+00:00|||PASS|||e7833bd0b5fe4dfa0620941e029c9859|||1-2||||||Canada Plans a New Foreign-Spy Unit, Seeking More Autonomy|||
-2026-12-10T22:45:39+00:00|||DUP|||9b5dbdc6ee9354750e7c5334f126b91e|||3||||||Wall Street Fears Market Rally Will Be Collateral Damage in Fed's Inflation Fight|||華爾街擔憂股市漲勢將成為聯準會抗通膨的附帶損害
-2026-12-10T22:45:39+00:00|||PASS|||69fca2c0e621188b65916f7b25bec2c9|||3||||||Everyone's Wearing Birkenstocks. So Why Have Its Shares Plunged 23%?|||人人都穿勃肯鞋，為何股價卻重挫23%？
-2026-12-10T22:45:39+00:00|||DUP|||3f16eb2657512cdaf1f1a26cc97c7809|||3||||||Investors Worried the Fed's Inflation Fight May Spoil Wall Street's Party|||投資人擔心聯準會抗通膨之舉恐破壞華爾街的慶功行情
-2026-12-10T22:45:39+00:00|||PASS|||0870d3cf057c1927bfaea62f4c604dd6|||1-2||||||Australian Government Cuts Spending to Help Curb Inflation Risks|||
-2026-12-10T22:45:39+00:00|||SENT|||c0f75619712c2802f82b417ad10ebcb6|||4|||NVDA|||Nscale's Data-Center Pause Sparks AI Selloff|||Nscale暫停資料中心工程，引爆AI類股拋售
 2026-12-10T23:45:33+00:00|||JUNK|||1d2daed1bd3c91ca931aece2811acd1f|||||||||Opinion | Israel Has a Shaky New Government|||
 2026-12-10T23:45:33+00:00|||PASS|||939ca07a615f4ab08937cc13d5fcc82c|||1-2||||||Who Is Gadi Eisenkot? Meet the Man Who Unseated Israel's Longest-Serving Leader|||
 2026-12-10T23:45:33+00:00|||PASS|||f6c555f7784c19ee265eddb8e0d7bd8e|||3||||||The WSJ Dollar Index Rises 0.80% to 100.12|||華爾街日報美元指數升0.80%至100.12，創2025年3月以來收盤新高
@@ -816,3 +805,11 @@
 2026-12-17T21:45:35+00:00|||PASS|||7a1ea65ead56f7649732eb033f95d362|||1-2||||||'The Madness of Markets' Review: The Psychology of Investors|||
 2026-12-17T21:45:35+00:00|||DUP|||c9f15e152bc2e707a95e885883e40434|||3||||||Saudi-Owned Vessel Attacked Off East Africa|||沙烏地所屬船隻在東非外海遇襲，至少四名水手失蹤
 2026-12-17T21:45:35+00:00|||PASS|||37a4b3aabee0f46588601873a5f0d8b1|||3||||||Nike Sales, Profit Fall as Turnaround Continues at Slow Pace|||耐吉銷售與獲利下滑，轉型步調緩慢
+2026-12-17T22:45:32+00:00|||JUNK|||ae64b0f4cebe67939ce1ea0f222e0e54|||||||||Opinion | Ukraine Is Our War, Like It or Not|||
+2026-12-17T22:45:32+00:00|||JUNK|||66352ad6e2e1952a89f9b0b561e58806|||||||||Opinion | A New Era in American Nuclear Power|||
+2026-12-17T22:45:32+00:00|||JUNK|||732a9449cf493b30da8d3dd353d9031a|||||||||Opinion | The Kremlin vs. Christianity|||
+2026-12-17T22:45:32+00:00|||PASS|||41075bfc547f327b402e230155c1c287|||1-2||||||FCC Eases Local Ownership Rules for Broadcasters|||
+2026-12-17T22:45:32+00:00|||PASS|||3954e406ac6aa340c9616948516a00cc|||3|||NVDA|||See How Much Nvidia Stock Is Held by Members of Congress|||國會議員持有輝達股票至少1400萬美元，含調查委員會成員
+2026-12-17T22:45:32+00:00|||DUP|||7e14f8faddf5dd6a0b1efd00a1319cd9|||3|||BB|||BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue|||黑莓上調財測，車用與工業軟體需求推升獲利與營收
+2026-12-17T22:45:32+00:00|||PASS|||34210664ad22655ccf768063a936ef3f|||3||||||Novo Nordisk's Next Big Weight-Loss Bet Is Here|||諾和諾德下一個減重藥大賭注登場
+2026-12-17T22:45:32+00:00|||SENT|||76c0b61150191688b0d05b2aa38d344a|||4||||||Tech Stocks Soar as Investors Rush Back in to AI|||科技股強勢飆升，投資人回頭搶進AI，那斯達克大漲4.1%
