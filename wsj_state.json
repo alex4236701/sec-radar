@@ -1,31 +1,4 @@
 {
  "heartbeat": "2026-12-17",
- "pending": [
-  {
-   "fp": "5c7971646ef86bec4ca7e101d59eee31",
-   "title": "The Tesla-SpaceX Merger Is Put on Ice",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVVVvSl9EN2Rzemk5QWp0YWhxRV9GUndySTBEaWNWRTFlY3JwMUVUMlAwZlo1LUxNRmVFWVgyenhEdVUteU9BdDZCa1RwQkhlWUktNFpKcDRNVlZLQ2hLN2szSEhLc1ZWN0VnRU1TVXp0VldXN0VJMGgtbV92c3dOOQ?oc=5",
-   "time": "2026-12-17T14:45:11+00:00",
-   "summary": "",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "SPCX",
-    "TSLA"
-   ],
-   "ai": {
-    "id": 1,
-    "score": 4,
-    "dup": false,
-    "category": "併購",
-    "direction": "留意",
-    "zh": "特斯拉與SpaceX合併案暫時擱置",
-    "why": "兩家馬斯克旗下公司的合併傳聞降溫，牽動雙方股價預期",
-    "impact": "TSLA、SpaceX；合併題材降溫，市場情緒轉變",
-    "tickers": [
-     "TSLA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

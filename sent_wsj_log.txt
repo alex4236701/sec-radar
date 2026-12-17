@@ -1,15 +1,3 @@
-2026-12-10T16:45:34+00:00|||JUNK|||fb30b6ecc47d8f280350b5de703186ef|||||||||Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data|||
-2026-12-10T16:45:34+00:00|||PASS|||73743233893bd284bc79f00e7751319c|||3|||NVDA|||Time to Scoop Up Losing Stocks|||是時候撿拾下跌的股票了？另談輝達的壓哨表現
-2026-12-10T16:45:34+00:00|||PASS|||86a133a2659877681940ef79c6d60a0c|||3||||||Novo Nordisk, NIH to Study GLP-1 Drug as Treatment for Long Covid|||諾和諾德與美國國衛院合作研究以GLP-1藥物治療長新冠
-2026-12-10T16:45:34+00:00|||PASS|||b193a101ad967077d00912c72bbfc950|||1-2||||||EIA Reports 23 Bcf Draw of Natural Gas for Week Ended Dec. 4|||
-2026-12-10T16:45:34+00:00|||PASS|||cda0604903788e63e2145520870ad1ac|||1-2||||||Colombia Hunts for Suspects in Drone Attack on President|||
-2026-12-10T16:45:34+00:00|||DUP|||c684efe7996832c92a7cf36bbd875697|||4||||||Treasury Yield Curve Flattens as Markets Brace for Fed Hikes|||市場預期聯準會續升息，公債殖利率曲線趨平
-2026-12-10T16:45:34+00:00|||PASS|||bcd8f750bed4478b3db5d36232c0afcc|||1-2||||||The Long and Messy Quest to Make a Spoon That Mimics the Taste of Salt|||
-2026-12-10T16:45:34+00:00|||PASS|||9230e677b22dda58630d063c747d9444|||1-2||||||Dollarama Lifts Same-Store-Sales View as Budget-Tight Shoppers Seek Value|||
-2026-12-10T16:45:34+00:00|||DUP|||cd725292651f20b03641f94213522012|||4||||||Putin Says Russia Is Adding Weapons to NATO's Border as He Rattles Nuclear Saber|||普丁稱在北約邊界增設武器，並放出核武威嚇
-2026-12-10T16:45:34+00:00|||PASS|||b416cc2b5d757003f2dcd468e82398cd|||3||||||Vanda Rebuffs Bausch Health's $454 Million Buyout Bid, Adopts Rights Plan|||Vanda拒絕Bausch Health每股7美元、4.54億美元的收購提議，並啟動股東權利計畫
-2026-12-10T16:45:34+00:00|||SENT|||d31e7d20ebd5d54d68291c0644fb36de|||4||||||Ubisoft Shares Jump After Tencent Pledges Over $450 Million for Assassin's Creed Maker|||騰訊承諾投入逾4.5億美元，育碧股價跳升
-2026-12-10T16:45:34+00:00|||SENT|||69a8487a317489f99c615321fc894d08|||4||||||Deflated Thune Drops Megabill Plan, Easing Path to Avoiding Shutdown|||圖恩放棄大型法案計畫，政府關門風險下降
 2026-12-10T17:45:37+00:00|||PASS|||81467df35437b144432b8bfdcf1f0c81|||1-2||||||Time to Scoop Up Losing Stocks | Markets A.M. for Dec. 10|||
 2026-12-10T17:45:37+00:00|||DUP|||213d86778e70229c1b6b144b1dad62e1|||3||||||Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike|||通膨與聯準會升息衝擊，美債殖利率曲線趨於平坦
 2026-12-10T17:45:37+00:00|||PASS|||87bb009d436b37aeb6430a35cf945bd2|||1-2||||||Kim Jong Un's Invisible Army: How North Korea Hacks the World|||
@@ -801,3 +789,8 @@
 2026-12-17T15:45:37+00:00|||PASS|||94bfbc59d003d80a69859add8c948936|||3||||||U.S. Population Growth Stalls as More People Leave Nation Than Arrive|||美國人口成長停滯，離境人數多於入境
 2026-12-17T15:45:37+00:00|||PASS|||d0e4165d9d33fed82f3f5dca2eafd0f0|||3||||||Accenture Revenue Rises on Continued AI, Cybersecurity Demand|||埃森哲營收成長，受惠AI與資安需求
 2026-12-17T15:45:37+00:00|||SENT|||d0a940e809c0c0283f31800bb2f8656b|||4||||||Euro Firms as ECB Hikes Rates, Raises Inflation Forecasts|||歐洲央行升息並上調通膨預測，歐元走強
+2026-12-17T16:45:33+00:00|||JUNK|||22d820015d6ad8417470dd5166959d95|||||||||Stock Market Today: Nasdaq Jumps More Than 3% on Tech Optimism|||
+2026-12-17T16:45:33+00:00|||PASS|||90f102784f261b2138ebd9c3651570b7|||3||||||General Mills Says It Still Has Work to Do Despite Slight Sales Improvement|||通用磨坊：銷售略有改善但仍有許多工作要做
+2026-12-17T16:45:33+00:00|||PASS|||87b9f8d530755c07e65fae556cb53734|||1-2||||||New York Investor Emerges as the New King of San Francisco Hotels|||
+2026-12-17T16:45:33+00:00|||PASS|||0fc7ea637c807799dac58fa678a5d1d2|||3||||||Audi to Build 'Rugged' SUV in South Carolina in Bid for American Buyers|||奧迪將在南卡羅來納州生產「硬派」SUV，爭取美國買家
+2026-12-17T16:45:33+00:00|||SENT|||5c7971646ef86bec4ca7e101d59eee31|||4|||SPCX,TSLA|||The Tesla-SpaceX Merger Is Put on Ice|||特斯拉與SpaceX合併案暫時擱置
