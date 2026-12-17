@@ -54,5 +54,77 @@
   "text": "Form 144 內部人預告賣股：ILAN DASKAL（高階主管），115,361 股（佔總股數 0.047%），約 $4.13M",
   "ticker": "VIAV",
   "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726012401/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "10-K",
+  "holding": true,
+  "text": "10-K 年報",
+  "ticker": "FCEL",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "8-K",
+  "holding": false,
+  "text": "8-K 股東會投票結果（項目 5.07）",
+  "ticker": "CSCO",
+  "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Rami Rahim（高階主管），25,555 股（佔總股數 0.002%），約 $1.20M，依 06/30/2026 採用的 10b5-1 售股計畫",
+  "ticker": "HPE",
+  "url": "https://www.sec.gov/Archives/edgar/data/1645590/000195824426000813/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：DAVID GLAZER（高階主管），9,000 股（佔總股數 0.000%），約 $1.65M，依 09/16/2026 採用的 10b5-1 售股計畫",
+  "ticker": "PLTR",
+  "url": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726012449/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：THOMAS SEIFERT（高階主管），12,500 股（佔總股數 0.004%），約 $4.36M，依 11/20/2025 採用的 10b5-1 售股計畫",
+  "ticker": "NET",
+  "url": "https://www.sec.gov/Archives/edgar/data/1477333/000195004726012420/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "10-K",
+  "holding": false,
+  "text": "10-K 年報",
+  "ticker": "KEYS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000049/keys-20261031.htm"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ULYSSES TRUST 02021.1 U/ADTD 02/26/2021（董事、高階主管），52,241 股（佔總股數 0.015%），約 $616,444，依 04/23/2026 採用的 10b5-1 售股計畫",
+  "ticker": "PL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1836833/000195004726012424/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Johnson Joint Revocable Trust（高階主管），55,664 股（佔總股數 0.016%），約 $656,835，依 04/23/2026 採用的 10b5-1 售股計畫",
+  "ticker": "PL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1836833/000195004726012422/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-17",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：DARA BAZZANO（高階主管），1,214 股（佔總股數 0.000%），約 $78,424，依 08/03/2026 採用的 10b5-1 售股計畫",
+  "ticker": "HOOD",
+  "url": "https://www.sec.gov/Archives/edgar/data/1783879/000195004726012431/xsl144X01/primary_doc.xml"
  }
 ]
