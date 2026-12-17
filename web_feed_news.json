@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-18T05:33:44+08:00",
+ "updated_at": "2026-12-18T06:33:52+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-eb9e3d1f3aec55fe",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "BB",
+   "time": "2026-12-18 06:22",
+   "ts": "2026-12-18T06:33:52+08:00",
+   "direction": "利多",
+   "tag": "財報/財測更新",
+   "title_zh": "BlackBerry 上調財測，需求推動獲利與營收躍升",
+   "title_en": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
+   "summary": "• **【核心要點】**：BlackBerry 公布最新一季財報，營收與獲利較前期明顯成長，並同步上調未來財測，標題指出需求是成長的主要推手。\n• **【財務影響】**：標題未提及具體金額或上調幅度。上調財測代表管理層對後續營收與獲利更有信心，對這家小型公司的估值可能有支撐，需待財報細節確認。",
+   "source_name": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejI3RFBKUDZjMkRTZDF3SklSV29JcXZoR2hQcTRoejFwMmpDbHVzZ3FDTnkyOXBxbnZHTWJjSlJnRXA4cC1Ma3RUR2huN2U1NWpIdEw2MFVVcXEybHR5Z1E0Y0wzcDNscHNKdmpPWndwdFRSLVByM2NXRWtXX1pTOTZXYm8wV2x6b0lKVFlFSGZnRUFQalZjOHU1TTUzNWRsWVZRRnpLNHE5dHhMQjlr?oc=5"
+  },
   {
    "id": "news-06685dd43758abf9",
    "kind": "news",
