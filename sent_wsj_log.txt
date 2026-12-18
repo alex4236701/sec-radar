@@ -1,13 +1,3 @@
-2026-12-11T17:45:36+00:00|||PASS|||f11b1fbc3a78b67d131390672ea840f2|||3||||||DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks|||DeepSeek 因遭受網路攻擊，恐限制最強大模型的開放
-2026-12-11T17:45:36+00:00|||PASS|||1a6a28016221863d7ae41bf0bd41960c|||3||||||Freedom Holding Charged With Defrauding Investors Through Brokerage Firm|||Freedom Holding 遭控透過券商業務詐欺投資人
-2026-12-11T17:45:36+00:00|||PASS|||a2ebd1f49e3ec672116681b3076e36f8|||3||||||Caught Between Trump and China, Japan Sets Big Uplift in Defense Spending|||夾在川普與中國之間，日本宣布大幅提高國防支出
-2026-12-11T17:45:36+00:00|||PASS|||e147be81831a9b5015687684be36fd33|||1-2||||||Caught Between Trump and China, Japan to Boost Defense Spending|||
-2026-12-11T17:45:36+00:00|||PASS|||f5d507c3ee7e292e8e72cc55e8af6100|||1-2||||||Netanyahu Confronts a Perilous Legal and Political Path as He Leaves Top Office|||
-2026-12-11T17:45:36+00:00|||PASS|||2bb220b470625c7aab88b7a694af0343|||1-2||||||Maxed Out Your Health Deductible? Here Are Seven Things to Do Before the Year Ends|||
-2026-12-11T17:45:36+00:00|||PASS|||860843b62fd754f3cb2cc9d1841fff4e|||1-2||||||Who are the "everywhere millionaires"? Watch Princeton economist Owen Zidar explain how people earning millions from mundane, private businesses are transforming the U.S. economy|||
-2026-12-11T17:45:36+00:00|||PASS|||72e2301d06bfd8403e226bb9cbce49a0|||1-2||||||How Boring Millionaires Have Transformed the U.S. Economy|||
-2026-12-11T17:45:36+00:00|||PASS|||b6c50c59081fa121a7c63d2115feac43|||1-2||||||Appeals Court Won't Allow Pentagon to Punish Sen. Mark Kelly Over Video|||
-2026-12-11T17:45:36+00:00|||PASS|||ace7f15fa9eac541ce57a4bf35ac14cc|||3||||||Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs|||迪士尼想續約基梅爾一年，但要求大砍成本
 2026-12-11T18:45:43+00:00|||JUNK|||1c8f2a3999f688219e43daf8cb2995f3|||||||||Treasury Yields Fall With Oil Prices|||
 2026-12-11T18:45:43+00:00|||JUNK|||51a26a10f6ef43031d33b29fcbaf39a6|||||||||Readers Clash Over the Use of AI in Literature|||
 2026-12-11T18:45:43+00:00|||JUNK|||5b06543f02c153aa95566e18b5acf5d7|||||||||Opinion | The Economics of Moral Outrage|||
@@ -809,3 +799,11 @@
 2026-12-18T16:45:38+00:00|||PASS|||5d0e4019681629525cbb7f816f682ed6|||1-2||||||Canada Retail Sales Expected to Ease Again After 1% Drop in October|||
 2026-12-18T16:45:38+00:00|||SENT|||5268dedbafd4742ff694b49b51bfb01c|||5||||||A White House committee is preparing a report for President Trump on whether he has cause to fire Federal Reserve governor Lisa Cook, a senior White House adviser said|||白宮委員會準備報告，評估川普是否有理由解雇聯準會理事 Lisa Cook
 2026-12-18T16:45:38+00:00|||SENT|||a234326b319f4d012746fbcea96e7d68|||4||||||Trump Will 'Make the Call' on Fed's Lisa Cook After Hearing She Skipped, Hassett Says|||哈塞特：川普將對聯準會理事 Lisa Cook 去留「做決定」
+2026-12-18T17:45:36+00:00|||JUNK|||5311b440aac78256c5105612fa4709e9|||||||||Stock Market Today: Major Indexes Extend Gains|||
+2026-12-18T17:45:36+00:00|||JUNK|||4e23c7afebdafab928d00cc1bed68c31|||||||||China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports | The 10-Point for Dec. 18|||
+2026-12-18T17:45:36+00:00|||PASS|||3726d01607aa4e0bfd02b3655a36a390|||3||||||Why the Hottest Market for Home Sellers Right Now Is Chicago|||芝加哥成為當前屋主最搶手的賣房市場
+2026-12-18T17:45:36+00:00|||PASS|||4a700f508389ba8c68d8b458412b151e|||1-2||||||Burnham's Plan to Abolish the House of Lords Has Run Into a Problem: King Charles|||
+2026-12-18T17:45:36+00:00|||DUP|||d270a03f31b3da621d279fdce1016c3f|||3||||||While the highest mortgage rates in three years are cooling prices nationwide, Chicago and its suburbs are defying the trend|||三年來最高房貸利率讓全美房價降溫，芝加哥及郊區逆勢上漲
+2026-12-18T17:45:36+00:00|||PASS|||b514d069f503a36584892c1ce5b1f17c|||1-2||||||Exoskeletons and Sock Robots to Aid Japan's 100,000 Centenarians|||
+2026-12-18T17:45:36+00:00|||PASS|||5b313a80351397cd07aeecdd876d2461|||3||||||German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.'s Melrose|||德國航空引擎供應商MTU Aero評估收購英國Melrose
+2026-12-18T17:45:36+00:00|||PASS|||951c26540d1949d4bc5eaf2d780adaef|||1-2||||||Five Native American Tribal Nations, Kalshi Launch Prediction-Markets Platform|||
