@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-18|||2026-10-21T13:41:10+00:00
-2026-12-04T00:32:37+00:00|||SENT|||c5ce585ea88031a009921c6b8da3b11a|||NVDA|||Trump backs congressional investigation into Nvidia CEO Jensen Huang|||Trump 支持國會對 Nvidia 執行長 Jensen Huang 展開調查
-2026-12-04T00:33:42+00:00|||SENT|||367c2e5d8dffb30a20eb684539e5786a|||DELL|||Dell Technologies Sees $60 Billion in AI Orders as Supply Crunch Looms in 2027|||Dell Technologies 預期 $60 Billion 的 AI 訂單，2027 年供給吃緊隱現
-2026-12-04T00:33:50+00:00|||PASS|||afef67f75bb08660a7bbef57479503f7|||ORCL|||Oracle’s Credit Default Swap Spreads Hit Record Highs. What It Means for ORCL Stock.
 2026-12-04T01:30:47+00:00|||PASS|||c142ad5668839f267ab3a42fe115d03c|||MU|||Micron Stock Just Had Its Worst November Since 2008. Time to Buy the Dip?
 2026-12-04T01:33:26+00:00|||PASS|||595df0d91614080f09ee924d8bee075b|||CRM|||Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip?
 2026-12-04T02:22:32+00:00|||PASS|||1987a15a4869e0f67cad438fa4ffa2d6|||CSCO|||Cisco Unveils Sec-ACE Benchmark for Cybersecurity AI
@@ -1456,3 +1453,12 @@
 2026-12-17T23:33:13+00:00|||PASS|||a76c2a66b2e21c40849a5e1007ccb6af|||NET|||Cloudflare: New $8.6 Billion AI Deal Adds Additional Backing To My Door Fee Thesis
 2026-12-17T23:34:24+00:00|||PASS|||00b20bd4f3392dc52b2e33d53dd0f7f2|||CRCL|||As Saddletowne Circle bus crash investigation continues, council approves $7 million to expedite safety upgrades
 2026-12-17T23:34:32+00:00|||PASS|||ef2e07792eb442598d9992f705d7a9a2|||LLY|||Novo gets US approval for next-gen obesity drug in race with Lilly
+2026-12-18T00:30:53+00:00|||PASS|||dcf63330aef3952c3b2c923273fd79fd|||MU|||Micron: Management Just Made A $19 Billion Bet On Its Own Stock (NASDAQ:MU)
+2026-12-18T00:31:00+00:00|||SENT|||baee68d77e3fd4ef9a2ce1c7a43b7caa|||MU|||Micron flags pressure on chip demand from export controls, China weakness|||Micron 示警出口管制與中國疲弱對晶片需求形成壓力
+2026-12-18T00:31:05+00:00|||PASS|||07ab243cdeb0bf131767225dcd0d5120|||MU|||Sembcorp signs power supply deal with Micron, announces $1.9 billion project
+2026-12-18T00:31:05+00:00|||PASS|||507dad846f1a870fcce28226e36ebb52|||MU|||Micron needs a bigger buyback to prove this cycle is different, says Susquehanna's Hosseini
+2026-12-18T00:32:43+00:00|||PASS|||7edb4f7dc3c28b25e895f2eec36b3afe|||AMZN|||NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries
+2026-12-18T00:32:44+00:00|||PASS|||316b6fd4a008058df0cc881ffc0c63ba|||AMZN|||NYC Approves Bill Aimed at Regulating Amazon Deliveries
+2026-12-18T00:35:48+00:00|||SENT|||556d76e53fb28ae2962501dbfa0ad3a7|||SPCX|||Southaven Mayor believes SpaceX investment will double to $40 billion, create 1,000 jobs|||Southaven 市長認為 SpaceX 投資將翻倍至 $40 billion，創造 1,000 個工作
+2026-12-18T00:36:24+00:00|||PASS|||04f6f72f3091336fa2478441e316ff96|||DUK|||A season of giving, a year of impact: Duke Energy Florida commits $1.5M to support 60+ local partners, part of $9.1M in statewide investments throughout 2026
+2026-12-18T00:36:39+00:00|||SENT|||be33b48aca9694b60ae65a193191fa8a|||CRCL|||Circle may have to pull $31 billion from BlackRock fund|||Circle 可能得從 BlackRock 基金撤出 $31 billion

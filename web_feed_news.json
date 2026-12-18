@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-18T06:33:52+08:00",
+ "updated_at": "2026-12-18T08:36:40+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-7fffb4d533c0c05d",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CRCL",
+   "time": "2026-12-18 07:27",
+   "ts": "2026-12-18T08:36:39+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Circle 可能得從 BlackRock 基金撤出 $31 billion",
+   "title_en": "Circle may have to pull $31 billion from BlackRock fund",
+   "summary": "• **【核心要點】**：報導指出 Circle 可能得從 BlackRock 的基金中撤出 $31 billion。標題沒有說明原因、時間點，也沒說資金會轉往何處，目前只是可能性。\n• **【財務影響】**：$31 billion 金額龐大，可能牽動 Circle 的準備金配置與利息收入，但標題未提及原因與條款，實際影響要看資金後續去向。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWo5cVY5ZnBaa2stN2YwUE13elRYYzNVa1VlcC1LaE1HTjRyaVF6cUFVbTEyTk1LaHZWdjl0SXBnUmR4OHBMV29NeGwxUk5YU0RKdWEtbzFYbjZZLUQ1eldKSjZIaGQ5VU1ULWZUeEdjc1dXV254dnJrckdZR0p5MndKcTB2bTlObDdVTHZ3RHFlU2JhVGc?oc=5"
+  },
+  {
+   "id": "news-f474f6ab6fe17ea3",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-18 07:50",
+   "ts": "2026-12-18T08:35:48+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Southaven 市長認為 SpaceX 投資將翻倍至 $40 billion，創造 1,000 個工作",
+   "title_en": "Southaven Mayor believes SpaceX investment will double to $40 billion, create 1,000 jobs",
+   "summary": "• **【核心要點】**：Southaven 市長表示，他認為 SpaceX 在當地的投資規模會倍增到 $40 billion，並帶來 1,000 個工作機會。這是市長的說法，標題沒有提到公司已正式確認。\n• **【財務影響】**：這是 SpaceX 的資本支出，不是營收，可能加重資金需求。標題未提及資金來源、時程或公司是否確認，且為地方官員的預期，確定性有限。",
+   "source_name": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZTVIZHNjTE9mTHBfZUpYRHFaNkRCbVVoN3M0NHl0VW0tUUEwOHFkX2dHS3NJcmdMU0tpMDBHR2J4UG55bUJwOEFNdWdTZG5qNE5hX0JVRDMyM2xOdGJncExNTUxwS0czSzBta0Q4aGIzSnZpLXlvSHhyQzZXQUloWkZpdGJQMTVSZTFyR1JsTFBMWV9LRHN5Y1RWb2c?oc=5"
+  },
+  {
+   "id": "news-0f1bd4dd0de40ec5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MU",
+   "time": "2026-12-18 07:39",
+   "ts": "2026-12-18T08:31:00+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Micron 示警出口管制與中國疲弱對晶片需求形成壓力",
+   "title_en": "Micron flags pressure on chip demand from export controls, China weakness",
+   "summary": "• **【核心要點】**：路透報導 Micron 提醒，出口管制與中國市場疲弱正對晶片需求形成壓力，這是公司自己點出的需求面風險。\n• **【財務影響】**：標題未提及金額或條款。中國需求轉弱與出口限制可能壓抑相關銷售與出貨，對營收和毛利有下行風險，幅度要看財測細節。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5"
+  },
   {
    "id": "news-eb9e3d1f3aec55fe",
    "kind": "news",
