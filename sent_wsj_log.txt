@@ -1,11 +1,3 @@
-2026-12-11T12:45:33+00:00|||JUNK|||7a21094053c09c7c2d941b43bc403c1e|||||||||Stock Market News Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout|||
-2026-12-11T12:45:33+00:00|||PASS|||ef8d5da295ae26a39eb85e3869eeaceb|||1-2||||||I Went to London's Most Coveted Holiday Invite: a Party in a Giant Bathroom|||
-2026-12-11T12:45:33+00:00|||DUP|||ced5cd05d8fae172234e491285db0ef4|||3||||||Stock Market Selloff Seems Set to Continue|||股市賣壓恐將延續
-2026-12-11T12:45:33+00:00|||PASS|||69ec5ce02d8f3cf426bead41010cfa23|||1-2||||||Meta's Top Accountant Sees the CPA Brief Expanding (and More Jobs Coming)|||
-2026-12-11T12:45:33+00:00|||PASS|||3bc6a1a6e1a20c572baed8c31aba599c|||3||||||What Washington Can (And Can't) Do About a Tumbling Stock Market|||股市下跌時，華府能做什麼、不能做什麼
-2026-12-11T12:45:33+00:00|||DUP|||61c773b648d5f1537a42695723d783b6|||4|||IBM|||IBM Offers Investors a Business Case for Quantum Computing|||IBM向投資人說明量子運算的商業價值
-2026-12-11T12:45:33+00:00|||PASS|||8a4c250215ee4c63025535931bd037cf|||1-2|||AMZN|||New York's Challenge to Amazon May Serve as a Model for Other Cities|||
-2026-12-11T12:45:33+00:00|||DUP|||ae12392fc215912cf35c0d4476d6cfa5|||3|||NVDA|||The Morning Risk Report: Nvidia Reworks Overseas Business After Scandal|||晨間風險報告：輝達醜聞後重整海外業務
 2026-12-11T13:45:34+00:00|||JUNK|||b3dc765b2d76f7cf77856217012b9ce9|||||||||Stock Market Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout|||
 2026-12-11T13:45:34+00:00|||PASS|||898561eedfe9d6563d0557225c6bf7d3|||3||||||U.K. Economy Stalls Despite AI Momentum|||英國經濟停滯，儘管AI動能強勁
 2026-12-11T13:45:34+00:00|||PASS|||797cfd661025e35496855f1c27958405|||1-2||||||Elon Musk Building a 64-Foot Wall Around His Data Center to Stop the Noise|||
@@ -805,3 +797,11 @@
 2026-12-18T11:45:34+00:00|||PASS|||b0e5ae7e3e2a70551155a007b4f56ebb|||3||||||Housing Looks Awful. These Housing-Related Stocks Don't.|||房市看淡，但部分房屋相關股票表現仍佳
 2026-12-18T11:45:34+00:00|||SENT|||9a47e4e53347f9e12a9738a45033239e|||4||||||Markets Waver As Fed Decision Looms|||聯準會決議在即，市場震盪觀望
 2026-12-18T11:45:34+00:00|||SENT|||cf9c8d0d933064a26eddc2f0eeea7346|||4|||NVDA|||Nvidia's Smooth Profit Margins Deserve More Scrutiny|||輝達平穩的利潤率值得更嚴格檢視
+2026-12-18T12:45:53+00:00|||PASS|||e128d2021abd009971a996992b906f6c|||3||||||Fed Chairman Warsh's Strategy of Saying Less|||聯準會主席華許「少說為妙」的溝通策略
+2026-12-18T12:45:53+00:00|||PASS|||e1e85468a534bf2faf0748a89b5202f7|||1-2||||||Transforming Rolls-Royce's Business Lines|||
+2026-12-18T12:45:53+00:00|||PASS|||b7097cb331a65f1d44b168e0d4faa696|||3||||||Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal|||曼恩卡車巴士勞資協議後，擬在德國投資11億美元
+2026-12-18T12:45:53+00:00|||PASS|||5e51723e201abdf9462c3ad7c42312e6|||1-2||||||What Tucker Carlson's Absence From This Event Says About MAGA's Problems|||
+2026-12-18T12:45:53+00:00|||PASS|||df3126f16c7668915385d2615c0ceb8f|||3||||||CMA CGM Plans $1 Billion Port of L.A. Terminal Expansion|||達飛輪船計畫投資10億美元擴建洛杉磯港碼頭
+2026-12-18T12:45:53+00:00|||PASS|||a864aec7d022aa628cd83f6b3a3c60e4|||3||||||Volvo Car Sells China Plant to Geely Auto, Forms JV to Run Belgian Factory|||富豪汽車出售中國工廠給吉利，並成立合資公司營運比利時廠
+2026-12-18T12:45:53+00:00|||PASS|||93226dd2585714d9aa18143fdedaf836|||3||||||Darden Restaurants Sales Gain on Olive Garden Strength|||達登餐飲營收成長，橄欖園表現強勁
+2026-12-18T12:45:53+00:00|||SENT|||4c6ea893de210b22208bcfba7cbd82a5|||4||||||The Morning Risk Report: Lutnick Faces Bipartisan Grilling|||TikTok遭歐盟開出創紀錄20億美元罰單，商務部長盧特尼克面臨兩黨質詢
