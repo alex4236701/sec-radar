@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "direction": "利空",
+   "id": "sec-0001213900-26-130682",
+   "kind": "sec",
+   "source_name": "SEC 424B5",
+   "summary": "• **【判讀】**：公開發行新股（現金增資），股本增加，對每股盈餘有稀釋壓力；留意發行價相對市價的折價幅度。\n• **【依據】**：依說明書封面文字判斷，非 AI。",
+   "tag": "424B5 (公開發行補充說明書)",
+   "ticker": "TE",
+   "tier": "alert",
+   "time": "2026-12-18 21:05",
+   "title_en": "",
+   "title_zh": "【增發新股】",
+   "ts": "2026-12-18T21:05:53+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130682/ea0315572-03.htm"
+  },
+  {
    "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
    "kind": "sec",
@@ -4922,5 +4937,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-18T19:05:31+08:00"
+ "updated_at": "2026-12-18T21:05:54+08:00"
 }
