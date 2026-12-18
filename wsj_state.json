@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-18",
- "pending": []
+ "pending": [
+  {
+   "fp": "cf9c8d0d933064a26eddc2f0eeea7346",
+   "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+   "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
+   "time": "2026-12-18T10:30:00+00:00",
+   "summary": "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 2,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "輝達平穩的利潤率值得更嚴格檢視",
+    "why": "兩年來的細微會計調整，可能決定了財報是超預期還是不及預期。",
+    "impact": "NVDA、AI 晶片供應鏈",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }

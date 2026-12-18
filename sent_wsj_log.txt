@@ -1,9 +1,3 @@
-2026-12-11T10:45:33+00:00|||JUNK|||ed1f6039a901d4539352e8a731853f3d|||||||||Stock Market News Today: Broad Selloff Reverberates Around the World|||
-2026-12-11T10:45:33+00:00|||PASS|||b070248c3b3d5d43e7ad21d558e2a865|||3||||||German 10-Year Bund Yield Slips to Four-Month Low Amid Stock Selloff|||股市下挫之際，德國10年期公債殖利率跌至四個月低點
-2026-12-11T10:45:33+00:00|||PASS|||204b2efc9d7459262aab881ae97a9103|||1-2||||||Victoria's Secret Shutting Down Adore Me Business to Focus on Core Brands|||
-2026-12-11T10:45:33+00:00|||PASS|||001efa141ce24f96c527d6860e7943d3|||1-2||||||A DJ in the Bathtub, Champagne in the Sink: My Night at the 'Bathroom Ball'|||
-2026-12-11T10:45:33+00:00|||PASS|||5931afefe91048c36ad3613d7e653cb2|||3||||||Dollar Appears Overbought But Hard to Pick Peak|||美元看似超買，但高點難判斷
-2026-12-11T10:45:33+00:00|||PASS|||8b573ba71043b95c191cbe7318d27eb4|||1-2||||||Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise|||
 2026-12-11T11:45:29+00:00|||PASS|||cb097fd1a268e6ff0cbd8dbcba828213|||1-2||||||Senate Committee Heaps Pressure on Swiss Banking Giant UBS Over Nazi Accounts|||
 2026-12-11T11:45:29+00:00|||PASS|||729adac58fe6b3dffbcaa49a9f241c8c|||1-2||||||The Art of 'Scaling Good Judgment'|||
 2026-12-11T11:45:29+00:00|||PASS|||1b28ec31e02caad9d9223ad8fd14a45d|||1-2||||||The Newest Social-Media Side Hustle: Attacking Big Brands in Undisclosed Ads|||
@@ -807,3 +801,9 @@
 2026-12-18T09:45:33+00:00|||PASS|||d32755b2b16fc8ff629332be207ff6be|||3||||||Akzo Nobel Narrows in on Private Equity for Unit Sale|||阿克蘇諾貝爾鎖定私募基金出售旗下部門
 2026-12-18T09:45:33+00:00|||PASS|||9ad8c71287f0cf9cb95a4186edbb4f51|||1-2||||||Why U.S. Allies Want Nuclear-Powered Subs|||
 2026-12-18T09:45:33+00:00|||SENT|||d3253808c2169c750127946b13a033e5|||4||||||Novo Nordisk Shares Gain on U.S. Approval of Next-Generation Weight-Loss Drug|||美國核准新一代減重藥，諾和諾德股價上漲
+2026-12-18T10:45:34+00:00|||JUNK|||43b775ca7d1a5f32f4270dabdb5f3426|||||||||U.S. Stock Futures Slip as Micron Earnings Pull Nasdaq Lower|||
+2026-12-18T10:45:34+00:00|||JUNK|||656c6cd7fec5ea080a118e54966370c3|||||||||Stock Market Today: Micron Guidance Disappoints, Denting Momentum Behind Stocks|||
+2026-12-18T10:45:34+00:00|||JUNK|||9251411d0d156d8a28dc6fce150a5674|||||||||U.S. Treasury Yields Little Changed, European Bond Yields Fall|||
+2026-12-18T10:45:34+00:00|||PASS|||0deabb71fad711b7a39a6c700f10e545|||3|||AMZN|||He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani's Amazon Bill|||市長 Mamdani 的亞馬遜相關法案，讓最後一哩配送業者頭痛
+2026-12-18T10:45:34+00:00|||PASS|||f8e38e5c8b4689225bc56588640e48b6|||1-2||||||I Survived a 4:40 a.m. Workout Class—and Earned a New Respect for Early Birds|||
+2026-12-18T10:45:34+00:00|||SENT|||cac08c3ee8e203ad6b7a4cd2783c7808|||4||||||The Year That AI Tanked the Corporate Bond Market|||AI 如何重創企業債市場的一年
