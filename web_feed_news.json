@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-19T01:34:46+08:00",
+ "updated_at": "2026-12-19T02:33:25+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-c9f35fb88c06924c",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NOK",
+   "time": "2026-12-19 02:04",
+   "ts": "2026-12-19T02:33:25+08:00",
+   "direction": "留意",
+   "tag": "高層異動",
+   "title_zh": "報導：四名 Nokia 高階主管因與執行長意見不合將離職",
+   "title_en": "Four Nokia execs to depart amid disagreements with CEO - report",
+   "summary": "• **【核心要點】**：媒體報導 Nokia 有四名高階主管因與執行長意見不合將離職；標題未說明職位與人選，目前僅為報導，尚待公司證實。\n• **【財務影響】**：標題未提及金額或條款。多名高層同時離開且與執行長不合，可能增加策略執行與組織穩定的不確定性，實際影響要看接任安排與公司說明。",
+   "source_name": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnpwc3UySU5DejVkcEJWRUNvMDdya1Vhek9xcnlsSENZLVp5bFNUeHRWcGtCcHJ4YS14YmlSVlQwTGpoazFteWxPbndpeTY0ZFVtY01BSXJDSGdLUGR4MU0yT1JQWWhEWV9qa2hyYTNJendmVGpYUGpYSHVkY0owWjlQUUlUa1lnV0FJX0VETzl6LTg1ZFhDX0tRWjh2VUM3Y2JoVjlablg?oc=5"
+  },
   {
    "id": "news-c140df03df25bfdb",
    "kind": "news",
