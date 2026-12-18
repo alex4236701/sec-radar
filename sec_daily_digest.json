@@ -70,5 +70,85 @@
   "text": "Form 144 內部人預告賣股：Jessica Hertz（高階主管），19,030 股（佔總股數 0.002%），約 $3.07M，依 12/14/2026 採用的 10b5-1 售股計畫",
   "ticker": "SHOP",
   "url": "https://www.sec.gov/Archives/edgar/data/1594805/000196273126000008/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Akash Palkhiwala（Chief Financial Officer），2,500 股（佔總股數 0.000%），約 $422,125，依 12/08/2025 採用的 10b5-1 售股計畫",
+  "ticker": "QCOM",
+  "url": "https://www.sec.gov/Archives/edgar/data/804328/000195824426000820/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Aparna Bawa（關係人），1,500 股（佔總股數 0.000%），約 $682,905",
+  "ticker": "PANW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1327567/000196858226001291/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ERIC KELLEHER（高階主管），6,397 股（佔總股數 0.004%），約 $1.36M，依 06/12/2026 採用的 10b5-1 售股計畫",
+  "ticker": "OKTA",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/000195004726012499/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JONATHAN JAMES ADDISON（高階主管），6,146 股（佔總股數 0.004%），約 $1.31M，依 09/10/2026 採用的 10b5-1 售股計畫",
+  "ticker": "OKTA",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/000195004726012497/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "10-Q",
+  "holding": false,
+  "text": "10-Q 季報",
+  "ticker": "BB",
+  "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000166/bbry-20261130.htm"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "SCHEDULE 13G",
+  "holding": false,
+  "text": "13G 被動型持股超過 5%：JANE STREET GROUP, LLC，持股 5.50%",
+  "ticker": "USAR",
+  "url": "https://www.sec.gov/Archives/edgar/data/1970622/000159588826000179/xslSCHEDULE_13G_X02/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Andrew Novotny（高階主管），18,828 股（佔總股數 0.005%），約 $5.15M，依 05/18/2026 採用的 10b5-1 售股計畫",
+  "ticker": "CEG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1868275/000195824426000822/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Andrew M. Wright（高階主管），15,000 股（佔總股數 0.034%），約 $6.14M，依 08/26/2026 採用的 10b5-1 售股計畫",
+  "ticker": "TLN",
+  "url": "https://www.sec.gov/Archives/edgar/data/1622536/000195824426000821/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：RAJEEB HAZRA（董事、高階主管），21,625 股（佔總股數 0.047%），約 $1.26M，依 09/14/2026 採用的 10b5-1 售股計畫",
+  "ticker": "QNT",
+  "url": "https://www.sec.gov/Archives/edgar/data/2110105/000195004726012495/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Harley Finkelstein（高階主管），388,009 股（佔總股數 0.032%），約 $62.58M，依 11/14/2025 採用的 10b5-1 售股計畫",
+  "ticker": "SHOP",
+  "url": "https://www.sec.gov/Archives/edgar/data/1594805/000196273026000005/xsl144X01/primary_doc.xml"
  }
 ]
