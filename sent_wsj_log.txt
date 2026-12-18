@@ -1,13 +1,3 @@
-2026-12-11T11:45:29+00:00|||PASS|||cb097fd1a268e6ff0cbd8dbcba828213|||1-2||||||Senate Committee Heaps Pressure on Swiss Banking Giant UBS Over Nazi Accounts|||
-2026-12-11T11:45:29+00:00|||PASS|||729adac58fe6b3dffbcaa49a9f241c8c|||1-2||||||The Art of 'Scaling Good Judgment'|||
-2026-12-11T11:45:29+00:00|||PASS|||1b28ec31e02caad9d9223ad8fd14a45d|||1-2||||||The Newest Social-Media Side Hustle: Attacking Big Brands in Undisclosed Ads|||
-2026-12-11T11:45:29+00:00|||PASS|||5b5a43b985024bee2909a7ba70fd43f2|||3||||||Dollar's Fortunes Could Abruptly Change Into Year End|||美元走勢可能在年底前突然轉向
-2026-12-11T11:45:29+00:00|||PASS|||7046a8760a9cad93e48c0c4bdf58a655|||3||||||Chinese Companies' Confidence in EU Declines, Business Group Says|||中企對歐盟信心下滑，七成認為商業環境更政治化
-2026-12-11T11:45:29+00:00|||PASS|||8053aa0e9add755167e8365520b38a9f|||3||||||Alarm Bells are Ringing in the AI Ecosystem|||AI 生態系警報響起
-2026-12-11T11:45:29+00:00|||PASS|||402176e8108ad370ad5233b6887479bc|||1-2||||||The CEO Is a Total Dork. That's Good.|||
-2026-12-11T11:45:29+00:00|||PASS|||03b996674419e73f1c4f6470620b3351|||1-2||||||Daily Use of AI For Work Is Limited, OECD Survey Finds|||
-2026-12-11T11:45:29+00:00|||SENT|||b0ddde42e7806dccd9d19dc1380dacf0|||4|||NVDA|||What Past CEO Scandals Say About Nvidia's Future|||過往執行長醜聞對輝達未來的啟示
-2026-12-11T11:45:29+00:00|||SENT|||fa33931d122226b950986d5c36b8df7a|||4||||||The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears|||AI 熱潮撞牆：利率上升、專案停擺與債務疑慮升溫
 2026-12-11T12:45:33+00:00|||JUNK|||7a21094053c09c7c2d941b43bc403c1e|||||||||Stock Market News Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout|||
 2026-12-11T12:45:33+00:00|||PASS|||ef8d5da295ae26a39eb85e3869eeaceb|||1-2||||||I Went to London's Most Coveted Holiday Invite: a Party in a Giant Bathroom|||
 2026-12-11T12:45:33+00:00|||DUP|||ced5cd05d8fae172234e491285db0ef4|||3||||||Stock Market Selloff Seems Set to Continue|||股市賣壓恐將延續
@@ -807,3 +797,11 @@
 2026-12-18T10:45:34+00:00|||PASS|||0deabb71fad711b7a39a6c700f10e545|||3|||AMZN|||He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani's Amazon Bill|||市長 Mamdani 的亞馬遜相關法案，讓最後一哩配送業者頭痛
 2026-12-18T10:45:34+00:00|||PASS|||f8e38e5c8b4689225bc56588640e48b6|||1-2||||||I Survived a 4:40 a.m. Workout Class—and Earned a New Respect for Early Birds|||
 2026-12-18T10:45:34+00:00|||SENT|||cac08c3ee8e203ad6b7a4cd2783c7808|||4||||||The Year That AI Tanked the Corporate Bond Market|||AI 如何重創企業債市場的一年
+2026-12-18T11:45:34+00:00|||PASS|||9527fa67e8002841b93fe6279b078f9d|||1-2||||||A White Christmas Is the Last Thing Europe Needs|||
+2026-12-18T11:45:34+00:00|||PASS|||6389d24a8a91fafac4b4721c4183f634|||3||||||Russia's Central Bank Warns of Rate Rises in 2027|||俄羅斯央行按兵不動，暗示2027年可能升息
+2026-12-18T11:45:34+00:00|||DUP|||8f261d8ba836ce3990089c4352dd08c5|||3||||||China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports|||中國在AI晶片出口之爭中占上風
+2026-12-18T11:45:34+00:00|||PASS|||fed1de9d1cfdb41dc33390f217fa3228|||1-2||||||The Ex-CEO Who Saved Marvel From Doomsday|||
+2026-12-18T11:45:34+00:00|||PASS|||6b59fdfcf7820c10fb3d073ece844b63|||1-2||||||Cheap Stocks Are Now More Expensive Than Expensive Stocks|||
+2026-12-18T11:45:34+00:00|||PASS|||b0e5ae7e3e2a70551155a007b4f56ebb|||3||||||Housing Looks Awful. These Housing-Related Stocks Don't.|||房市看淡，但部分房屋相關股票表現仍佳
+2026-12-18T11:45:34+00:00|||SENT|||9a47e4e53347f9e12a9738a45033239e|||4||||||Markets Waver As Fed Decision Looms|||聯準會決議在即，市場震盪觀望
+2026-12-18T11:45:34+00:00|||SENT|||cf9c8d0d933064a26eddc2f0eeea7346|||4|||NVDA|||Nvidia's Smooth Profit Margins Deserve More Scrutiny|||輝達平穩的利潤率值得更嚴格檢視
