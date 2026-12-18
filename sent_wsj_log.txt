@@ -802,3 +802,8 @@
 2026-12-18T18:45:35+00:00|||DUP|||58dff979754459e9333f4a2ffe19d293|||4||||||Lutnick Reveals an Uncomfortable Truth: China Holds Strong Hand in Chip Fight|||盧特尼克坦言：中國在晶片出口管制戰中手握強牌
 2026-12-18T18:45:35+00:00|||PASS|||6d49c12d22007ae6e4cfd71b355a12c7|||3||||||Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime|||杜拜戰時急尋聖誕樹與火雞，伊朗加劇攻擊荷莫茲海峽
 2026-12-18T18:45:35+00:00|||PASS|||c73e94fe766981221e89ab96d9e09f72|||3|||AMZN|||Amazon Picks Startup Zipline for Drone Delivery|||亞馬遜選定新創公司 Zipline 負責無人機配送
+2026-12-18T19:15:06+00:00|||JUNK|||c1dc25810f2cb6ecb6d85f83c1249c17|||||||||Gold Gives Back Gains as Interest Rates Weigh|||
+2026-12-18T19:15:06+00:00|||PASS|||1a4938b88e0aa326e70637992e81eb8f|||1-2||||||Essay | Here's How Readers Think We Should Manage the RSVP Recession|||
+2026-12-18T19:15:06+00:00|||PASS|||1169ea935ff6910d138b18362b4026bd|||1-2||||||Here's How Readers Think We Should Manage the RSVP Recession|||
+2026-12-18T19:15:06+00:00|||PASS|||05ece6d30e6c87a40ed2ebf9640b25d5|||1-2||||||Watch WSJ Brussels Bureau Chief Dan Michaels explain how Trump's trade policies have created a long-lasting economic rift between the U.S. and its allies|||
+2026-12-18T19:15:06+00:00|||PASS|||a8bc2eab06b2e51c09e2b0fdc0e4fae8|||3||||||Eight Charts Showing How Trump's Trade Breakup Will Outlast Him|||八張圖看川普的貿易決裂為何會比他任期更久
