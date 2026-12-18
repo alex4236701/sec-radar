@@ -1458,3 +1458,5 @@
 2026-12-18T15:32:31+00:00|||PASS|||6c07cafecf9ae970065bf9787aa6bd28|||TSM|||Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments
 2026-12-18T15:33:34+00:00|||PASS|||d2db445bc50e5ca68e537e1bd3fd33b4|||IBM|||Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)
 2026-12-18T15:33:38+00:00|||PASS|||8c35da5975ed7ed65114bfbba53101c7|||PANW|||Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks
+2026-12-18T15:53:45+00:00|||PASS|||da2599ba1d3b7af0f485e682f6f52d38|||WULF|||TeraWulf Jumps 9% After Anthropic Agreed to Help Pay the Interest on Its $5.3 Billion Data Center Bond. Here’s Why That Matters
+2026-12-18T15:54:32+00:00|||PASS|||0f2e70e9e08b460b8efbbe44a9d15902|||TSM|||TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?
