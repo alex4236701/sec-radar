@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-18|||2026-10-21T13:41:10+00:00
-2026-12-04T13:30:39+00:00|||PASS|||60e1ea9e617ed10174842a7e650c5ee1|||WULF|||TeraWulf's $27 Billion AI Bet Has A Capital Recycling Problem
-2026-12-04T13:30:54+00:00|||PASS|||f4e978bf28fed3358283b119ea0371bc|||VSH|||Vishay Intertechnology SiEH4800EW 80 V MOSFET Wins 2026 EE
-2026-12-04T13:30:59+00:00|||PASS|||fec3e16023c1dee03e7cba100424eb54|||AVGO|||Is Broadcom's Cash Keeping Up With Record Sales?
-2026-12-04T13:31:42+00:00|||SENT|||c939a120c00bf94fa5eacae1deae2de2|||NVDA|||Senators Grill Jensen Huang on How Nvidia’s Singapore Sales Hit $23 Billion|||參議員質詢黃仁勳：Nvidia 新加坡銷售額如何達到 $23 Billion
-2026-12-04T13:31:59+00:00|||PASS|||cf809a6e58563c540b750f2f186f631c|||INTC|||Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
-2026-12-04T13:32:16+00:00|||SENT|||69ddc798c075f0da8ad3f3c7116be7a3|||SKHY|||SK Hynix drops $45 billion NAND factory plan in upstate New York- sources|||SK Hynix 放棄紐約州北部 $45 billion NAND 工廠計畫－消息人士
-2026-12-04T13:33:43+00:00|||PASS|||e9418990184e116a2286250b9eaef85e|||RKLB|||Rocket Lab Stock Is Down 66%. Is It Cheap Enough to Buy Yet?
-2026-12-04T13:34:08+00:00|||SENT|||7e72e8721f06652608023d45f21e2896|||APD|||Air Products names Ben Hussa as CFO starting January 2027 By Investing.com|||Air Products 任命 Ben Hussa 為財務長，2027 年 1 月起上任
 2026-12-04T14:03:29+00:00|||PASS|||01636bce08ed6cd36ab07875c4d83f5d|||TTMI|||TTM Technologies launches 21 new RF surface-mount components
 2026-12-04T14:03:54+00:00|||PASS|||fe1cb81dbe48f2b1f12ca5fcb5d0ce93|||AMZN|||Amazon e-commerce exports from India reach $27B (AMZN:NASDAQ)
 2026-12-04T14:03:59+00:00|||PASS|||e993cca45c3e446229458ebed0b0266a|||TSLA|||Tesla Shareholders Gather in Austin as Musk Discusses SpaceX Merger
@@ -1454,3 +1446,13 @@
 2026-12-18T11:34:58+00:00|||PASS|||4036262cb639f2ba8ae5c68921fcb2ae|||CRCL|||Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals
 2026-12-18T12:30:55+00:00|||PASS|||33dc71cac28f4e5b042797051b6bb17d|||MU|||David Katz on Nike's turnaround, Micron earnings and buying the tech dip
 2026-12-18T12:31:40+00:00|||PASS|||13676573b7a803362731d3c962188238|||NVDA|||US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say
+2026-12-18T13:30:56+00:00|||PASS|||891a4972deddd584b740ce5f4da0099a|||MU|||Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys
+2026-12-18T13:30:57+00:00|||PASS|||88224ddae1fe473d98912cc35edb9b18|||MU|||Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
+2026-12-18T13:31:01+00:00|||PASS|||e70e46ddf5a17bb2c4bb813161e4ccf4|||MU|||Micron’s $100 billion plan to turn New York into an AI chip hub
+2026-12-18T13:31:48+00:00|||PASS|||8737ffd41aaf3be8da0e6daf055dd6d5|||MSFT|||Microsoft Security Scan Triggered Major Azure Outage
+2026-12-18T13:32:08+00:00|||PASS|||9181abb4dab1a86fff3159d0beff2c39|||QCOM|||Qualcomm Layoffs Are the Least of the Stock’s Worries
+2026-12-18T13:32:11+00:00|||PASS|||f994157a4bc85f30b806c3f6707206c5|||INTC|||Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
+2026-12-18T13:32:19+00:00|||SENT|||efb127c4893fa305675baef9e53aaa14|||SKHY|||SK Hynix (KOSE:A000660) Lawsuit Moves Ahead After US Court Denies Dismissal|||SK Hynix (KOSE:A000660) 訴訟在美國法院駁回撤案聲請後繼續進行
+2026-12-18T13:33:13+00:00|||PASS|||a656c4bbe60322cf180d50b3130184c8|||PLTR|||Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys
+2026-12-18T13:33:29+00:00|||SENT|||94683eb39695c58f6964505e7ba67741|||PANW|||Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks|||Palo Alto Networks 在傳出 $500M 洽談後確認 Clutch Security 交易
+2026-12-18T13:34:50+00:00|||PASS|||dca3814c935c07912f953e9f915571cf|||HOOD|||Reddit, Robinhood Stock, and More Tax-Loss Selling Victims to Buy Now

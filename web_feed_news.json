@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-18T17:33:56+08:00",
+ "updated_at": "2026-12-18T21:33:29+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-c8b9538d90e0140c",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "PANW",
+   "time": "2026-12-18 20:20",
+   "ts": "2026-12-18T21:33:29+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Palo Alto Networks 在傳出 $500M 洽談後確認 Clutch Security 交易",
+   "title_en": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "summary": "• **【核心要點】**：Palo Alto Networks 正式確認與 Clutch Security 的交易，外界先前報導雙方洽談金額約 $500M，現在由傳聞變成公司證實。\n• **【財務影響】**：正式金額與條款標題未提及。若以報導的 $500M 計，這是 Palo Alto 作為買方的現金支出，不是營收，以其規模來看負擔可能可控。",
+   "source_name": "SecurityWeek",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmp0UWJ3TXR2R1lyeEV3aW83TUlsOFVzcVkxTmRSUXJLOTNuaTRiMFp5NXFZdnZpWGd2U2tweXF1VFBocmhmWC1WcFFhX1ZnRHJ4X25FUTZKa3lReVRnck5ra0U1NGhIdmNfTFRiMHVRS3BMS3VOemJ5OV9SdWFIMzdqd2FEbjNEdEJWTURoblNIZVZwUW1icGphNkdQYlBLUThiNHVvQTAyRHpT0gGyAUFVX3lxTE5CeS1mbHlDQ1FRVnk4cjlLS0pieEFLdHJLbzQyLUszMk1Bekd1bkFZVzM2T1RGZWw1UjJnT2NnSmRRMDRZZjJQeWFLRkVfb0FuWFhmUXZIWFRsRk9OdjFZSnZlOC1DM2ZDNXRZSFBjNllDcEJqYWRzcXlwTVBIeTZXUkdnUTBuWVZzWmlrZHNidFBKcV8xR2VLeTQtZF9XOXZtbF96T0dEcnllaVZtSXpXYmc?oc=5"
+  },
+  {
+   "id": "news-5036caec76c37f72",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SKHY",
+   "time": "2026-12-18 18:10",
+   "ts": "2026-12-18T21:32:19+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "SK Hynix (KOSE:A000660) 訴訟在美國法院駁回撤案聲請後繼續進行",
+   "title_en": "SK Hynix (KOSE:A000660) Lawsuit Moves Ahead After US Court Denies Dismissal",
+   "summary": "• **【核心要點】**：SK Hynix 面臨的一起訴訟，在美國法院駁回其撤銷訴訟的聲請後，將繼續進入後續審理程序。\n• **【財務影響】**：標題未提及金額或條款，也沒說明原告與訴訟內容。訴訟持續可能增加法律費用與不確定性，實際財務影響要等後續細節。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVk45NUtwWkl2RjdwRE50cTQydW95amVmcHBHTk1XMEdEMTlGLTF2M19PR0lyTGs3REo2N0xzQ2VNaXhfYnJYMHNsVG1MSnMtblFFcVZkQ0kyQUMxbFNIN0hac0FCUS1jUVVZcVB3U1lYd1lOd3ZsY2dISWEzdmdNWU8wbUhla1F6M3k0Q2hJeC1CV3p1VFVjeE93?oc=5"
+  },
   {
    "id": "news-40502d78e9b03395",
    "kind": "news",
