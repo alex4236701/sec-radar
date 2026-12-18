@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1601046/000195917326008912/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "KEYS",
+   "tier": "digest",
+   "time": "2026-12-18 02:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：YOON SUNG（高階主管），1,000 股（佔總股數 0.001%），約 $333,000",
+   "ts": "2026-12-19T02:05:53+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601046/000195917326008912/xsl144X01/primary_doc.xml"
+  },
+  {
    "direction": "利空",
    "id": "sec-0001213900-26-130682",
    "kind": "sec",
@@ -4937,5 +4952,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-18T21:05:54+08:00"
+ "updated_at": "2026-12-19T02:05:53+08:00"
 }
