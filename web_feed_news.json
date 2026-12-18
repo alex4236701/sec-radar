@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-18T12:35:23+08:00",
+ "updated_at": "2026-12-18T17:33:56+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-40502d78e9b03395",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-18 16:58",
+   "ts": "2026-12-18T17:33:55+08:00",
+   "direction": "利空",
+   "tag": "資本融資與稀釋警報",
+   "title_zh": "「我們非常看好」：Elon Musk 的 SpaceX 獲 Apollo 重大信心背書，$44 Billion AI Fin（標題截斷）",
+   "title_en": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Fin",
+   "summary": "• **【核心要點】**：Apollo 公開表示對 SpaceX 非常看好，消息與一筆 $44 Billion 的 AI 相關融資有關，但標題被截斷，看不到完整的融資安排。\n• **【財務影響】**：標題未提及融資結構與條款，無法判斷是債務或股權。若含股權成分，可能稀釋現有股東；若為債務，則會增加負債與利息負擔。",
+   "source_name": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZ3NRdG5zQTloQ09KZkVWblY3MG9BTkh6akQzVWpnRmpjSWZBQWttdWJyQkhNekdLUE56dnlpVmtXZU9sLU9mUHNpVlA0NHkxSVMwU3RJdWpEaXNtdlFOaVlmRnpOSkhpRzZwSUNnOXctTWN1VmtWMmwzUWVVV1N4RFpUZzQya1dteVJGb0hUSUFNbk9iS3ZFcm1uSFRyVWgtaFRZbnhrYzUxc0FndVQyYjM2SnhybFpJcTl1aDVmN1Bqd0dVOHBQR0tiSk1STUoyTGFxZlpJVTlXY2pqOHpZVFBKRy1wOEREN0E1SDU2aV9tVGFLZEVlZURCYkF1dTMyb2ZYUXNn?oc=5"
+  },
   {
    "id": "news-b0a349507249ca1c",
    "kind": "news",

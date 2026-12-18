@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-18|||2026-10-21T13:41:10+00:00
-2026-12-04T08:46:49+00:00|||PASS|||ade2b1799557d9fc03ef489174c0a396|||TXN|||Switching Regulators Power Management IC Market Forecast to Grow from $15 Billion (2025) to $30 Billion by 2035, Profiling Texas Instruments, Analog Devices, Infineon, STMicroelectronics & Other Key Players
-2026-12-04T09:31:38+00:00|||PASS|||b351927007a912f21c045937178e8ce8|||AMZN|||AWS in talks with Samsung, SK Hynix for next-gen HBM
-2026-12-04T09:31:45+00:00|||PASS|||2eb7d0718f6cb3c0b0281dfab63bdda3|||NVDA|||‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind
-2026-12-04T09:32:57+00:00|||SENT|||49efa1e00ea1587b108c6b8f40f4d878|||CRWV|||CoreWeave secures US$3.45 billion loan backed by chips under Meta contract|||CoreWeave 取得 US$3.45 billion 貸款，以 Meta 合約下的晶片作擔保
-2026-12-04T09:33:37+00:00|||PASS|||da5bdc90a27c8ab41144c7b59835b6f8|||SPCX|||Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns
-2026-12-04T09:34:17+00:00|||PASS|||65e5a6066990dce32dd6ab8c0b6ea07c|||CRCL|||Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day
 2026-12-04T10:34:24+00:00|||PASS|||aa5a97ff313a34e4bcbc11c45f601f2e|||SOLS|||Solstice boosts buyback program to $1.5B total
 2026-12-04T11:31:58+00:00|||PASS|||b2b5c7ed3aee71babe228602dc12eabb|||TSLA|||Tesla-SpaceX Merger by Year-End? Gary Black Predicts $500 a Share Deal, But Warns SPCX Stock Could Plunge 20%
 2026-12-04T11:33:26+00:00|||PASS|||e8bd0a4e59a98818e1938bdd198481d8|||NET|||Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
@@ -1458,3 +1452,6 @@
 2026-12-18T06:35:39+00:00|||PASS|||3beeb960d0fbcc59eb75b59ce22ba1c7|||MA|||Mastercard Is 22% of Bilionaire Chuck Akre’s $4.4 Billion Portfolio After a 12% Trim
 2026-12-18T08:32:37+00:00|||PASS|||d6e1acdcad104f7a8dc4c8cad29cc872|||QCOM|||Qualcomm confirms job cuts amid smartphone chip slump
 2026-12-18T08:33:15+00:00|||PASS|||d3a6156e93cd8cf2fd6205dd85ea1b20|||AXTI|||AXT (AXTI) Stock May Trade At A Premium Despite Export Control Risks
+2026-12-18T09:31:46+00:00|||PASS|||ff891d49de122fed0a6d26f1b0fd2bdd|||VSH|||Vishay launches compact IP67-sealed panel potentiometer P9A By Investing.com
+2026-12-18T09:31:48+00:00|||PASS|||b3f445f895716e0d6d5fb3ae197266fe|||VSH|||Vishay launches compact IP67-sealed panel potentiometer P9A
+2026-12-18T09:33:55+00:00|||SENT|||e2afee47bd3b6dff7da54b7b6ffdaa6d|||SPCX|||‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Fin|||「我們非常看好」：Elon Musk 的 SpaceX 獲 Apollo 重大信心背書，$44 Billion AI Fin（標題截斷）
