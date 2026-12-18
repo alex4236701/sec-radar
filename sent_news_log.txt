@@ -1,13 +1,4 @@
 @@HEARTBEAT|||2026-12-18|||2026-10-21T13:41:10+00:00
-2026-12-04T17:30:48+00:00|||SENT|||b8453cda1b16731cbfd8822e601c5280|||WULF|||TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is “Backstopped by Google”|||TeraWulf 因 $5 billion Anthropic 債券計畫股價下跌 13%：CFO 稱租約由 Google 擔保
-2026-12-04T17:30:56+00:00|||PASS|||b1e01098997a9a9bed87430dd1de3d6e|||MU|||Micron DRAM lawsuit December 17 stock outlook
-2026-12-04T17:31:57+00:00|||PASS|||379318749fcac8aed64b8a20a36ac09e|||AMZN|||Amazon retail division sees job cuts, again
-2026-12-04T17:32:00+00:00|||PASS|||025e8ca9a7e4b6dd07f181640b07aa8c|||META|||Prediction: Meta Platforms Will Hit $10 Trillion by 2036
-2026-12-04T17:32:03+00:00|||PASS|||fa9f83262d72138a77b49365db274782|||AAPL|||Why Is Apple the Only $5 Trillion Company on the Planet?
-2026-12-04T17:32:05+00:00|||PASS|||5f86e1f10f6ff2937b813e1c31e3f5e6|||TSLA|||Former Tesla president Jon McNeill says Tesla, SpaceX merger has benefits 'on both sides'
-2026-12-04T17:34:02+00:00|||PASS|||d033d22bee6fce85a53c3cfce23397c4|||SPCX|||Former Tesla president Jon McNeill says Tesla, SpaceX merger has benefits 'on both sides'
-2026-12-04T17:34:02+00:00|||PASS|||dec21b1a2e9d80d2d707f71a8c199d17|||SPCX|||Amazon strikes record launch deal with Blue Origin to rival SpaceX's Starlink
-2026-12-04T17:34:50+00:00|||PASS|||38c7c031b9d32eb3545c4b632ffde9b7|||LLY|||If You Invest $10,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030
 2026-12-04T18:30:46+00:00|||PASS|||656b91a1ac4f48e134bbba3cd3f47299|||GOOGL|||Google acquires property for data center project in Rincon, Georgia
 2026-12-04T18:31:16+00:00|||PASS|||d590256c4f51b1ffefa1abed1c82227d|||AMZN|||Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others
 2026-12-04T18:32:15+00:00|||PASS|||87f923208731ab37db25b92b7dcdb285|||TSM|||Trump accused Taiwan of 'stealing' US chip business — now he's breaking ground on Taiwanese giant TSMC's $265B bet
@@ -1463,3 +1454,8 @@
 2026-12-18T16:33:46+00:00|||PASS|||e4df7aeb290e57540db72931e6df3625|||SPCX|||SpaceX Stock Gift: Musk's $20 Billion Christmas Giveaway - SpaceX (NASDAQ:SPCX)
 2026-12-18T16:34:06+00:00|||PASS|||8af4f593811cc5fc386e20cfc3ff7b41|||ETN|||Dana Holding stock initiated at Outperform by Oppenheimer ahead of Eaton Mobility merger
 2026-12-18T16:34:45+00:00|||PASS|||4724890318d87eff84d2f2c82fe15702|||UNH|||Mother Of Slain UnitedHealthcare CEO Brian Thompson Recalls Final Text, Learning Of His Death
+2026-12-18T17:30:56+00:00|||PASS|||d579e50a941816f12049094b8e0b05fb|||MU|||Micron’s Big Stock Buyback Plan Comes With a Catch
+2026-12-18T17:32:04+00:00|||PASS|||38eadbca49e1d70941f33bac6f65efad|||MSFT|||Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking
+2026-12-18T17:33:54+00:00|||PASS|||17bed681b0b40f26310f894fa9e40776|||SPCX|||Elon Musk Is Playing Santa Claus This Christmas. SpaceX’s $20 Billion Stock Gift Has a Catch
+2026-12-18T17:33:58+00:00|||PASS|||7b286944924e2a30c1d0f04be56ae3ce|||RKLB|||Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force
+2026-12-18T17:34:46+00:00|||SENT|||d286f186edb1ecaa2b1ae757b80c7586|||COIN|||Coinbase says third-party vendor breach exposed some customer data|||Coinbase 表示第三方供應商遭駭，導致部分客戶資料外洩

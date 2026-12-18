@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-18T22:31:33+08:00",
+ "updated_at": "2026-12-19T01:34:46+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-c140df03df25bfdb",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COIN",
+   "time": "2026-12-19 00:39",
+   "ts": "2026-12-19T01:34:46+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Coinbase 表示第三方供應商遭駭，導致部分客戶資料外洩",
+   "title_en": "Coinbase says third-party vendor breach exposed some customer data",
+   "summary": "• **【核心要點】**：Coinbase 表示，一家第三方供應商發生資安入侵事件，造成部分客戶資料外洩。標題沒有說明外洩的客戶人數與資料類型。\n• **【財務影響】**：標題未提及金額或條款。身為加密貨幣交易平台，客戶資料外洩可能引來監管調查、訴訟與客戶信任受損，後續也可能增加補償與資安支出。",
+   "source_name": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSVhnZE05TjBNcmFVdmpNYWZTeS1uMm5leGVTQmdRNUMwN1p1M29OTFFCWjlvZHpLN1RNZ29ON1dnMjE0bGdaX29VaF9PR1BDWFpMVEMtV25xZEI3TEtsc2xBUmV2Nkx6a0RoSF9RZEdLWk5RUE12ZmtqazJNWklkbTdYcjZmRTNXcnZycWlqaHN3YmlmSHpIYjEzLVJRZ3ltQ3hZdERjNnY2UVlsQ0g0cFBNWE1rWnVyOEZPSFc1Zw?oc=5"
+  },
   {
    "id": "news-a09bd762f2083a97",
    "kind": "news",
