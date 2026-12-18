@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-19T02:33:25+08:00",
+ "updated_at": "2026-12-19T03:33:27+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-65be01d34baed66c",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CSCO",
+   "time": "2026-12-19 02:53",
+   "ts": "2026-12-19T03:33:27+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Cisco、Barracuda 邊緣設備的最高嚴重等級漏洞正遭攻擊",
+   "title_en": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "summary": "• **【核心要點】**：資安媒體報導 Cisco 與 Barracuda 的邊緣設備存在最高嚴重等級漏洞，目前已有攻擊者正在利用這些漏洞發動攻擊。\n• **【財務影響】**：標題未提及金額或條款，也未說明受影響產品範圍。漏洞遭實際利用，可能增加客戶修補壓力與品牌信任風險，實際財務衝擊待後續揭露。",
+   "source_name": "Dark Reading",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVNfeXhNMnA4TlhrdzhYek02RzNNRzl6ZmRXRGJEcVdTMGdIZzA5NTRoYzNDak1qWTRRYVFMLWtrUFVic1BWWlF4c1N0MVpLMkYzbkFCWkNTUnJ0Q25udGh5V2FKZ19WMFJPZ0RKLWVMSFFXcGIxa1QtX0x5VnhvcWZnOFVxNlRUOEpMTzlDSnVLLXBKRnJicVRMdk52UQ?oc=5"
+  },
+  {
+   "id": "news-b3512043b636082d",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSLA",
+   "time": "2026-12-19 02:21",
+   "ts": "2026-12-19T03:32:35+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "SpaceX 與 Tesla 剛剛取消合併。投資 $10,000 的 SpaceX 股票到 2030 年可能價值多少",
+   "title_en": "SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030.",
+   "summary": "• **【核心要點】**：標題稱 SpaceX 與 Tesla 已喊停雙方的合併計畫，同篇文章則在推算投資 SpaceX 股票 $10,000 到 2030 年可能的價值。\n• **【財務影響】**：標題未提及金額或條款，也沒說明取消原因；合併取消代表原本可能的整合與股權變動不會發生，實際影響需看後續細節。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOejlMT0lPcHc0OEdOSTVncHhicENyV0tsZnVod3d6ckNRZ3FLY2tGSmpPTmlmUmU5UHlKOGpZOWE3ckdNNUVuaTNoQ2ZjeG4xejBScklCcF94SFdRak41WWsxVnlBTFFPUkdFekdUMXVIUEhZNzRfbm9XZHRNT3VZbTVVMURNUUJOYTVvWm1aZ0RKSEdlR3V4SQ?oc=5"
+  },
+  {
+   "id": "news-8a7d1817cf10c01d",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MU",
+   "time": "2026-12-18 23:10",
+   "ts": "2026-12-19T03:31:12+08:00",
+   "direction": "留意",
+   "tag": "財報/財測更新",
+   "title_zh": "Micron 財報穩健並宣布庫藏股，但因景氣見頂疑慮下跌；提交混合擱置註冊 (MU)",
+   "title_en": "Micron falls after solid results, buyback amid peak worries; files for mixed shelf (MU)",
+   "summary": "• **【核心要點】**：Micron 公布穩健的財報並宣布庫藏股，同時提交混合擱置註冊。市場擔心記憶體景氣已到高點，股價因此下跌。\n• **【財務影響】**：庫藏股可能減少流通股數，但混合擱置註冊日後可能用來發行股票或債券，有稀釋或增加負債的可能。標題未提及金額或條款。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2d1dXhFQWtSMnpzQjFkM2QzLWRHUnU1M3RYQXhXT1ktVEdOR21nZjQtbEtsVFBybngyc2N4NnM2N19fdUFON1dzaW5oRnVBSFdCclhWUEQ3OEx2aG9fc2RWWjVXSGdCS1gxTUxBYWJKWG5VSTlGbWhSMWc4WGx4V2hHWmQ2LXVnekFoOS03WWI3b0ZkSXFPZTFkYmE?oc=5"
+  },
   {
    "id": "news-c9f35fb88c06924c",
    "kind": "news",
