@@ -1460,7 +1460,8 @@
 2026-12-18T00:35:48+00:00|||SENT|||556d76e53fb28ae2962501dbfa0ad3a7|||SPCX|||Southaven Mayor believes SpaceX investment will double to $40 billion, create 1,000 jobs|||Southaven 市長認為 SpaceX 投資將翻倍至 $40 billion，創造 1,000 個工作
 2026-12-18T00:36:24+00:00|||PASS|||04f6f72f3091336fa2478441e316ff96|||DUK|||A season of giving, a year of impact: Duke Energy Florida commits $1.5M to support 60+ local partners, part of $9.1M in statewide investments throughout 2026
 2026-12-18T00:36:39+00:00|||SENT|||be33b48aca9694b60ae65a193191fa8a|||CRCL|||Circle may have to pull $31 billion from BlackRock fund|||Circle 可能得從 BlackRock 基金撤出 $31 billion
-2026-12-18T01:32:07+00:00|||PASS|||d32992e0683bce7bd944d0be17cd1523|||AMZN|||New York City Council Passes Law Regulating Amazon Deliveries
-2026-12-18T01:32:11+00:00|||PASS|||6cde255ea3d319b065088f66f6b29c90|||TSLA|||Analysis: Tesla's assisted driving wins EU approval, but China remains a regulatory battleground
-2026-12-18T01:33:53+00:00|||PASS|||7fcf04a4898e74aeae34d821a6269b10|||SPCX|||Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.
-2026-12-18T01:34:50+00:00|||PASS|||44d270d2b85f11a2493687cf8ea377ba|||LLY|||Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly
+2026-12-18T01:36:14+00:00|||PASS|||d32992e0683bce7bd944d0be17cd1523|||AMZN|||New York City Council Passes Law Regulating Amazon Deliveries
+2026-12-18T01:36:19+00:00|||PASS|||6cde255ea3d319b065088f66f6b29c90|||TSLA|||Analysis: Tesla's assisted driving wins EU approval, but China remains a regulatory battleground
+2026-12-18T01:36:50+00:00|||SENT|||66dd7091d87bd575d806033562eaefdf|||ONTO|||Onto Innovation Backlog Hits $1.5 Billion as Chip Tool Demand Fuels Growth Plans|||Onto Innovation 在手訂單達 $1.5 Billion，晶片設備需求推動成長計畫
+2026-12-18T01:38:06+00:00|||PASS|||7fcf04a4898e74aeae34d821a6269b10|||SPCX|||Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.
+2026-12-18T01:38:54+00:00|||PASS|||44d270d2b85f11a2493687cf8ea377ba|||LLY|||Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly
