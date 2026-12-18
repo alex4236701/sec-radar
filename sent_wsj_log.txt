@@ -1,5 +1,3 @@
-2026-12-11T06:45:34+00:00|||DUP|||5e4d0942a25b8135d8003352e34e4a5a|||4||||||Trump Calls China's Xi Jinping as Friction Emerges Ahead of Meeting Next Week|||川普致電習近平，下週會晤前雙方出現摩擦
-2026-12-11T06:45:34+00:00|||PASS|||23ef5a17bc297b5adea22d005e1f2753|||3||||||Fitch Lifts Global Growth Outlook on AI Boom|||惠譽因AI熱潮上調全球經濟成長預期
 2026-12-11T07:45:32+00:00|||JUNK|||f8c994402e1155f74d449fe80bfbe578|||||||||Oil Futures Settles Mixed as Market Considers OPEC+ Decision|||
 2026-12-11T07:45:32+00:00|||PASS|||69f78242615e23987da948408b7957f0|||1-2||||||Fundamentals in Driving Seat for Dollar|||
 2026-12-11T07:45:32+00:00|||PASS|||6cdaceb4572c0351e37544d69d4beac5|||3||||||Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid|||雷奧納多董事會批准可能將Avio持股增至29.9%，同時競逐Iceye
