@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-19T03:33:27+08:00",
+ "updated_at": "2026-12-19T06:16:04+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-f7dbc237ab179f4b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NET",
+   "time": "2026-12-19 04:08",
+   "ts": "2026-12-19T06:16:03+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Bernstein：Cloudflare 的 $8.6 Billion AI 交易「很可能是 OpenAI」，對 Cloudflare 是一大風險",
+   "title_en": "Cloudflare’s $8.6 Billion AI Deal Is “Very Likely OpenAI,” per Bernstein. That’s a Big Risk for Cloudflare",
+   "summary": "• **【核心要點】**：Bernstein 推測 Cloudflare 的 $8.6 Billion AI 交易對象很可能是 OpenAI，並提醒這對 Cloudflare 是一大風險。客戶身分是分析師推測，並非公司證實。\n• **【財務影響】**：標題未提及期限與條款。若交易金額屬實且客戶確為 OpenAI，可能帶來客戶集中與履約風險，但訂單本身也可能帶來可觀營收。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYU02ejZYWEtvY1E1dGN5Z3BUZ0lGY1ZoVDB5OTZNakhsbnlWX1pOalZGczVKb3lVSzJOUmoyZ3ZXX20wMklLb2NLajlaM3FZcWhEQ1otRnYxM1MtbXNkVUZWbFEyTG9GSWZQLWY4alozYV9pb0Exck15dmo4cEhRaVB2YWQyZXpOMlBsZkNFLVJMbm8?oc=5"
+  },
+  {
+   "id": "news-7c66abb46b4c9d65",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "QCOM",
+   "time": "2026-12-19 05:33",
+   "ts": "2026-12-19T06:14:41+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Qualcomm 宣布因智慧型手機晶片銷售下滑而裁員 5%",
+   "title_en": "Qualcomm announces 5% job cuts due to fall in smartphone chip sales",
+   "summary": "• **【核心要點】**：Qualcomm 宣布裁減約 5% 員工，原因是智慧型手機晶片銷售下滑。這是公司針對核心手機業務轉弱所做的人力縮編。\n• **【財務影響】**：標題未提及節省金額或重組費用。裁員可能降低人事成本，但也顯示手機晶片這項核心業務的營收承壓，獲利前景需要重新檢視。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdE9RVGZEemRmNEV4XzdidkY0ZksxcG9XU1phb181U1J4SE94SmlIdTlXNUxZU0lUeDlOSWRnNXRwSUlLUmF0cE54OE1kblN2ZHlEOFFmcThsRlg5MVZ4ZHNzTkJ6dW5fUFJoYXZMUTItRlR5U2lBcHNMSFkzcGFfdjFhMHIwSWZ6VVo1V0ZEMW1xOGZF?oc=5"
+  },
   {
    "id": "news-65be01d34baed66c",
    "kind": "news",
