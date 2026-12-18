@@ -1,8 +1,3 @@
-2026-12-11T22:45:31+00:00|||JUNK|||91e8ab82f584e2e6cb16a223ad2c9827|||||||||Opinion | Venezuela's Oil Industry Is Back in Business|||
-2026-12-11T22:45:31+00:00|||JUNK|||6865f9459f7f4b8e902100978c8da887|||||||||Opinion | Enlarging the AI Problem Helps, and So Does AOC|||
-2026-12-11T22:45:31+00:00|||JUNK|||89a618b148dc6c96724f0ea28ce2fb4c|||||||||Opinion | The Permitting Law Upgrades Older Resources|||
-2026-12-11T22:45:31+00:00|||PASS|||39f7d3638777f02f97cb8cfee0f967a4|||3||||||The Senate Is Still Trying to Avoid a Government Shutdown|||參議院仍在設法避免政府關門
-2026-12-11T22:45:31+00:00|||NEWSDUP|||27ba574a182b43bb86f5446596e9f5e8|||4|||LLY|||Eli Lilly's GLP-1 Pill Wins Approval for Type 2 Diabetes|||禮來口服GLP-1藥丸獲准用於第二型糖尿病
 2026-12-11T23:45:37+00:00|||PASS|||7654192c71068f8a7c8c02aa94b75990|||3||||||Wall Street's AI Revival Is Running on Fumes|||華爾街的AI行情後繼無力
 2026-12-11T23:45:37+00:00|||PASS|||eb5bc47875327b5dd100aaa1e9132140|||1-2||||||The WSJ Dollar Index Rises 0.46% This Week to 99.96|||
 2026-12-11T23:45:37+00:00|||PASS|||489529ac31d8be23abe745e5de811bc8|||3||||||Senate Back on Track to Pass Bill Averting Shutdown|||參議院重回軌道，將通過避免政府關門的法案
@@ -802,3 +797,10 @@
 2026-12-18T21:45:37+00:00|||SENT|||36343eca3669aa23c590432506461eba|||4|||NVDA|||U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears|||美股下挫：通膨、輝達與AI融資疑慮齊發
 2026-12-18T21:45:37+00:00|||SENT|||41262d20697e8306268947e6a0e16447|||4||||||How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme|||花旗兩名員工促成銀行捲入10億美元俄羅斯融資案
 2026-12-18T21:45:37+00:00|||SENT|||67dafb628eec1a5ba4a235fe361f03a0|||5||||||Commerce Adds Chip, Cloud Firms to Blacklist After Lutnick Testimony|||商務部將晶片與雲端業者列入黑名單，盧特尼克作證後出手
+2026-12-18T22:45:37+00:00|||JUNK|||02238cb6a32bbb995f93c88aa49474f2|||||||||U.S. Stocks Mixed as Major Indexes Slide for the Week|||
+2026-12-18T22:45:37+00:00|||JUNK|||8a2e6f25c6c0efc03218383245062a64|||||||||Stocks Gain To Close out the Week | Markets P.M. for Dec. 18|||
+2026-12-18T22:45:37+00:00|||DUP|||bade5ee72c6d9bc1fd9ec49a806759e8|||4||||||Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony|||盧特尼克作證後，商務部將晶片與雲端業者列入黑名單
+2026-12-18T22:45:37+00:00|||DUP|||45cd3684f3e97d5de40ab9134d2b98ad|||3||||||Trump Signals He Wants Lisa Cook Out Ahead of White House Panel Findings|||川普在白宮小組結論出爐前暗示希望庫克下台
+2026-12-18T22:45:37+00:00|||PASS|||f67be3f1854beea359e7f9929145cdde|||1-2||||||Trump Foe Thomas Massie Gets His Hollywood Ending in Epstein Vote|||
+2026-12-18T22:45:37+00:00|||PASS|||c03c233d3a9782d42b5971ccb7a28331|||1-2||||||WSJ Dollar Index Rises 0.69% This Week to 100.65|||
+2026-12-18T22:45:37+00:00|||SENT|||6c13fde20125d248eb75e825d3fd43cd|||4||||||President Trump said that he would "like to" fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her|||川普稱「想要」開除聯準會理事庫克，並要求降息
