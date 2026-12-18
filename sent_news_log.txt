@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2026-12-18|||2026-10-21T13:41:10+00:00
-2026-12-04T16:32:26+00:00|||PASS|||2fcb50a9fb1d0f33e07065178619dfc7|||TSLA|||Tesla shares slip as Cybercab remarks and SpaceX merger concerns weigh
-2026-12-04T16:32:56+00:00|||SENT|||4b959e0ffb815cb17f29238112bd5b41|||ASML|||Dutch Reject US Concessions on ASML Export Curbs in Match Act|||荷蘭拒絕美方在 Match Act 中就 ASML 出口管制提出的讓步
-2026-12-04T16:34:05+00:00|||PASS|||c70ba18ba5df28b8735e10b097d64080|||TWLO|||Beat-and-Raise Q2 Financial Results Drive Twilio’s (TWLO) Outperformance
-2026-12-04T16:34:23+00:00|||PASS|||74223edc5a1d0c8c89f1b8eb93044acf|||SPCX|||Tesla shares slip as Cybercab remarks and SpaceX merger concerns weigh
 2026-12-04T17:30:48+00:00|||SENT|||b8453cda1b16731cbfd8822e601c5280|||WULF|||TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is “Backstopped by Google”|||TeraWulf 因 $5 billion Anthropic 債券計畫股價下跌 13%：CFO 稱租約由 Google 擔保
 2026-12-04T17:30:56+00:00|||PASS|||b1e01098997a9a9bed87430dd1de3d6e|||MU|||Micron DRAM lawsuit December 17 stock outlook
 2026-12-04T17:31:57+00:00|||PASS|||379318749fcac8aed64b8a20a36ac09e|||AMZN|||Amazon retail division sees job cuts, again
@@ -1460,3 +1456,10 @@
 2026-12-18T15:33:38+00:00|||PASS|||8c35da5975ed7ed65114bfbba53101c7|||PANW|||Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks
 2026-12-18T15:53:45+00:00|||PASS|||da2599ba1d3b7af0f485e682f6f52d38|||WULF|||TeraWulf Jumps 9% After Anthropic Agreed to Help Pay the Interest on Its $5.3 Billion Data Center Bond. Here’s Why That Matters
 2026-12-18T15:54:32+00:00|||PASS|||0f2e70e9e08b460b8efbbe44a9d15902|||TSM|||TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?
+2026-12-18T16:31:18+00:00|||PASS|||aa8a168a628e42428f73ab731eeb9555|||GEV|||GE Vernova, GE Aerospace, and GE HealthCare: One Spinoff Left the Others Behind
+2026-12-18T16:31:51+00:00|||PASS|||662edcd63a32dbeca3836c3c442a0a3f|||AMD|||AMD: A $300 Billion AI Reckoning Is Coming (NASDAQ:AMD)
+2026-12-18T16:32:03+00:00|||PASS|||e10872acedf934f26f765d13fc87d1bf|||SKHY|||SK hynix Q3 Earnings Surge as AI Memory Demand Exceeds Supply Ahead
+2026-12-18T16:33:44+00:00|||PASS|||f8e7620ac0e8372cda6083aafd6f746e|||SPCX|||Family Sues xAI, SpaceX, Elon Musk, and Jimmy Ba in Texas Federal Court After Grok Allegedly Fueled Gambling Debt and Supplied Suicide Instructions
+2026-12-18T16:33:46+00:00|||PASS|||e4df7aeb290e57540db72931e6df3625|||SPCX|||SpaceX Stock Gift: Musk's $20 Billion Christmas Giveaway - SpaceX (NASDAQ:SPCX)
+2026-12-18T16:34:06+00:00|||PASS|||8af4f593811cc5fc386e20cfc3ff7b41|||ETN|||Dana Holding stock initiated at Outperform by Oppenheimer ahead of Eaton Mobility merger
+2026-12-18T16:34:45+00:00|||PASS|||4724890318d87eff84d2f2c82fe15702|||UNH|||Mother Of Slain UnitedHealthcare CEO Brian Thompson Recalls Final Text, Learning Of His Death
