@@ -813,3 +813,5 @@
 2026-12-18T00:45:35+00:00|||PASS|||247ce2d3b68f18fc393b967b3ed1d356|||1-2||||||They Promised to Get a Million Migrants to Self-Deport. It Was a $1.4 Billion Bust.|||
 2026-12-18T00:45:35+00:00|||PASS|||c8cc8a0a4b80e3272d4eeb9ca31bab9b|||1-2||||||Rep. Ilhan Omar's Husband Explains Overstated Wealth in Ethics Probe Interview|||
 2026-12-18T00:45:35+00:00|||SENT|||d110d182607ac99e6deb042449a69b9a|||4||||||Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors|||銀行遭疑似來自中國與國家級駭客的AI驅動網路攻擊
+2026-12-18T00:59:30+00:00|||PASS|||981c38546aa98727f9534467f46c7ed5|||1-2||||||Designer Behind Trump's Washington Golf Course Renovation Cuts Ties With Project|||
+2026-12-18T00:59:30+00:00|||PASS|||7faf50ff3af5c55d4064e31738783398|||3||||||ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project|||埃克森美孚與夥伴對138.5億美元巴布亞液化天然氣專案做出最終投資決定
