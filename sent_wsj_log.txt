@@ -1,14 +1,3 @@
-2026-12-11T18:45:43+00:00|||JUNK|||1c8f2a3999f688219e43daf8cb2995f3|||||||||Treasury Yields Fall With Oil Prices|||
-2026-12-11T18:45:43+00:00|||JUNK|||51a26a10f6ef43031d33b29fcbaf39a6|||||||||Readers Clash Over the Use of AI in Literature|||
-2026-12-11T18:45:43+00:00|||JUNK|||5b06543f02c153aa95566e18b5acf5d7|||||||||Opinion | The Economics of Moral Outrage|||
-2026-12-11T18:45:43+00:00|||DUP|||839aa098afa71527d843326904ee0504|||4|||NVDA|||Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill|||輝達證詞互相矛盾，國會聽證第二天重點整理
-2026-12-11T18:45:43+00:00|||PASS|||fa09347a0e2d51b5d45c628c1d245081|||1-2||||||Warren Buffett's Words of Investing Wisdom|||
-2026-12-11T18:45:43+00:00|||PASS|||6b78084819257419d95037a49d667362|||3||||||Stellantis Scraps Sale of Canada Plant After Striking Deal With Government|||Stellantis 取消加拿大工廠出售，與政府達成約 3.3 億美元協議
-2026-12-11T18:45:43+00:00|||PASS|||46261ea3ce9b3006455c70da5450fc4d|||1-2||||||Men Want Eight-Pack Abs. But Are They Even Attainable?|||
-2026-12-11T18:45:43+00:00|||PASS|||844fb2acfc9ac15da75e2eb40f3d9791|||1-2||||||Lisa Cook's Lawyer Says Upcoming White House Hearing Could be an 'Ambush'|||
-2026-12-11T18:45:43+00:00|||PASS|||9903aa1819d7ebaa05e080551df33d86|||3||||||Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown|||伊坎企業債權人分裂成兩派，大額債務到期在即
-2026-12-11T18:45:43+00:00|||SENT|||a49dee4e183d4a4a4bdc0e16a0f107ba|||4|||META|||The Meta Executive Who Has to Make Zuckerberg's Huge AI Bets Add Up|||Meta 財務長要讓祖克柏的鉅額 AI 押注算得過來
-2026-12-11T18:45:43+00:00|||SENT|||c147d58a2f854fbcfc0d9420e7bd3279|||5||||||Trump Announces Ukraine Ceasefire Over Russia's Christmas After Putin Call|||川普宣布俄烏在俄羅斯聖誕節期間停火，並同意交換戰俘
 2026-12-11T19:45:30+00:00|||PASS|||897dd3319fa2916dace03e417d837549|||1-2||||||Eurozone Retail Sales Rise Despite Cost-of-Living Concerns|||
 2026-12-11T19:45:30+00:00|||PASS|||9810c4fb18170daa5387299736b6c1f7|||1-2||||||Comex Gold Ends the Week 0.95% Lower at $3720.60|||
 2026-12-11T19:45:30+00:00|||PASS|||c07af4085698b9ccfb2b586b68070b7d|||3||||||Senate Hits Speed Bump in Passing Funding Bill to Avert Shutdown|||參議院通過撥款法案遇阻，政府停擺風險升溫
@@ -807,3 +796,9 @@
 2026-12-18T17:45:36+00:00|||PASS|||b514d069f503a36584892c1ce5b1f17c|||1-2||||||Exoskeletons and Sock Robots to Aid Japan's 100,000 Centenarians|||
 2026-12-18T17:45:36+00:00|||PASS|||5b313a80351397cd07aeecdd876d2461|||3||||||German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.'s Melrose|||德國航空引擎供應商MTU Aero評估收購英國Melrose
 2026-12-18T17:45:36+00:00|||PASS|||951c26540d1949d4bc5eaf2d780adaef|||1-2||||||Five Native American Tribal Nations, Kalshi Launch Prediction-Markets Platform|||
+2026-12-18T18:45:35+00:00|||PASS|||31d323b6b7afc7911abd32a74993a004|||1-2||||||Trump's Cabinet Keeps Contradicting Him on Russia and Putin|||
+2026-12-18T18:45:35+00:00|||PASS|||3f5000927039a6cd9df1603c8ae1e5be|||3||||||U.S. Growth Forecast Looks Rosier, CBO Says|||國會預算辦公室：美國經濟成長預測轉趨樂觀
+2026-12-18T18:45:35+00:00|||DUP|||544c2a90e19ff727bba6cbe46140e00e|||3||||||The Congressional Budget Office boosted its previous U.S. economic forecasts|||國會預算辦公室上調美國經濟預測
+2026-12-18T18:45:35+00:00|||DUP|||58dff979754459e9333f4a2ffe19d293|||4||||||Lutnick Reveals an Uncomfortable Truth: China Holds Strong Hand in Chip Fight|||盧特尼克坦言：中國在晶片出口管制戰中手握強牌
+2026-12-18T18:45:35+00:00|||PASS|||6d49c12d22007ae6e4cfd71b355a12c7|||3||||||Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime|||杜拜戰時急尋聖誕樹與火雞，伊朗加劇攻擊荷莫茲海峽
+2026-12-18T18:45:35+00:00|||PASS|||c73e94fe766981221e89ab96d9e09f72|||3|||AMZN|||Amazon Picks Startup Zipline for Drone Delivery|||亞馬遜選定新創公司 Zipline 負責無人機配送
