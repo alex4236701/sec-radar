@@ -1,8 +1,3 @@
-2026-12-11T07:45:32+00:00|||JUNK|||f8c994402e1155f74d449fe80bfbe578|||||||||Oil Futures Settles Mixed as Market Considers OPEC+ Decision|||
-2026-12-11T07:45:32+00:00|||PASS|||69f78242615e23987da948408b7957f0|||1-2||||||Fundamentals in Driving Seat for Dollar|||
-2026-12-11T07:45:32+00:00|||PASS|||6cdaceb4572c0351e37544d69d4beac5|||3||||||Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid|||雷奧納多董事會批准可能將Avio持股增至29.9%，同時競逐Iceye
-2026-12-11T07:45:32+00:00|||PASS|||cb61ff6f53e4070d82f30dc200293076|||1-2||||||Long-Dated U.S. Treasury Yields Hit Two-Week Low|||
-2026-12-11T07:45:32+00:00|||PASS|||fc44dd3d9c15b9d207354f76e6a1ed46|||3||||||U.K. Economy Stalled in October|||英國經濟10月陷入停滯
 2026-12-11T08:45:30+00:00|||PASS|||ed3aee16d801eea6e765caeb490523da|||1-2||||||How Well Did You Follow the Stock Market This Year? Take Our Quiz|||
 2026-12-11T08:45:30+00:00|||PASS|||4fa5fbdaaca9959bdf2ab548835fa892|||1-2||||||Sterling Little Moved by U.K. GDP Data|||
 2026-12-11T08:45:30+00:00|||PASS|||46c5b739a93a898f90bbfa1eb2020b86|||1-2||||||Relief in 10-Year French-German Yield Spread Likely Short-Lived|||
@@ -812,3 +807,7 @@
 2026-12-18T04:45:59+00:00|||PASS|||c775a69ff376d9812d7feadabf166256|||3||||||Natalie Harp Returns to Center Stage in Trump's Fed Drama|||娜塔莉·哈普重回川普聯準會風波的核心舞台
 2026-12-18T05:45:32+00:00|||JUNK|||9ba31a134ff7c1c13c943bc38c12c75c|||||||||Yen's Gains Vs. Dollar After BOJ Decision Seem to Lack Conviction|||
 2026-12-18T05:45:32+00:00|||JUNK|||7746335c00655c837ae8ec7e4bce95cb|||||||||Asian Stocks Higher on Renewed Tech Optimism|||
+2026-12-18T07:45:37+00:00|||JUNK|||77dc5c6e6f933ae723e2193b33dc3552|||||||||Dollar's Recent Strong Rally Pauses|||
+2026-12-18T07:45:37+00:00|||PASS|||976f57cb06fc94de6900bdd1c089d6eb|||3||||||German Consumer Confidence Falls to Eight-Month Low on High Prices|||德國消費者信心意外降至八個月低點，高物價持續擠壓家庭支出
+2026-12-18T07:45:37+00:00|||PASS|||d1dca212ff788ed53c383f0fd1eed698|||1-2||||||U.K. Consumer Confidence Stalls Amid Holiday Season|||
+2026-12-18T07:45:37+00:00|||PASS|||ba73f01082a0d9c536e100cb8ceaddb8|||1-2||||||Singapore Stocks' Recent Correction Likely Offers Buying Opportunity|||
