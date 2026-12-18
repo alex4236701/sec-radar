@@ -2,6 +2,36 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+   "kind": "sec",
+   "source_name": "SEC 10-Q",
+   "summary": "",
+   "tag": "Form 10-Q 例行申報",
+   "ticker": "MU",
+   "tier": "digest",
+   "time": "2026-12-18 19:05",
+   "title_en": "",
+   "title_zh": "10-Q 季報",
+   "ts": "2026-12-18T19:05:31+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/723125/000110465926138624/tm2632039-1_s3asr.htm",
+   "kind": "sec",
+   "source_name": "SEC S-3ASR",
+   "summary": "",
+   "tag": "Form S-3ASR 例行申報",
+   "ticker": "MU",
+   "tier": "digest",
+   "time": "2026-12-18 19:05",
+   "title_en": "",
+   "title_zh": "S-3ASR 大型公司例行貨架登記（自動生效，真正發行時另有 424B 申報）",
+   "ts": "2026-12-18T19:05:31+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926138624/tm2632039-1_s3asr.htm"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1868275/000195824426000815/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -4892,5 +4922,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-18T07:06:14+08:00"
+ "updated_at": "2026-12-18T19:05:31+08:00"
 }
