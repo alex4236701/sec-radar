@@ -1,11 +1,3 @@
-2026-12-11T15:45:31+00:00|||JUNK|||9fb1482f7da2e0ac6e8fc0c0c84e46f4|||||||||Oil Drops as Investors Pull Back on Risk Premium|||
-2026-12-11T15:45:31+00:00|||JUNK|||685ac822bad7718ace8a2a4f04db1529|||||||||The Rigged Fights at the Center of the UFC Fixing Scandal|||
-2026-12-11T15:45:31+00:00|||JUNK|||2271efa6c5f6361aaa5e152a65b98db9|||||||||Sterling Could Fall if BOE Refrains From Rate Hike|||
-2026-12-11T15:45:31+00:00|||PASS|||2979c14c88fb4ae710f591f29492644b|||1-2||||||WSJ Dollar Index Rises 2.01% This Month to 99.03|||
-2026-12-11T15:45:31+00:00|||DUP|||0f78298d047c79155befadc652db8307|||4|||NVDA|||Capitol Hill Now Has Trump Administration in Its Sights Over Nvidia|||國會山莊矛頭轉向川普政府，追查輝達晶片銷售
-2026-12-11T15:45:31+00:00|||PASS|||3856f1f9a98cefe6e642e58fd1775fb7|||3||||||Ukrainian Commander Among Four Killed by Car Bomb in Kyiv|||烏克蘭指揮官在基輔遭汽車炸彈炸死，共四人死亡
-2026-12-11T15:45:31+00:00|||PASS|||7981bdab0d9b18d619ac4e8921bdb174|||3||||||Natural Gas Pushes Over $4/mmBtu Ahead of January|||天然氣價格突破每百萬英熱單位 4 美元，市場看好一月寒流
-2026-12-11T15:45:31+00:00|||PASS|||5a32c5f885bf20f642c5f55928fe31c3|||1-2||||||Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil|||
 2026-12-11T16:45:40+00:00|||JUNK|||968165eac6dcbecd8362dc45965616cc|||||||||Stock Market Today: Stocks Rise After Thursday's Freakout|||
 2026-12-11T16:45:40+00:00|||JUNK|||aea16fe4396ecc6316a02c49f9d750a3|||||||||The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears | The 10-Point for Dec. 11|||
 2026-12-11T16:45:40+00:00|||JUNK|||06cef7438a956f67620846f3ff4e80cf|||||||||Nvidia Chip-Smuggling Case Widens as U.S. Charges Chinese Executive | What's News for Dec. 8|||
@@ -803,3 +795,14 @@
 2026-12-18T14:45:41+00:00|||JUNK|||20960f25300c8ef547b28593356c0259|||||||||Stock Market Today: Micron Guidance Disappoints, Denting Tech Momentum|||
 2026-12-18T14:45:41+00:00|||PASS|||c07191542b95a014994d75c46855a66d|||3||||||Canada Retail Sales Ease Again After 1% Drop in October|||加拿大零售銷售在10月下滑1%後再度疲軟
 2026-12-18T14:45:41+00:00|||PASS|||6cdaceb4572c0351e37544d69d4beac5|||3||||||Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid|||利奧納多董事會批准可能增持Avio持股，同時Iceye收購要約持續
+2026-12-18T15:45:38+00:00|||JUNK|||d76095d2ea9c6ed29d7cb9d3e7da883c|||||||||Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide|||
+2026-12-18T15:45:38+00:00|||JUNK|||526aeb489bf7eea8b44bff492589d55e|||||||||National Security|||
+2026-12-18T15:45:38+00:00|||JUNK|||0fd9d86161c893c3e0007e680baf64fd|||||||||Crude Oil Settles Lower Following EIA Report|||
+2026-12-18T15:45:38+00:00|||PASS|||4a57d3b83774b631e7c025b0c9966a77|||1-2||||||How Culver's CEO Julie Fussner Made the Leap From Marketing Chief to Top Boss|||
+2026-12-18T15:45:38+00:00|||PASS|||b114e2565cd8b4178c1b37ff2d6c651c|||1-2||||||Dan Carney, Pizza Hut Co-Founder Who Pioneered Fast-Food Franchising, Dies at 95|||
+2026-12-18T15:45:38+00:00|||PASS|||134383ccd20dcc43b953f62b4de62e2c|||3||||||Carnival Sales Rise on Cruise Demand|||嘉年華第四財季營收成長，看好明年訂房需求強勁
+2026-12-18T15:45:38+00:00|||PASS|||888bc5fc50adba254582347f813ec834|||3||||||Euro Could Stay Weak vs. Dollar in 2027|||丹斯克銀行：歐元2027年可能持續對美元偏弱
+2026-12-18T15:45:38+00:00|||PASS|||779eafa522afff2d4f3262a618894d51|||3||||||U.S. Consumer Mood Recovering From Tough 2026|||美國消費者信心12月回升，優於先前預期
+2026-12-18T15:45:38+00:00|||SENT|||0f05a48a8a2d8008307217adf503dada|||4||||||Treasury Yield Curve Flashes Recession Warning|||美債殖利率曲線發出衰退警訊
+2026-12-18T15:45:38+00:00|||SENT|||ff90371bb81e89543f8972d2e7458021|||4|||NVDA|||Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges|||輝達將黃仁勳薪酬降至1美元，並揭露新的法律挑戰
+2026-12-18T15:45:38+00:00|||SENT|||92d633063fa30c848b767f69ccc528e3|||4||||||Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply|||力拓斥資29億美元強化美國銅供應
