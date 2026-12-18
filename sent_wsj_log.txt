@@ -1,10 +1,3 @@
-2026-12-11T14:45:31+00:00|||JUNK|||d03385f19fdf74d14bd4270b601b3f47|||||||||Stock Market Today: Stocks Stabilize After Thursday's Freakout|||
-2026-12-11T14:45:31+00:00|||PASS|||da50970b011931265a1e5cc5a5d0a3cc|||1-2||||||A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme|||
-2026-12-11T14:45:31+00:00|||PASS|||a1b690d72e77b2a33b9fb25efa1b1484|||3|||IBM|||Booz Allen Is Building a Coding Agent You Can Talk To|||博斯艾倫正在打造可用對話操作的程式開發AI代理
-2026-12-11T14:45:31+00:00|||PASS|||367364f9a32886fc9c964bb59f404491|||1-2||||||See the Drone 'Hellscape' That Taiwan Hopes Will Stop China|||
-2026-12-11T14:45:31+00:00|||PASS|||b3a15823a62036fbd246d9a417959ce5|||3||||||Everyday Creators Are Getting Paid to Link Household Brands to Serious Health Risks|||勃肯鞋計畫解決爆款波士頓厚底鞋的庫存過剩問題
-2026-12-11T14:45:31+00:00|||SENT|||0d2aa0d88048417043077c0f972465a4|||4||||||Volkswagen to Decide on New Audi Plant in U.S. Before Christmas|||福斯汽車將在聖誕節前決定是否在美國興建Audi新廠
-2026-12-11T14:45:31+00:00|||SENT|||f43018c8a0f2bd166d39ef12d94c3c05|||4||||||Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus|||下週外匯與債市焦點：英國、歐洲、日本央行密集宣布利率決策
 2026-12-11T15:45:31+00:00|||JUNK|||9fb1482f7da2e0ac6e8fc0c0c84e46f4|||||||||Oil Drops as Investors Pull Back on Risk Premium|||
 2026-12-11T15:45:31+00:00|||JUNK|||685ac822bad7718ace8a2a4f04db1529|||||||||The Rigged Fights at the Center of the UFC Fixing Scandal|||
 2026-12-11T15:45:31+00:00|||JUNK|||2271efa6c5f6361aaa5e152a65b98db9|||||||||Sterling Could Fall if BOE Refrains From Rate Hike|||
@@ -807,3 +800,6 @@
 2026-12-18T14:23:27+00:00|||PASS|||259ec38cd62c988953dc91bf21d3fc0a|||1-2||||||Up, Down, Up! Don't Let This Manic Stock Market Drive You Crazy|||
 2026-12-18T14:23:27+00:00|||PASS|||e94d052b856cd5b3eb3a6ccd7de536c3|||3||||||Sterling Lifted by Prospect of February BOE Rate Hike|||市場預期英國央行2月升息，英鎊走升
 2026-12-18T14:23:27+00:00|||SENT|||1b366d703da0ccaebd5f0d6db645ec78|||4||||||Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough|||中國研究員宣稱AI有突破，引發加密演算法被破解的擔憂
+2026-12-18T14:45:41+00:00|||JUNK|||20960f25300c8ef547b28593356c0259|||||||||Stock Market Today: Micron Guidance Disappoints, Denting Tech Momentum|||
+2026-12-18T14:45:41+00:00|||PASS|||c07191542b95a014994d75c46855a66d|||3||||||Canada Retail Sales Ease Again After 1% Drop in October|||加拿大零售銷售在10月下滑1%後再度疲軟
+2026-12-18T14:45:41+00:00|||PASS|||6cdaceb4572c0351e37544d69d4beac5|||3||||||Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid|||利奧納多董事會批准可能增持Avio持股，同時Iceye收購要約持續
