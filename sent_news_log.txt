@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-18|||2026-10-21T13:41:10+00:00
-2026-12-04T15:31:44+00:00|||PASS|||e4844108b171617a89c3ad65f3c876d8|||OUST|||Pope approves ouster of 2 Eastern Rite patriarchs under new rule to remove problematic leaders - The Register-Herald
-2026-12-04T15:32:05+00:00|||PASS|||28710a216980c8267417b23ac86d707c|||CAT|||Caterpillar shares have been cut in half. Jefferies says buy the dip
-2026-12-04T15:32:18+00:00|||SENT|||8d62991c104515155fa6d7c10025f433|||TSLA|||Tesla gets partial China approval for Assisted Driving but not unsupervised FSD|||Tesla 獲中國部分輔助駕駛核准，但無人監督 FSD 未獲准
-2026-12-04T15:32:20+00:00|||PASS|||94e1b9d8e71f9e72f74e4f9e65235446|||TSLA|||Tesla shareholders are still waiting for answers about a SpaceX merger
-2026-12-04T15:32:21+00:00|||PASS|||9271478e6351648d3195d203608d30e7|||TSLA|||ARK Invest's Tasha Keeney sees strong case for a Tesla and SpaceX merger
-2026-12-04T15:34:00+00:00|||PASS|||92bcf7f447ded8d1840996b0018c9b6c|||SPCX|||Tesla shareholders are still waiting for answers about a SpaceX merger
 2026-12-04T16:32:26+00:00|||PASS|||2fcb50a9fb1d0f33e07065178619dfc7|||TSLA|||Tesla shares slip as Cybercab remarks and SpaceX merger concerns weigh
 2026-12-04T16:32:56+00:00|||SENT|||4b959e0ffb815cb17f29238112bd5b41|||ASML|||Dutch Reject US Concessions on ASML Export Curbs in Match Act|||荷蘭拒絕美方在 Match Act 中就 ASML 出口管制提出的讓步
 2026-12-04T16:34:05+00:00|||PASS|||c70ba18ba5df28b8735e10b097d64080|||TWLO|||Beat-and-Raise Q2 Financial Results Drive Twilio’s (TWLO) Outperformance
@@ -1459,3 +1453,8 @@
 2026-12-18T14:33:04+00:00|||PASS|||afa6c8c9124610ef6e365a74a271ebca|||ALAB|||What Would A Short Seller Say About Astera Labs Stock?
 2026-12-18T14:34:11+00:00|||PASS|||a85305d0afd55bced4c3c20c004541cd|||SPCX|||SpaceX’s $400 Billion Debt Mountain Would Rival GE at Its Peak
 2026-12-18T14:35:17+00:00|||PASS|||2607b5938e0f612317db2d864f376d52|||SHOP|||LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment
+2026-12-18T15:30:52+00:00|||PASS|||72c42b20c2fc63d7c59fbf531b95a359|||WULF|||‘In This Stressed Market, We’d Defend $7.50,’ Says Freedom Capital’s Paul Meeks. TeraWulf Has Tumbled 14% in a Month as It Lands a $5.25 Billion Bond Deal
+2026-12-18T15:30:58+00:00|||PASS|||de1c98a0d47431ec81790bcd25a3f472|||GOOGL|||In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft
+2026-12-18T15:32:31+00:00|||PASS|||6c07cafecf9ae970065bf9787aa6bd28|||TSM|||Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments
+2026-12-18T15:33:34+00:00|||PASS|||d2db445bc50e5ca68e537e1bd3fd33b4|||IBM|||Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)
+2026-12-18T15:33:38+00:00|||PASS|||8c35da5975ed7ed65114bfbba53101c7|||PANW|||Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks
