@@ -1771,3 +1771,12 @@
 0000912093-26-000128|||2026-12-18|||SKIP|||VIAV|||4
 0001959173-26-008912|||2026-12-18|||DIGEST|||KEYS|||144 Form 144 內部人預告賣股：YOON SUNG（高階主管），1,000 股（佔總股數 0.001%），約 $333,000|||https://www.sec.gov/Archives/edgar/data/1601046/000195917326008912/xsl144X01/primary_doc.xml
 0000912093-26-000130|||2026-12-18|||SKIP|||VIAV|||4
+0001965301-26-000203|||2026-12-18|||DIGEST|||MRVL|||144 Form 144 內部人預告賣股：Durn Daniel（高階主管），1,525 股（佔總股數 0.000%），約 $264,824|||https://www.sec.gov/Archives/edgar/data/1835632/000196530126000203/xsl144X01/primary_doc.xml
+0000904454-26-000659|||2026-12-18|||SKIP|||TER|||4
+0001628280-26-080372|||2026-12-18|||SKIP|||CRDO|||4
+0001628280-26-080374|||2026-12-18|||SKIP|||SMTC|||4
+0001921094-26-001348|||2026-12-18|||DIGEST|||AKAM|||144 Form 144 內部人預告賣股：Blumofe Robert（高階主管），4,000 股（佔總股數 0.003%），約 $472,000，依 03/13/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1086222/000192109426001348/xsl144X01/primary_doc.xml
+0001950047-26-012469|||2026-12-18|||DIGEST|||VIAV|||144 Form 144 內部人預告賣股：PAUL A MCNAB（高階主管），2,844 股（佔總股數 0.001%），約 $104,062|||https://www.sec.gov/Archives/edgar/data/912093/000195004726012469/xsl144X01/primary_doc.xml
+0002093214-26-000011|||2026-12-18|||DIGEST|||SHOP|||144 Form 144 內部人預告賣股：Jean Niehaus（高階主管），1,538 股（佔總股數 0.000%），約 $248,049|||https://www.sec.gov/Archives/edgar/data/1594805/000209321426000011/xsl144X01/primary_doc.xml
+0001962732-26-000005|||2026-12-18|||DIGEST|||SHOP|||144 Form 144 內部人預告賣股：Jeff Hoffmeister（高階主管），5,639 股（佔總股數 0.000%），約 $909,458|||https://www.sec.gov/Archives/edgar/data/1594805/000196273226000005/xsl144X01/primary_doc.xml
+0001962731-26-000008|||2026-12-18|||DIGEST|||SHOP|||144 Form 144 內部人預告賣股：Jessica Hertz（高階主管），19,030 股（佔總股數 0.002%），約 $3.07M，依 12/14/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1594805/000196273126000008/xsl144X01/primary_doc.xml

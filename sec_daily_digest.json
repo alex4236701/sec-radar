@@ -22,5 +22,53 @@
   "text": "Form 144 內部人預告賣股：YOON SUNG（高階主管），1,000 股（佔總股數 0.001%），約 $333,000",
   "ticker": "KEYS",
   "url": "https://www.sec.gov/Archives/edgar/data/1601046/000195917326008912/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Durn Daniel（高階主管），1,525 股（佔總股數 0.000%），約 $264,824",
+  "ticker": "MRVL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000196530126000203/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Blumofe Robert（高階主管），4,000 股（佔總股數 0.003%），約 $472,000，依 03/13/2026 採用的 10b5-1 售股計畫",
+  "ticker": "AKAM",
+  "url": "https://www.sec.gov/Archives/edgar/data/1086222/000192109426001348/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：PAUL A MCNAB（高階主管），2,844 股（佔總股數 0.001%），約 $104,062",
+  "ticker": "VIAV",
+  "url": "https://www.sec.gov/Archives/edgar/data/912093/000195004726012469/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Jean Niehaus（高階主管），1,538 股（佔總股數 0.000%），約 $248,049",
+  "ticker": "SHOP",
+  "url": "https://www.sec.gov/Archives/edgar/data/1594805/000209321426000011/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Jeff Hoffmeister（高階主管），5,639 股（佔總股數 0.000%），約 $909,458",
+  "ticker": "SHOP",
+  "url": "https://www.sec.gov/Archives/edgar/data/1594805/000196273226000005/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Jessica Hertz（高階主管），19,030 股（佔總股數 0.002%），約 $3.07M，依 12/14/2026 採用的 10b5-1 售股計畫",
+  "ticker": "SHOP",
+  "url": "https://www.sec.gov/Archives/edgar/data/1594805/000196273126000008/xsl144X01/primary_doc.xml"
  }
 ]
