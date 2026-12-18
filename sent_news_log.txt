@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-18|||2026-10-21T13:41:10+00:00
-2026-12-04T12:30:51+00:00|||PASS|||23b3b64ce84f30ef97d6ad86a83f79fb|||TTMI|||TTM Technologies launches 21 new RF surface-mount components By Investing.com
-2026-12-04T12:33:13+00:00|||PASS|||a38ef091bd13631cf4b4d4c79f944586|||NBIS|||Nebius: Deep Dive After Q3 Results And Why I'm Back In The Stock (Rating Upgrade)
 2026-12-04T13:30:39+00:00|||PASS|||60e1ea9e617ed10174842a7e650c5ee1|||WULF|||TeraWulf's $27 Billion AI Bet Has A Capital Recycling Problem
 2026-12-04T13:30:54+00:00|||PASS|||f4e978bf28fed3358283b119ea0371bc|||VSH|||Vishay Intertechnology SiEH4800EW 80 V MOSFET Wins 2026 EE
 2026-12-04T13:30:59+00:00|||PASS|||fec3e16023c1dee03e7cba100424eb54|||AVGO|||Is Broadcom's Cash Keeping Up With Record Sales?
@@ -1454,3 +1452,5 @@
 2026-12-18T11:32:32+00:00|||PASS|||ad993ec94d2e5b91947bcbf16bc884a9|||QCOM|||Qualcomm Confirms Global Job Cuts
 2026-12-18T11:32:34+00:00|||PASS|||c2de31598502594edc88819ead34d110|||QCOM|||Qualcomm confirms job cuts amid smartphone chip slump By Reuters
 2026-12-18T11:34:58+00:00|||PASS|||4036262cb639f2ba8ae5c68921fcb2ae|||CRCL|||Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals
+2026-12-18T12:30:55+00:00|||PASS|||33dc71cac28f4e5b042797051b6bb17d|||MU|||David Katz on Nike's turnaround, Micron earnings and buying the tech dip
+2026-12-18T12:31:40+00:00|||PASS|||13676573b7a803362731d3c962188238|||NVDA|||US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say
