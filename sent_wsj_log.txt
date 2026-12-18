@@ -1,8 +1,3 @@
-2026-12-11T03:45:28+00:00|||PASS|||f6594636515ee840a80b60098be2e2de|||1-2||||||Kim Jong Un's Deeply Held State Secret: A Potential Male Heir|||
-2026-12-11T03:45:28+00:00|||PASS|||2a5c7381b6fbe151c8a2b871d87ca5d3|||3||||||Australian Government's Budget Cuts Won't Help RBA|||澳洲政府削減預算恐難助澳洲央行抗通膨
-2026-12-11T03:45:28+00:00|||PASS|||2a0e126f8205b94d0c50460b90794cbc|||1-2||||||China's War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them|||
-2026-12-11T03:45:28+00:00|||PASS|||c0cf4dad2c7d6666224e08b659710796|||1-2||||||See the Overhaul Coming to Your Kid's Lunch Tray Under Trump's New Plan|||
-2026-12-11T03:45:28+00:00|||PASS|||c5317dc10eaa11f116f218e8cbcfb544|||3||||||Asian Currencies Weaken as U.S. CPI Data Firms Rate-Hike Bets|||美國CPI數據強化升息預期，亞洲貨幣走弱
 2026-12-11T05:45:31+00:00|||JUNK|||118f7598f4da780c10bedeb1097d5250|||||||||U.S. Stocks Mixed After Nvidia CEO's Senate Testimony|||
 2026-12-11T05:45:31+00:00|||PASS|||cbf260843e5c440b292c90e3f770ac12|||1-2||||||JGB Yields Drop, Though Early 2027 Uptrend Expected|||
 2026-12-11T05:45:31+00:00|||SENT|||e725674d2e18e65ccecdf0291b12a167|||4||||||Trump Calls China's Xi Jinping as Friction Emerges Ahead of Meeting Week|||川普致電中國國家主席習近平，會晤週前雙方摩擦浮現
@@ -817,3 +812,4 @@
 2026-12-18T02:45:35+00:00|||SENT|||604d1125d12ce7aa340420163a4b96d4|||4||||||Fed Attempts to Slow Inflation Without Upsetting the Job Market|||聯準會試圖在不衝擊就業市場下壓低通膨
 2026-12-18T02:45:35+00:00|||SENT|||d1a97575c2f7070e6360d7cb74fcb0d6|||5||||||White House Blame Game Shows China's Strong Hand in Chip Export Fight|||白宮互相究責，凸顯中國在晶片出口管制角力中占上風
 2026-12-18T02:45:35+00:00|||SENT|||a81f7b7b5ebbfd8e3c00d09875144787|||4||||||John Williams holds one of the Fed's most powerful posts. His departure next year would give Chairman Kevin Warsh an opportunity to influence the choice of his successor a year sooner than expected.|||威廉斯明年離任，華許可提前影響紐約聯銀接班人選
+2026-12-18T03:45:33+00:00|||PASS|||1c23d0ca235ff233cebf27e94cc5fba4|||3||||||Asia's Tech-Related Currencies to Benefit From AI-Led U.S. Equity Rebound|||三菱日聯：亞洲科技相關貨幣有望受惠於AI帶動的美股反彈
