@@ -1,13 +1,4 @@
 @@HEARTBEAT|||2026-12-18|||2026-10-21T13:41:10+00:00
-2026-12-04T04:30:51+00:00|||PASS|||d2ccdea16d80039b4e88a218e2d358dc|||UMAC|||Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%
-2026-12-04T04:32:03+00:00|||PASS|||cbe1e964edc741a2520b134ea40ae86d|||MSFT|||Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG
-2026-12-04T04:32:09+00:00|||PASS|||8877d5ed87634d9b79d934fb20c1460b|||TSLA|||SpaceX Investors Could Lose Big in Elon Musk’s Tesla Merger, Warns Analyst: ‘They Have No Say’
-2026-12-04T04:32:10+00:00|||PASS|||c441afa16676a41fba270c02b34c7c2f|||TSLA|||Tesla-SpaceX merger hinges on substantial premium for Tesla shareholders: CLSA
-2026-12-04T04:32:18+00:00|||PASS|||318052fbea1bf1370cc7b01224ac5c63|||INTC|||Intel Expected To Debut The Entire Core Ultra Series 4 With 6-28 Cores SKUs On The Same Day, With BFC Variants Coming To Retail First
-2026-12-04T04:32:35+00:00|||PASS|||d8bc013432a8d3f4b697b1490769d7c6|||SKHY|||AWS in talks with Samsung, SK Hynix for next-gen HBM
-2026-12-04T04:34:03+00:00|||PASS|||6fe17c82755f80c13bfa57f49a27acc5|||SPCX|||SpaceX Investors Could Lose Big in Elon Musk’s Tesla Merger, Warns Analyst: ‘They Have No Say’
-2026-12-04T04:34:04+00:00|||PASS|||ae3d90c1a418ea3a31f88ddc37dad748|||SPCX|||Tesla-SpaceX merger hinges on substantial premium for Tesla shareholders: CLSA
-2026-12-04T04:34:05+00:00|||PASS|||323041d0ffa3aacc04f7c3013fe16ea7|||SPCX|||Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds ‘It’s All Paper Anyways’
 2026-12-04T05:32:00+00:00|||PASS|||f689688a2b0c40fa00e7e78fb9ea3e63|||TSLA|||Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds ‘It’s All Paper Anyways’
 2026-12-04T06:31:25+00:00|||PASS|||a377d3d1e13f52b6863f330371e15495|||TSLA|||Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns
 2026-12-04T06:31:37+00:00|||SENT|||cfad76adc7cfa4e5d2ca6c946ae731e7|||TSM|||TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment|||TSMC 將熊本廠升級至 3nm，投資 US$17 billion
@@ -1462,3 +1453,8 @@
 2026-12-18T02:33:27+00:00|||PASS|||988fc3f128938e11b6d79b3a09e80d15|||ORCL|||OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line
 2026-12-18T03:31:42+00:00|||PASS|||d7c0c4a27495b3c650a4b7eef82846e6|||WOLF|||Wolfspeed (WOLF) Scores Big as Partner Launches $25 Billion Program
 2026-12-18T03:33:22+00:00|||PASS|||1dc93b469f5356595a9e026db2f1cf65|||ORCL|||Michael Burry Bet Against Oracle. Larry Ellison Just Delivered a $1 Billion Revenue Beat, but 2 Red Flags Remain.
+2026-12-18T04:31:13+00:00|||PASS|||6a34ee93333b7f5f13cc18b5a251dc70|||WOLF|||Wolfspeed and Micron announce US$600M collaboration on silicon carbide and US packaging
+2026-12-18T04:32:39+00:00|||PASS|||03d1c04f055bb021c9f99a8bc6ffe7bd|||AEHR|||Aehr Test Systems Stock Is Up 13.1% What's Changed After Revenue Outlook Raise
+2026-12-18T04:33:09+00:00|||PASS|||af48541dd57c87eb6423330b5a09487a|||ORCL|||Oracle Promises Free Cash Flow of “$30 Billion Plus” in Fiscal 2029. Can It Get There?
+2026-12-18T04:33:21+00:00|||PASS|||f8e132e7bd70c148a0c790cb09038004|||IBM|||IBM Layoffs Alert: What to Know as IBM Slashes Hundreds of Jobs
+2026-12-18T04:35:23+00:00|||SENT|||132b7cb822a9dd96635bb3a3854bd94e|||UNH|||UnitedHealth wins dismissal of $2.1 billion Medicare Advantage case|||UnitedHealth 贏得 $2.1 billion Medicare Advantage 案件駁回

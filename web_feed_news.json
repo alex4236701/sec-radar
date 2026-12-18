@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-18T09:36:50+08:00",
+ "updated_at": "2026-12-18T12:35:23+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-b0a349507249ca1c",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "UNH",
+   "time": "2026-12-18 01:20",
+   "ts": "2026-12-18T12:35:23+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "UnitedHealth 贏得 $2.1 billion Medicare Advantage 案件駁回",
+   "title_en": "UnitedHealth wins dismissal of $2.1 billion Medicare Advantage case",
+   "summary": "• **【核心要點】**：UnitedHealth 在一宗涉及 $2.1 billion 的 Medicare Advantage 案件中獲法院駁回，案件不再繼續進行。標題未說明駁回是否附帶可再提告的條件，也未提及原告身分。\n• **【財務影響】**：標題寫明爭議金額為 $2.1 billion，案件被駁回後，這筆潛在賠償或求償的風險可能消除。相對 UnitedHealth 的營收規模金額有限，但屬於 Medicare Advantage 業務的訴訟風險下降。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHVMd19qLXh4V0JFelh3R0FtMVI2Vm05eVZlNHpKMEdVTGZVTUFGUWlyWlZmTVE1VE1ETVhMdTNtT3FIalVKMnd3LW4tbGFac0FTUDRIenlFSzQtWFRRbjlwVFNDTDJLN1p1bDFYWWtaR0piZEhjalF2Nm1QdmN5eUYzY1lRVXlCY3Fud2NzT1IxTHNveTRj?oc=5"
+  },
   {
    "id": "news-8d51dcb3763f5d3a",
    "kind": "news",
