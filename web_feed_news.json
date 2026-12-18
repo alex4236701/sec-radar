@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-18T21:33:29+08:00",
+ "updated_at": "2026-12-18T22:31:33+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-a09bd762f2083a97",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MSFT",
+   "time": "2026-12-18 21:11",
+   "ts": "2026-12-18T22:31:32+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Microsoft (MSFT) 因 AI 安全問題面臨四個州提起的訴訟",
+   "title_en": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety",
+   "summary": "• **【核心要點】**：Microsoft 被四個州政府控告，訴訟內容與 AI 安全有關。標題只說明有四州提告，沒有提到具體指控內容與求償要求。\n• **【財務影響】**：標題未提及金額或條款。對市值數千億美元的 Microsoft，是否構成重大風險要看後續求償與是否限制 AI 產品，目前只能視為監管與法律風險升高。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON1V5OEFOTG43REV2TW5IaWlyZVJ6MmdoMGJJMmEtYWxBTC04T1M3WTRrRGpfOGxjM0dvaEh2b0s1ZEJpX0JqTVVyQUtUenF1Y0FYSHNEWW1ZLVZJUzZZV0ZCd29NNDBQLUpMLUcta0h5RnlqclhGS1FqeklZYjlCMk9SRjlsUHVJQzAwN1hOeTFLcGRiRk9EcDBDek41Zw?oc=5"
+  },
   {
    "id": "news-c8b9538d90e0140c",
    "kind": "news",
