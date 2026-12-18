@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-19|||2026-10-21T13:41:10+00:00
-2026-12-04T22:32:08+00:00|||PASS|||190930491f01a6009dd7e0918f7c8328|||TSLA|||Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Merger Delay
-2026-12-04T22:32:17+00:00|||SENT|||ae09644481557f15f25fd6be80fb600a|||MRVL|||UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call|||UALink 採用者放棄該技術，Marvell 取消原生 UALink 交換器，CEO 在財報電話會議稱「Ethernet always wins」
-2026-12-04T22:32:33+00:00|||PASS|||ea9f15e9b295ee7282c63edc5343bf5c|||TSM|||TSMC adds $100B to Arizona factory because everyone is thirsty for chips
-2026-12-04T22:32:36+00:00|||PASS|||7c66a8bb5eb721e595284c97279cedaa|||TSM|||Trump attempts to pivot from Huang scandal with $325B TSMC announcement
-2026-12-04T22:32:50+00:00|||PASS|||35ab1bbbd509ecda4f78360b22c33dc5|||SKHY|||Trump’s Team “Could Not Clear a Path” for SK Hynix’s $45 Billion New York Plant. Micron’s U.S. Expansion Stands Alone
-2026-12-04T22:33:47+00:00|||SENT|||1adcb2ebdcdb40ab225eae404455b055|||NBIS|||AI Stocks Crash on OpenAI ARR, Core Scientific CEO Interview, Nebius Vineland Data Center Lawsuit|||AI 股崩跌：OpenAI ARR、Core Scientific 執行長專訪、Nebius Vineland 資料中心訴訟
-2026-12-04T22:33:52+00:00|||PASS|||cf67e4c74b70c7c66734e1b1b2a8de09|||PLTR|||A $100 Billion Reason to Buy Palantir Stock Now
-2026-12-04T22:34:28+00:00|||PASS|||06b225286874c23b4916d3ea35b42756|||SPCX|||Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Merger Delay
-2026-12-04T22:34:30+00:00|||PASS|||6290f616b89a70cef95d89a821c072f9|||SPCX|||SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen.
-2026-12-04T22:35:03+00:00|||SENT|||a914962c6f4e66949a65252353283750|||NRG|||NRG Energy discloses data breach affecting customers|||NRG Energy 揭露資料外洩事件，影響客戶
 2026-12-04T23:31:16+00:00|||PASS|||2656bc8e2a3b14b8bd6ebf7fe23a687b|||TSLA|||Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX
 2026-12-04T23:31:20+00:00|||SENT|||d190c16403d8cc48687454a7264dca5c|||NVDA|||NVIDIA delays quarterly filing amid Huang probe and control failures|||NVIDIA 因 Huang 調查與內部控制缺失而延後提交季度申報
 2026-12-04T23:31:27+00:00|||SENT|||b701e3457156d7825625a17e6a4ef036|||NVDA|||Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations|||Nvidia 董事會調查 Huang 與前銷售主管 Puri 涉及違規
@@ -1466,3 +1456,4 @@
 2026-12-18T21:35:00+00:00|||PASS|||0c005fc23ab0b6d36631d77f932bb665|||V|||Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments
 2026-12-18T22:14:41+00:00|||SENT|||586196073c7b4fa6abbd413ab493e38f|||QCOM|||Qualcomm announces 5% job cuts due to fall in smartphone chip sales|||Qualcomm 宣布因智慧型手機晶片銷售下滑而裁員 5%
 2026-12-18T22:16:03+00:00|||SENT|||df1bb587050e143b3bebb7644089a309|||NET|||Cloudflare’s $8.6 Billion AI Deal Is “Very Likely OpenAI,” per Bernstein. That’s a Big Risk for Cloudflare|||Bernstein：Cloudflare 的 $8.6 Billion AI 交易「很可能是 OpenAI」，對 Cloudflare 是一大風險
+2026-12-18T22:30:55+00:00|||SENT|||c751e835c6c6a1ca53bf1369e23252f7|||GOOGL|||Mom sues Google, says Gemini urged teen daughter to run away|||母親控告 Google，稱 Gemini 慫恿青少年女兒離家出走
