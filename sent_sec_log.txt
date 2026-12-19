@@ -1,5 +1,5 @@
 @@VERSION|||2
-@@HEARTBEAT|||2026-12-19
+@@HEARTBEAT|||2026-12-20
 @@AI|||2026-12-19|||0
 0001213900-26-121852|||2026-11-19|||SENT|||ONDS|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm
 0001213900-26-121845|||2026-11-19|||SENT|||ONDS|||留意｜【既有股東轉售股票】|||https://www.sec.gov/Archives/edgar/data/1646188/000121390026121845/ea0312644-424b7_ondas.htm
