@@ -800,3 +800,5 @@
 2026-12-19T12:45:37+00:00|||PASS|||429981ba6e9992cdb5a32e2376c4fa77|||3||||||Trump Family's Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine|||川普家族阿聯酋合作夥伴被控在委內瑞拉金礦爭奪戰中獲優待
 2026-12-19T12:45:37+00:00|||SENT|||355e1dd9aa5a054afb7b4d3eb3f6a894|||4||||||Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide|||網路攻擊癱瘓全球企業營運，美國企業紛紛緊急應變
 2026-12-19T13:45:37+00:00|||JUNK|||c137a88bf5ae0bea318748cc7b5dee79|||||||||ICYMI: Our Favorite Features From 2026|||
+2026-12-19T15:45:37+00:00|||PASS|||066b5298dcf87e033d8f42939963c096|||3||||||We're Finally Seeing a Desire for National AI Regulation|||我們終於看到全國性AI監管的呼聲
+2026-12-19T15:45:37+00:00|||PASS|||07e2cb84390b971a0166843d1dd3b035|||1-2||||||Faces of Power: Black Lawmakers Wield Unprecedented Influence in New Congress|||
