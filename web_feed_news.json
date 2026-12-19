@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-19T06:30:55+08:00",
+ "updated_at": "2026-12-19T09:28:36+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-7114e79df09f4af5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CRWV",
+   "time": "2026-12-19 03:10",
+   "ts": "2026-12-19T09:28:36+08:00",
+   "direction": "利空",
+   "tag": "資本融資與稀釋警報",
+   "title_zh": "CoreWeave (CRWV) 取得 $4.3 Billion 投資級貸款",
+   "title_en": "CoreWeave (CRWV) Secures $4.3 Billion Investment Grade Loan",
+   "summary": "• **【核心要點】**：CoreWeave 取得一筆 $4.3 Billion 的投資級貸款，屬於債務融資。標題沒有寫貸款方、資金用途與期限。\n• **【財務影響】**：這是舉債而不是發新股，不會直接稀釋股權，但負債可能增加 $4.3 Billion。標題未提及利率與還款條款，利息負擔要看後續細節。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREYzUFpJZldRYVVHd0g4MWdxVHl6S3hYUzhOREJfMkJleEMyeWUtdFd1aU5zaTBuRGNtQ0dzWVFpM1ZSY0d5RVkzclVOS3NIWHM3blNOelMzaFhjTXBJSlZhdzFkUHlNTUMyNm5qTGtab1BRNjF2UEY5UmhibGxrMWRGLUtvZXpmUU0wMDFRdldXWkxk?oc=5"
+  },
   {
    "id": "news-015a112e3bcfa0f9",
    "kind": "news",

@@ -1457,3 +1457,5 @@
 2026-12-19T00:32:12+00:00|||PASS|||d3ffdf5e9e089b114ceed67edcc86b66|||TSLA|||TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside
 2026-12-19T00:32:30+00:00|||PASS|||aae2032701a23bf0aff1567918fd17d8|||TSM|||Taiwan's TSMC plans $22.6 billion Texas chip plant
 2026-12-19T00:33:03+00:00|||PASS|||da030109fd801c53ff6244e15e14b258|||LITE|||Lumentum Holdings (LITE) Draws Legal Investigations Over Fairness Of Proposed Merger
+2026-12-19T01:27:43+00:00|||PASS|||c102c6efe7dffa79f66b941ae44d4518|||SKHY|||NASDAQ: SKHY Investigation: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
+2026-12-19T01:28:36+00:00|||SENT|||e81da83a02f19296ffb52e7ea52108b6|||CRWV|||CoreWeave (CRWV) Secures $4.3 Billion Investment Grade Loan|||CoreWeave (CRWV) 取得 $4.3 Billion 投資級貸款
