@@ -802,3 +802,5 @@
 2026-12-19T03:45:34+00:00|||PASS|||a9fca5b0b09b21e304ae973f3e7524e8|||1-2||||||Finance and Markets|||
 2026-12-19T03:45:34+00:00|||PASS|||1df134106c36ed64895d74687e729043|||1-2||||||This 77-Year-Old Granny Fled Russia's Kill Zone on a Prayer and a Robot Ambulance|||
 2026-12-19T03:45:34+00:00|||SENT|||3fe627ddafc38fc06d1612208e1f7e77|||4||||||Senate Struggles to Pass Megabill With Just Days Until Shutdown|||參議院在政府關門倒數數日之際，難以通過大型綜合法案
+2026-12-19T05:45:36+00:00|||JUNK|||f878aeb09a162e1b3e29a97f914a6d1a|||||||||Crude Oil Closes Lower as Rig Count Trends Above Average|||
+2026-12-19T05:45:36+00:00|||PASS|||05223efc7b668427ce2bd77480c43bba|||3||||||U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana|||美國派遣海軍陸戰隊前往關達那摩灣，川普對古巴施加軍事威懾
