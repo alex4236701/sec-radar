@@ -1,7 +1,3 @@
-2026-12-12T13:45:35+00:00|||PASS|||994a0af1575e0ed809fcd60490c60cb1|||1-2||||||You Got Invited. So Why Won't You RSVP?|||
-2026-12-12T13:45:35+00:00|||DUP|||05022ebe996b8f7ae467062673f6ffa9|||2||||||Blasts at Serbian Arms Plant Kill Seven, Injure More Than 1,300|||塞爾維亞軍火廠爆炸造成7人死亡、逾1,300人受傷
-2026-12-12T13:45:35+00:00|||PASS|||6cac7c21a9b29b893616fa2df5a61ba8|||3||||||Blasts at Serbian Arms Plant Kill 11, Injure More Than 1,600|||塞爾維亞軍火廠爆炸已造成11人死亡、逾1,600人受傷
-2026-12-12T13:45:35+00:00|||SENT|||7708c0ef14c5d811676c27766f737cbc|||4||||||Bank of America Investors Privately Question CEO's Future|||美國銀行投資人私下質疑執行長的去留前景
 2026-12-12T17:45:29+00:00|||PASS|||1094771c85fd94ff40901cb27e4bbef7|||3||||||StubHub Rewrites the Rules for Customers Who Complain|||StubHub 修改客訴規則：仲裁改為收費、一年後截止且須保密
 2026-12-12T19:45:31+00:00|||JUNK|||f2b129e5b9ad7acfc5802c14242b52aa|||||||||The 83-Year-Old Nonna Whose Meatballs Are Delighting Millions|||
 2026-12-12T19:45:31+00:00|||PASS|||8b7ebf5548e26feb2d1734fa47359e8f|||1-2||||||To Replace a Granite Slab in D.C., the Trump Administration Says Talk to Congress|||
@@ -803,3 +799,4 @@
 2026-12-19T11:45:32+00:00|||PASS|||cb0d794967b524e15c79dd570df05599|||1-2||||||News Quiz for Dec. 19, 2026|||
 2026-12-19T12:45:37+00:00|||PASS|||429981ba6e9992cdb5a32e2376c4fa77|||3||||||Trump Family's Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine|||川普家族阿聯酋合作夥伴被控在委內瑞拉金礦爭奪戰中獲優待
 2026-12-19T12:45:37+00:00|||SENT|||355e1dd9aa5a054afb7b4d3eb3f6a894|||4||||||Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide|||網路攻擊癱瘓全球企業營運，美國企業紛紛緊急應變
+2026-12-19T13:45:37+00:00|||JUNK|||c137a88bf5ae0bea318748cc7b5dee79|||||||||ICYMI: Our Favorite Features From 2026|||
