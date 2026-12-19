@@ -802,3 +802,6 @@
 2026-12-19T15:45:37+00:00|||PASS|||066b5298dcf87e033d8f42939963c096|||3||||||We're Finally Seeing a Desire for National AI Regulation|||我們終於看到全國性AI監管的呼聲
 2026-12-19T15:45:37+00:00|||PASS|||07e2cb84390b971a0166843d1dd3b035|||1-2||||||Faces of Power: Black Lawmakers Wield Unprecedented Influence in New Congress|||
 2026-12-19T17:45:39+00:00|||PASS|||2ef7074d459653cc1ee0e131c4811aef|||1-2||||||He's a Roger Stone Protégé—and Congress Isn't Ready for Him|||
+2026-12-19T18:45:34+00:00|||PASS|||0eb12e823e61ddcde282428ce071cd14|||1-2||||||Rubio Targets Somali Refugees for Deportation|||
+2026-12-19T18:45:34+00:00|||PASS|||c82e06f3fa343368ca05f21ccea01949|||1-2||||||Three People Rescued After U.S. Strike on Suspected Drug Boat|||
+2026-12-19T18:45:34+00:00|||PASS|||0af1fad3971e767bcfd809a3f27bad88|||1-2||||||Exclusive | Three People Rescued Alive After U.S. Strike on Suspected Drug Boat|||
