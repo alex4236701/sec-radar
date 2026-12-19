@@ -1,5 +1,3 @@
-2026-12-12T19:45:31+00:00|||JUNK|||f2b129e5b9ad7acfc5802c14242b52aa|||||||||The 83-Year-Old Nonna Whose Meatballs Are Delighting Millions|||
-2026-12-12T19:45:31+00:00|||PASS|||8b7ebf5548e26feb2d1734fa47359e8f|||1-2||||||To Replace a Granite Slab in D.C., the Trump Administration Says Talk to Congress|||
 2026-12-12T20:45:31+00:00|||SENT|||e2c539706b4592fcbea2f6a1bb617317|||4||||||PepsiCo's Board Considers Replacements for CEO Ramon Laguarta|||百事公司董事會考慮接替執行長拉瓜爾塔的人選
 2026-12-12T21:45:30+00:00|||JUNK|||8f1b751d8baa218476a375c30472b925|||||||||Opinion | Trump's Big Move in Central Asia|||
 2026-12-13T00:45:36+00:00|||JUNK|||7605c18de098b66d72c722ae49e761fe|||||||||Inside the 'Geriatric Summit,' One Family's Solution to End-of-Life Planning|||
@@ -805,3 +803,4 @@
 2026-12-19T18:45:34+00:00|||PASS|||0eb12e823e61ddcde282428ce071cd14|||1-2||||||Rubio Targets Somali Refugees for Deportation|||
 2026-12-19T18:45:34+00:00|||PASS|||c82e06f3fa343368ca05f21ccea01949|||1-2||||||Three People Rescued After U.S. Strike on Suspected Drug Boat|||
 2026-12-19T18:45:34+00:00|||PASS|||0af1fad3971e767bcfd809a3f27bad88|||1-2||||||Exclusive | Three People Rescued Alive After U.S. Strike on Suspected Drug Boat|||
+2026-12-19T19:45:34+00:00|||PASS|||2716e8a37593280b6890958a3f8c53d5|||1-2||||||Historic Homes: An 1880s Adirondack Mountain Retreat|||
