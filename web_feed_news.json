@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-19T09:28:36+08:00",
+ "updated_at": "2026-12-19T18:33:48+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-59951c7d0ecb7ce4",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-19 15:50",
+   "ts": "2026-12-19T18:33:47+08:00",
+   "direction": "利空",
+   "tag": "資本融資與稀釋警報",
+   "title_zh": "SpaceX 的 $32 Billion 新債務附帶一個代價高昂的意外",
+   "title_en": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
+   "summary": "• **【核心要點】**：Yahoo Finance 報導 SpaceX 新增 $32 billion 債務，標題稱其附帶一項代價高昂的意外，但意外指的是什麼，標題沒有說明。\n• **【財務影響】**：新增 $32 billion 債務可能墊高負債與利息支出，標題暗示融資成本高於預期。利率、期限等條款標題未提及金額或條款。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGhubzB5bkxQWmQ2emJYeWdjRDFCNGxHellFRnJDTjU0NGFkMjdBM19KUHZKN2lSbjBVb1VwNGJOcGVCelo2RU5ORVl3QWM3SGZRV19pM191M1RrTFprNExHQnFwQU1KOGxhMUx2aW5hT2dxc0poWDlHQlI0Tk1wZE9FY0lfMkNQSHlLa0RHb1FkRXZURk1oVFJn?oc=5"
+  },
   {
    "id": "news-7114e79df09f4af5",
    "kind": "news",
