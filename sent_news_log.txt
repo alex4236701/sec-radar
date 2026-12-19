@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-19|||2026-10-21T13:41:10+00:00
-2026-12-05T16:30:55+00:00|||SENT|||07b3bbbb307bb1a32790fac332a196c2|||MU|||Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales — CEO shifts 3D NAND output to high-margin data center SSDs, keeps LPDDR5X and LPDDR6|||Micron 在停止 Crucial 零售銷售後退出智慧型手機行動 NAND 儲存業務——CEO 將 3D NAND 產能轉向高毛利資料中心 SSD，保留 LPDDR5X 與 LPDDR6
-2026-12-05T16:31:47+00:00|||PASS|||cdc8b8c7010717449af53fc6a53ecf57|||TSLA|||NHTSA closes Tesla unintended acceleration recall petition
-2026-12-05T16:31:53+00:00|||SENT|||438fc404fbb94f8449141f2b7f0b6a66|||TSLA|||US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims|||美國駁回要求召回 2.2 million 輛 Tesla 車輛的請願，涉及加速指控
-2026-12-05T16:31:57+00:00|||PASS|||fdb32c7599330e0768d162c85c275176|||NVDA|||Jensen Huang has $120 billion net worth—but fellow Nvidia cofounder Curtis Priem sold out in 2006
-2026-12-05T16:32:02+00:00|||SENT|||bbb4838d6a7eee972f5484fe8bba703d|||NVDA|||Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show|||CNBC：閉門聽證會逐字稿顯示，Nvidia 執行長 Huang 向眾議院議員表示記不得 Megaspeed 的關鍵細節
-2026-12-05T16:32:08+00:00|||PASS|||cf408b5bbe3163b797522b15cd8f795f|||MRVL|||Marvell Stock Has Shed More Than $140 Billion Since June. What Went Wrong?
-2026-12-05T16:32:14+00:00|||PASS|||9783c4274b1eaf73d9f9bf99522fd780|||TSM|||TSMC reiterates US$265 billion investment in US
-2026-12-05T16:33:15+00:00|||PASS|||d91ef209e9eebcb15f88e8b48aa9573e|||CRWV|||CoreWeave’s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings
-2026-12-05T16:34:02+00:00|||SENT|||221e3f02b0220709b7253fd1b9aaefba|||MP|||MP Materials (MP) Is Under Congressional Investigation Over Federal Funding|||MP Materials (MP) 因聯邦資金問題面臨國會調查
-2026-12-05T16:34:18+00:00|||PASS|||e28f86fb5f49dd12392288934530f731|||BE|||Bloom Energy (BE) Is Under Investigation Over Scandium Supply Chain Disclosures
 2026-12-05T23:30:43+00:00|||PASS|||091c935aef81fa37e23da547d5306444|||MU|||Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?
 2026-12-05T23:31:40+00:00|||PASS|||a7d269ba287e2b7349a519a0fd918e1e|||AAPL|||Billionaire Duan Yongping’s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple
 2026-12-05T23:31:43+00:00|||PASS|||f5c9d7d87c04da56263034cbe9224ee8|||NVDA|||A US government stake in Nvidia would cost more than $300 billion: Chart of the Day
@@ -1454,3 +1444,14 @@
 2026-12-19T10:31:45+00:00|||PASS|||cbf5750b413e2a038c6b5b6000925145|||META|||Mother stops kids from playing outside as traffic surges at Meta's $50 billion data center site
 2026-12-19T10:33:47+00:00|||SENT|||b58066236c60abbcd6afe776b4b76efa|||SPCX|||SpaceX's $32 Billion in New Debt Comes With a Costly Surprise|||SpaceX 的 $32 Billion 新債務附帶一個代價高昂的意外
 2026-12-19T10:34:51+00:00|||PASS|||87eba320a6ac179733be7280a4033387|||RSG|||Arizona Republic Reporter unpacks Cameron Palmer death, Phoenix Rising owner lawsuit
+2026-12-19T16:32:11+00:00|||PASS|||4ec0cd1ac38c755f67028954feef16fd|||HON|||Catalysts in Petroleum Refining Market Forecast to Grow from $6.35 Billion (2026) to $8.29 Billion by 2030, Profiling BASF, Honeywell UOP, Johnson Matthey & 18 Other Key Players
+2026-12-19T16:32:16+00:00|||SENT|||b48bcad242b9d2bb0ecde4d892a7e115|||MSFT|||The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line|||據報五角大廈想要 $50 Billion 運算能力投入，Amazon、Microsoft 與 Oracle 排在最前面
+2026-12-19T16:32:21+00:00|||PASS|||271e17c70cf8f82c2d7970aa70c12ee2|||AAPL|||Apple cofounder Ronald Wayne—whose stake would be worth up to $500 billion—says he has no regrets
+2026-12-19T16:32:24+00:00|||PASS|||3b128fac6bfa8587f3b1d804ce68ae7d|||NVDA|||Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat
+2026-12-19T16:32:30+00:00|||SENT|||0d2c96b3707a93cd1b0fe5addf2c2719|||NVDA|||Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List|||Nvidia 股票：其投資的一家雲端公司剛被列入實體清單
+2026-12-19T16:33:44+00:00|||PASS|||386b7756d1e1cd8b370111a8a5088b28|||IBM|||ibm z mainframe revenue drop 20%
+2026-12-19T16:33:54+00:00|||PASS|||afa643a731b5fd16133663f2d094e982|||FTNT|||Fortinet (FTNT) Stock Could Be Fully Priced After Firewall Breach News
+2026-12-19T16:34:59+00:00|||PASS|||123377d43ec69cf533a07612bc66c74d|||CRCL|||Cathie Wood and 2 Other Big Funds Bought Circle Internet Last Quarter. It’s Down 44% Since. Time to Buy?
+2026-12-19T16:35:14+00:00|||PASS|||abeb49e64f4c39a971e6861b9bfb9533|||OSCR|||Gary Busey's Rise and Fall: From Oscar Nominee to $1 Million Bankruptcy
+2026-12-19T16:35:18+00:00|||PASS|||a853175503b2fd9ae0b4f1cedf484f58|||HCA|||Newly uninsured patients cost HCA about $400 million last quarter. Next quarter, you pay America’s late-care tax
+2026-12-19T16:35:36+00:00|||SENT|||606ff61225e6edf100b4cb069c2e0eb0|||APP|||AppLovin's $1.5 Billion Bet on Criteo Could Reshape Its Advertising Business|||AppLovin 對 Criteo 的 $1.5 Billion 押注可能重塑其廣告業務
