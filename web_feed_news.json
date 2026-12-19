@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-20T00:35:36+08:00",
+ "updated_at": "2026-12-20T07:31:55+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-9645552356e77983",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-20 00:07",
+   "ts": "2026-12-20T07:31:55+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Meta (META) 面臨英國針對 WhatsApp AI 的新調查，會有什麼影響？",
+   "title_en": "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
+   "summary": "• **【核心要點】**：標題指出英國有一項針對 Meta 旗下 WhatsApp AI 的新調查，Meta 是被調查對象。標題沒有說明調查機構、調查範圍或時程。\n• **【財務影響】**：標題未提及金額或條款。監管調查可能帶來罰款或限制 WhatsApp AI 功能的風險，但以 Meta 的規模，實際影響要看調查結果與後續處置。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalVpN2FYa1pYUDBweDJaanpjcnlITGpxdE1fWXlmMENXYlZIdElmX3Q4VXJIZ3RLalZWZXR2MHREQWwza1czbi1wVTRMN0pXZHBqOHZUZHRGRGtUbExObDRyRkRlMTZLNEl1bFJOWmlJcnBnc3dRYkVVczNJTUpYbVlOOHBHc3ROX3lrS2o4aw?oc=5"
+  },
+  {
+   "id": "news-86e1db1de0d7b74e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ONDS",
+   "time": "2026-12-19 20:00",
+   "ts": "2026-12-20T07:30:56+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Ondas 拿下 $500M 交易，RTX 獲 NATO 合約，但本週國防股面臨賣壓",
+   "title_en": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week",
+   "summary": "• **【核心要點】**：標題提到 Ondas 簽下一筆 $500M 的交易，同時 RTX 拿到 NATO 合約，本週國防類股整體承壓。Ondas 是這則消息的主角之一。\n• **【財務影響】**：Ondas 是小型公司，$500M 相對其營收規模可能很大，若屬訂單或合約，可能明顯墊高未來營收。標題未提及客戶、期限與付款條款，實際認列時程不明。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmhMYUQ3UGdsdTNXZ3cta1ZWejNtNXZCQi1zc0hkclJIZ3J0aHZMV0tFNXdHaXZlZWFEV3ZsRmtFZ3VYdUdjdF9zdUZhZ0h5MlFTRUpqQmhlQW50WG5UWlFveFV4WUg4NTMyUC1pME52RURTUXVzd2xjQmItNTI1UDg2RjBzcXJiVFFWRk9tNkpjU2Nj?oc=5"
+  },
   {
    "id": "news-3d34160b529e9b5b",
    "kind": "news",
