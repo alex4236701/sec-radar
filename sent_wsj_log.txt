@@ -803,3 +803,6 @@
 2026-12-19T01:45:51+00:00|||PASS|||5a2c2fa16c4f4129d9b881f9bb5cd144|||1-2||||||Essay | In Defense of the House of Lords|||
 2026-12-19T01:45:51+00:00|||PASS|||f9b5e1382c3414c79388caca3431c295|||1-2||||||In Defense of the House of Lords|||
 2026-12-19T01:45:51+00:00|||PASS|||263a14d885f1e0f0e738cc74afd5566c|||1-2||||||U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana|||
+2026-12-19T02:38:54+00:00|||PASS|||eea742edbdd6c391ec8ef74c87d9d6e0|||3||||||Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out|||網路攻擊突然四處蔓延，企業執行長憂心忡忡
+2026-12-19T02:38:54+00:00|||PASS|||e91110cf95ebf531a7679c619e53cee0|||1-2|||AMZN|||Will These Glasses Help Amazon Deliver Your Packages Faster?|||
+2026-12-19T02:38:54+00:00|||PASS|||b881255699764ecf4eb426b4d6375246|||1-2||||||Ro Khanna Sets Out Long-Shot Case to Be the Left's Candidate in 2028|||
