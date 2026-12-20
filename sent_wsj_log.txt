@@ -805,3 +805,4 @@
 2026-12-20T10:45:34+00:00|||PASS|||c6a69209cad08c7bc67afe353d93aa43|||1-2||||||The Push for Americans to Buy Homes on Israel's Most Contested Land|||
 2026-12-20T10:45:34+00:00|||PASS|||0fe11dce32629701b12215d8dacbc609|||1-2||||||Nevada Has an Abundance of Empty Land—but Nowhere to Build|||
 2026-12-20T10:45:34+00:00|||PASS|||b9ab4499e9b053a0f067ad31481e7589|||1-2||||||Why the Key to Living Longer May Be Working on Your Friendships|||
+2026-12-20T11:45:35+00:00|||PASS|||99783307d8ce9dacb2737ec293f701cd|||3||||||All the Ways RFK Jr. Has Changed Health Policy—and Where He's Hit a Wall|||小甘迺迪改寫美國衛生政策的種種作為，以及他碰壁之處
