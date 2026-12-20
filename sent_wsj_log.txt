@@ -1,4 +1,3 @@
-2026-12-13T15:45:33+00:00|||PASS|||901f3a33b75d683042756357e8b21e4a|||3||||||Blasts at Serbian Arms Plant Kill 13, Injure More Than 1,700|||塞爾維亞軍火廠連環爆炸，13 人死亡、逾 1,700 人受傷
 2026-12-13T16:45:36+00:00|||PASS|||16e3cf0e727040ddae547c7947483673|||3||||||The Battle of New York|||紐約之戰：領先 AI 實驗室市占被中國廉價模型蠶食，美國 AI 押注現壓力跡象
 2026-12-13T17:45:30+00:00|||DUP|||4e96720275e5e2a5677b05a7ce5b4cfa|||3||||||Shanghai Party Chief's Handling of AI Policy Played Role in His Downfall|||上海市委書記下台，處理AI政策的方式是關鍵原因之一
 2026-12-13T18:27:00+00:00|||JUNK|||0805396004ffdeccd89062c53cd20a83|||||||||Opinion | Zohran Mamdani's Cowbell Socialism|||
