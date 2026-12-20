@@ -1,4 +1,3 @@
-2026-12-13T09:45:33+00:00|||PASS|||3a72ba5feec88b1a167b636f9dc20e34|||3||||||XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships|||小鵬汽車尋求透過 Robotaxi 合作夥伴關係，將自動駕駛技術變現
 2026-12-13T10:45:33+00:00|||PASS|||022536a35cce64465c6fd39ebe5d358c|||3||||||One Company Has Cracked the Code to Selling Luxury Online|||有一家公司破解了線上賣奢侈品的密碼
 2026-12-13T10:45:33+00:00|||PASS|||bccbdf8b96306743e4fe30d17019d79e|||1-2||||||'Dunesday' Is Coming and Movie Theaters Are Preparing for an Invasion|||
 2026-12-13T10:45:33+00:00|||SENT|||34db6cab4073896740488bd826171b98|||4||||||Markets Are Freaking Out—and That's Fine With Kevin Warsh|||市場恐慌，華許（Kevin Warsh）不以為意：科技股重挫時聯準會理應保持冷靜
