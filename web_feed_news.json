@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-21T01:32:14+08:00",
+ "updated_at": "2026-12-21T05:32:33+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-70493311c1628f42",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-21 05:07",
+   "ts": "2026-12-21T05:32:33+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Nvidia (NVDA) 公布 AI 晶片營收分成方案，同時參議院通過出口限制",
+   "title_en": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+   "summary": "• **【核心要點】**：Nvidia 公布 AI 晶片營收分成安排，同一時間美國參議院通過晶片出口限制。標題沒有說明分成對象和運作方式。\n• **【財務影響】**：標題未提及金額或條款。若分成代表要讓出部分晶片銷售收入，可能壓縮毛利；出口限制也可能影響部分地區的銷售。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5"
+  },
   {
    "id": "news-866500444f41f8ed",
    "kind": "news",
