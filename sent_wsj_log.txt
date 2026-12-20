@@ -1,4 +1,3 @@
-2026-12-13T16:45:36+00:00|||PASS|||16e3cf0e727040ddae547c7947483673|||3||||||The Battle of New York|||紐約之戰：領先 AI 實驗室市占被中國廉價模型蠶食，美國 AI 押注現壓力跡象
 2026-12-13T17:45:30+00:00|||DUP|||4e96720275e5e2a5677b05a7ce5b4cfa|||3||||||Shanghai Party Chief's Handling of AI Policy Played Role in His Downfall|||上海市委書記下台，處理AI政策的方式是關鍵原因之一
 2026-12-13T18:27:00+00:00|||JUNK|||0805396004ffdeccd89062c53cd20a83|||||||||Opinion | Zohran Mamdani's Cowbell Socialism|||
 2026-12-13T18:27:00+00:00|||PASS|||d40f4991d2bf324dd67afa50845748b4|||3|||NVDA|||European Chip Stocks Mixed After Jensen Huang's Capitol Hill Appearance|||黃仁勳赴美國國會山莊出席後，歐洲晶片股漲跌互見
@@ -806,3 +805,5 @@
 2026-12-20T13:45:45+00:00|||PASS|||45e3fdbb106478bb3dbf8424aa93a378|||1-2||||||The Senate Just Passed a Sweeping College Sports Bill, Ending Unlimited Transfers|||
 2026-12-20T13:45:45+00:00|||PASS|||436f3ac6a357b3d6b09a88de6447ce6b|||3||||||Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel|||內唐亞胡支持者抗議陷混亂，以色列恐陷暴力循環
 2026-12-20T14:45:34+00:00|||PASS|||255436030b23af80e71b1dc080b2c267|||3||||||A Crypto Billionaire's Sudden Death Has Left His Fortune and Company in Limbo|||加密貨幣億萬富豪猝逝，遺產與公司陷入僵局
+2026-12-20T16:45:34+00:00|||PASS|||68c58122911531c785d5dd55510ce26b|||3||||||He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.|||他打造AI工具來修補網路漏洞，駭客卻把它變成武器
+2026-12-20T16:45:34+00:00|||PASS|||f284f918700dff4a1ce526ba0e385e01|||1-2||||||Grok's Gambling Tragedy|||
