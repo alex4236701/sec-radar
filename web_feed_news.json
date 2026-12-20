@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-21T05:32:33+08:00",
+ "updated_at": "2026-12-21T07:31:12+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-e27394423b8ae953",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AMKR",
+   "time": "2026-12-21 06:50",
+   "ts": "2026-12-21T07:31:12+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Amkor 完成松島半導體測試廠",
+   "title_en": "Amkor Completes Semiconductor Test Facility in Songdo",
+   "summary": "• **【核心要點】**：Amkor 在韓國松島的半導體測試設施已完工，標題只說明工廠建成，沒有提到投資金額、產能規模或啟用時程。\n• **【財務影響】**：標題未提及金額或條款。新廠完工可能增加測試產能，但是否帶動營收要看客戶需求與啟用進度，折舊費用也可能增加。",
+   "source_name": "THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmcGtKTnNiYkFhN3kzU3YxdzlpY1ZnWXg4aktleEt2bWl4eG9BQWd6QWt1amV0SnVJT29jaEV1LUZTLWtWaVZKTXU1alNnTTJ1SU9FemJPZHI1aEpZUmxVekxONlp0VWs?oc=5"
+  },
   {
    "id": "news-70493311c1628f42",
    "kind": "news",

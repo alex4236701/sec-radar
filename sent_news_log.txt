@@ -1478,3 +1478,6 @@
 2026-12-20T22:31:57+00:00|||PASS|||63dfe711a90c896c5dc5f9d86d052b37|||RDW|||Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy?
 2026-12-20T22:32:03+00:00|||PASS|||7e8e0a765a7ff1c3de65d0659a0b789b|||AAPL|||Apple iPhone lawsuit claim deadline is Monday. How to file in Florida
 2026-12-20T22:32:05+00:00|||PASS|||9774fc10de249acc616d6a05e504bcf9|||TSLA|||‘Tesla Stock Price Is Too High IMO’: Elon Musk Wiped $14 Billion Off His Own Company With One Tweet — Investors Who Ignored Him Are Up 647%
+2026-12-20T23:31:12+00:00|||SENT|||c231015f484bc6a2057bda5268862f34|||AMKR|||Amkor Completes Semiconductor Test Facility in Songdo|||Amkor 完成松島半導體測試廠
+2026-12-20T23:33:29+00:00|||PASS|||2f46455d227578ff452721d163c7e3f2|||SPCX|||Fuel leak halts launch countdown for SpaceX’s super-sized Starship
+2026-12-20T23:34:14+00:00|||PASS|||405e90b48d9b6fc54397ffda9a5f6077|||HOOD|||Robinhood director Meyer Malka acquires $14.9M in stock
