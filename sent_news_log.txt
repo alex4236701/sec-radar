@@ -1471,3 +1471,5 @@
 2026-12-20T18:31:46+00:00|||PASS|||186391cb8f67104973931345a8262b2d|||TSLA|||Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision
 2026-12-20T18:31:57+00:00|||PASS|||753e3f13113a4bade7bef573ae6566b8|||NVDA|||Senate approves chip export control bills amid Nvidia scandal, sends to House
 2026-12-20T18:33:30+00:00|||PASS|||085355cb3c1f3abae59c5d47de47d49b|||SPCX|||Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision
+2026-12-20T20:13:51+00:00|||PASS|||05d280be75115e2f526aa332869ddd9f|||NVDA|||Congress rushes to tighten AI export controls in aftermath of Nvidia investigations
+2026-12-20T20:16:39+00:00|||PASS|||dfc09476b70acdedc7483a2ef312c3e5|||RSG|||Republic Bancorp CEO acquires $46.3 million in class A shares By Investing.com
