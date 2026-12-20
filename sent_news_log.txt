@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-20|||2026-10-21T13:41:10+00:00
-2026-12-06T20:30:50+00:00|||PASS|||63c95da0fca6613323887b10ccf5b00d|||MU|||Micron Technology Has Incredible News for Investors. Is This a Signal to Buy the Stock Hand Over Fist?
-2026-12-06T20:31:45+00:00|||PASS|||5aa5a5506f97b010ab8db5a60045fee5|||META|||Ray-Ban Meta glasses give a Nice chauffeur company a Riviera guide in three languages
-2026-12-06T20:31:55+00:00|||SENT|||6f1867034ee912bd406496d1f5ca0147|||NVDA|||No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says|||司法部長 Todd Blanche 表示沒有證據顯示 Huang、Nvidia 犯罪，但調查仍在繼續
 2026-12-06T21:32:08+00:00|||PASS|||4e00d587226c5775e45cf3da72670ace|||INTC|||Intel Raptor Lake Next “Core 2000” Desktop & Mobile CPU Family Leaks Out: Similar Specs, Same Architecture, Strengthened Against Instability
 2026-12-06T21:33:37+00:00|||PASS|||7ebfd7db3672687e5c9ea283bd850b74|||SPCX|||Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?
 2026-12-07T00:31:45+00:00|||PASS|||d0c6c98761f170814d6c0c2b67d274c7|||TSLA|||Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?
@@ -1473,3 +1470,7 @@
 2026-12-20T18:33:30+00:00|||PASS|||085355cb3c1f3abae59c5d47de47d49b|||SPCX|||Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision
 2026-12-20T20:13:51+00:00|||PASS|||05d280be75115e2f526aa332869ddd9f|||NVDA|||Congress rushes to tighten AI export controls in aftermath of Nvidia investigations
 2026-12-20T20:16:39+00:00|||PASS|||dfc09476b70acdedc7483a2ef312c3e5|||RSG|||Republic Bancorp CEO acquires $46.3 million in class A shares By Investing.com
+2026-12-20T20:30:49+00:00|||PASS|||01cd59345aec52c8312e5917a57f3c53|||GOOGL|||Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales
+2026-12-20T20:31:49+00:00|||PASS|||f4ca84229d0eee866b3da323659fce70|||NVDA|||Senate approves AI chip export control bills amid Nvidia scandal, sends to House
+2026-12-20T20:33:29+00:00|||PASS|||0b24e10745a73b218290704d62b242bb|||SPCX|||SpaceX prepares to launch new test flight of Starship, largest rocket ever flown
+2026-12-20T20:34:32+00:00|||PASS|||81fd9a7f5841cd83d9fd2910e3a64c09|||RSG|||Republic Bancorp CEO acquires $46.3 million in class A shares
