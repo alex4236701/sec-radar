@@ -1,4 +1,3 @@
-2026-12-13T17:45:30+00:00|||DUP|||4e96720275e5e2a5677b05a7ce5b4cfa|||3||||||Shanghai Party Chief's Handling of AI Policy Played Role in His Downfall|||上海市委書記下台，處理AI政策的方式是關鍵原因之一
 2026-12-13T18:27:00+00:00|||JUNK|||0805396004ffdeccd89062c53cd20a83|||||||||Opinion | Zohran Mamdani's Cowbell Socialism|||
 2026-12-13T18:27:00+00:00|||PASS|||d40f4991d2bf324dd67afa50845748b4|||3|||NVDA|||European Chip Stocks Mixed After Jensen Huang's Capitol Hill Appearance|||黃仁勳赴美國國會山莊出席後，歐洲晶片股漲跌互見
 2026-12-13T18:27:00+00:00|||PASS|||282bc1e0d09b804935a2a3e9d85e6a4e|||3||||||Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market|||川普旗下 Truth Social 母公司擬與核融合公司合併，民主黨同時鎖定總統商業往來
@@ -807,3 +806,7 @@
 2026-12-20T14:45:34+00:00|||PASS|||255436030b23af80e71b1dc080b2c267|||3||||||A Crypto Billionaire's Sudden Death Has Left His Fortune and Company in Limbo|||加密貨幣億萬富豪猝逝，遺產與公司陷入僵局
 2026-12-20T16:45:34+00:00|||PASS|||68c58122911531c785d5dd55510ce26b|||3||||||He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.|||他打造AI工具來修補網路漏洞，駭客卻把它變成武器
 2026-12-20T16:45:34+00:00|||PASS|||f284f918700dff4a1ce526ba0e385e01|||1-2||||||Grok's Gambling Tragedy|||
+2026-12-20T17:45:35+00:00|||JUNK|||11d4d7f3b725e31f7367741e232b3d09|||||||||Opinion | A Chance for Peace With Syria|||
+2026-12-20T17:45:35+00:00|||PASS|||0a420022438f784d9cf3c4e782206c1f|||3||||||Congress Just Broke Its 65-Year Streak of Passing a Defense Bill|||國會打破65年慣例，未能通過國防授權法案
+2026-12-20T17:45:35+00:00|||PASS|||14863f9901eacdbab9746948ace52c7a|||1-2||||||Violent Demonstrations Signal Fresh Risks for Israel|||
+2026-12-20T17:45:35+00:00|||PASS|||1714363874689170bb66c0983ce0a945|||3||||||First, Don't Bury Anyone Alive—U.S. Firm Gets to Grips With Its New Congo Mine|||美國礦商Virtus Minerals著手讓剛果新銅鈷礦安全投產
