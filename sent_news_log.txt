@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-20|||2026-10-21T13:41:10+00:00
-2026-12-06T11:31:06+00:00|||PASS|||39f831d15230290e411240044bf059c5|||VSH|||Vishay Precision Group Inc. Advanced Charts | VPG
-2026-12-06T11:31:27+00:00|||PASS|||8ce0e3ff6d08029da9bdf6069fa47d28|||META|||Meta says Australia social media ban hit 1.5 million teen accounts in first year
-2026-12-06T11:31:29+00:00|||PASS|||22bbf6c35d7d30f33ffd91d0e868d1d3|||META|||Meta Says It Blocked 1.5 Million Teen Accounts Under Australia's Social Media Ban
-2026-12-06T11:31:41+00:00|||PASS|||86b17f504d05a4342e9734b26d217590|||TSLA|||Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says
-2026-12-06T11:32:24+00:00|||SENT|||169224cfdc80b87b7b884d243ae72ba8|||SKHY|||Trump’s 300% tariff threat piles pressure on Samsung, SK hynix|||Trump 的 300% 關稅威脅加重 Samsung、SK hynix 壓力
-2026-12-06T11:33:28+00:00|||PASS|||1f6235faf22590b430c4872a9710ae1f|||DDOG|||Datadog: A Great Time To Buy As Its Premium Crumbles
-2026-12-06T11:34:05+00:00|||SENT|||0cea650bcc36418273929b4e3af281f6|||SPCX|||SpaceX Is Leasing $51.3 Billion of Nvidia GPUs at 8.28%. Here’s the Rent It Has to Earn|||SpaceX 以 8.28% 租用 $51.3 billion 的 Nvidia GPU，這是它必須賺到的租金
-2026-12-06T11:34:08+00:00|||PASS|||f3ea9587fe949578bc75894ce819ad79|||SPCX|||Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says
 2026-12-06T16:32:00+00:00|||PASS|||ed2d2e92e6391c27616bba596aca879e|||META|||Meta removes over 1.5 million teen accounts under Australia social media ban
 2026-12-06T16:32:03+00:00|||PASS|||faca7e0a04d1d1481f2bc1e6cdf6c289|||TSLA|||Ford’s Tesla Rivalry, 800,000-Vehicle Recall and Tesla’s European Sales Split: This Week in Mobility
 2026-12-06T16:32:04+00:00|||PASS|||c09c0fbb56b2995db3643476f4c71ced|||TSLA|||Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen
@@ -1463,3 +1455,16 @@
 2026-12-20T05:33:10+00:00|||SENT|||e1ff6f0de915151b311302bdc3a8a5ad|||ORCL|||Oracle wins 12-year tax break for $43.1 billion data center as state accepts township's assurances|||Oracle 為 $43.1 billion 資料中心贏得 12 年稅務減免，州政府接受鎮方保證
 2026-12-20T05:33:34+00:00|||SENT|||01b6fe080a0ec6655516577c5f88873a|||ZS|||Zscaler Stocks Jump 8.63%, Tracking CrowdStrike Under Their Merger Deal|||Zscaler 股價大漲 8.63%，依合併協議跟隨 CrowdStrike 走勢
 2026-12-20T05:34:00+00:00|||PASS|||70eb317a115879263be90f226adba9e6|||SPCX|||SpaceX aims again for double catch on Starship rocket launch
+2026-12-20T12:31:07+00:00|||PASS|||0992ec55225c9440ebf23090c62cfd98|||GOOGL|||Grace Meng reports Alphabet buys and L3Harris stock sale
+2026-12-20T12:32:12+00:00|||PASS|||d59a1a8abfa55127ef0a5854eacd6bb9|||TSLA|||SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.
+2026-12-20T12:32:13+00:00|||PASS|||4bddfb2a6787dd9e700f4715ceaf6028|||TSLA|||Elon Musk Says Charlie Munger Passed on Tesla at a $200 Million Valuation — Now It’s Over $1 Trillion: ‘He Told the Whole Table All the Ways Tesla Would Fail’
+2026-12-20T12:32:15+00:00|||PASS|||08b8a6ad91a4ccce6f793cd5de5e21a0|||NVDA|||Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’
+2026-12-20T12:32:17+00:00|||PASS|||831881edc15e53183ea471781a4b6e1c|||AMD|||Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’
+2026-12-20T12:32:30+00:00|||PASS|||dfcd8a289ae572606364987944e9a02c|||ARM|||Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’
+2026-12-20T12:32:32+00:00|||PASS|||42260a10f470af7c00c16ca8a02e7b32|||INTC|||ASUS Intel Arc Pro B70-Xe2 Core Architecture
+2026-12-20T12:33:17+00:00|||PASS|||eeccaa65298a076db05f97bffa6e1d9f|||TXN|||when did Texas Instruments post record earnings
+2026-12-20T12:33:24+00:00|||PASS|||4a415eb73ed433f745b8d878936382c0|||ORCL|||Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy
+2026-12-20T12:33:45+00:00|||PASS|||6a1bf139e08b801d32816c9d4260a26c|||NET|||Cloudflare acquires Deno to compete with AWS Lambda
+2026-12-20T12:34:07+00:00|||PASS|||6700f62b3c72963639560d07bb3fadd0|||SPCX|||SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill
+2026-12-20T12:34:09+00:00|||PASS|||8e0995949c33d2af82f507363193b93a|||SPCX|||SpaceX Starlink wireless spectrum acquisition disrupts carriers
+2026-12-20T12:35:42+00:00|||PASS|||a92fc9444e3abe8a5025d7dabd72ce23|||APP|||AppLovin (APP) Makes $1.5 Billion All Cash Offer For An Ad Tech Firm
