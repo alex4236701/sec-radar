@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-20T13:33:34+08:00",
+ "updated_at": "2026-12-21T00:31:52+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-9a89d085cd43ab5c",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-20 23:33",
+   "ts": "2026-12-21T00:31:51+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "美國參議院在 Nvidia 醜聞後通過晶片出口限制",
+   "title_en": "US Senate Passes Chip Export Restrictions In Wake Of Nvidia Scandal",
+   "summary": "• **【核心要點】**：美國參議院通過晶片出口限制，標題稱是在 Nvidia 醜聞之後推出。標題沒有說明限制的具體內容，也沒有說明後續立法進度。\n• **【財務影響】**：標題未提及金額或條款。出口限制若涵蓋 Nvidia 的產品，可能壓縮其海外銷售，實際衝擊要看限制範圍，以及後續是否正式成為法律。",
+   "source_name": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZlNxeXBabzNrWGNuWUxDWTMyelVDTlZoY3l3YmpWcEJtYVRyMDFfUnR0LThOZkg4U21WREFiTFl2YW9EUVhKSzFzWVB2WXhoX3NlbDdTZlhSaGluUVk0bVZfTjQ0WE8ydUVITENEZUoxaFk2dFVnTU5Pa01kSkx2SDRSTXFQcEg4cE85eU9Vd0RGVTNWdEVGY2EwREhMWWVQU05GSkdOMnI?oc=5"
+  },
   {
    "id": "news-7e0ef54955e1f042",
    "kind": "news",
