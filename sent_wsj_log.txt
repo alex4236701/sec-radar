@@ -1,6 +1,3 @@
-2026-12-13T22:45:30+00:00|||JUNK|||555bf8344ca0caf09b42f55e185526d8|||||||||Health|||
-2026-12-13T22:45:30+00:00|||JUNK|||23feecfe55d534f9ddccf5ff3c54ba19|||||||||Opinion | Will NATO Intercept Putin's Missiles?|||
-2026-12-13T22:45:30+00:00|||PASS|||184826fe5d771a0a6a68c12afdc03c03|||1-2||||||EU Losses From 2026's Extreme Summer Weather Top $120 Billion, Study Says|||
 2026-12-14T00:45:37+00:00|||JUNK|||238ff852a37eb4a86cc1bc8adc10eea7|||||||||Oil Futures Edge Higher on Likely Technical Recovery|||
 2026-12-14T00:45:37+00:00|||PASS|||1ee8596f2a42bb85990543caf2dd9f23|||3||||||BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion|||BP 同意出售英國北海業務，金額最高 36 億美元
 2026-12-14T00:45:37+00:00|||PASS|||d00ea21c82d13bd157f2b1ea4f6efe87|||1-2||||||Nikkei Rises 2.0%; Tech Stocks Advance|||
@@ -795,3 +792,5 @@
 2026-12-20T17:45:35+00:00|||PASS|||1714363874689170bb66c0983ce0a945|||3||||||First, Don't Bury Anyone Alive—U.S. Firm Gets to Grips With Its New Congo Mine|||美國礦商Virtus Minerals著手讓剛果新銅鈷礦安全投產
 2026-12-20T18:45:51+00:00|||JUNK|||346bac05c376df26afe712c319447274|||||||||Opinion | Demand Alone Won't Lower Energy Expenses|||
 2026-12-20T18:45:51+00:00|||PASS|||f3c98b536e6b44bebddd9c6864a2c917|||3||||||First, Don't Bury Anyone Alive—U.S. Firm Comes to Grips With Its New Congo Mine|||別活埋任何人：美國公司Virtus Minerals面對剛果新礦場的現實挑戰
+2026-12-20T22:45:43+00:00|||JUNK|||c35a0758adc49a73c338ff3366d48e83|||||||||Opinion | A Federal Reserve for Main Street|||
+2026-12-20T22:45:43+00:00|||JUNK|||6a084a5da48aa35d07874771fef7dcbb|||||||||Opinion | Vladimir Putin Takes Questions|||
