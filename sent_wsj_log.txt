@@ -1,8 +1,3 @@
-2026-12-13T21:45:32+00:00|||JUNK|||52385364ab3285c115b3c1c700c10a64|||||||||Opinion | Matilda Bee's Memory Lives On|||
-2026-12-13T21:45:32+00:00|||JUNK|||79cfe671ec7053acb7b1645195c4f4fe|||||||||Opinion | Who Decides If an AI Is 'Aligned'?|||
-2026-12-13T21:45:32+00:00|||JUNK|||24598ef3813da3a89d7d90856b62822b|||||||||Opinion | Work Gives More Than Charity|||
-2026-12-13T21:45:32+00:00|||JUNK|||bd44c5afe98a37b48191afc153d33305|||||||||Opinion | Medicare for All Fails in Canada|||
-2026-12-13T21:45:32+00:00|||PASS|||64f3c08ec0a6223dd124d4c3484a0550|||3||||||Serbia Tightens Security at Arms Plants After Deadly Explosions|||塞爾維亞軍工廠爆炸後加強戒備，不排除是蓄意破壞
 2026-12-13T22:45:30+00:00|||JUNK|||555bf8344ca0caf09b42f55e185526d8|||||||||Health|||
 2026-12-13T22:45:30+00:00|||JUNK|||23feecfe55d534f9ddccf5ff3c54ba19|||||||||Opinion | Will NATO Intercept Putin's Missiles?|||
 2026-12-13T22:45:30+00:00|||PASS|||184826fe5d771a0a6a68c12afdc03c03|||1-2||||||EU Losses From 2026's Extreme Summer Weather Top $120 Billion, Study Says|||
