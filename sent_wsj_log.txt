@@ -1,6 +1,3 @@
-2026-12-13T12:45:31+00:00|||PASS|||789984a97eaf0a3633412b2f043d8399|||1-2||||||I Tried the Pricey Gear Promising a Good Night's Sleep|||
-2026-12-13T12:45:31+00:00|||PASS|||2540c6a7a2e10913253e5ca30ff1ba56|||1-2||||||They Wrapped Their Home in More Than 2,100 Square Feet of Decks and Porches|||
-2026-12-13T12:45:31+00:00|||PASS|||840d3b34fb447be7eb7bc66b940d3ce4|||1-2||||||Wall Street's Feared Investor Fights to Save His Crumbling Empire|||
 2026-12-13T13:45:28+00:00|||PASS|||33a1736f14e2ba29b33ebef212f614f1|||3||||||Violent Protest in Israel Signals Coming Challenge for New Government|||以色列爆發暴力示威，預告新政府將面臨挑戰
 2026-12-13T15:45:33+00:00|||PASS|||901f3a33b75d683042756357e8b21e4a|||3||||||Blasts at Serbian Arms Plant Kill 13, Injure More Than 1,700|||塞爾維亞軍火廠連環爆炸，13 人死亡、逾 1,700 人受傷
 2026-12-13T16:45:36+00:00|||PASS|||16e3cf0e727040ddae547c7947483673|||3||||||The Battle of New York|||紐約之戰：領先 AI 實驗室市占被中國廉價模型蠶食，美國 AI 押注現壓力跡象
@@ -806,3 +803,5 @@
 2026-12-20T10:45:34+00:00|||PASS|||0fe11dce32629701b12215d8dacbc609|||1-2||||||Nevada Has an Abundance of Empty Land—but Nowhere to Build|||
 2026-12-20T10:45:34+00:00|||PASS|||b9ab4499e9b053a0f067ad31481e7589|||1-2||||||Why the Key to Living Longer May Be Working on Your Friendships|||
 2026-12-20T11:45:35+00:00|||PASS|||99783307d8ce9dacb2737ec293f701cd|||3||||||All the Ways RFK Jr. Has Changed Health Policy—and Where He's Hit a Wall|||小甘迺迪改寫美國衛生政策的種種作為，以及他碰壁之處
+2026-12-20T12:45:35+00:00|||JUNK|||279e6c753a18b0f58333b5105cb45f8b|||||||||Trump's Peace Gambit Raises Fears of a New Russian Sphere of Influence | The 10-Point for Dec. 20|||
+2026-12-20T12:45:35+00:00|||DUP|||7c97104c72f01218334714bfdb9c4218|||3||||||Trump's Peace Gambit Raises Fears of a New Russian Sphere of Influence|||川普的和平新策略引發憂慮：恐讓俄羅斯取得新勢力範圍
