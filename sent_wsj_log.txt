@@ -806,3 +806,4 @@
 2026-12-20T12:45:35+00:00|||DUP|||7c97104c72f01218334714bfdb9c4218|||3||||||Trump's Peace Gambit Raises Fears of a New Russian Sphere of Influence|||川普的和平新策略引發憂慮：恐讓俄羅斯取得新勢力範圍
 2026-12-20T13:45:45+00:00|||PASS|||45e3fdbb106478bb3dbf8424aa93a378|||1-2||||||The Senate Just Passed a Sweeping College Sports Bill, Ending Unlimited Transfers|||
 2026-12-20T13:45:45+00:00|||PASS|||436f3ac6a357b3d6b09a88de6447ce6b|||3||||||Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel|||內唐亞胡支持者抗議陷混亂，以色列恐陷暴力循環
+2026-12-20T14:45:34+00:00|||PASS|||255436030b23af80e71b1dc080b2c267|||3||||||A Crypto Billionaire's Sudden Death Has Left His Fortune and Company in Limbo|||加密貨幣億萬富豪猝逝，遺產與公司陷入僵局
