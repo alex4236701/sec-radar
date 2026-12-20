@@ -1,9 +1,3 @@
-2026-12-13T18:27:00+00:00|||JUNK|||0805396004ffdeccd89062c53cd20a83|||||||||Opinion | Zohran Mamdani's Cowbell Socialism|||
-2026-12-13T18:27:00+00:00|||PASS|||d40f4991d2bf324dd67afa50845748b4|||3|||NVDA|||European Chip Stocks Mixed After Jensen Huang's Capitol Hill Appearance|||黃仁勳赴美國國會山莊出席後，歐洲晶片股漲跌互見
-2026-12-13T18:27:00+00:00|||PASS|||282bc1e0d09b804935a2a3e9d85e6a4e|||3||||||Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market|||川普旗下 Truth Social 母公司擬與核融合公司合併，民主黨同時鎖定總統商業往來
-2026-12-13T18:27:00+00:00|||SENT|||bcb03b97d8f0c0158ce2da3157da425d|||4|||NVDA|||The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China|||一毫秒測試：國會議員設計以延遲測定追蹤輝達晶片是否流入中國
-2026-12-13T18:45:35+00:00|||JUNK|||a2427b8fd64810f64622ea77b533e70d|||||||||Wall Street's Feared Investor Fights to Save His Crumbling Empire | The 10-Point for Dec. 13|||
-2026-12-13T18:45:35+00:00|||JUNK|||141724a625f789f18957afc6dd33ec0b|||||||||Opinion | Long Lines for Medical Care|||
 2026-12-13T19:45:30+00:00|||JUNK|||18968e5dc68bd9d3bdb6c4bcb45e2015|||||||||Opinion | Can Artificial Intelligence Write Good Novels?|||
 2026-12-13T19:45:30+00:00|||PASS|||b1fc9cbc2c4d4f00c4f3568639613e32|||3||||||Australia's Economic Growth More Sluggish Than Expected|||澳洲經濟成長比預期更疲弱
 2026-12-13T20:45:40+00:00|||PASS|||f568b2f3a6a27d990c54cba0a255dbb1|||1-2||||||The Gas Station Trap Near the Airport Is Drawing Crackdowns|||
@@ -810,3 +804,5 @@
 2026-12-20T17:45:35+00:00|||PASS|||0a420022438f784d9cf3c4e782206c1f|||3||||||Congress Just Broke Its 65-Year Streak of Passing a Defense Bill|||國會打破65年慣例，未能通過國防授權法案
 2026-12-20T17:45:35+00:00|||PASS|||14863f9901eacdbab9746948ace52c7a|||1-2||||||Violent Demonstrations Signal Fresh Risks for Israel|||
 2026-12-20T17:45:35+00:00|||PASS|||1714363874689170bb66c0983ce0a945|||3||||||First, Don't Bury Anyone Alive—U.S. Firm Gets to Grips With Its New Congo Mine|||美國礦商Virtus Minerals著手讓剛果新銅鈷礦安全投產
+2026-12-20T18:45:51+00:00|||JUNK|||346bac05c376df26afe712c319447274|||||||||Opinion | Demand Alone Won't Lower Energy Expenses|||
+2026-12-20T18:45:51+00:00|||PASS|||f3c98b536e6b44bebddd9c6864a2c917|||3||||||First, Don't Bury Anyone Alive—U.S. Firm Comes to Grips With Its New Congo Mine|||別活埋任何人：美國公司Virtus Minerals面對剛果新礦場的現實挑戰
