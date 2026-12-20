@@ -1465,3 +1465,7 @@
 2026-12-20T16:31:53+00:00|||PASS|||63e11bf3da065b724bf520c664c3c97c|||NVDA|||Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA)
 2026-12-20T16:32:11+00:00|||PASS|||284d7b343e45511e299c2df55dcf2edb|||TSM|||TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape
 2026-12-20T16:33:38+00:00|||PASS|||51c1b02ddc58e2f94c3f6c745cb3e96f|||SPCX|||SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.
+2026-12-20T17:30:57+00:00|||SENT|||c608f08a6e301b5d3ab256ebdb60fa1a|||GOOGL|||Amazon and Google Now Own About $575 Billion of Anthropic Stock|||Amazon 與 Google 目前合計持有約 $575 Billion 的 Anthropic 股票
+2026-12-20T17:31:01+00:00|||PASS|||6497d369bebbf468841052b3bfa9b2fe|||GOOGL|||Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales By Reuters
+2026-12-20T17:31:01+00:00|||PASS|||6643ff486d248fb50963cc11a917b418|||GOOGL|||Grace Meng reports Alphabet buys and L3Harris stock sale By Investing.com
+2026-12-20T17:32:14+00:00|||SENT|||ca4b9008d257d1a82b0d4e880f2aef52|||NVDA|||US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling|||美國以晶片走私為由將三家 Nvidia 支持的日本 AI 公司列入實體清單，時值 Nvidia 與商務部長 Lutnick 因晶片走私受到審視

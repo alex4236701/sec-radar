@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-21T00:31:52+08:00",
+ "updated_at": "2026-12-21T01:32:14+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-866500444f41f8ed",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-21 00:31",
+   "ts": "2026-12-21T01:32:14+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "美國以晶片走私為由將三家 Nvidia 支持的日本 AI 公司列入實體清單，時值 Nvidia 與商務部長 Lutnick 因晶片走私受到審視",
+   "title_en": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling",
+   "summary": "• **【核心要點】**：美國以晶片走私為由，將三家獲 Nvidia 支持的日本 AI 公司列入實體清單。消息出現時，Nvidia 與商務部長 Lutnick 正因晶片走私問題受到外界審視。\n• **【財務影響】**：標題未提及金額或條款。這些公司可能無法取得美國晶片，Nvidia 對它們的投資與銷售可能受影響，監管審視也可能升高。",
+   "source_name": "Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORUFNMHRaaGZQeXM3YmFfY3ZJQWJ5U2F0ZWJDUUQ4dGJLVHIxUFhISF9KS191YXJXUGF6Tm4tdjJkZUlBOEh2eldsXzhtdlRYM09QT1Z6Y0FLWEtpSlhJT19uVERPRkZrb0Exci1sckM5Ukl5ZDUxTTZ3VUpvZVhzaG1DdXdWMk1PWHg4V3VOOVR5U2pMT2U0MXJ0WDhFSHVaUjIwSGJLU0lpNVktcVVXT2piYzRJb3VOUnhqNHFPSklXdmxEQUhGSm8xdU9PZmhuelUyY0QtWWZfXzYtTmNzZzJxcXJhaVpOUGhDalYxQnIyR1FOdEdvXzluemU5TDhlcDBKcVpwbmZpcUJJeWUxVlA0QmY1ZjNGYnNaNjRjdUJkVVlKcFN1dGQyWW5fMFhrQlNsdHlnSzh5MTgyMV9pYURB?oc=5"
+  },
+  {
+   "id": "news-37279dff75ff9a60",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-20 23:38",
+   "ts": "2026-12-21T01:30:57+08:00",
+   "direction": "利多",
+   "tag": "併購/重大投資",
+   "title_zh": "Amazon 與 Google 目前合計持有約 $575 Billion 的 Anthropic 股票",
+   "title_en": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+   "summary": "• **【核心要點】**：Yahoo Finance 報導，Amazon 與 Google 合計持有的 Anthropic 股票，目前市值約 $575 Billion，顯示兩家公司在這家 AI 新創的持股價值非常龐大。\n• **【財務影響】**：標題未提及 Google 單獨的持股比例或金額。若持股依此估值計價，Alphabet 可能有帳面投資增值，但實際認列多少，標題未提及。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbndSS1hlcGc2a3hxQzc3cy1HQzRiQzFQODhJanltNkJRVlJnYjAtT3dDVkFnT0NfdWtVQ2tZZm1yZER6aFMySnV2dWtPOVNpRXlJemJzbjYzTHpiamhfRG5vdDdHQnBoRU5rRk9jT0dfQjR6d2FCNk1pSEIwNXdKVGpIS3hIZjVzM1d5MXZYMFYwaEd3?oc=5"
+  },
   {
    "id": "news-9a89d085cd43ab5c",
    "kind": "news",
