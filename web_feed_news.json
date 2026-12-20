@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-20T07:31:55+08:00",
+ "updated_at": "2026-12-20T13:33:34+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-7e0ef54955e1f042",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ZS",
+   "time": "2026-12-19 01:56",
+   "ts": "2026-12-20T13:33:34+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Zscaler 股價大漲 8.63%，依合併協議跟隨 CrowdStrike 走勢",
+   "title_en": "Zscaler Stocks Jump 8.63%, Tracking CrowdStrike Under Their Merger Deal",
+   "summary": "• **【核心要點】**：標題指出 Zscaler 與 CrowdStrike 之間有一項合併協議，Zscaler 股價在協議下跟著 CrowdStrike 走，單日上漲 8.63%。\n• **【財務影響】**：標題未提及金額或條款。股價隨 CrowdStrike 連動，可能代表交易對價與其股價掛鉤，但細節需待公告確認。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVdmXzE4ODZCSUdTN2FGUk9OODBDdldkM0xWcjJyZHlSTmh0emFpQWExY3NQX2NVbExHUXp2bjdoNHVUeENZM1hLRzdDZHk1cFRoMjJyN3poWFRFM0dUZEZXSWx2dGw5X2RVVTJjM2pRc2RNYWpFcVY1TXUzSUxZMTk2eFkzMUxYVkx1SFFwREtxTU0?oc=5"
+  },
+  {
+   "id": "news-4ce910504f330a14",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ORCL",
+   "time": "2026-12-19 06:34",
+   "ts": "2026-12-20T13:33:10+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Oracle 為 $43.1 billion 資料中心贏得 12 年稅務減免，州政府接受鎮方保證",
+   "title_en": "Oracle wins 12-year tax break for $43.1 billion data center as state accepts township's assurances",
+   "summary": "• **【核心要點】**：Oracle 規劃中的 $43.1 billion 資料中心拿到 12 年稅務減免，州政府接受了所在鎮方提出的保證，專案得以往下推進。\n• **【財務影響】**：標題未提及減免金額。$43.1 billion 是 Oracle 的資本支出而非營收，稅負減輕可能降低這座資料中心未來 12 年的持有成本。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDNqaW5GS2s3MEdMNy1DT00xbzUtbXA1OHRia3Joa0hLR0xOaEpDYXI1SDFxa19WRXMzSGJmS0hzRHhBSkhjbTJkckN5SDN5bG5SYWRRWFVEY1ZialdGT3I3MHBfQlNnd0NwbFZBSkRuMm13Yl96bjQ2cnllSnZYQ3FpWmRCMF9BX3hMM1drb1N1ZVU?oc=5"
+  },
   {
    "id": "news-9645552356e77983",
    "kind": "news",
