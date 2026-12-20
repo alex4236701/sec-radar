@@ -1,6 +1,3 @@
-2026-12-13T10:45:33+00:00|||PASS|||022536a35cce64465c6fd39ebe5d358c|||3||||||One Company Has Cracked the Code to Selling Luxury Online|||有一家公司破解了線上賣奢侈品的密碼
-2026-12-13T10:45:33+00:00|||PASS|||bccbdf8b96306743e4fe30d17019d79e|||1-2||||||'Dunesday' Is Coming and Movie Theaters Are Preparing for an Invasion|||
-2026-12-13T10:45:33+00:00|||SENT|||34db6cab4073896740488bd826171b98|||4||||||Markets Are Freaking Out—and That's Fine With Kevin Warsh|||市場恐慌，華許（Kevin Warsh）不以為意：科技股重挫時聯準會理應保持冷靜
 2026-12-13T12:45:31+00:00|||PASS|||789984a97eaf0a3633412b2f043d8399|||1-2||||||I Tried the Pricey Gear Promising a Good Night's Sleep|||
 2026-12-13T12:45:31+00:00|||PASS|||2540c6a7a2e10913253e5ca30ff1ba56|||1-2||||||They Wrapped Their Home in More Than 2,100 Square Feet of Decks and Porches|||
 2026-12-13T12:45:31+00:00|||PASS|||840d3b34fb447be7eb7bc66b940d3ce4|||1-2||||||Wall Street's Feared Investor Fights to Save His Crumbling Empire|||
@@ -800,3 +797,11 @@
 2026-12-20T02:45:36+00:00|||PASS|||ccc4cd3f58fd549f7fba6384b1af7960|||1-2||||||The Mad Dash to Confirm Judges Before Trump's Window Closes|||
 2026-12-20T03:45:33+00:00|||PASS|||402176e8108ad370ad5233b6887479bc|||1-2||||||The CEO Is a Total Dork. That's Good.|||
 2026-12-20T03:45:33+00:00|||SENT|||0ae7ca4807c92b9a619b0e47f551cd2e|||4||||||Putin Loves Trump's Latest Peace Gambit—and Europe Is Spooked|||普丁樂見川普最新和平方案，歐洲憂心美國立場動搖
+2026-12-20T10:45:34+00:00|||PASS|||b8f0dd31e452623031e215151f2cf31d|||3||||||Nike's Comeback Remains a Shot in the Dark|||耐吉的復甦之路仍充滿不確定性
+2026-12-20T10:45:34+00:00|||PASS|||6a0548d2b9c52d2152b7a2b172363005|||3||||||America Is Obsessed With Protein. These Charts Show Meatpackers Are Missing Out.|||美國人瘋蛋白質，肉品加工商卻賺不到錢
+2026-12-20T10:45:34+00:00|||PASS|||8eac16dbf938844c42471390ee7cebf1|||1-2||||||AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice|||
+2026-12-20T10:45:34+00:00|||PASS|||40c2bd32bdc43087b012f70783731aa3|||3||||||How Artex Became the Open-Source Weapon for Global Hackers|||開源工具Artex成駭客入侵銀行與保險業的利器
+2026-12-20T10:45:34+00:00|||PASS|||cf0e9689a04c40be2ea2392ff8e844bc|||1-2||||||These Objects Defined Culture in 2026. How Many Do You Remember?|||
+2026-12-20T10:45:34+00:00|||PASS|||c6a69209cad08c7bc67afe353d93aa43|||1-2||||||The Push for Americans to Buy Homes on Israel's Most Contested Land|||
+2026-12-20T10:45:34+00:00|||PASS|||0fe11dce32629701b12215d8dacbc609|||1-2||||||Nevada Has an Abundance of Empty Land—but Nowhere to Build|||
+2026-12-20T10:45:34+00:00|||PASS|||b9ab4499e9b053a0f067ad31481e7589|||1-2||||||Why the Key to Living Longer May Be Working on Your Friendships|||
