@@ -1,5 +1,3 @@
-2026-12-13T03:17:58+00:00|||PASS|||6f14e46b7ab95ab8ccdc1db5feff57f2|||1-2||||||The World's Hardest Math Class Has a Brutal New Problem—and AI Can't Solve It|||
-2026-12-13T03:17:58+00:00|||SENT|||ca923f963b87c729f3417b06bcb3802d|||4||||||Behind Xi's Purge of Shanghai Boss: Clashes Over AI Policy|||習近平整肅上海市委書記背後：AI 政策路線衝突
 2026-12-13T04:45:32+00:00|||PASS|||1f3718591669c718605151d63fd61225|||1-2||||||Democrats Finish With 260 House Seats After GOP Wins Final Races in Louisiana|||
 2026-12-13T09:45:33+00:00|||PASS|||3a72ba5feec88b1a167b636f9dc20e34|||3||||||XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships|||小鵬汽車尋求透過 Robotaxi 合作夥伴關係，將自動駕駛技術變現
 2026-12-13T10:45:33+00:00|||PASS|||022536a35cce64465c6fd39ebe5d358c|||3||||||One Company Has Cracked the Code to Selling Luxury Online|||有一家公司破解了線上賣奢侈品的密碼
@@ -802,3 +800,5 @@
 2026-12-20T00:45:32+00:00|||SENT|||7204b0340ee97685b9a38e505ce95240|||4||||||The Fed's New Headache: Cooling a Boom Without Triggering a Bust|||聯準會的新難題：在不引發衰退的前提下為過熱的經濟降溫
 2026-12-20T01:25:31+00:00|||PASS|||723ab94e76525bb255946566dbabe4aa|||3||||||Kevin Feige's 'Doomsday' Plan to Cure Marvel Fatigue: Blow It Up and Start Over|||凱文·費吉的「末日」計畫：炸掉重來，終結漫威疲勞
 2026-12-20T02:45:36+00:00|||PASS|||ccc4cd3f58fd549f7fba6384b1af7960|||1-2||||||The Mad Dash to Confirm Judges Before Trump's Window Closes|||
+2026-12-20T03:45:33+00:00|||PASS|||402176e8108ad370ad5233b6887479bc|||1-2||||||The CEO Is a Total Dork. That's Good.|||
+2026-12-20T03:45:33+00:00|||SENT|||0ae7ca4807c92b9a619b0e47f551cd2e|||4||||||Putin Loves Trump's Latest Peace Gambit—and Europe Is Spooked|||普丁樂見川普最新和平方案，歐洲憂心美國立場動搖
