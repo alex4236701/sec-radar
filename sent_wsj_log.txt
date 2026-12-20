@@ -1,7 +1,3 @@
-2026-12-13T20:45:40+00:00|||PASS|||f568b2f3a6a27d990c54cba0a255dbb1|||1-2||||||The Gas Station Trap Near the Airport Is Drawing Crackdowns|||
-2026-12-13T20:45:40+00:00|||PASS|||bc72017bf784a2de533d0ce068108451|||3||||||U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases|||美國威脅升級對中國旅遊警示，以換取中方釋放囚犯
-2026-12-13T20:45:40+00:00|||PASS|||a7b69c18a3bcd0f62b6aede44ea5cbff|||1-2||||||Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week|||
-2026-12-13T20:45:40+00:00|||SENT|||52258ac9bb1d1138ec75df9415cd9e19|||4||||||AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion|||阿斯特捷利康接近達成收購Rhythm，交易金額可能超過105億美元
 2026-12-13T21:45:32+00:00|||JUNK|||52385364ab3285c115b3c1c700c10a64|||||||||Opinion | Matilda Bee's Memory Lives On|||
 2026-12-13T21:45:32+00:00|||JUNK|||79cfe671ec7053acb7b1645195c4f4fe|||||||||Opinion | Who Decides If an AI Is 'Aligned'?|||
 2026-12-13T21:45:32+00:00|||JUNK|||24598ef3813da3a89d7d90856b62822b|||||||||Opinion | Work Gives More Than Charity|||
