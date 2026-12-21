@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "direction": "利多",
+   "id": "sec-0001140361-26-048913",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：Vistra 與亞馬遜簽 20 年合約，供應 Beaver Valley 核電廠 1,872 MW，2027 年 1 月起供電、2029 年 1 月滿載；另簽 960 MW SMR 可行性開發協議。\n\n• **【財務影響】**：電廠近 1.9GW 出力被 20 年長約鎖定，降低 PJM 現貨價波動；但合約價格未揭露，2029 年才滿載貢獻。SMR 僅可行性階段，公司投入極少。",
+   "tag": "8-K (項目: 7.01,9.01)",
+   "ticker": "VST",
+   "tier": "alert",
+   "time": "2026-12-21 19:05",
+   "title_en": "",
+   "title_zh": "【8-K 公告解讀】",
+   "ts": "2026-12-21T19:05:59+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+  },
+  {
    "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/936395/000112329226001711/xslF345X06/form4.xml",
    "kind": "sec",
@@ -5237,5 +5252,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-19T08:05:36+08:00"
+ "updated_at": "2026-12-21T19:05:59+08:00"
 }
