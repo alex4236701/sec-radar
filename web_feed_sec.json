@@ -2,6 +2,51 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-0001193125-26-505592",
+   "kind": "sec",
+   "source_name": "SEC SCHEDULE 13D/A",
+   "summary": "• **【申報人】**：Thrive Capital Partners III, L.P.\n• **【持股比例】**：12.00%（修正申報）\n• **【解讀】**：13D 代表持股超過 5% 且可能介入經營（例如要求董事席次、推動併購或改組），屬主動型大股東，值得細看原文的「交易目的」段落。",
+   "tag": "SCHEDULE 13D/A (持股 5% 以上・主動)",
+   "ticker": "OSCR",
+   "tier": "alert",
+   "time": "2026-12-21 07:05",
+   "title_en": "",
+   "title_zh": "【主動型大股東 13D】",
+   "ts": "2026-12-22T07:05:59+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568651/000119312526505592/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1692819/000195824426000824/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "VST",
+   "tier": "digest",
+   "time": "2026-12-21 07:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Stephanie Z Moore（高階主管），200 股（佔總股數 0.000%），約 $29,780，依 08/18/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-22T07:05:54+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000195824426000824/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1070235/000195004726012577/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "BB",
+   "tier": "digest",
+   "time": "2026-12-21 07:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：JENNIFER ARMSTRONG-OWEN（高階主管），40,000 股（佔總股數 0.007%），約 $533,448",
+   "ts": "2026-12-22T07:05:48+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070235/000195004726012577/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-0001959173-26-008958",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -5612,5 +5657,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-22T06:06:25+08:00"
+ "updated_at": "2026-12-22T07:05:59+08:00"
 }
