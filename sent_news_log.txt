@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T12:31:28+00:00|||SENT|||c32e8e56e722e4f6e39f9202f9c03236|||TSLA|||Elon Musk's Tesla and SpaceX call off merger talks|||Elon Musk 的 Tesla 與 SpaceX 終止合併談判
-2026-12-07T12:31:30+00:00|||PASS|||bdf123a3998eeca02c2ab3b278aab84b|||TSLA|||Tesla, SpaceX won't merge after failing to agree to terms
-2026-12-07T12:31:32+00:00|||PASS|||5b95461da44d0de4b8ba70fccc616ede|||TSLA|||Tesla and SpaceX give up on their mega merger
-2026-12-07T12:32:27+00:00|||PASS|||e5a3498b9a538111dce4672f7ab2dc71|||ASML|||Dutch Trade Minister to Visit US to Stop ASML Export Curbs
-2026-12-07T12:34:02+00:00|||PASS|||9ad9c537b7f63ceb7eb16ae43dce9fd3|||SPCX|||Tesla, SpaceX won't merge after failing to agree to terms
-2026-12-07T12:34:02+00:00|||PASS|||1ca2b88b51c6a193a45677345f86efdc|||SPCX|||Tesla and SpaceX give up on their mega merger
-2026-12-07T12:34:50+00:00|||PASS|||c435d6cb22e6313b77e9db3d11bb6190|||LLY|||Eli Lilly Uses $100 Billion GLP-1 Windfall to Chase New Cures
-2026-12-07T12:34:51+00:00|||PASS|||9ae43df33c918115a78db882d5c53b83|||LLY|||Lilly's next-generation obesity drug tops its current best seller in head-to-head trial
 2026-12-07T13:30:56+00:00|||PASS|||4f980aa6ca4ab4020761b378cc7c35ae|||MU|||Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings
 2026-12-07T13:30:57+00:00|||PASS|||51b0105600f69d8b425f56c04c556525|||MU|||Why Micron Stock Isn’t Getting a Boost From Buyback Hopes
 2026-12-07T13:32:30+00:00|||PASS|||f1fe54233a61d79ca97fc2f054f9d520|||TSLA|||SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth
@@ -1471,3 +1463,6 @@
 2026-12-21T11:32:12+00:00|||SENT|||d4e18ca2fae1e11dd4fcb61dadc2ff5f|||META|||Meta's $16.8 billion settlement spurs scramble to ensure money helps teens|||Meta 的 $16.8 billion 和解案引發各方趕著確保資金能幫助青少年
 2026-12-21T11:32:18+00:00|||PASS|||918eeaf530260dc2206cd020798812bb|||NVDA|||Nvidia stock just added $700 billion in six days, and the bulls have a new argument
 2026-12-21T11:34:26+00:00|||PASS|||c635eca7567e693443b2e937ebcdbd31|||CEG|||Form 8K Constellation Acquisition Corp I Class A For: 21 December
+2026-12-21T12:30:53+00:00|||SENT|||ba063ee4fa693776007b0716068bc32f|||UUUU|||Energy Fuels Announces Australian Monazite Purchase Agreement to Support Rare Earth Magnet Supply Chain|||Energy Fuels 宣布澳洲獨居石採購協議，支持稀土磁鐵供應鏈
+2026-12-21T12:32:06+00:00|||PASS|||9ce89c73099f7b4e97654c25e7d87068|||SKHY|||[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Shortages Threaten 2027 Chip Tool Deliveries
+2026-12-21T12:34:22+00:00|||PASS|||f680e26de4fb0bf14183135336122dd4|||VST|||Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project
