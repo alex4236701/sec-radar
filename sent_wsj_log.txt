@@ -1,6 +1,3 @@
-2026-12-14T02:45:29+00:00|||PASS|||e7b1400b190561687a9c77feede05f86|||3||||||Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks|||美國準退休族股票配置偏高，開始重新思考風險
-2026-12-14T02:45:29+00:00|||PASS|||8c008af3c76004c052bd280bd28297f6|||1-2||||||The Workers Teaching AI How to Run a Factory|||
-2026-12-14T02:45:29+00:00|||PASS|||da31bbe6ba0d7cf5a81c65a88f6aab2a|||3||||||Companies Got Workers to Use AI. Now They're Wondering Where the Return Is.|||企業讓員工用上 AI，現在卻在問回報在哪裡
 2026-12-14T03:45:41+00:00|||PASS|||055eccf3dd631c1c2e0a034d7a968b60|||1-2||||||What It's Like to Live in a City Struggling to Breathe|||
 2026-12-14T03:45:41+00:00|||PASS|||74a1adea62415765802d4cea1714a1c7|||1-2||||||Kim Jong Un Wants North Koreans to Use an App to Send Him 'Donations'|||
 2026-12-14T03:45:41+00:00|||PASS|||e2b442587518ba5fce310daa510aa4d1|||1-2||||||Singapore Dollar Steady as Risk Appetite Offers Support|||
