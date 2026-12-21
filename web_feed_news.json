@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-21T08:30:54+08:00",
+ "updated_at": "2026-12-21T10:31:10+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-cfeb13f37bc5cfca",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CRUS",
+   "time": "2026-12-20 22:51",
+   "ts": "2026-12-21T10:31:10+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Synaptics 收購戰：Cirrus Logic 與 Onsemi 競逐",
+   "title_en": "Synaptics acquisition battle between Cirrus Logic and Onsemi",
+   "summary": "• **【核心要點】**：Startup Fortune 報導 Cirrus Logic 與 Onsemi 正在爭奪收購 Synaptics。標題只說有收購競爭，未說明是傳聞還是正式要約，也沒有出價資訊。\n• **【財務影響】**：標題未提及金額或條款。若 Cirrus 真的出手收購，可能需要動用現金或舉債，並牽動整合風險與估值，但目前無法判斷規模。",
+   "source_name": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWozVjlDYkRXM0NtMW1RMDE5UWc0SlVmdm4wQU5BVmg5RHRjUll0RkVSaDlHeUFEcjRlVXpGQmVLbFZBV1F0VHo4X3p3bmVwUVo2WXlDeDRPRjc0QXhRY2xMUGdQSlI0eUpwNHY2UFgzQktSbW1oTDhzdFdMSXlmZURKOTlZR2hDQ3RtS3BxMGNaSWhXbUlN?oc=5"
+  },
   {
    "id": "news-81f08a2968341754",
    "kind": "news",
