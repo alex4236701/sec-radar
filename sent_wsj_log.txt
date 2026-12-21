@@ -1,10 +1,3 @@
-2026-12-14T21:45:35+00:00|||JUNK|||9b0f034c6dd4cfc69c9508c6b4fdf72f|||||||||U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow|||
-2026-12-14T21:45:35+00:00|||PASS|||c359252a313eb49a39f7cd1e0a3b7051|||3||||||Stellantis Will Idle Nine Plants to Realign North American Inventory|||Stellantis 將閒置北美九座工廠以調整庫存
-2026-12-14T21:45:35+00:00|||PASS|||8722cc9466e629125deb80663c215e8c|||3||||||Oil Futures End Little Changed as Gulf Risks Temper Oversupply Fears|||油價持平：中東風險對沖供給過剩疑慮
-2026-12-14T21:45:35+00:00|||PASS|||6122db1a3aa0bf5a97f88ac56baffc84|||1-2||||||Persian Gulf Risks Put Brakes on Oil Price Slide|||
-2026-12-14T21:45:35+00:00|||PASS|||833d24ad6ba50a8563b8effd5622f538|||1-2||||||In Buffett's Will, Friends, Family—and a CNBC Anchor|||
-2026-12-14T21:45:35+00:00|||PASS|||98ff5bd0d54d3e9faaa8129e3514a5c5|||1-2||||||Tech Leads Stocks Lower|||
-2026-12-14T21:45:35+00:00|||PASS|||809c3bf33ba161b217b24410e39c3fd6|||1-2||||||Tech Leads Stocks Lower While World Leaders Gather | Markets P.M. for Dec. 14|||
 2026-12-14T22:45:32+00:00|||JUNK|||fc42db58189071f9d9dc695ed446c68e|||||||||Opinion | China's WTO Accession Was a Grave Mistake|||
 2026-12-14T22:45:32+00:00|||JUNK|||1501f4330e1b53695b086f82e412a7ea|||||||||Opinion | How to Preserve a Language in the AI Age|||
 2026-12-14T22:45:32+00:00|||JUNK|||96db6af5917e0e80f00aca440750ffb1|||||||||Opinion | U.N. Out of Lebanon|||
@@ -789,3 +782,8 @@
 2026-12-21T19:45:37+00:00|||PASS|||6d0d2df355d2a14facf9575cef907ad8|||1-2||||||Trump Administration Proposes Child-Care Money for Stay-at-Home Parents|||
 2026-12-21T20:45:38+00:00|||JUNK|||aac390a0b026e3a9435b286e9feec18e|||||||||Crude Futures Settle Higher in Choppy Trade|||
 2026-12-21T20:45:38+00:00|||SENT|||d2e480cb5ee74b65891dd18f42c21abc|||4|||ABBV|||Genmab, AbbVie Say Experimental Therapy Cuts Risk of Death in Lymphoma Patients|||Genmab與艾伯維：實驗性療法可降低淋巴瘤患者死亡風險
+2026-12-21T21:46:00+00:00|||JUNK|||d77d6c27934ba65dd63448a807257fa4|||||||||The Best Deals Online Right Now|||
+2026-12-21T21:46:00+00:00|||JUNK|||3f163d3ca6716462efbe834f848ec7d1|||||||||Stocks Climb but Tech Is Mixed|||
+2026-12-21T21:46:00+00:00|||JUNK|||7809e1da7e61b8f21631f40712900176|||||||||Stocks Climb but Tech Is Mixed | Markets P.M. for Dec. 21|||
+2026-12-21T21:46:00+00:00|||PASS|||8e4a81e25733aa3267f8b7408363e886|||3||||||Royal Philips Reaches $335 Million Settlement With DOJ Over Medical Device Risks|||飛利浦就醫療器材風險與美國司法部達成 3.35 億美元和解
+2026-12-21T21:46:00+00:00|||SENT|||4c55a589f41a441abdd6f490b3a4a3dd|||4||||||America's Biggest Electric Grid Warns of Power Outages as Demand Soars|||美國最大電網警告：用電需求飆升恐導致停電

@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-21",
- "pending": []
+ "pending": [
+  {
+   "fp": "739e83bc47e06ddd17b21051992535c8",
+   "title": "Congress Passes Chip-Control Measures in Response to Nvidia Scandal",
+   "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
+   "time": "2026-12-21T21:41:00+00:00",
+   "summary": "The package represents the most significant response yet to revelations that advanced U.S. semiconductors were smuggled into China.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 5,
+    "dup": false,
+    "category": "政策",
+    "direction": "利空",
+    "zh": "國會通過晶片管制法案，回應輝達晶片走私醜聞",
+    "why": "這是對先進晶片走私中國事件迄今最重大的政策回應，將衝擊晶片出口與相關營收。",
+    "impact": "承壓：輝達、AMD 等晶片股",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }
