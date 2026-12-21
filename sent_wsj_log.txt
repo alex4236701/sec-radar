@@ -789,3 +789,8 @@
 2026-12-21T08:45:40+00:00|||PASS|||46060287a0fef4b8e5858b9ae8e421a8|||3||||||Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill|||英美資源因洩漏事故暫停智利銅礦營運 10 天
 2026-12-21T08:45:40+00:00|||PASS|||78299ffcb170dd51617844b1bd19f226|||1-2||||||Eurozone Bond Yields Little Changed|||
 2026-12-21T08:45:40+00:00|||SENT|||a43c1335ea36d72de25bcaf68f14c2e7|||4||||||French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi's SFR|||法國三大電信業者簽下約 217 億美元協議，收購 Drahi 旗下 SFR
+2026-12-21T09:38:47+00:00|||JUNK|||85336ba6bc856dcd844bf00abb0704b9|||||||||Gold Falls Ahead of U.S. Inflation Data|||
+2026-12-21T09:38:47+00:00|||JUNK|||e99e1dc4bdbcdc7dd9a3d4caf6b09760|||||||||Stock Futures Edge Higher Ahead of Holiday-Shortened Week|||
+2026-12-21T09:38:47+00:00|||PASS|||94a3fcc09994274f9f0b0ef508ae1eec|||1-2||||||European Indexes Start Shortened Holiday Week Mostly Higher|||
+2026-12-21T09:38:47+00:00|||PASS|||09e33ce2218577d2ddb25914be81d552|||1-2||||||U.A.E.-Based Sarwa to Offer U.K. Stocks In Expanded Investment Range, CEO Says|||
+2026-12-21T09:38:47+00:00|||PASS|||c40fd8e00803109828688dc991d7167e|||3||||||IHH Healthcare Drops Pursuit of TPG's Malaysian Hospital Assets|||IHH 醫療放棄收購 TPG 的馬來西亞醫院資產
