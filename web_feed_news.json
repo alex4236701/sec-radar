@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-21T10:31:10+08:00",
+ "updated_at": "2026-12-21T16:32:14+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-853442f08f0ed85c",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "INTC",
+   "time": "2026-12-21 16:05",
+   "ts": "2026-12-21T16:32:12+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Intel CEO Lip-Bu Tan 表示一家客戶已承諾近 $2.2 Billion 採購 Crescent Island GPU，預期第二家 hyperscaler 將跟進",
+   "title_en": "Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow",
+   "summary": "• **【核心要點】**：Intel 執行長陳立武表示，已有一家客戶承諾投入近 $2.2 Billion 採購 Crescent Island GPU，並預期第二家 hyperscaler 客戶之後也會加入。\n• **【財務影響】**：Intel 是賣方，這筆近 $2.2 Billion 的承諾採購可能成為 GPU 產品的營收來源，但標題未提及客戶名稱、交付時程與條款，第二家客戶也只是預期。",
+   "source_name": "Wccftech",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcEZ2dXJnZTZWeF9SWjJkOUZOcnFaUVA4X2tyS1ZoTE83NVh0RHFfeWwzRHBUTERpNzYtNnEtdjVZdkVTOFhfUE9hZV9iX3E3bC1leGpTQl9ZU3FadEluUnRNLWJvUnhfb3ZuRzQza0ppeE4tNWxZaG84RUt6aTNicC1WSXNReVJ6ZWVBa3NzODA4VzYwbXZtcUtJS3lraWRYdllz0gGoAUFVX3lxTFBIbGJaZk40S3JhdFJXQl9BSks3SnowOFdYRmlJS1FIRGhRZ01IakZHT0tXUkJsWmVEWDQzYWZtck5TU2hGbFJNSDdiRlo0cGpzYkM3TV9LY3ZkSVZhdU1sekZsbDhKZGZMbmgwLVgxUDl0dkExM0dMcGhVQ3ZMOHhYSzdNWEFkU2U3S3JqZExkblZFSmh3VjJVYTZiOUZyRGRtV0kzWmtKRw?oc=5"
+  },
   {
    "id": "news-cfeb13f37bc5cfca",
    "kind": "news",

@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T08:31:46+00:00|||PASS|||c95dc604791553e03c047e81b0884867|||TSLA|||Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack (GM:NASDAQ)
-2026-12-07T08:31:54+00:00|||PASS|||f77f707a83e8b2c2bfa18ca530ceef5e|||QCOM|||Qualcomm acquires Taiwan eye-tracking startup Ganzin to expand XR portfolio
-2026-12-07T08:34:45+00:00|||PASS|||40d8af70efb37a643cf13f8c7c40ccad|||CVS|||CVS Group names Paul Kenward as new CEO By Investing.com
-2026-12-07T08:34:46+00:00|||PASS|||def012f5f6b91c422f39685c9991d12a|||CVS|||CVS Group appoints ABF Sugar boss Paul Kenward as new chief executive
 2026-12-07T09:32:09+00:00|||PASS|||d6ddf7d3ce8fc38e3d65fb43825b8971|||TSLA|||Here's What Tesla Shares Could Be Worth After a SpaceX Merger
 2026-12-07T09:33:13+00:00|||PASS|||872193c2953dcf812e6a72b3568863f2|||CRM|||Phillip Securities upgrades Salesforce stock rating to Buy on AI growth
 2026-12-07T10:20:15+00:00|||PASS|||be43668756cc8bf869ae068baca0f25c|||CVS|||CVS Group Shares Fall 2.5% Following Appointment of Paul Kenward as Next Chief Executive
@@ -1473,3 +1469,7 @@
 2026-12-21T03:54:34+00:00|||PASS|||9ea69bec321d4a23931455d98b7e71e5|||TSLA|||Letter: Why Tesla shareholders should fear a merger
 2026-12-21T05:33:57+00:00|||PASS|||33c5325100ebdead1002a3749c2ec329|||COIN|||South Korea's Kakao Pay partners with Coinbase on won-backed stablecoin initiative
 2026-12-21T07:34:41+00:00|||PASS|||b0233e3235b1db731ad8a551c0fa8749|||COIN|||South Korea's Kakao Pay partners with Coinbase on won stablecoin push
+2026-12-21T08:30:59+00:00|||PASS|||14b07c86c8efc453bb86422c944c9430|||AMKR|||Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips
+2026-12-21T08:31:47+00:00|||PASS|||2e0ba402adc99c4cae66335402e89aca|||NVDA|||Singapore Appoints Inspector To Probe Megaspeed In Nvidia Chip Scandal
+2026-12-21T08:32:12+00:00|||SENT|||5bd6728f75ba75f4fee157ecc1c8b061|||INTC|||Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow|||Intel CEO Lip-Bu Tan 表示一家客戶已承諾近 $2.2 Billion 採購 Crescent Island GPU，預期第二家 hyperscaler 將跟進
+2026-12-21T08:33:55+00:00|||PASS|||707e2fcd80a46a522f2d1890ee2e59bc|||SPCX|||SpaceX’s super-sized Starship launch postponed due to fuel leak
