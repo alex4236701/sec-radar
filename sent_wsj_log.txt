@@ -1,13 +1,3 @@
-2026-12-14T10:45:44+00:00|||JUNK|||7c0a45d2c0dcf0b8600add9a5c3c80f7|||||||||Stock Market Today: Fragile Rebound Set to Extend|||
-2026-12-14T10:45:44+00:00|||PASS|||68c506db392399d4d6180b95b790a52d|||1-2||||||The 2026 Races That Could Determine Senate Control|||
-2026-12-14T10:45:44+00:00|||DUP|||58de1820f9e95dd22a550e788b7fb819|||3||||||Two- to 10-Year Treasury Yield Curve Flattening Continues|||2年期與10年期美債殖利率曲線持續趨平
-2026-12-14T10:45:44+00:00|||PASS|||a0040b133af9931b2de0c37c13cc5ea9|||1-2||||||European Chip Stocks Rise as AI Sentiment Steadies — Market Talk|||
-2026-12-14T10:45:44+00:00|||PASS|||9fdeb6f9085a40fdcc63a8e687303758|||1-2||||||Real Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash|||
-2026-12-14T10:45:44+00:00|||PASS|||83468c2fa537461d23edddd758f8d235|||3||||||2027 Will Be the Year of the Chip-Backed Bond|||2027年將是晶片擔保債券之年
-2026-12-14T10:45:44+00:00|||PASS|||2bcbf142ac6a78ef3c7a33d4c649baa3|||1-2||||||World Leaders Descend on Trump's Florida Resorts With Few Deals Lined Up|||
-2026-12-14T10:45:44+00:00|||SENT|||09b1043d9867a3567a9929a12e1ad7c2|||4|||META,MSFT|||Meta, Microsoft Suffer Outages Across Services|||Meta、微軟多項服務同時當機
-2026-12-14T10:45:44+00:00|||SENT|||d2e480cb5ee74b65891dd18f42c21abc|||4|||ABBV|||Genmab, AbbVie Say Experimental Therapy Cuts Risk of Death in Lymphoma Patients|||Genmab、艾伯維：實驗性療法可降低淋巴瘤患者死亡風險
-2026-12-14T10:45:44+00:00|||SENT|||66d9c5dbb820da358e379322c966a7ab|||4||||||Trump's Case Against Lisa Cook Moves From the Courts to the White House|||川普撤換庫克一案從法院轉移到白宮
 2026-12-14T11:45:36+00:00|||JUNK|||bc15d45cda0711af4ce4309a2659e4be|||||||||Dollar Rises to 21-Month High on Hawkish Fed|||
 2026-12-14T11:45:36+00:00|||JUNK|||5e4fa14d07c56af0b11ed325418bb417|||||||||Oil Rebounds After Friday's Losses Amid Surplus Prospects, Gulf Risks|||
 2026-12-14T11:45:36+00:00|||PASS|||4c94ea6ddd209a9e8749029ee7c85c3a|||1-2||||||Real-Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash|||
@@ -788,3 +778,11 @@
 2026-12-21T09:38:47+00:00|||PASS|||94a3fcc09994274f9f0b0ef508ae1eec|||1-2||||||European Indexes Start Shortened Holiday Week Mostly Higher|||
 2026-12-21T09:38:47+00:00|||PASS|||09e33ce2218577d2ddb25914be81d552|||1-2||||||U.A.E.-Based Sarwa to Offer U.K. Stocks In Expanded Investment Range, CEO Says|||
 2026-12-21T09:38:47+00:00|||PASS|||c40fd8e00803109828688dc991d7167e|||3||||||IHH Healthcare Drops Pursuit of TPG's Malaysian Hospital Assets|||IHH 醫療放棄收購 TPG 的馬來西亞醫院資產
+2026-12-21T10:45:35+00:00|||JUNK|||77ff1fd5cfa9a87d2998f2b380ce4ec7|||||||||Stock Market Today: Tech Stocks Look Poised to Extend Rally|||
+2026-12-21T10:45:35+00:00|||JUNK|||22af18297562c1c9101e34d35b686168|||||||||See How AI Is Making Chess Faster, Wilder and More Popular Than Ever|||
+2026-12-21T10:45:35+00:00|||PASS|||25f9c5b0974d3820649381740cb52b19|||1-2||||||'Dune' Crosses a 'Political Red Line' in China With Nod to Dalai Lama|||
+2026-12-21T10:45:35+00:00|||PASS|||2c3b6bde2e3a2954c96847d0fcec15cf|||3||||||America's Drugmakers Can't Quit China|||美國藥廠離不開中國，華府想加大限制
+2026-12-21T10:45:35+00:00|||PASS|||83c56e6316b2665695f57c9cbef9e024|||1-2||||||The Biggest Celebrity Divas Are Corporate Mascots|||
+2026-12-21T10:45:35+00:00|||PASS|||6dc97b765ac60db6ec492fbc57fc7b15|||1-2||||||Meet the 36-Year-Old Former Trump 'Body Man' Tapping Young Men's Anger|||
+2026-12-21T10:45:35+00:00|||SENT|||6ba6453885ea4e8b2572e2fe44270e67|||4||||||Warning Signs in AI Debt Are Making Stock Investors Nervous|||AI 債務出現警訊，讓股票投資人緊張
+2026-12-21T10:45:35+00:00|||SENT|||37e6b0c51de11d6962cc38b402ccf318|||4||||||OpenAI Will Have to Walk an IPO Tightrope in 2027|||OpenAI 2027 年上市需走鋼索，銀行預期第二季掛牌
