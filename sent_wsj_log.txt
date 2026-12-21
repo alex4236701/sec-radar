@@ -1,7 +1,3 @@
-2026-12-14T03:45:41+00:00|||PASS|||055eccf3dd631c1c2e0a034d7a968b60|||1-2||||||What It's Like to Live in a City Struggling to Breathe|||
-2026-12-14T03:45:41+00:00|||PASS|||74a1adea62415765802d4cea1714a1c7|||1-2||||||Kim Jong Un Wants North Koreans to Use an App to Send Him 'Donations'|||
-2026-12-14T03:45:41+00:00|||PASS|||e2b442587518ba5fce310daa510aa4d1|||1-2||||||Singapore Dollar Steady as Risk Appetite Offers Support|||
-2026-12-14T03:45:41+00:00|||SENT|||55090464b7ed17b67baef2e00937829c|||4||||||Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal|||貝克休斯以35億美元將海底與軟管業務出售給Expro
 2026-12-14T04:45:30+00:00|||SENT|||ad5bd062dcfeeead805ab2f26b52d797|||4|||MSFT|||Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations|||微軟 Azure 當機，雲端儲存服務中斷並導致航班取消
 2026-12-14T07:45:33+00:00|||JUNK|||bac5c7c1d0d1ce2e4a24e84bfbc07dd9|||||||||Dollar Stays Firm on U.S. Rate-Rise Expectations|||
 2026-12-14T07:45:33+00:00|||PASS|||3e14be07b344a8e669b43a7c6aa6d27f|||3||||||Rio Tinto Expects Higher Output of Iron Ore, Copper in 2027|||力拓預期2027年鐵礦砂與銅產量提高
@@ -793,3 +789,7 @@
 2026-12-21T02:39:14+00:00|||PASS|||ff822f5e32e18f14e650a44e242c16d7|||3||||||The Pleas to Rein In AI Keep Coming. No One Can Agree on How.|||各界呼籲約束AI，但沒人能就方法達成共識
 2026-12-21T02:39:14+00:00|||PASS|||40c91f7bcba1171e1fa04b461d5b7a79|||1-2||||||Singapore Dollar Steady, Supported by Strong Domestic Fundamentals|||
 2026-12-21T02:39:14+00:00|||SENT|||51a5d6008a22f8a8e85a36c48a276f69|||4|||NVDA|||Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds|||輝達靠合規捷徑與變通手法在中國市場淘金
+2026-12-21T03:45:50+00:00|||PASS|||5eb8d2ee2ae983568ba649ef2aa05f45|||1-2||||||Armed Standoffs and Alleged Smears: The Growing Battle Over Corruption in Ukraine|||
+2026-12-21T03:45:50+00:00|||PASS|||005fc24f3a3ee303939c59b8a12d20b3|||1-2||||||Trump's Florida Escape Offers Little Distance From His Washington Problems|||
+2026-12-21T03:45:50+00:00|||PASS|||39599b3105e6338fd77481e389248250|||3||||||Japan Chip-Related Stocks May Have Been Oversold|||日本晶片相關股可能遭超賣
+2026-12-21T03:45:50+00:00|||PASS|||36c8d94fc3b97de8ecb71a09be1bd950|||1-2||||||Australian Dollar May Have Further Room to Weaken in 2027|||
