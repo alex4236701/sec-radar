@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T19:35:22+00:00|||SENT|||a8640aac84b91e4554a9df629eb606a1|||ORCL|||Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype|||訴訟指控 Larry Ellison 與 Safra Catz 以 AI 炒作 Oracle 股價
-2026-12-07T20:31:44+00:00|||PASS|||4432d2510ab7f55fe32946b0d2814215|||TSLA|||Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says ‘The Bid That Carried This Stock Is Gone’
-2026-12-07T20:34:10+00:00|||PASS|||c26691367aae47f41d53308801ef6cd5|||DUK|||How to buy Duke Blue Devils Holiday Bowl tickets
 2026-12-07T21:31:41+00:00|||PASS|||279418e068755f7af9d91f79b96a9fd3|||TSLA|||SpaceX-Tesla Merger Fails to Launch
 2026-12-07T21:31:42+00:00|||PASS|||7e3a03d6ec3755d040d0f686846c28fc|||TSLA|||Watch The SpaceX-Tesla Merger Never Made Sense
 2026-12-07T21:31:42+00:00|||PASS|||29f42e1be37acb10a4e20867f0b6ab9b|||TSLA|||Watch Tesla-SpaceX Merger Collapse Leaves Investors at Crossroads
@@ -1429,3 +1426,12 @@
 2026-12-21T19:22:22+00:00|||PASS|||7bd658e69ce9cb56b3faf67fff783815|||NRG|||What Would A Short Seller Say About NRG Energy?
 2026-12-21T19:31:57+00:00|||PASS|||74207b0621a0645dc557dcdf39faa72d|||NVDA|||AI chip export control bills up for House vote in Nvidia scandal's wake
 2026-12-21T19:33:42+00:00|||PASS|||7a89e68eee64756e8611e26e6ba98ed9|||SPCX|||Let's See How Much Tesla Is Really Worth After The Failed SpaceX Merger (NASDAQ:TSLA)
+2026-12-21T20:31:19+00:00|||PASS|||19224b8d14cd86cfa91a26d438c5e7ba|||GOOGL|||Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher
+2026-12-21T20:31:25+00:00|||PASS|||20230f2796c43c793ab7dcb4702d38f8|||MU|||Micron says it holds zero strategic agreements with Chinese firms — company says China expected to account for less than 10% of 2027 revenue
+2026-12-21T20:31:25+00:00|||PASS|||5432d8df2db22f01e143c15dc4a821de|||MU|||Micron Q1 Earnings: Valuation Has Largely Discounted A Cyclical Revenue Peak In FY2027
+2026-12-21T20:31:28+00:00|||PASS|||65c1df70b9b34228e9041f01e321d3e3|||MU|||Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.
+2026-12-21T20:32:02+00:00|||PASS|||75a0d62ff5f343676b0f5828b96297d0|||MSFT|||Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’
+2026-12-21T20:32:16+00:00|||PASS|||9e68d9dc0019adf4968dd180fa5fa48d|||TSLA|||Let's See How Much Tesla Is Really Worth After The Failed SpaceX Merger (NASDAQ:TSLA)
+2026-12-21T20:32:32+00:00|||PASS|||4976b355a6b6498dce768b34f0275214|||SKHY|||Samsung, SK Hynix chip spending to hit record US$90 billion in 2026
+2026-12-21T20:33:57+00:00|||PASS|||fd6b39ceb1cdf8bd0096879ec76a25e8|||SPCX|||Musk, SpaceX Begin Trump Account Gift That Could Top $20 Billion
+2026-12-21T20:34:45+00:00|||PASS|||55ad7feea5322776fc77eda1446cdfd1|||ABBV|||Viking Therapeutics stock plummets as AbbVie signs deal for Chinese obesity drug
