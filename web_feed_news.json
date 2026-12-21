@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-22T00:35:10+08:00",
+ "updated_at": "2026-12-22T01:31:43+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-c8ebd6329f52a6d8",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVTS",
+   "time": "2026-12-22 00:20",
+   "ts": "2026-12-22T01:31:42+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Navitas 承諾最高投入 $100 Million 於德州晶圓廠，其單季營收為 $14 Million",
+   "title_en": "Navitas Commits Up to $100 Million to a Texas Fab. Its Quarterly Revenue Is $14 Million",
+   "summary": "• **【核心要點】**：Navitas 承諾最高投入 $100 million 於德州一座晶圓廠，標題同時點出公司單季營收僅 $14 million，投入規模相對營收偏大。\n• **【財務影響】**：Navitas 是出錢的一方，這是支出而非營收。最高 $100 million 約為單季營收的 7 倍，可能壓縮現金。標題未提及付款時程與條款。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2JzMUtVWTgyUGFOYzRlckNuMzRvQnFMRXBuVkZVWUxlUjEtUUtFemFWQ0tuSFVWRno0VmcxbEJLNG50WmkzY2d4U2dYN21fRTNPSlRmV1FWdFNQdGxtdlk2SVFQZlgwc1hOT1htN1VkSEk3LXJVc2JkYzBsSlA2LWEwVlMxdzdsamFfbnZ5cVlGMjBjVVUycExfUURnU1E?oc=5"
+  },
+  {
+   "id": "news-61e49bbe8d0c6313",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-22 01:25",
+   "ts": "2026-12-22T01:30:58+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "義大利競爭主管機關對 Google 與 Microsoft 展開調查",
+   "title_en": "Italy competition authority opens probes into Google and Microsoft",
+   "summary": "• **【核心要點】**：路透報導，義大利競爭主管機關宣布對 Google 和 Microsoft 展開調查。標題只說明已立案調查，沒有寫明調查範圍、涉及的業務或指控內容。\n• **【財務影響】**：標題未提及金額或條款。反壟斷調查可能帶來罰款或要求調整營運方式，但結果與時程尚不明朗，對 Alphabet 整體規模的影響要看後續細節。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5"
+  },
   {
    "id": "news-0bceb443c0d792d2",
    "kind": "news",

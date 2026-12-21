@@ -1,15 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T17:31:34+00:00|||PASS|||ec2f6055185cb81616fda71c98462141|||AAPL|||Apple maneuvers in wallet lawsuit
-2026-12-07T17:31:37+00:00|||PASS|||bac5a4b62ff4f034c7a19177c05017ef|||TSLA|||Don't count out the SpaceX-Tesla merger
-2026-12-07T17:31:39+00:00|||PASS|||d21976261cb60809727e4c3bc3d4ec30|||TSLA|||Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger
-2026-12-07T17:33:12+00:00|||PASS|||b9e841a501cbbab4f822137996eccb77|||ORCL|||I've Been Buying Oracle Despite Fears Over Its $300 Billion OpenAI Deal (NYSE:ORCL)
-2026-12-07T17:33:14+00:00|||PASS|||8afff6ecb7baa3a8d6930e212764a31a|||ORCL|||Oracle Stock Climbs After Quantum Partnership, Layoffs Report
-2026-12-07T17:33:34+00:00|||PASS|||1ec92801ada9f23678856d7534c74d85|||OKTA|||Okta Q3 Earnings Call Details Spending Plans After Record Deals
-2026-12-07T17:33:55+00:00|||PASS|||00cbcc5ea980e95df4c39eb870f53f45|||SPCX|||Don't count out the SpaceX-Tesla merger
-2026-12-07T17:33:57+00:00|||PASS|||3f9a6d26059ae8bb23ea245ac2d882dd|||SPCX|||Tesla’s SpaceX Escape Pod Fails to Launch Despite Musk Support
-2026-12-07T17:33:59+00:00|||PASS|||b40d021b04fd3a7e87885a88fe27d961|||SPCX|||Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger
-2026-12-07T17:34:21+00:00|||PASS|||e41816afdd09bc6fa0e4a6c5be57a3d2|||ROK|||Rockwell Automation Announces Collaboration with Fine Lady Bakeries to Modernize Manufacturing Operations
-2026-12-07T17:34:50+00:00|||PASS|||8e6e581d29d7597cd4898278ca99f5e9|||LLY|||Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments
 2026-12-07T18:30:51+00:00|||SENT|||cbfa2ea4ea63aa37c829eebe3bede4ed|||GOOGL|||Google Announces $17 Billion Georgia Data Center Investment|||Google 宣布在喬治亞州投資 $17 Billion 興建資料中心
 2026-12-07T18:30:56+00:00|||SENT|||b98816153c47d1f9d0869fd02656d584|||MU|||Micron Can Start Buying Back Up to $35 Billion of Stock on Wednesday|||Micron 週三起可開始回購最多 $35 Billion 的股票
 2026-12-07T18:31:29+00:00|||PASS|||6b8f3a7dc396a32052ffc445d40081a9|||AVGO|||Broadcom's $115B AI promise faces its biggest test yet
@@ -1441,3 +1430,7 @@
 2026-12-21T16:35:10+00:00|||SENT|||c130d4bdd11bce6e3c0292b43d0e99b4|||COIN|||Coinbase data breach exposes customer KYC verification information|||Coinbase 資料外洩，客戶 KYC 身分驗證資訊曝光
 2026-12-21T16:35:17+00:00|||PASS|||868e3feb3c39de4584e00601247efda3|||LLY|||AbbVie Inks $2 Billion Dollar GLP-1 Deal To Take On Novo, Lilly; Viking Dives
 2026-12-21T16:35:19+00:00|||PASS|||6deffe0a18ecb6414c6b01529f1707a2|||ABBV|||AbbVie Inks $2 Billion Dollar GLP-1 Deal To Take On Novo, Lilly; Viking Dives
+2026-12-21T17:30:58+00:00|||SENT|||62f842c412d8af8df839006c9b524bd6|||GOOGL|||Italy competition authority opens probes into Google and Microsoft|||義大利競爭主管機關對 Google 與 Microsoft 展開調查
+2026-12-21T17:31:42+00:00|||SENT|||0149f0ece795b0deb7df04d3ef773ae6|||NVTS|||Navitas Commits Up to $100 Million to a Texas Fab. Its Quarterly Revenue Is $14 Million|||Navitas 承諾最高投入 $100 Million 於德州晶圓廠，其單季營收為 $14 Million
+2026-12-21T17:32:20+00:00|||PASS|||3dbd4d38018ac85febc61094de6fe879|||TSLA|||America’s Chinese Car Ban Could Cost Tesla More Than BYD (NASDAQ:TSLA)
+2026-12-21T17:32:34+00:00|||PASS|||ca786690a819b50f0e906f4f72173ad0|||SKHY|||SKHY Investigation Reminder: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
