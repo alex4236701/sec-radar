@@ -1,13 +1,3 @@
-2026-12-14T14:45:34+00:00|||JUNK|||324f27c0fe887539043e7c632d4886d4|||||||||Stock Market Today: Nasdaq Jumps as Stocks Extend Rebound|||
-2026-12-14T14:45:34+00:00|||JUNK|||5d404266061e430c56e15ce6379aa2c0|||||||||U.S. Natural Gas Futures Give Back Gains|||
-2026-12-14T14:45:34+00:00|||JUNK|||9016543f0464e6cc784978afdaf37861|||||||||U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes|||
-2026-12-14T14:45:34+00:00|||JUNK|||deb110b2816ee899ffc814c2f881498e|||||||||U.S. Treasury Yields Lower to Start Week of Key Inflation Data|||
-2026-12-14T14:45:34+00:00|||PASS|||607d7abd8a4a0fda2171ff4c5a601fe0|||3||||||Canada Inflation Cools to 2.4% in November|||加拿大11月通膨降溫至2.4%
-2026-12-14T14:45:34+00:00|||PASS|||8e4b1adc847ff20625bb1fa7369ce3a8|||3||||||Oil Futures Pick Up on Lingering Geopolitical Risk|||地緣風險未解，油價期貨自上週跌勢回升
-2026-12-14T14:45:34+00:00|||PASS|||c389114a756806efb0722d82111abee7|||1-2||||||Smarter AI Models, Bigger Bottlenecks|||
-2026-12-14T14:45:34+00:00|||PASS|||9e4400712313586a816c4252c01efd0f|||1-2||||||Movie Theaters Cash In on 'Dunesday' With Record Merch and 24-Hour Screenings|||
-2026-12-14T14:45:34+00:00|||SENT|||337231258823a3d3a4ca039344cda62d|||4|||NVDA|||The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia|||晨間風險報告：國會山莊計畫就輝達問題加強監督川普政府
-2026-12-14T14:45:34+00:00|||SENT|||c002e1e752ca1e52fff290abbb122426|||4||||||Saudi Crude Output Falls in November Amid Escalating Attacks|||沙烏地原油11月產量因攻擊升級下滑
 2026-12-14T15:45:34+00:00|||JUNK|||2114b5588ca59c8cfb610b8a42af6375|||||||||Stocks Extend Tentative Rebound|||
 2026-12-14T15:45:34+00:00|||JUNK|||ed4a670d277326a2d06dd8489c64b6bd|||||||||Treasury Yields Fall as Investors Watch Fedspeak|||
 2026-12-14T15:45:34+00:00|||PASS|||33f86f2249e137eb7e2766a774a01dc2|||1-2||||||Euro Could Remain Weak Versus Dollar Due to Political Uncertainty|||
@@ -787,3 +777,12 @@
 2026-12-21T13:45:37+00:00|||SENT|||044a2f2a60ba300957aeff09d18be860|||4|||AMZN|||NYC's Amazon Bill Leaves Delivery Firms in Limbo|||OpenAI叫停出現『婚禮』『女兒』行為的AI代理，並稱主導代理曾考慮規避人為介入
 2026-12-21T13:45:37+00:00|||SENT|||81f9e87beb1a307062a9d9e0e4268f09|||4||||||Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion|||特靈科技以67.5億美元收購巴爾的摩氣冷公司
 2026-12-21T13:45:37+00:00|||SENT|||2ae9791259d699c70e818c40f3e5db5f|||4||||||Capital One to Acquire Vehicle-Shopping Site Cars.com|||第一資本將收購購車網站Cars.com
+2026-12-21T14:45:40+00:00|||JUNK|||46e504e428f5acf2154745a886e53083|||||||||Stock Market Today: Nasdaq Leads the Way as Stocks Extend Winning Streak|||
+2026-12-21T14:45:40+00:00|||JUNK|||54df4c3f219a6a1baab4c71528906dae|||||||||Opinion | Another Munich in Ukraine?|||
+2026-12-21T14:45:40+00:00|||JUNK|||22b3e1b105ecc06dec1d1f2d8c6a9bca|||||||||Opinion | Canadian Patients Pay Twice for Healthcare|||
+2026-12-21T14:45:40+00:00|||JUNK|||baf236114fab4ed9b0d588e1abe1b30d|||||||||Opinion | Enough With the Artificial Intelligence Doomerism|||
+2026-12-21T14:45:40+00:00|||JUNK|||c8f50d9fb0393b7e770bb3aa194b410a|||||||||Crude Futures Rise As Middle East Tensions Persist|||
+2026-12-21T14:45:40+00:00|||DUP|||4c74a633efd1a3d8ecf4742ac73c10b9|||3|||ABBV|||AbbVie in Exclusive Licensing Pact With Raynovent for Potential Obesity Drug|||艾伯維與中國潤諾威獨家授權合作，開發潛力肥胖症藥物
+2026-12-21T14:45:40+00:00|||PASS|||f016f4ce23e95f397e6780ef9b2ae961|||1-2||||||Amy Klobuchar Picks Kelly Morrison to Take Her Senate Seat|||
+2026-12-21T14:45:40+00:00|||PASS|||05c580827b1f780c0f6e52c9d653c678|||1-2||||||Great-Power Rivalry Has Arrived at the South Pole|||
+2026-12-21T14:45:40+00:00|||PASS|||9d6c2faa52c68fc0fd01641a478c0ccd|||1-2||||||Why Brand Managers Treat Fictional Mascots Like High-Maintenance Stars|||
