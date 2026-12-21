@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T06:34:07+08:00",
+ "updated_at": "2026-12-22T07:33:43+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-bcb8d0d1dc5032c4",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NET",
+   "time": "2026-12-22 00:13",
+   "ts": "2026-12-22T07:33:43+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Cloudflare 剛拿下與神秘 AI 實驗室的 $8.6 Billion 交易,這對 NET 股東代表什麼",
+   "title_en": "Cloudflare Just Landed an $8.6 Billion Deal With a Mystery AI Lab. What It Means If You Own NET Stock.",
+   "summary": "• **【核心要點】**：報導指出 Cloudflare 拿下一筆 $8.6 billion 的交易,對象是一家未具名的 AI 實驗室。\n• **【財務影響】**：可能大幅增加未來營收,金額相對公司規模非常大;但標題未提及年限與條款,認列速度和毛利仍無法判斷。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcFNWcTNsNjRnc2NoeGdvdmFqMm03MUprR1FuRXpkWnNONmFqRGk1Z1cwTFdEeklWdWRKQUwwUVo2NFFhQkhfU0FXYTVDdlRCX0h2LXlOX0I2MGxPcUxtSm1zd0FXOXFkQlc1bkwySXJYZmxfQmc5OUlUdnhCSGtlV21peVFqYXBtVFZ3aEhLbjN4d2h4?oc=5"
+  },
   {
    "id": "news-c08dcb561adc1336",
    "kind": "news",
