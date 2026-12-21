@@ -1,5 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T01:31:35+00:00|||PASS|||d08e9f2d32a883a6b061ad0567040063|||NVDA|||DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny (NVDA:NASDAQ)
 2026-12-07T02:31:21+00:00|||PASS|||39faa98a9788ec486ba9c8a1979eef63|||QCOM|||Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion
 2026-12-07T02:31:52+00:00|||PASS|||6263843844137a2ad9624c2acff5f088|||TSM|||Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion
 2026-12-07T02:34:14+00:00|||PASS|||3560d4e1ee464e8778dc06677d4c2be8|||ABBV|||AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win
@@ -1482,3 +1481,4 @@
 2026-12-21T00:30:54+00:00|||SENT|||ee73127373f30fda80f343771e2ec685|||CRUS|||xMEMS and Cirrus Logic Develop Integrated Audio Solution for AI Glasses|||xMEMS 與 Cirrus Logic 為 AI 眼鏡開發整合式音訊方案
 2026-12-21T00:32:01+00:00|||PASS|||d5a50da7fee3e2fc3e264dbd63045f99|||UMAC|||Form 4 Unusual Machines Inc: Stacy Rochelle Wright (Chief Revenue Officer) For: 7 December
 2026-12-21T00:32:38+00:00|||PASS|||5134e1d60fae3107ac1d176dfe5a8d38|||NVDA|||US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame
+2026-12-21T01:32:24+00:00|||PASS|||7eead3e273ee810b0a42c172991c30c3|||NVDA|||Nvidia Wiped Out $2.8 Trillion in Value. Here Are the 3 Things That Must Happen for the Stock to Bounce Back.
