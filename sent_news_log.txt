@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T03:32:03+00:00|||PASS|||82050e12e3d7126774dc4fe0986fcaec|||TSLA|||Germany's carmakers under siege from Tesla, China and US tariffs on home soil
-2026-12-07T03:33:18+00:00|||SENT|||2ead4261ebabfe4eb48a8896ee7aa15d|||CRWV|||CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion|||CoreWeave 為 AI 擴張定價 $4.3 billion 以 GPU 擔保的貸款
 2026-12-07T04:31:50+00:00|||PASS|||fbc1715813a0f38d914519d7473d07c6|||NVDA|||Taiex plunges more than 2,000 points amid Nvidia probe, new trading rules
 2026-12-07T04:32:21+00:00|||PASS|||e1141173c8ce9efa0d58f44d7d9fb9db|||SKHY|||SK Hynix scraps plan for Solidigm's US$45 billion chip plant in New York
 2026-12-07T04:32:23+00:00|||PASS|||bab1358ac0f5ea573c66ae3c0bc68099|||SKHY|||CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started
@@ -1482,3 +1480,4 @@
 2026-12-21T02:31:10+00:00|||SENT|||da012cc4bce9f216a04da971c1f6c73a|||CRUS|||Synaptics acquisition battle between Cirrus Logic and Onsemi|||Synaptics 收購戰：Cirrus Logic 與 Onsemi 競逐
 2026-12-21T02:32:16+00:00|||PASS|||d3fd2dec08a00f46a372da8f3d60e11c|||QCOM|||Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit
 2026-12-21T02:32:25+00:00|||PASS|||363a898e5e0825ea138fd2ff5910ac02|||SKHY|||[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Component Shortages May Delay Chip Tool Deliveries in 2027
+2026-12-21T03:54:34+00:00|||PASS|||9ea69bec321d4a23931455d98b7e71e5|||TSLA|||Letter: Why Tesla shareholders should fear a merger
