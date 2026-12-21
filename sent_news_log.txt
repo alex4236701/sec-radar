@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T07:31:40+00:00|||SENT|||7e87b039d95bd5db79dab360166a74b4|||NVDA|||NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw — CEO Jensen Huang Faces Another Congressional Hearing|||南韓雲端遭駭事件被連結到 GPU 瑕疵，NVDA 下滑；執行長 Jensen Huang 將再面對一場國會聽證
-2026-12-07T07:32:12+00:00|||SENT|||4869c1c62186684031d71d60b2969d8a|||SKHY|||[News] China Weighs 3D NAND Bonding Tech Export Curbs, Potentially Affecting Samsung, SK hynix’s YMTC Patent Deals|||[News] 中國評估對 3D NAND bonding 技術實施出口限制，可能影響 Samsung、SK hynix 與 YMTC 的專利協議
 2026-12-07T08:31:46+00:00|||PASS|||c95dc604791553e03c047e81b0884867|||TSLA|||Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack (GM:NASDAQ)
 2026-12-07T08:31:54+00:00|||PASS|||f77f707a83e8b2c2bfa18ca530ceef5e|||QCOM|||Qualcomm acquires Taiwan eye-tracking startup Ganzin to expand XR portfolio
 2026-12-07T08:34:45+00:00|||PASS|||40d8af70efb37a643cf13f8c7c40ccad|||CVS|||CVS Group names Paul Kenward as new CEO By Investing.com
@@ -1474,3 +1472,4 @@
 2026-12-21T02:32:25+00:00|||PASS|||363a898e5e0825ea138fd2ff5910ac02|||SKHY|||[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Component Shortages May Delay Chip Tool Deliveries in 2027
 2026-12-21T03:54:34+00:00|||PASS|||9ea69bec321d4a23931455d98b7e71e5|||TSLA|||Letter: Why Tesla shareholders should fear a merger
 2026-12-21T05:33:57+00:00|||PASS|||33c5325100ebdead1002a3749c2ec329|||COIN|||South Korea's Kakao Pay partners with Coinbase on won-backed stablecoin initiative
+2026-12-21T07:34:41+00:00|||PASS|||b0233e3235b1db731ad8a551c0fa8749|||COIN|||South Korea's Kakao Pay partners with Coinbase on won stablecoin push
