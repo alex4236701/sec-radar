@@ -793,3 +793,6 @@
 2026-12-21T01:45:34+00:00|||PASS|||52a46c53a417f5df37eaa8cbe7383a59|||3||||||JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes|||日本公債期貨盤整，恐受日本央行進一步升息預期壓抑
 2026-12-21T01:45:34+00:00|||PASS|||f2c1acac186d8143a63f9ec0bc432b2a|||3||||||Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence|||市場對人工智慧情緒回升，亞股早盤上揚
 2026-12-21T01:45:34+00:00|||SENT|||1c4314f322dc9c607f9717a5cb2f03a7|||4||||||A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers|||40億美元收購案因壽險業監管趨嚴而告吹
+2026-12-21T02:39:14+00:00|||PASS|||ff822f5e32e18f14e650a44e242c16d7|||3||||||The Pleas to Rein In AI Keep Coming. No One Can Agree on How.|||各界呼籲約束AI，但沒人能就方法達成共識
+2026-12-21T02:39:14+00:00|||PASS|||40c91f7bcba1171e1fa04b461d5b7a79|||1-2||||||Singapore Dollar Steady, Supported by Strong Domestic Fundamentals|||
+2026-12-21T02:39:14+00:00|||SENT|||51a5d6008a22f8a8e85a36c48a276f69|||4|||NVDA|||Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds|||輝達靠合規捷徑與變通手法在中國市場淘金
