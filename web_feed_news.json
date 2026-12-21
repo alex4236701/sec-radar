@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-21T18:34:47+08:00",
+ "updated_at": "2026-12-21T19:32:12+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-e51fbf48c79899b8",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-21 19:19",
+   "ts": "2026-12-21T19:32:12+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Meta 的 $16.8 billion 和解案引發各方趕著確保資金能幫助青少年",
+   "title_en": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
+   "summary": "• **【核心要點】**：Meta 達成 $16.8 billion 的和解，各方正忙著研擬如何確保這筆錢真的用在幫助青少年身上，焦點轉到資金用途與分配。\n• **【財務影響】**：標題寫明和解金額為 $16.8 billion，是 Meta 的現金支出。以 Meta 的規模來看可承受但不算小，付款時程與條款標題未提及。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa2ZfV0gybVl0V1o4UGNQMTczeUVBeTRzZXFSamxGSFJtdHA1V3JEU3VkaTFHTTF6YVA5ZlJtNktuME1hWW9PX3JicUZWaTlmWTl0SDVjMzBPRGIxZGF1eUFPVjFOdXl1WGZsQ3IzT1h3dHRHY2c0LTVNdktaQ3Q1S1RHNnAxb2R4eEdIdzZ3SGRBcWZHb3NlVUFybjlNME0tV1ZUcWpJZl9IRjlYdUdHQmxndmFzVEh1X1Rj?oc=5"
+  },
   {
    "id": "news-b3e9307d8a2f0b78",
    "kind": "news",
