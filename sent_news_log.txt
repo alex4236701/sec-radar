@@ -1,16 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T16:30:48+00:00|||PASS|||131ffb44a68e5f47cbcb29f4f037b261|||GOOGL|||Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries
-2026-12-07T16:30:51+00:00|||PASS|||49587c40f1be6e423aaa0f2a0f6cc3fb|||MU|||Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall — city hasn't recognized new cross-site union despite profit-share agreement with workers
-2026-12-07T16:31:37+00:00|||PASS|||526a34d1f8954192e10442a315ddf07f|||GEV|||GE Vernova Secures Contract to Supply Three Gas Turbines for 150 MW Canadian Power Project
-2026-12-07T16:31:52+00:00|||PASS|||45b58a6abe7712582391ebba5f57cae9|||NVDA|||Nvidia stock key levels to watch as DOJ probe extends the selloff
-2026-12-07T16:31:53+00:00|||PASS|||5a05e31c4160338b76d319c057eecadb|||NVDA|||Nvidia Stock Falls Below $140: Is Now the Time to Buy?
-2026-12-07T16:32:17+00:00|||PASS|||01724a5c3028ec4977b3a80e25b5809d|||INTC|||Ex-Intel CEO learned after resignation that leaders need 'time to reflect'
-2026-12-07T16:33:10+00:00|||PASS|||05171160eb0d496613b8451c3ca57266|||ORCL|||Quantinuum Rises Amid First Post-IPO Earnings Report, Oracle System Sale
-2026-12-07T16:33:17+00:00|||SENT|||793fd86faf931a63f4e792960980469a|||CRWV|||CoreWeave Sells $3.7 Billion in Equity, Collects $1.5 Billion in Added Customer Prepayments|||CoreWeave 出售 $3.7 Billion 股權，並額外收取 $1.5 Billion 客戶預付款
-2026-12-07T16:33:26+00:00|||SENT|||0551e6c24e62b31e3b76c62f78cdbac0|||CRWV|||CoreWeave’s Founders Sold $3.3 Billion of Stock. Jim Chanos Calls Its Profitable-Deals Pitch “a Contradiction”|||CoreWeave 創辦人出售 $3.3 Billion 股票，Jim Chanos 稱其「交易有獲利」的說法「自相矛盾」
-2026-12-07T16:34:06+00:00|||PASS|||c8117683481abc3ef9073180ccb928f3|||SPCX|||No Deal: What’s Next For Tesla After Dropping The SpaceX Merger (NASDAQ:TSLA)
-2026-12-07T16:34:08+00:00|||PASS|||84a2544bc1f1502ebafa642a5958e970|||PL|||Planet Labs Ahead of Q3 Earnings: How to Approach the Stock Now?
-2026-12-07T16:34:50+00:00|||SENT|||00f4f5320edb9bba7f06b697df3d1b1a|||QNT|||Quantinuum Rises Amid First Post-IPO Earnings Report, Oracle System Sale|||Quantinuum 在上市後首份財報與 Oracle 系統銷售消息帶動下上漲
 2026-12-07T17:31:34+00:00|||PASS|||ec2f6055185cb81616fda71c98462141|||AAPL|||Apple maneuvers in wallet lawsuit
 2026-12-07T17:31:37+00:00|||PASS|||bac5a4b62ff4f034c7a19177c05017ef|||TSLA|||Don't count out the SpaceX-Tesla merger
 2026-12-07T17:31:39+00:00|||PASS|||d21976261cb60809727e4c3bc3d4ec30|||TSLA|||Even Elon Musk Can’t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger
@@ -1448,3 +1436,8 @@
 2026-12-21T15:32:07+00:00|||PASS|||67c6efdacce2c298786b181c13eb1591|||AMZN|||Amazon strikes AI shopping deal with Instinct, ending ban on outside agents
 2026-12-21T15:33:29+00:00|||PASS|||dcd776cc33d87b6b2822e11ef0fcd64e|||IBM|||IBM Pension Risk Transfer Lawsuit Stayed Pending AT&T Decision
 2026-12-21T15:34:44+00:00|||PASS|||4062c0dc85b74fc4c213a62554995d17|||ABBV|||Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes
+2026-12-21T16:30:58+00:00|||PASS|||0f555f504c796a3220c4836f9c60a56a|||MU|||“Less of a Propensity to Buy the Dip” in AI Stocks. Micron’s Own Buyback Has Stepped In
+2026-12-21T16:32:21+00:00|||SENT|||94b8a117ac6d40a730885ea9eda9e96b|||AMZN|||Amazon ends ban on outside AI shopping bots with Instinct (AMZN)|||Amazon 以 Instinct 終止對外部 AI 購物機器人的禁令 (AMZN)
+2026-12-21T16:35:10+00:00|||SENT|||c130d4bdd11bce6e3c0292b43d0e99b4|||COIN|||Coinbase data breach exposes customer KYC verification information|||Coinbase 資料外洩，客戶 KYC 身分驗證資訊曝光
+2026-12-21T16:35:17+00:00|||PASS|||868e3feb3c39de4584e00601247efda3|||LLY|||AbbVie Inks $2 Billion Dollar GLP-1 Deal To Take On Novo, Lilly; Viking Dives
+2026-12-21T16:35:19+00:00|||PASS|||6deffe0a18ecb6414c6b01529f1707a2|||ABBV|||AbbVie Inks $2 Billion Dollar GLP-1 Deal To Take On Novo, Lilly; Viking Dives

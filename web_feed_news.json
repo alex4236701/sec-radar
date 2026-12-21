@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-21T22:32:36+08:00",
+ "updated_at": "2026-12-22T00:35:10+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-0bceb443c0d792d2",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COIN",
+   "time": "2026-12-21 23:26",
+   "ts": "2026-12-22T00:35:10+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Coinbase 資料外洩，客戶 KYC 身分驗證資訊曝光",
+   "title_en": "Coinbase data breach exposes customer KYC verification information",
+   "summary": "• **【核心要點】**：BleepingComputer 報導 Coinbase 發生資料外洩，客戶的 KYC 身分驗證資訊遭曝光，比先前只說「部分客戶資料」外洩更明確點出資料類型。\n• **【財務影響】**：標題未提及金額或條款。KYC 屬身分驗證資料，可能引來監管調查、客戶求償與詐騙風險，實際成本要等後續揭露。",
+   "source_name": "BleepingComputer",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejdUcGhiSWtiRVhtSXRjZGRNRTlvOTlJWFI4blo0Y3ZmbTdJZVZyaHY4eDlJbmxFVnlDZG9OVVdMYWFCbFZOWDJmWWp4R3I1TG11MVhMV040eTlTemI4SW1fakt6ZVJPX0s0Y0loVUV3RE9DM083SjFJTGFnUVdZaGZpRVNjYUMzYm0xM2pGVFdsR0kxVWhROWdRZ19kRGpjRHZ4ZGg4aE02MlVwRXFTMktMNnLSAboBQVVfeXFMTWZXWGFESVQ3UTk5UFJRaG5WNnZra1FJS1JTdGM1U21TUDdtMkJ5OVUyU0ZKdEtPZ0k0c2h5a0Q2Q3JzNDVGMXFGanhWeVgtVmtncUNfRVY2NDRWMWItU0lBQ3hrajV0MnhsRFRaQUhTYWdIN0IwRXpGWGx5YXhOZHpvdUs1R19HeEJJVzhlT24zVnY4RXNNZGFNTWJtSjlWaG02XzJVblBXWU00Rl9XUEtWOHFsbE9kcENB?oc=5"
+  },
+  {
+   "id": "news-db2f113618ffc7c1",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AMZN",
+   "time": "2026-12-22 00:25",
+   "ts": "2026-12-22T00:32:21+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Amazon 以 Instinct 終止對外部 AI 購物機器人的禁令 (AMZN)",
+   "title_en": "Amazon ends ban on outside AI shopping bots with Instinct (AMZN)",
+   "summary": "• **【核心要點】**：Amazon 結束先前對外部 AI 購物機器人的禁令，標題提到與 Instinct 有關，代表第三方 AI 代理未來可能進入其購物平台。\n• **【財務影響】**：標題未提及金額或條款。開放外部 AI 代理可能改變平台流量與廣告曝光的分配，實際營收與獲利影響要看後續細節。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQREh4RGk4bWNlNVdQeVM1VzVOU2RaamdQYkZtbUU4Q1M5bDA3eUZVREV4ZlUwY0gwY3ZpZXVic1VfUWtLa3Vpb3ZoRXdQekw1cXk1SVdRUGtjZ0xuNGg2aGl6dHRXOWtpbmJRM3RCa2RMck8yRmhVTUJ0dS1SOTFtYVlYNXh2eVAxNm5Uck1WRXNEenAydFp1N0VZVQ?oc=5"
+  },
   {
    "id": "news-6c5bd450666c4fac",
    "kind": "news",
