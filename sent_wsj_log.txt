@@ -1,9 +1,3 @@
-2026-12-14T09:45:30+00:00|||JUNK|||fa56f93f3cea4dacc6bfcbecf5ad4126|||||||||Oil Nudges Higher After Friday's Losses Amid Surplus Prospects, Gulf Risks|||
-2026-12-14T09:45:30+00:00|||JUNK|||041f81132b93733a7aff50677c2c4e3a|||||||||U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions|||
-2026-12-14T09:45:30+00:00|||JUNK|||326e4ad419b6aa17bcf617436f4f6ae8|||||||||Sterling Could Gain if BOE Raises Interest Rates|||
-2026-12-14T09:45:30+00:00|||PASS|||aa6cd6b60c56052f923f4d38aab888e2|||3||||||Morgan Stanley Revises Japanese Government Bond Yield Forecasts|||摩根士丹利下調日本公債殖利率預測，預期曲線趨平
-2026-12-14T09:45:30+00:00|||PASS|||7b0f92495d285731d7b9b3f7bcbcffbd|||3||||||Puma's Shares Plunge After Profit Warning|||彪馬發布獲利警告，股價重挫
-2026-12-14T09:45:30+00:00|||SENT|||c03f5466b67bca57869e70412643d645|||4||||||Japan Business Optimism Hits 35-Year High in Boost for BOJ Hikes|||日本企業信心升至35年高點，為日銀升息添理由
 2026-12-14T10:45:44+00:00|||JUNK|||7c0a45d2c0dcf0b8600add9a5c3c80f7|||||||||Stock Market Today: Fragile Rebound Set to Extend|||
 2026-12-14T10:45:44+00:00|||PASS|||68c506db392399d4d6180b95b790a52d|||1-2||||||The 2026 Races That Could Determine Senate Control|||
 2026-12-14T10:45:44+00:00|||DUP|||58de1820f9e95dd22a550e788b7fb819|||3||||||Two- to 10-Year Treasury Yield Curve Flattening Continues|||2年期與10年期美債殖利率曲線持續趨平
