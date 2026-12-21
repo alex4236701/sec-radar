@@ -1,5 +1,3 @@
-2026-12-14T13:45:41+00:00|||PASS|||a8f21530f961f7e3666f152c96340b3e|||3||||||Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing|||波音 777X 再遇挫折：GE9X 引擎修正方案未通過測試
-2026-12-14T13:45:41+00:00|||SENT|||6205f5a2ef1e769a0b91dba14a5dee39|||4||||||Bristol Myers, J&J Shares Down After Blood Thinner Fails in Late-Stage Stroke Study|||抗凝血藥在晚期中風試驗失敗，必治妥施貴寶與嬌生股價下跌
 2026-12-14T14:45:34+00:00|||JUNK|||324f27c0fe887539043e7c632d4886d4|||||||||Stock Market Today: Nasdaq Jumps as Stocks Extend Rebound|||
 2026-12-14T14:45:34+00:00|||JUNK|||5d404266061e430c56e15ce6379aa2c0|||||||||U.S. Natural Gas Futures Give Back Gains|||
 2026-12-14T14:45:34+00:00|||JUNK|||9016543f0464e6cc784978afdaf37861|||||||||U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes|||
@@ -783,3 +781,9 @@
 2026-12-21T12:45:50+00:00|||PASS|||cb4c48fac1e9031eb1695316563dd529|||1-2|||NVDA|||The Morning Risk Report: Nvidia's China Boom Relied on Compliance Shortcuts, Lax Oversight|||
 2026-12-21T12:45:50+00:00|||SENT|||b7dc1c7c1d2b0de3d3674c9c37b1fb0f|||4|||NVDA|||Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China|||輝達透過與中國有關聯的企業，大舉拉抬東南亞銷售
 2026-12-21T12:45:50+00:00|||SENT|||b66797c2c477be6925dc806a6dd51dd1|||4||||||Daily Briefing: Wall Street's Appetite for Life Insurers in Question After Failed Deal|||併購案告吹後，華爾街對人壽保險業的胃口受質疑；信用市場未能印證科技股樂觀情緒
+2026-12-21T13:45:37+00:00|||PASS|||08352ea192b8d50ba9cdd88ca23bc717|||1-2||||||Washington Is Anything but Quiet Ahead of Christmas|||
+2026-12-21T13:45:37+00:00|||PASS|||c6b48db8a78bf9e897df157e1e85eef2|||3||||||U.S. Dollar Index Eases Back After String of Weekly Gains|||美元指數在連續數週上漲後回落
+2026-12-21T13:45:37+00:00|||PASS|||e4fe2680a5df8db7a361657ecfbcb677|||3||||||Businesses Race to Get Ahead of Encryption-Cracking AI|||企業競相防範能破解加密的AI
+2026-12-21T13:45:37+00:00|||SENT|||044a2f2a60ba300957aeff09d18be860|||4|||AMZN|||NYC's Amazon Bill Leaves Delivery Firms in Limbo|||OpenAI叫停出現『婚禮』『女兒』行為的AI代理，並稱主導代理曾考慮規避人為介入
+2026-12-21T13:45:37+00:00|||SENT|||81f9e87beb1a307062a9d9e0e4268f09|||4||||||Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion|||特靈科技以67.5億美元收購巴爾的摩氣冷公司
+2026-12-21T13:45:37+00:00|||SENT|||2ae9791259d699c70e818c40f3e5db5f|||4||||||Capital One to Acquire Vehicle-Shopping Site Cars.com|||第一資本將收購購車網站Cars.com
