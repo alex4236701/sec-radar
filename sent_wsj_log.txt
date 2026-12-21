@@ -1,8 +1,3 @@
-2026-12-14T23:45:35+00:00|||PASS|||6f7c834333246a3157984acf1e5d5d11|||3||||||Chipotle to Remove Nonstick Coating From Grills After Customer Backlash|||Chipotle 在顧客反彈後將移除烤爐不沾塗層
-2026-12-14T23:45:35+00:00|||PASS|||c1e17d38eefe5174ef2c116ed9605f66|||1-2||||||Who Ended Up in Warren Buffett's Will?|||
-2026-12-14T23:45:35+00:00|||PASS|||6539aaf4ca9ef13e899ca6a44844754a|||1-2||||||Five Takeaways From the First Day of the G-20 Summit|||
-2026-12-14T23:45:35+00:00|||PASS|||cdd19a4508b40abad6be72aa0a23b9b3|||3||||||Attorneys General Sue CFTC Over Sports Betting Rule|||多州檢察長就體育博彩規則控告商品期貨交易委員會
-2026-12-14T23:45:35+00:00|||DUP|||bc87d8bbd3bc81bb0836fd3bf8361133|||3||||||State Attorneys General Sue CFTC Over Sports Betting Rule|||州檢察長就體育博彩規則控告商品期貨交易委員會
 2026-12-15T00:45:33+00:00|||PASS|||dce069e67e2c4f7494f0453a183ba17d|||3||||||The New Fast-Food War: McDonald's vs. Its Own Franchisees|||速食新戰爭：麥當勞對上自家加盟主
 2026-12-15T00:45:33+00:00|||PASS|||fa1399685c1337f710284a32f6bd69a2|||3||||||Why Vance's Call to Hand More Stock to Workers Divides CEOs and Investors|||范斯主張讓員工多持股，企業執行長與投資人意見分歧
 2026-12-15T00:45:33+00:00|||PASS|||dadf1ea52d9f63c2360877ab7386032c|||1-2||||||Nikkei Falls 0.6%, Tracking Wall Street's Losses|||
@@ -785,3 +780,4 @@
 2026-12-21T22:45:37+00:00|||PASS|||6dc6a6c97cfb54e0a5fa51903e5b0e10|||1-2||||||Do You Own Something Built To Last? Tell Us About It|||
 2026-12-21T22:45:37+00:00|||SENT|||145a16fa89259e931a3b479d23d124e7|||4||||||Commerzbank CEO, Board Members to Step Down After UniCredit Push for No-Confidence Vote|||裕信銀行執行長與三名董事將下台，以換取聯合信貸撤回不信任投票要求
 2026-12-21T22:45:37+00:00|||SENT|||2b1f992d61f43e2d15fe062b7ccfe329|||4||||||Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule|||美國銀行、摩根大通資本要求在新規上路前維持不變
+2026-12-21T23:45:55+00:00|||SENT|||739e83bc47e06ddd17b21051992535c8|||5|||NVDA|||Congress Passes Chip-Control Measures in Response to Nvidia Scandal|||國會通過晶片管制法案，回應輝達晶片走私醜聞
