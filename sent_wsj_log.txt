@@ -1,6 +1,3 @@
-2026-12-14T00:45:37+00:00|||JUNK|||238ff852a37eb4a86cc1bc8adc10eea7|||||||||Oil Futures Edge Higher on Likely Technical Recovery|||
-2026-12-14T00:45:37+00:00|||PASS|||1ee8596f2a42bb85990543caf2dd9f23|||3||||||BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion|||BP 同意出售英國北海業務，金額最高 36 億美元
-2026-12-14T00:45:37+00:00|||PASS|||d00ea21c82d13bd157f2b1ea4f6efe87|||1-2||||||Nikkei Rises 2.0%; Tech Stocks Advance|||
 2026-12-14T01:45:31+00:00|||PASS|||52afe598bebed8904cfb771c0967dd54|||3||||||ADP Says Private-Sector Hiring Climbed Again in November|||ADP：11月民間就業再度增加
 2026-12-14T01:45:31+00:00|||PASS|||e38d6212f5e3f51419537e8f6c8e9a94|||1-2||||||The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power|||
 2026-12-14T01:45:31+00:00|||PASS|||01e9738c62189ad3c04af9c9a94c0028|||1-2||||||As world leaders gather for the Group of 20 summit at President Trump's golf club, events featuring billionaires and entertainers are packing venues throughout Miami|||
