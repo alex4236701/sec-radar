@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-21T07:31:12+08:00",
+ "updated_at": "2026-12-21T08:30:54+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-81f08a2968341754",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CRUS",
+   "time": "2026-12-21 07:51",
+   "ts": "2026-12-21T08:30:54+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "xMEMS 與 Cirrus Logic 為 AI 眼鏡開發整合式音訊方案",
+   "title_en": "xMEMS and Cirrus Logic Develop Integrated Audio Solution for AI Glasses",
+   "summary": "• **【核心要點】**：xMEMS 和 Cirrus Logic 合作，為 AI 眼鏡開發整合式音訊解決方案。標題只提到雙方共同開發，沒有說明客戶、量產時程或商業條款。\n• **【財務影響】**：標題未提及金額或條款。這屬於產品合作，可能替 Cirrus 在 AI 眼鏡這個新應用開出音訊晶片需求，但尚無訂單或出貨資訊，短期營收貢獻無法判斷。",
+   "source_name": "EE Times Asia",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemR2RzFhamlIYTgySTlsQVNYNUt1OVViUU82MnZnVms5X0EtN2dsUmdqN2ZRNDdSSXlvaklGaWpjekNDMEtqcVZVQ2FkaDJxeFFBUC1DeTVFS0dGZ19iSFBLZFA4cXRhdHFWWFdUeVBGdDBBVkx0aHJJSnd4Zm0zbzJrM1kyNkxyaFptWVhYYjVoS1VqWTFWZkdwdWg?oc=5"
+  },
   {
    "id": "news-e27394423b8ae953",
    "kind": "news",
