@@ -57,7 +57,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
-          # 可選：預設 claude-haiku-5-5（最便宜）；想要寫得更好，新增 REPORT_CLAUDE_MODEL = claude-sonnet-5-5
+          # 可選：預設 claude-sonnet-5-6；想省錢時，新增 REPORT_CLAUDE_MODEL（例如 claude-sonnet-5-5 或最便宜的 claude-haiku-5-5）
           REPORT_CLAUDE_MODEL: ${{ secrets.REPORT_CLAUDE_MODEL }}
           # 可選：每份報告最多上網搜尋幾次（預設 SEC 3 次、新聞 5 次）；新增 REPORT_WEB_SEARCHES = 0 就完全不上網（最省）
           REPORT_WEB_SEARCHES: ${{ secrets.REPORT_WEB_SEARCHES }}
