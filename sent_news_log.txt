@@ -1,13 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T15:30:47+00:00|||PASS|||c6f2895b3b786fe077c5f51872ced83c|||GOOGL|||Brazilian Court Orders Google to Pay for AI Fake Doctor Channels
-2026-12-07T15:31:32+00:00|||PASS|||e89689a79752f97e683035399232db0b|||HON|||Brady Corporation earnings on deck as Honeywell deal takes center stage
-2026-12-07T15:32:37+00:00|||SENT|||81cd9507230174677d6d926c6de4d1fc|||PENG|||Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers|||Penguin Solutions 推出支援 CXL 的 DDR4 模組，協助解決 AI 資料中心的記憶體短缺
-2026-12-07T15:33:08+00:00|||SENT|||8f9550c2d93e64f4c93dc74759791bf4|||CSCO|||Cisco Avoids $2.6 Billion Patent Award as Justices Decline Case|||Cisco 免於 $2.6 Billion 專利賠償，最高法院拒絕受理案件
-2026-12-07T15:33:27+00:00|||PASS|||864bb01b8822a7cf2ec3bcf70e080f46|||ORCL|||Oracle Has Lofty AI Ambitions but a Potential $120 Billion Problem Hanging Over the Stock
-2026-12-07T15:33:33+00:00|||PASS|||7fdb54287778fffe38b80f7add8cfe19|||CRWV|||CoreWeave raises $9.5B+ via equity offering and term loan
-2026-12-07T15:33:38+00:00|||PASS|||f008431bffb354186175c6168f12a8bf|||NBIS|||Nebius Soars As Bigger Loss Tops Views, Revenue Beats
-2026-12-07T15:34:16+00:00|||PASS|||7e890f80160a7b8f3fe2bec4ab9e0709|||SPCX|||Wall Street falls as Tesla drops 8% after ending SpaceX acquisition talks (SPX:)
-2026-12-07T15:35:01+00:00|||PASS|||3951b92913083bf0f11ab99c85654def|||HOOD|||Optimum Launches Signal, Bringing Institutional Speed to Trading Firms of All Sizes, on Hyperliquid and Robinhood
 2026-12-07T16:30:48+00:00|||PASS|||131ffb44a68e5f47cbcb29f4f037b261|||GOOGL|||Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries
 2026-12-07T16:30:51+00:00|||PASS|||49587c40f1be6e423aaa0f2a0f6cc3fb|||MU|||Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall — city hasn't recognized new cross-site union despite profit-share agreement with workers
 2026-12-07T16:31:37+00:00|||PASS|||526a34d1f8954192e10442a315ddf07f|||GEV|||GE Vernova Secures Contract to Supply Three Gas Turbines for 150 MW Canadian Power Project
@@ -1454,3 +1445,6 @@
 2026-12-21T14:33:39+00:00|||PASS|||70634791c3f3ad2ee5e2da4458531c0b|||ORCL|||Cognizant brings OpenAI to enterprise finance teams with the launch of Agentic Finance Transformation for Oracle
 2026-12-21T14:33:56+00:00|||PASS|||bde39111fe824ea81767f25cfba6ed7b|||PANW|||PANW to Acquire Clutch Security: Can It Secure AI Agent Identities?
 2026-12-21T14:35:13+00:00|||PASS|||451b4629b7d4783c4602a5e1583c4a59|||ABBV|||AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival
+2026-12-21T15:32:07+00:00|||PASS|||67c6efdacce2c298786b181c13eb1591|||AMZN|||Amazon strikes AI shopping deal with Instinct, ending ban on outside agents
+2026-12-21T15:33:29+00:00|||PASS|||dcd776cc33d87b6b2822e11ef0fcd64e|||IBM|||IBM Pension Risk Transfer Lawsuit Stayed Pending AT&T Decision
+2026-12-21T15:34:44+00:00|||PASS|||4062c0dc85b74fc4c213a62554995d17|||ABBV|||Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes
