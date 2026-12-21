@@ -35,10 +35,14 @@ ET_TZ = timezone(timedelta(hours=-4))
 # ==================== AI 模型設定 ====================
 # 順序：Claude（主力）→ OpenAI（第一備援）→ Gemini（第二備援），前一個失敗才換下一個
 # 【主力】Claude：花的是 Max 方案每月附送的 Claude API 額度（GitHub Secret：ANTHROPIC_API_KEY）
-#   "claude-sonnet-5-5"  目前使用。判斷力好，輸入 2、輸出 10 美元（每一百萬 token）
+#   "claude-sonnet-5-6"  目前使用（2026-12-22 使用者指定）。輸入 2、輸出 10 美元（每一百萬 token）
+#   "claude-sonnet-5-5"  上一代，單價一樣
 #   "claude-haiku-5-5"   最便宜，輸入 0.1、輸出 0.5 美元，判斷力比 Sonnet 差一些
 # 想換 Claude 模型時，在 GitHub Secrets 設定 SEC_CLAUDE_MODEL（只影響 SEC 雷達；新聞雷達看的是 CLAUDE_MODEL）
-CLAUDE_MODEL = (os.environ.get("SEC_CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-5"
+CLAUDE_MODEL = (os.environ.get("SEC_CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-6"
+CLAUDE_MAX_TOKENS = 4096        # 單次回覆最多幾個 token（思考也算在裡面，太小會只思考、沒有答案；只是上限，用多少算多少）
+# Sonnet 5.6 不能關「思考」，用哪一檔：low 最省、medium 中（2026-12-22 使用者指定）、high 想最多也最貴；其他模型不帶這個設定
+CLAUDE_THINKING_EFFORT = "medium"
 CLAUDE_STATE = {"fatal": "", "last_error": "", "no_temperature": False}   # fatal 有值 = 這輪不再呼叫 Claude（額度用完、金鑰錯誤等）；no_temperature = 這個模型不收 temperature
 ENGINE_USAGE = {"Claude": 0, "OpenAI": 0, "Gemini": 0}   # 本輪實際由誰完成解讀，放進健康回報
 # 【第一備援】OpenAI。和新聞雷達用同一個模型（價格為每一百萬 token 的美元價格）：
@@ -363,8 +367,10 @@ def claude_text(prompt, attempts=2):
     """呼叫 Claude，回傳文字；失敗回傳 None。額度用完或金鑰錯誤時，這輪剩下的申報直接走備援"""
     if not ANTHROPIC_API_KEY or CLAUDE_STATE["fatal"]:
         return None
-    payload = {"model": CLAUDE_MODEL, "max_tokens": 1024,
+    payload = {"model": CLAUDE_MODEL, "max_tokens": CLAUDE_MAX_TOKENS,
                "system": SYSTEM_TEXT, "messages": [{"role": "user", "content": prompt}]}
+    if "sonnet-5-6" in CLAUDE_MODEL:
+        payload["output_config"] = {"effort": CLAUDE_THINKING_EFFORT}
     if not CLAUDE_STATE["no_temperature"]:
         payload["temperature"] = 0.1
     headers = {"x-api-key": ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01",
@@ -373,7 +379,7 @@ def claude_text(prompt, attempts=2):
     while tries < attempts:
         tries += 1
         try:
-            res = requests.post("https://api.anthropic.com/v1/messages", headers=headers, json=payload, timeout=60)
+            res = requests.post("https://api.anthropic.com/v1/messages", headers=headers, json=payload, timeout=90)
             try:
                 data = res.json()
             except Exception:
