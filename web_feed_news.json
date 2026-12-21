@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T01:31:43+08:00",
+ "updated_at": "2026-12-22T02:32:54+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-c1d1679e61a4944d",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AMAT",
+   "time": "2026-12-22 02:07",
+   "ts": "2026-12-22T02:32:54+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Applied Materials 因可能出現的中國出口限制回落 5% (AMAT)",
+   "title_en": "Applied Materials retreats 5% amid potential China export restrictions (AMAT)",
+   "summary": "• **【核心要點】**：Applied Materials 股價下跌 5%，標題指原因是市場擔憂可能出現針對中國的出口限制，但未說明具體措施、時程或出處。\n• **【財務影響】**：標題未提及金額或條款。若限制成真，可能影響對中國客戶的設備出貨與營收，實際衝擊要看限制範圍與時程。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHhmb1FPTlRzVFNzWnBXaFNBa1BzY2tQQm5kTnpOXzNBRzdDdlkxUGpBNmhPTmI1d2xwRFFJM1ZZdllGX1gyQ0RIcl9aUThKTHo0UlRNa0xqUU43MkRXMGVORVIyWWljUHk0dk10a3E3YzB2MDhkYVRNRDZ1a1R4V3h2MEY5bTVvZy1XVTNnajNXeFBUZHFDZzlBdG4tV2JpVUszU1dYY1NNSFN1V00zSFVpT3dOQQ?oc=5"
+  },
   {
    "id": "news-c8ebd6329f52a6d8",
    "kind": "news",

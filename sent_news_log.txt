@@ -1,19 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T18:30:51+00:00|||SENT|||cbfa2ea4ea63aa37c829eebe3bede4ed|||GOOGL|||Google Announces $17 Billion Georgia Data Center Investment|||Google 宣布在喬治亞州投資 $17 Billion 興建資料中心
-2026-12-07T18:30:56+00:00|||SENT|||b98816153c47d1f9d0869fd02656d584|||MU|||Micron Can Start Buying Back Up to $35 Billion of Stock on Wednesday|||Micron 週三起可開始回購最多 $35 Billion 的股票
-2026-12-07T18:31:29+00:00|||PASS|||6b8f3a7dc396a32052ffc445d40081a9|||AVGO|||Broadcom's $115B AI promise faces its biggest test yet
-2026-12-07T18:32:05+00:00|||PASS|||ded4b21bcb9f974872734949e05081ae|||TSLA|||Is the SpaceX, Tesla merger dead forever?
-2026-12-07T18:32:06+00:00|||PASS|||d6f035add21102c4b15828c15d82b55c|||TSLA|||Tesla, GM Supplier LG Energy Hits Reset After Cyberattack Halts Production
-2026-12-07T18:32:07+00:00|||PASS|||a26cd8ec08e2d0d27a8b8b0a4a94864e|||TSLA|||Even Elon Musk Can’t Beat the Stock Market: Inside the Collapsed Tesla-SpaceX Merger
-2026-12-07T18:32:15+00:00|||SENT|||cb91a2839dcee00208303e3e1435fd12|||NVDA|||Nvidia Made 'Secret Agreement' With China To Acquire Israeli Firm: CBS|||Nvidia 與中國達成「秘密協議」以收購以色列公司：CBS
-2026-12-07T18:32:19+00:00|||PASS|||e6b97651bf8106f28e92168569c65a2a|||AMD|||A Narrow Window Within Which To Buy AMD (NASDAQ:AMD)
-2026-12-07T18:33:20+00:00|||PASS|||8f4d2c3b3748c5d3d5cba301a487073d|||NBIS|||CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%
-2026-12-07T18:33:42+00:00|||PASS|||e84ec280a75407e769edf6f0cf333eb5|||VRNS|||Varonis Systems Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Varonis Systems, Inc. - VRNS
-2026-12-07T18:34:00+00:00|||PASS|||1714c8d7cf12dfa4f7ffde650ebb928c|||SPCX|||Is the SpaceX, Tesla merger dead forever?
-2026-12-07T18:34:01+00:00|||PASS|||1c86e83c8cc5073a45bd122d12f30899|||SPCX|||Even Elon Musk Can’t Beat the Stock Market: Inside the Collapsed Tesla-SpaceX Merger
-2026-12-07T18:34:24+00:00|||PASS|||92dbc21de8f06623b04eb8f35f6b284a|||ROK|||AI Processing Control Market Forecast to Grow from $4.04 Billion (2025) to $11.29 Billion by 2030, Profiling Siemens, ABB, Schneider Electric, Rockwell Automation & 19 Other Key Players
-2026-12-07T18:34:52+00:00|||SENT|||05e232b180eb9cd68005cf5322759090|||LLY|||Eli Lilly launches $30B buyback and raises dividend by 15%|||Eli Lilly 啟動 $30B 庫藏股並將股息調升 15%
-2026-12-07T18:34:57+00:00|||PASS|||8f4a70d43808f92f58083c9597003fc8|||ABBV|||Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE® Technology
 2026-12-07T19:35:22+00:00|||SENT|||a8640aac84b91e4554a9df629eb606a1|||ORCL|||Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype|||訴訟指控 Larry Ellison 與 Safra Catz 以 AI 炒作 Oracle 股價
 2026-12-07T20:31:44+00:00|||PASS|||4432d2510ab7f55fe32946b0d2814215|||TSLA|||Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says ‘The Bid That Carried This Stock Is Gone’
 2026-12-07T20:34:10+00:00|||PASS|||c26691367aae47f41d53308801ef6cd5|||DUK|||How to buy Duke Blue Devils Holiday Bowl tickets
@@ -1434,3 +1419,7 @@
 2026-12-21T17:31:42+00:00|||SENT|||0149f0ece795b0deb7df04d3ef773ae6|||NVTS|||Navitas Commits Up to $100 Million to a Texas Fab. Its Quarterly Revenue Is $14 Million|||Navitas 承諾最高投入 $100 Million 於德州晶圓廠，其單季營收為 $14 Million
 2026-12-21T17:32:20+00:00|||PASS|||3dbd4d38018ac85febc61094de6fe879|||TSLA|||America’s Chinese Car Ban Could Cost Tesla More Than BYD (NASDAQ:TSLA)
 2026-12-21T17:32:34+00:00|||PASS|||ca786690a819b50f0e906f4f72173ad0|||SKHY|||SKHY Investigation Reminder: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
+2026-12-21T18:30:57+00:00|||PASS|||20a8bacce3d494a48f531ea440fed41c|||GOOGL|||Alphabet's Shares Are Down 16% in 2026, but 1 Analyst Thinks the Stock Has 27% Upside. Time to Buy?
+2026-12-21T18:32:21+00:00|||PASS|||eef9be9299a04e848bfa4bca4b7186d9|||NVDA|||Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure
+2026-12-21T18:32:54+00:00|||SENT|||5282b6d473907b40c4337b01630074b7|||AMAT|||Applied Materials retreats 5% amid potential China export restrictions (AMAT)|||Applied Materials 因可能出現的中國出口限制回落 5% (AMAT)
+2026-12-21T18:33:15+00:00|||PASS|||be57c9eeb36a7f9b7d29f5725fd17f5d|||SMTC|||6 Big Funds Bought Semtech Last Quarter. It’s Down 33% Since. Time to Buy?
