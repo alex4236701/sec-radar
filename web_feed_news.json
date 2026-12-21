@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-21T16:32:14+08:00",
+ "updated_at": "2026-12-21T18:34:47+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-b3e9307d8a2f0b78",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "VST",
+   "time": "2026-12-21 18:02",
+   "ts": "2026-12-21T18:34:46+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Amazon 與 Vistra、X-energy 合作，在賓州 Beaver Valley 核電廠推動 960MW SMR 專案",
+   "title_en": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+   "summary": "• **【核心要點】**：Amazon 與 Vistra、X-energy 三方合作，在賓州 Beaver Valley 核電廠推動 960MW 的小型模組化反應爐（SMR）專案。Vistra 是合作方之一，標題未說明各方分工。\n• **【財務影響】**：標題未提及金額或條款。Vistra 若提供廠址並供電給 Amazon，可能帶來長期售電營收，但實際收益與資本支出分攤要看後續細節。",
+   "source_name": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3VKVzJaOGJFakpjU1RaUE1kejlkWTRuUFh2emJ3ZDh6aEY4NmhXeWxSQS1VYmpxUXdNWnJSSlAtTmstVXk3TS1NeHhBbFNnZzVUWFI2THJoZWFRQ2YxZXRlNGpYNkRoalA1NzhYLXBBQ1lTR2x1TzFSbzdGQkNBLTBfVS1GOW9GU1ZmSVVxQmJjTDNTQXpoaVEySndPa3JWd3cwWnptMzlCWHdQc3RzaXlKdTJta0VlS3pEeFJpa3E5bnZ4LTZUVDBNM2RLQ1ZQRnRXZE1UbS1DUEI2cTdvR3JjNzdjLTA?oc=5"
+  },
   {
    "id": "news-853442f08f0ed85c",
    "kind": "news",

@@ -1,5 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T10:20:15+00:00|||PASS|||be43668756cc8bf869ae068baca0f25c|||CVS|||CVS Group Shares Fall 2.5% Following Appointment of Paul Kenward as Next Chief Executive
 2026-12-07T11:33:00+00:00|||PASS|||53040f6bcf50d0918fffddca820d3669|||ORCL|||Oracle stock buy rating reiterated by BofA ahead of Q2 results
 2026-12-07T11:33:42+00:00|||PASS|||d8aa8ec53aac182c3e124eeaead34d64|||SPCX|||As $105 Billion in SpaceX Shares Near Unlock, Elon Musk Defends His $856 Billion Fortune: 'I Don't Have a
 2026-12-07T11:33:43+00:00|||PASS|||ca1b05d0555fe4911d634a2bbd581116|||SPCX|||Here's What Tesla Shares Could Be Worth After a SpaceX Merger
@@ -1472,3 +1471,5 @@
 2026-12-21T08:32:12+00:00|||SENT|||5bd6728f75ba75f4fee157ecc1c8b061|||INTC|||Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow|||Intel CEO Lip-Bu Tan 表示一家客戶已承諾近 $2.2 Billion 採購 Crescent Island GPU，預期第二家 hyperscaler 將跟進
 2026-12-21T08:33:55+00:00|||PASS|||707e2fcd80a46a522f2d1890ee2e59bc|||SPCX|||SpaceX’s super-sized Starship launch postponed due to fuel leak
 2026-12-21T09:30:55+00:00|||PASS|||ac2f599b9fc296e5e03e93df025f7537|||MU|||Micron's US$9 billion Japan expansion strains local infrastructure
+2026-12-21T10:32:46+00:00|||PASS|||9fc38dcacb0021a2e32ebc306e23efc2|||INTC|||Intel appoints Balajee Sowrirajan as India president, to lead engineering and design operations
+2026-12-21T10:34:46+00:00|||SENT|||f547d1e2d443db2cbae76d48a804d986|||VST|||Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania|||Amazon 與 Vistra、X-energy 合作，在賓州 Beaver Valley 核電廠推動 960MW SMR 專案
