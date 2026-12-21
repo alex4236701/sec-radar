@@ -1,17 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T13:30:56+00:00|||PASS|||4f980aa6ca4ab4020761b378cc7c35ae|||MU|||Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings
-2026-12-07T13:30:57+00:00|||PASS|||51b0105600f69d8b425f56c04c556525|||MU|||Why Micron Stock Isn’t Getting a Boost From Buyback Hopes
-2026-12-07T13:32:30+00:00|||PASS|||f1fe54233a61d79ca97fc2f054f9d520|||TSLA|||SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth
-2026-12-07T13:32:31+00:00|||PASS|||fdfc31eacac6f3b5d286cf5eba6356ab|||TSLA|||Tesla and SpaceX Won't Merge After All. The Former is Plummeting, the Latter is Surging.
-2026-12-07T13:32:33+00:00|||PASS|||e6855b7acd24e01624b37a7473d2fa13|||NVDA|||23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion
-2026-12-07T13:33:22+00:00|||PASS|||000824580cd4295cfe3f586616efe67d|||LITE|||Lumentum Earnings Top Estimates Amid Supply Chain Constraints
-2026-12-07T13:33:44+00:00|||SENT|||edbdd8022206fa27a362fd931653a5b6|||CRWV|||Jane Street Invests an Additional $3 Billion in CoreWeave|||Jane Street 再向 CoreWeave 投資 $3 billion
-2026-12-07T13:34:25+00:00|||PASS|||4f24ad645d87f9074a5829bbda0a830e|||SPCX|||SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth
-2026-12-07T13:34:26+00:00|||PASS|||05267aa6e75c32c68d7c423e8fba7a75|||SPCX|||Tesla and SpaceX Won't Merge After All. The Former is Plummeting, the Latter is Surging.
-2026-12-07T13:34:47+00:00|||PASS|||de0c17db059bdbcce1b1c95eff2357ee|||ETN|||Dana launches $1.7B senior notes offering to fund Eaton merger
-2026-12-07T13:34:56+00:00|||SENT|||2f7f2a7b849fbde5474d39a43b01676d|||APD|||Air Products and Chemicals (APD) Names A New CFO, Is The Stock Cheap Or Pricey?|||Air Products and Chemicals (APD) 任命新財務長，股價是便宜還是偏貴？
-2026-12-07T13:35:30+00:00|||PASS|||6aede3923a15da3ae08dedb09669b212|||LLY|||Eli Lilly Leverages $100 Billion GLP-1 Windfall for Pursuit of New Breakthroughs
-2026-12-07T13:35:42+00:00|||PASS|||993790e72f00f753fcbcdf87e535dbc0|||CVS|||CVS Group names Paul Kenward as new CEO
 2026-12-07T14:30:58+00:00|||PASS|||a684b4d0028c616ee55e6b1d96630887|||MU|||Micron Stock Falls. Why It's Not Getting a Boost From Buyback Hopes.
 2026-12-07T14:31:26+00:00|||SENT|||c11b4be4dbb3e14ac32187758150e18d|||VUZI|||Vuzix wins $2.7M U.S. Army contract for military waveguide tech|||Vuzix 贏得美國陸軍 $2.7M 軍用波導技術合約
 2026-12-07T14:32:16+00:00|||PASS|||5006ae4974d119f30bd00cf30fcdafe9|||TSLA|||Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement
@@ -1466,3 +1453,11 @@
 2026-12-21T12:30:53+00:00|||SENT|||ba063ee4fa693776007b0716068bc32f|||UUUU|||Energy Fuels Announces Australian Monazite Purchase Agreement to Support Rare Earth Magnet Supply Chain|||Energy Fuels 宣布澳洲獨居石採購協議，支持稀土磁鐵供應鏈
 2026-12-21T12:32:06+00:00|||PASS|||9ce89c73099f7b4e97654c25e7d87068|||SKHY|||[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Shortages Threaten 2027 Chip Tool Deliveries
 2026-12-21T12:34:22+00:00|||PASS|||f680e26de4fb0bf14183135336122dd4|||VST|||Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project
+2026-12-21T13:30:56+00:00|||PASS|||4165cbf84851417540654066775aeb8b|||MU|||GlobalWafers shareholders approve sale of bonds to Micron
+2026-12-21T13:32:37+00:00|||SENT|||8f049eb16f27e4ff723d2990257c6120|||META|||Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation — lawsuit claims 2,000 AWS servers ran torrents for 21 months|||Meta 被控透過 Anna's Archive 做種 82 TB 盜版書籍，為已知最大盜版行動——訴訟稱 2,000 台 AWS 伺服器跑 torrent 達 21 個月
+2026-12-21T13:32:42+00:00|||PASS|||3764bc54a84c13cb5ad780b2e45b4eef|||TSLA|||What Must Be True To Buy Tesla Stock Now?
+2026-12-21T13:32:44+00:00|||PASS|||4f24d1e28b693e09ed80bf24b499c29d|||NVDA|||Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day
+2026-12-21T13:32:50+00:00|||PASS|||bb441166b693ca29be68d739e2d05954|||INTC|||Former Lebanese army and intel chiefs among 9 arrested in probe into 2020 Beirut port blast
+2026-12-21T13:33:00+00:00|||PASS|||2eb9d99c978312087a40ce265001b86a|||SNDK|||“$16.5 Billion in Customer Guarantees” Back Sandisk’s $88.9 Billion of Floor-Price Contracts. Micron’s NAND Warning Hits Softer Here
+2026-12-21T13:33:11+00:00|||SENT|||0a608d20cb238e1018186319461e7349|||ASML|||ASML reports transactions and completion of its current share buyback program|||ASML 公布交易情況並宣布完成目前的庫藏股計畫
+2026-12-21T13:35:35+00:00|||SENT|||b1c42f14091ba09751708338ac03462e|||ABBV|||AbbVie signs up to $2.2 billion deal with China’s Raynovent for obesity drug By Reuters|||AbbVie 與中國 Raynovent 簽署最高 $2.2 billion 的肥胖症藥物合作協議

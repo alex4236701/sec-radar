@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-21T20:30:54+08:00",
+ "updated_at": "2026-12-21T21:35:36+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-6c27daf229bb062e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ABBV",
+   "time": "2026-12-21 21:22",
+   "ts": "2026-12-21T21:35:35+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "AbbVie 與中國 Raynovent 簽署最高 $2.2 billion 的肥胖症藥物合作協議",
+   "title_en": "AbbVie signs up to $2.2 billion deal with China’s Raynovent for obesity drug By Reuters",
+   "summary": "• **【核心要點】**：AbbVie 與中國的 Raynovent 簽下總額最高 $2.2 billion 的協議，標的是一款肥胖症藥物，消息來自路透社。\n• **【財務影響】**：AbbVie 是付款方，這筆是支出而非營收。「最高」金額可能包含分期付款，標題未提及預付款與其他條款，相對 AbbVie 的規模，短期財務影響有限。",
+   "source_name": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRk91eGZLSTZaSzVkQThNSTVMbU1mUEhTMjZvUTBBU0hTSUtYd1A1eDBsYlFiQ1Vqd1VNSThiZXJmQlJza3llOF9NeGVueGg3dFZLcVNQNUI4ZjJBZTVXb1NDcXFYUjVDN2VvT1lZcXBDVGQ0cUx3WXQ5bXhtbnlYWGJDUlpUaDg3Mmc4T3Zhbmt3WWlzdUZQd1ZLbVU1OEZWd0VaYVdaMENwVUMyUV9kU2loZUN2VEprRjdDdGxJYnk1ZHBKNTJGZmtR?oc=5"
+  },
+  {
+   "id": "news-82e91babf90add4e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ASML",
+   "time": "2026-12-21 21:00",
+   "ts": "2026-12-21T21:33:11+08:00",
+   "direction": "留意",
+   "tag": "財報/財測更新",
+   "title_zh": "ASML 公布交易情況並宣布完成目前的庫藏股計畫",
+   "title_en": "ASML reports transactions and completion of its current share buyback program",
+   "summary": "• **【核心要點】**：ASML 公布最新一期庫藏股買回交易的明細，並宣布目前這一輪股票回購計畫已執行完畢，標題沒有寫出總金額與買回股數。\n• **【財務影響】**：標題未提及金額或條款。回購完成代表這一輪減少流通股數的動作告一段落，是否接續新計畫標題沒說，後續要看公司安排。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHFXTWVxQTNFQUVqSFhBMGhURDhPNVNtZzgwdmRZODA4UTZfa25qUXQ2NUNPWjZ5WF9SQ2VLWUlYY05nRWRnR1E4bVlFT1A1ZFpuNFBPNl9uSm9Fdk5YNHRBRzY2YkxXcEw5REFWWFEwVTUyRGZiakh2ZDFNRDhIZlg3d3pRQ0hLLU1TQ3BhMVBIOVhkNjItNEhKeVdsdExZcEJoZnNWeXR4alJod1E?oc=5"
+  },
+  {
+   "id": "news-d3bdb15fa3264f03",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-21 20:57",
+   "ts": "2026-12-21T21:32:37+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Meta 被控透過 Anna's Archive 做種 82 TB 盜版書籍，為已知最大盜版行動——訴訟稱 2,000 台 AWS 伺服器跑 torrent 達 21 個月",
+   "title_en": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation — lawsuit claims 2,000 AWS servers ran torrents for 21 months",
+   "summary": "• **【核心要點】**：訴訟指控 Meta 透過 Anna's Archive 做種 82 TB 盜版書籍，用約 2,000 台 AWS 伺服器跑 torrent 長達 21 個月，目前仍屬指控階段。\n• **【財務影響】**：標題未提及求償金額或條款。若指控成立，可能增加 AI 訓練資料的版權責任與賠償風險，但對 Meta 整體規模的影響仍待後續進展。",
+   "source_name": "Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOc1dVVjVSN29yMkpxVkp2SERFRFVXLU10TGFCTFZXc2hyeVYwOG4zOWFzcjY3T2V6cUN1SnpONlU3UzhiYVJKS3VSV25ONFE0VHp4NUgzaVcwZk5kdWd4MDgtdEJ3MXpPYlY4T21Kd0UtcmFlRzIxNEhMM1U0ZkFmYUpJMTVQaGpScHdyQXJHM2lWdFpNTUp5Y0ZpNk85QlVaU1RPTU5tQjdwSkx2dTZGbTU1SkpSaVpwUU5DMEQ3V3VjTHFQSHBHWTJrRkdsWGFCUm1tOXJiamtPSUg3X29Qd3NZTnJYYVBHVG44Y3NVZllrckJpajhpQ1B1SFhwZl8zcDFvQVFXdFM3dVBhMUFSeHVPbVU4Y05nZVZpVUF4NDZsdlBGZ3ROQXRlYmJPRkRGS05zV0FZV1BLY1pubk1Jek9KZzlCVlE?oc=5"
+  },
   {
    "id": "news-d918c5e195605c91",
    "kind": "news",
