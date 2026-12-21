@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-21T21:35:36+08:00",
+ "updated_at": "2026-12-21T22:32:36+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-6c5bd450666c4fac",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-21 21:36",
+   "ts": "2026-12-21T22:32:36+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "歐盟官員將審查 Nvidia 價值 $13 Billion 的 Hugging Face 交易",
+   "title_en": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
+   "summary": "• **【核心要點】**：WSJ 報導歐盟官員即將審查 Nvidia 與 Hugging Face 之間 $13 Billion 的交易，這是監管機構首度被報導要對這筆交易進行審查。\n• **【財務影響】**：交易金額 $13 Billion，對 Nvidia 屬可承受規模；標題未提及審查時程或條款，但歐盟審查可能延後交割，甚至附加條件或限制，結果仍要看後續。",
+   "source_name": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZlpidzhSSm5NX2FEbWJRd3NCNUNPRUFWZG1QWUpqb25Zb1E4RlRIOU1mOW5KZ1BSOHJXeTBFNjlseFZEYUZOYTRnWUgtd2steUE2V3dNb2xTSFdBdXo3ZEJoQkF3UUN1Q3Nhb1dFY2tRRUxzMmdob0tySHJsM2I2N25vcG5yRURsOUpfQWlsVV84dnl1ZC1oclZ0eXdoODNHZmZB?oc=5"
+  },
   {
    "id": "news-6c27daf229bb062e",
    "kind": "news",

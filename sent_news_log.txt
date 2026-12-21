@@ -1,17 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T14:30:58+00:00|||PASS|||a684b4d0028c616ee55e6b1d96630887|||MU|||Micron Stock Falls. Why It's Not Getting a Boost From Buyback Hopes.
-2026-12-07T14:31:26+00:00|||SENT|||c11b4be4dbb3e14ac32187758150e18d|||VUZI|||Vuzix wins $2.7M U.S. Army contract for military waveguide tech|||Vuzix 贏得美國陸軍 $2.7M 軍用波導技術合約
-2026-12-07T14:32:16+00:00|||PASS|||5006ae4974d119f30bd00cf30fcdafe9|||TSLA|||Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement
-2026-12-07T14:32:18+00:00|||PASS|||35121431cb46dec30257536203fdfb2d|||TSLA|||Stock futures lower as Tesla drops 8% after ending SpaceX acquisition talks (SPX:)
-2026-12-07T14:32:28+00:00|||SENT|||22d32af30d50088347dd8a9d3f79ac39|||MRVL|||Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI Demand|||Lumentum 與 Marvell 為交易辯護，指出 $1 Billion 成本綜效與 AI 需求
-2026-12-07T14:32:35+00:00|||PASS|||b721744ac5e67b4dfadecaf29c2eee99|||INTC|||BEINCOURT Launches Modular Edge AI Platform for Courts, Running on HP Z Workstations, Powered by Intel
-2026-12-07T14:33:46+00:00|||PASS|||6f452733def475eec60c64021044f1b3|||CRWV|||CoreWeave Is Raising Another $3 Billion. Why the Market Isn’t Panicking This Time.
-2026-12-07T14:33:52+00:00|||SENT|||389e86ad87a7420cb1583139ba22b99f|||CRWV|||CoreWeave Seeks Nearly $3 Billion in Stock-and-Warrant Offering|||CoreWeave 尋求近 $3 billion 的股票加認股權證發行
-2026-12-07T14:33:57+00:00|||PASS|||e98d36de49944beb2b0b163c74d037c9|||CRWV|||CoreWeave raises $9.5B+ via equity offering and term loan By Investing.com
-2026-12-07T14:34:03+00:00|||SENT|||681479b45fe56446ca66176747d41b6a|||CRWV|||CoreWeave Announces the Pricing of a $3.0 Billion Equity Offering|||CoreWeave 宣布 $3.0 billion 股權發行定價
-2026-12-07T14:34:29+00:00|||PASS|||be5a8a2e97ee8ac9c9b00b072490919b|||IOT|||Sanjit Biswas, Samsara CEO: Fortt Knox Earnings
-2026-12-07T14:34:44+00:00|||PASS|||a3bc5c80357f3e69c88b46388411fe1c|||SPCX|||Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement
-2026-12-07T14:35:15+00:00|||SENT|||4d1722acd3d15c4cef397946a9fcc30e|||LEU|||Centrus Accelerates Uranium Enrichment Buildout, Targets Deployment of Cascades 13 Years Ahead of Schedule|||Centrus 加速鈾濃縮產能建置，目標比原定時程提前 13 年部署離心機串聯系統（cascades）
 2026-12-07T15:30:47+00:00|||PASS|||c6f2895b3b786fe077c5f51872ced83c|||GOOGL|||Brazilian Court Orders Google to Pay for AI Fake Doctor Channels
 2026-12-07T15:31:32+00:00|||PASS|||e89689a79752f97e683035399232db0b|||HON|||Brady Corporation earnings on deck as Honeywell deal takes center stage
 2026-12-07T15:32:37+00:00|||SENT|||81cd9507230174677d6d926c6de4d1fc|||PENG|||Penguin Solutions Introduces CXL-Enabled DDR4 Module to Help Address Memory Shortages in AI Data Centers|||Penguin Solutions 推出支援 CXL 的 DDR4 模組，協助解決 AI 資料中心的記憶體短缺
@@ -1461,3 +1448,9 @@
 2026-12-21T13:33:00+00:00|||PASS|||2eb9d99c978312087a40ce265001b86a|||SNDK|||“$16.5 Billion in Customer Guarantees” Back Sandisk’s $88.9 Billion of Floor-Price Contracts. Micron’s NAND Warning Hits Softer Here
 2026-12-21T13:33:11+00:00|||SENT|||0a608d20cb238e1018186319461e7349|||ASML|||ASML reports transactions and completion of its current share buyback program|||ASML 公布交易情況並宣布完成目前的庫藏股計畫
 2026-12-21T13:35:35+00:00|||SENT|||b1c42f14091ba09751708338ac03462e|||ABBV|||AbbVie signs up to $2.2 billion deal with China’s Raynovent for obesity drug By Reuters|||AbbVie 與中國 Raynovent 簽署最高 $2.2 billion 的肥胖症藥物合作協議
+2026-12-21T14:31:04+00:00|||PASS|||43363e142766cfd78f56eae686357b3b|||UCTT|||Ultra Clean Rides on AI Investments, Manufacturing Scale: Time to Buy?
+2026-12-21T14:32:36+00:00|||SENT|||25a0e307c7113eb5df5fb19fcdbe944e|||NVDA|||EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal|||歐盟官員將審查 Nvidia 價值 $13 Billion 的 Hugging Face 交易
+2026-12-21T14:32:45+00:00|||PASS|||f2c743ef3e6796e5917b3d0dfdbb5cdd|||ARM|||OpenAI Faces “Harsher Demands From Lenders.” Arm Has a Big Problem: SoftBank’s $25 Billion Arm-Backed Loan
+2026-12-21T14:33:39+00:00|||PASS|||70634791c3f3ad2ee5e2da4458531c0b|||ORCL|||Cognizant brings OpenAI to enterprise finance teams with the launch of Agentic Finance Transformation for Oracle
+2026-12-21T14:33:56+00:00|||PASS|||bde39111fe824ea81767f25cfba6ed7b|||PANW|||PANW to Acquire Clutch Security: Can It Secure AI Agent Identities?
+2026-12-21T14:35:13+00:00|||PASS|||451b4629b7d4783c4602a5e1583c4a59|||ABBV|||AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival
