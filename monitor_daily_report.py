@@ -21,7 +21,7 @@ SEC 紀錄只有種類和連結，所以這支會到 SEC 網站讀推過卡片�
 1. SEC_REPORT_WEBHOOK_URL：SEC 日報頻道的 Discord webhook
 2. NEWS_REPORT_WEBHOOK_URL：新聞日報頻道的 Discord webhook
 3. ANTHROPIC_API_KEY、OPENAI_API_KEY、SEC_USER_AGENT：和其他雷達共用，不用另外設定
-4. 可選 REPORT_CLAUDE_MODEL：預設 claude-sonnet-5-5；想省錢改 claude-haiku-5-5（但會寫得比較簡略）
+4. 可選 REPORT_CLAUDE_MODEL：預設 claude-sonnet-5-5；想省錢改 claude-haiku-5-5（但會寫得比較簡略）；也可以填 claude-sonnet-5-6
 5. 可選 REPORT_WEB_SEARCHES：兩份報告各自最多上網搜尋幾次（預設 SEC 3 次、新聞 5 次）；設 0 = 都不上網
 """
 import json
@@ -77,12 +77,23 @@ CLAUDE_MAX_TOKENS = 16000     # 報告最長的回覆額度
 # 費用參考（美元／百萬 token，輸入／輸出；上網搜尋每次另收 0.01 美元，搜到的內容也算輸入）：
 #   claude-haiku-5-5   0.1 / 0.5   一份約 0.04～0.06 美元（2026-12-02 實測 SEC 日報：輸入 5.9 萬、輸出 3.5 千 token、搜 3 次）
 #   claude-sonnet-5-5  2 / 10      一份約 0.2～0.3 美元
+#   claude-sonnet-5-6  2 / 10      單價和 5.5 一樣，但不能關「思考」，思考也算輸出費用（已調到最低檔；實際一份多少還沒測過）
 #   一週 10 次（早晚各 5 次）× 兩份：Sonnet 約每月 20 美元，Haiku 約每月 5 美元；REPORT_WEB_SEARCHES=0 可再省搜尋費
 
 
-def thinking_off_setting(model):
-    """關掉「思考」的寫法每個模型不同：Sonnet 5.5 用 between_tools，其他用 disabled"""
-    return {"type": "between_tools"} if "sonnet-5-5" in model else {"type": "disabled"}
+LOW_THINKING = {"output_config": {"effort": "low"}}     # 不能關思考的模型：讓它思考，但用最省的「低」檔
+
+
+def thinking_settings(model):
+    """
+    控制「思考」的寫法每個模型不同，回傳要放進請求的設定：
+    Sonnet 5.6 不能關思考（硬要關會被退件），改成把思考調到最低；Sonnet 5.5 用 between_tools 關掉；其他用 disabled 關掉
+    """
+    if "sonnet-5-6" in model:
+        return dict(LOW_THINKING)
+    if "sonnet-5-5" in model:
+        return {"thinking": {"type": "between_tools"}}
+    return {"thinking": {"type": "disabled"}}
 
 
 # ==================== 讀紀錄檔 ====================
@@ -501,7 +512,7 @@ def claude_report(user_text, system_prompt, searches):
     payload = {
         "model": REPORT_MODEL,
         "max_tokens": CLAUDE_MAX_TOKENS,
-        "thinking": thinking_off_setting(REPORT_MODEL),
+        **thinking_settings(REPORT_MODEL),
         "system": system_prompt + (SEARCH_RULES.format(n=searches) if searches else ""),
         "messages": messages,
     }
@@ -533,7 +544,8 @@ def claude_report(user_text, system_prompt, searches):
                     print(f"   ℹ️ {REPORT_MODEL} 不能用上網搜尋，改成只用雷達資料", flush=True)
                     continue
                 if res.status_code == 400 and "thinking" in lower and "thinking" in payload:
-                    payload.pop("thinking")    # 這個模型不能關思考：改成允許思考
+                    payload.pop("thinking")    # 這個模型不能關思考：改成用最低檔思考
+                    payload.update(LOW_THINKING)
                     tries -= 1
                     print(f"   ℹ️ {REPORT_MODEL} 不能關思考，改成允許思考後重試", flush=True)
                     continue
