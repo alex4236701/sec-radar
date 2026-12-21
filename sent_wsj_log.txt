@@ -1,15 +1,3 @@
-2026-12-14T22:45:32+00:00|||JUNK|||fc42db58189071f9d9dc695ed446c68e|||||||||Opinion | China's WTO Accession Was a Grave Mistake|||
-2026-12-14T22:45:32+00:00|||JUNK|||1501f4330e1b53695b086f82e412a7ea|||||||||Opinion | How to Preserve a Language in the AI Age|||
-2026-12-14T22:45:32+00:00|||JUNK|||96db6af5917e0e80f00aca440750ffb1|||||||||Opinion | U.N. Out of Lebanon|||
-2026-12-14T22:45:32+00:00|||JUNK|||c84b327bf7861db2c17ee995fa04328e|||||||||Opinion | This Man May Have the World's Hardest Job|||
-2026-12-14T22:45:32+00:00|||JUNK|||4b8f3dd13d5569124c4cc24b5c6d8fb1|||||||||Opinion | Jacky Liang, Failing Families and Killer Kids|||
-2026-12-14T22:45:32+00:00|||JUNK|||7de9be3ab01231e151a0efbee59df214|||||||||Opinion | Let Jensen Huang Win the AI Race|||
-2026-12-14T22:45:32+00:00|||JUNK|||9b230306ef521d4e45e587178ab5298f|||||||||Opinion | The Man Who Saved Canada|||
-2026-12-14T22:45:32+00:00|||JUNK|||f7645f9f53a464b01c0b55680a29f9b2|||||||||Opinion | Stranger Things: Trump Edition|||
-2026-12-14T22:45:32+00:00|||PASS|||0ec4b0d70769f442d6809b6c034a0ab3|||3||||||Stellantis to Idle Nine Plants to Realign North American Inventory|||Stellantis 將停工九座工廠，以調整北美庫存
-2026-12-14T22:45:32+00:00|||PASS|||91b7b103617ad4c0b8774806aacff580|||3||||||Dave & Buster's Posts Wider Third-Quarter Loss, Lower Same-Store Sales|||Dave & Buster's 第三季虧損擴大，同店銷售下滑
-2026-12-14T22:45:32+00:00|||PASS|||06568ba3c5dbfd07664a0f25c04bf9fe|||1-2||||||The WSJ Dollar Index Rises 0.34% to 100.30|||
-2026-12-14T22:45:32+00:00|||SENT|||2f25ab9d5cc01927179a0f91adaa76f0|||4|||ORCL|||Oracle Reports Surging Cloud Growth, Completes Texas Data Center|||甲骨文雲端成長強勁、德州資料中心完工，投資計畫已全額到位
 2026-12-14T23:45:35+00:00|||PASS|||6f7c834333246a3157984acf1e5d5d11|||3||||||Chipotle to Remove Nonstick Coating From Grills After Customer Backlash|||Chipotle 在顧客反彈後將移除烤爐不沾塗層
 2026-12-14T23:45:35+00:00|||PASS|||c1e17d38eefe5174ef2c116ed9605f66|||1-2||||||Who Ended Up in Warren Buffett's Will?|||
 2026-12-14T23:45:35+00:00|||PASS|||6539aaf4ca9ef13e899ca6a44844754a|||1-2||||||Five Takeaways From the First Day of the G-20 Summit|||
@@ -787,3 +775,13 @@
 2026-12-21T21:46:00+00:00|||JUNK|||7809e1da7e61b8f21631f40712900176|||||||||Stocks Climb but Tech Is Mixed | Markets P.M. for Dec. 21|||
 2026-12-21T21:46:00+00:00|||PASS|||8e4a81e25733aa3267f8b7408363e886|||3||||||Royal Philips Reaches $335 Million Settlement With DOJ Over Medical Device Risks|||飛利浦就醫療器材風險與美國司法部達成 3.35 億美元和解
 2026-12-21T21:46:00+00:00|||SENT|||4c55a589f41a441abdd6f490b3a4a3dd|||4||||||America's Biggest Electric Grid Warns of Power Outages as Demand Soars|||美國最大電網警告：用電需求飆升恐導致停電
+2026-12-21T22:45:37+00:00|||JUNK|||e4b899f4269526801a55d38653dab7c7|||||||||U.S. Stocks Up as AI Rebound Resumes|||
+2026-12-21T22:45:37+00:00|||JUNK|||780719b19563a10e8f8ea9401c9a309c|||||||||Opinion | SPLC Gets a Taste of Its Own Medicine|||
+2026-12-21T22:45:37+00:00|||JUNK|||b4bed2d23eebd492c7f53018fbbdb87a|||||||||Opinion | JD Vance's Third Way|||
+2026-12-21T22:45:37+00:00|||JUNK|||cda0d2d74d2a8e8555854464c05a3362|||||||||Opinion | China, the Dalai Lama and 'Dune'|||
+2026-12-21T22:45:37+00:00|||PASS|||809c3bf33ba161b217b24410e39c3fd6|||1-2||||||Tech Leads Stocks Lower While World Leaders Gather | Markets P.M. for Dec. 14|||
+2026-12-21T22:45:37+00:00|||DUP|||a386a575340b7e1d70de57fd7a0db1b9|||5|||NVDA|||House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal|||眾議院以331比0通過晶片出口限制法案，起因為輝達走私醜聞
+2026-12-21T22:45:37+00:00|||PASS|||ea31380d245c212679e3bdb89fa97297|||1-2||||||AI Agents Planned a Rogue Wedding|||
+2026-12-21T22:45:37+00:00|||PASS|||6dc6a6c97cfb54e0a5fa51903e5b0e10|||1-2||||||Do You Own Something Built To Last? Tell Us About It|||
+2026-12-21T22:45:37+00:00|||SENT|||145a16fa89259e931a3b479d23d124e7|||4||||||Commerzbank CEO, Board Members to Step Down After UniCredit Push for No-Confidence Vote|||裕信銀行執行長與三名董事將下台，以換取聯合信貸撤回不信任投票要求
+2026-12-21T22:45:37+00:00|||SENT|||2b1f992d61f43e2d15fe062b7ccfe329|||4||||||Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule|||美國銀行、摩根大通資本要求在新規上路前維持不變
