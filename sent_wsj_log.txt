@@ -1,14 +1,3 @@
-2026-12-14T11:45:36+00:00|||JUNK|||bc15d45cda0711af4ce4309a2659e4be|||||||||Dollar Rises to 21-Month High on Hawkish Fed|||
-2026-12-14T11:45:36+00:00|||JUNK|||5e4fa14d07c56af0b11ed325418bb417|||||||||Oil Rebounds After Friday's Losses Amid Surplus Prospects, Gulf Risks|||
-2026-12-14T11:45:36+00:00|||PASS|||4c94ea6ddd209a9e8749029ee7c85c3a|||1-2||||||Real-Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash|||
-2026-12-14T11:45:36+00:00|||PASS|||11d5e33310661b160659cec81e7b3fab|||3||||||Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation|||德國Ifo機構下調經濟成長預測，伊朗戰爭推升通膨
-2026-12-14T11:45:36+00:00|||PASS|||b85ac161858331f00d3ecb71508e5261|||1-2||||||A Market Downturn Could Change the Math for New Retirees|||
-2026-12-14T11:45:36+00:00|||PASS|||199e03a95e47ab4559c14256ac2cf994|||1-2||||||The Need That Defines Tomorrow's C-Suite Leaders|||
-2026-12-14T11:45:36+00:00|||PASS|||a32948958b0281832a196ffb7a444c79|||1-2||||||The Promise of Safety Can Prove Perilous for Investors|||
-2026-12-14T11:45:36+00:00|||PASS|||63d15b33cfd15c51a71314051d98da67|||1-2||||||The Promise of Safety can Prove to Perilous for Investors|||
-2026-12-14T11:45:36+00:00|||PASS|||e82a74d80b88d940001a2d00f771d35b|||3||||||Your Hot Growth Stocks Are Officially in the Bargain Bin|||熱門成長股已跌進特價區，AI熱潮最弱一環浮現
-2026-12-14T11:45:36+00:00|||PASS|||52cb57db12121daec4fc69fb8b6bfc68|||3||||||Carlsberg's India Business Seeks $2.65 Billion Valuation in IPO|||嘉士伯印度事業IPO，估值目標26.5億美元
-2026-12-14T11:45:36+00:00|||SENT|||f962e5fda3532ed709c3e105f712575e|||4||||||Shipping Giant Hapag-Lloyd Revises Offer for Israeli Carrier Zim|||赫伯羅特修改以色列ZIM收購報價，希望化解國安疑慮
 2026-12-14T12:45:42+00:00|||JUNK|||d93bf793168526ac79841f59c8f85df2|||||||||A Market Downturn Could Change the Math for New Retirees | The 10-Point for Dec. 14|||
 2026-12-14T12:45:42+00:00|||JUNK|||89c2462f7733b8beaa12817ced46a42b|||||||||Health Care Roundup: Market Talk|||
 2026-12-14T12:45:42+00:00|||PASS|||e5215a67a435df68e175fd803170a80c|||3||||||This Year's Wave of Big M&A Shows No Signs of Slowing in 2027|||今年大型併購浪潮看來2027年仍不會減緩；伊坎力圖挽救搖搖欲墜的帝國
@@ -786,3 +775,8 @@
 2026-12-21T10:45:35+00:00|||PASS|||6dc97b765ac60db6ec492fbc57fc7b15|||1-2||||||Meet the 36-Year-Old Former Trump 'Body Man' Tapping Young Men's Anger|||
 2026-12-21T10:45:35+00:00|||SENT|||6ba6453885ea4e8b2572e2fe44270e67|||4||||||Warning Signs in AI Debt Are Making Stock Investors Nervous|||AI 債務出現警訊，讓股票投資人緊張
 2026-12-21T10:45:35+00:00|||SENT|||37e6b0c51de11d6962cc38b402ccf318|||4||||||OpenAI Will Have to Walk an IPO Tightrope in 2027|||OpenAI 2027 年上市需走鋼索，銀行預期第二季掛牌
+2026-12-21T11:45:43+00:00|||PASS|||dc06d3f251d7ea847a79e76394fd464c|||1-2||||||AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027|||
+2026-12-21T11:45:43+00:00|||PASS|||c34b6ea60da73230f003474a5b766761|||3||||||U.S. PCE Inflation Data Could Move Treasury Yields, Dollar|||美國 PCE 通膨數據公布在即，可能牽動公債殖利率與美元
+2026-12-21T11:45:43+00:00|||PASS|||2beee97b8dff36614175064a0b1dd9d2|||3||||||Goldman Says It Is Uncertain Whether Oil Market Is in Surplus|||高盛稱油市是否供過於求仍不確定
+2026-12-21T11:45:43+00:00|||PASS|||625bf7877a5e8815a2b8e8b8d6282967|||1-2||||||When Investors Try To Make Sense of the Unpredictable|||
+2026-12-21T11:45:43+00:00|||PASS|||f9c0cecbebcc21859952a51a3b2e7610|||3||||||The Mighty Dollar Will Dent Corporate Profits|||強勢美元將侵蝕企業獲利
