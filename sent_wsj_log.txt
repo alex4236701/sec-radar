@@ -1,11 +1,3 @@
-2026-12-14T08:16:52+00:00|||JUNK|||c4f8769336d7f0c340b1f6477e4a255a|||||||||Euro Unlikely to Sustain Gains on Upcoming ECB Decision|||
-2026-12-14T08:16:52+00:00|||JUNK|||4011278d9f320a16a1e5c5fe184bd641|||||||||Gold Slips on Rate-Hike Bets, With Focus on PPI Data|||
-2026-12-14T08:16:52+00:00|||DUP|||96a199077e5b163784bd86135a791eaf|||3|||MSFT|||Microsoft Suffers Second Major Outage in Four Weeks|||微軟四週內再度發生重大當機
-2026-12-14T08:16:52+00:00|||PASS|||d26f1cc226bf4bbcf842b7cac50e0246|||3||||||Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year|||力拓預期明年鐵礦砂與銅產量增加
-2026-12-14T08:16:52+00:00|||PASS|||ecc2c50597b49e1c6d6b2528e5da8d5d|||1-2||||||Carlsberg Launches IPO of India Business|||
-2026-12-14T08:16:52+00:00|||PASS|||469a115500cd0de30230e6440117c032|||1-2||||||European Gas Prices Fall on Easing Supply Fears|||
-2026-12-14T08:45:33+00:00|||PASS|||bc5a4703d7a90c35e32ca153c53fced0|||1-2||||||Eurozone Bond Yields Little Changed in Directionless Trade|||
-2026-12-14T08:45:33+00:00|||PASS|||cbca3c71be4df7965b0728c96a1452f6|||3||||||European Indexes Start Busy Central Bank Rate Decision Week Mostly Higher|||歐洲股市在央行決策週開盤多數走高
 2026-12-14T09:45:30+00:00|||JUNK|||fa56f93f3cea4dacc6bfcbecf5ad4126|||||||||Oil Nudges Higher After Friday's Losses Amid Surplus Prospects, Gulf Risks|||
 2026-12-14T09:45:30+00:00|||JUNK|||041f81132b93733a7aff50677c2c4e3a|||||||||U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions|||
 2026-12-14T09:45:30+00:00|||JUNK|||326e4ad419b6aa17bcf617436f4f6ae8|||||||||Sterling Could Gain if BOE Raises Interest Rates|||
@@ -794,3 +786,6 @@
 2026-12-21T07:45:32+00:00|||PASS|||5565d745e7f0f46ab91e7d88ef2dda32|||1-2||||||Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million|||
 2026-12-21T07:45:32+00:00|||PASS|||cf5c9dd26ef7b88ac5eeea988a40429d|||1-2||||||Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand|||
 2026-12-21T07:45:32+00:00|||SENT|||e3797f7aca9843e2e1ed7ac29ddf307a|||4||||||Altria, Japan Tobacco Raise Imperial Brands Bid to Roughly $37 Billion|||奧馳亞與日本菸草將帝國品牌收購報價提高至約370億美元
+2026-12-21T08:45:40+00:00|||PASS|||46060287a0fef4b8e5858b9ae8e421a8|||3||||||Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill|||英美資源因洩漏事故暫停智利銅礦營運 10 天
+2026-12-21T08:45:40+00:00|||PASS|||78299ffcb170dd51617844b1bd19f226|||1-2||||||Eurozone Bond Yields Little Changed|||
+2026-12-21T08:45:40+00:00|||SENT|||a43c1335ea36d72de25bcaf68f14c2e7|||4||||||French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi's SFR|||法國三大電信業者簽下約 217 億美元協議，收購 Drahi 旗下 SFR
