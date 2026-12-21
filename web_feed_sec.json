@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1601046/000195917326008930/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "KEYS",
+   "tier": "digest",
+   "time": "2026-12-21 23:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Nersesian Ronald S.（董事），9,533 股（佔總股數 0.006%），約 $3.18M，依 09/10/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-21T23:05:47+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601046/000195917326008930/xsl144X01/primary_doc.xml"
+  },
+  {
    "direction": "利多",
    "id": "sec-0001193125-26-503763",
    "kind": "sec",
@@ -5267,5 +5282,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-21T20:06:02+08:00"
+ "updated_at": "2026-12-21T23:05:47+08:00"
 }
