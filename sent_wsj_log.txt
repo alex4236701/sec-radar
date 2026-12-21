@@ -1,9 +1,3 @@
-2026-12-14T18:45:31+00:00|||JUNK|||d4d6aa19b41d538ffb8672cbba573320|||||||||Opinion | Iraq Surge Has Lessons for Iran War|||
-2026-12-14T18:45:31+00:00|||DUP|||0b6753c4b9ad8d7225e75ce3b30245b2|||3||||||Bristol Myers/J&J Blood Thinner Fails in Late-Stage Stroke Study|||必治妥施貴寶與嬌生的血液稀釋劑在晚期中風研究中失敗
-2026-12-14T18:45:31+00:00|||PASS|||5db5aa4882a113b1e1db7488d4a3d130|||3||||||Risk of Correction in Dollar Seems to Be Growing|||美元連續八週上漲，回檔風險升高
-2026-12-14T18:45:31+00:00|||PASS|||fb7d488cc6dd29bd855bb6077a6bb953|||1-2|||AAPL|||Apple's New Health App Determines How Well We're Aging. I Gave It a Try.|||
-2026-12-14T18:45:31+00:00|||SENT|||e14625700abc8bbdf3c6d0b7f1270fec|||3|||GOOGL|||Google Unveils Redesigned Personal Agent for Gemini|||Google 推出重新設計的 Gemini 個人智慧代理
-2026-12-14T18:45:31+00:00|||SENT|||31a37391f93c4cea44e4009e931712c1|||4||||||Goldman Sachs Sets Record With $134 Million Deal Fee|||高盛以1.34億美元創單筆併購費紀錄，擔任Insmed 410億美元出售給賽諾菲的顧問
 2026-12-14T19:45:33+00:00|||JUNK|||0812ebb211e8d59591a88ddb8e337441|||||||||U.S. Stocks Slip to Start the Week|||
 2026-12-14T19:45:33+00:00|||PASS|||c1a72ca2e6ca46989a4fb932fac58523|||1-2||||||China's Weary Underclass Turns Economic Bitterness Into Poetry|||
 2026-12-14T19:45:33+00:00|||PASS|||b5c9c867da515f916d271a2795432046|||3||||||Yen's 160 Level May No Longer Be Line in the Sand for Intervention|||日圓160關卡恐不再是日本干預匯市的底線
@@ -787,3 +781,9 @@
 2026-12-21T16:45:37+00:00|||SENT|||973c552272a2e274396213064b45cd72|||4||||||Imperial Brands Turns Down Altria, Japan Tobacco's Sweetened $37 Billion Bid|||帝國品牌拒絕奧馳亞與日本菸草加碼後約370億美元的收購報價
 2026-12-21T17:45:37+00:00|||JUNK|||8b8a5fed603432fb9d62f1fb0daf8db8|||||||||Stocks Extend Winning Streak, but AI Jitters Persist|||
 2026-12-21T17:45:37+00:00|||PASS|||548817bfd42bc3a08faab3f59bc90ae6|||1-2||||||U.K. Man Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her|||
+2026-12-21T18:45:34+00:00|||JUNK|||fce3c67b8b190c93ba07f9957f0dc102|||||||||European Stock Indexes Higher as Industrials, Banks Gain|||
+2026-12-21T18:45:34+00:00|||JUNK|||d182d403d4c533799ffa16715c6fa0fd|||||||||Opinion | The Iran War Will Raise Your Grocery Bill|||
+2026-12-21T18:45:34+00:00|||JUNK|||4aeac55c104b0843373e11fdc4747237|||||||||Best Car Insurance Companies of 2026|||
+2026-12-21T18:45:34+00:00|||PASS|||565913b05dfd742dd56fbb3bf9bea4aa|||3||||||AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach|||FCC 調查資料外洩後，AT&T 同意投入 7,500 萬美元強化資安
+2026-12-21T18:45:34+00:00|||PASS|||e4f22671b6c61c5817e449398061a6da|||1-2||||||They Bought a 'Lemon' for $1.2 Million. Then Came the $2 Million Overhaul.|||
+2026-12-21T18:45:34+00:00|||PASS|||76a987a2cc8295574e169ec033b23770|||3||||||Democrats Prepare Early Push to Restore Obamacare Subsidies|||民主黨提前啟動行動，要恢復《平價醫療法案》補助
