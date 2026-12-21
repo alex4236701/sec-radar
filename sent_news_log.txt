@@ -1427,3 +1427,5 @@
 2026-12-21T19:20:10+00:00|||SENT|||bf1bb5c03c2af6e7e12394e25f8009e2|||LRCX|||Lam Research retreats 5% amid proposed AI chip export restrictions (LRCX)|||Lam Research 因擬議的 AI 晶片出口限制回落 5% (LRCX)
 2026-12-21T19:21:43+00:00|||PASS|||2e56487a15e5d8999bd48f12c2406837|||SPCX|||Billionaire Investor Quintupled a SpaceX Stake — Then a Merger Scare and a $100 Billion Unlock Left the Stock Flat
 2026-12-21T19:22:22+00:00|||PASS|||7bd658e69ce9cb56b3faf67fff783815|||NRG|||What Would A Short Seller Say About NRG Energy?
+2026-12-21T19:31:57+00:00|||PASS|||74207b0621a0645dc557dcdf39faa72d|||NVDA|||AI chip export control bills up for House vote in Nvidia scandal's wake
+2026-12-21T19:33:42+00:00|||PASS|||7a89e68eee64756e8611e26e6ba98ed9|||SPCX|||Let's See How Much Tesla Is Really Worth After The Failed SpaceX Merger (NASDAQ:TSLA)
