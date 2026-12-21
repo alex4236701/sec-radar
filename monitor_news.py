@@ -30,12 +30,15 @@ UTC_TZ = timezone.utc
 # 【主力】Claude：花的是 Max 方案每月附送的 Claude API 額度（GitHub Secret：ANTHROPIC_API_KEY）
 # 【備援】OpenAI：Claude 沒設金鑰、額度用完或暫時故障時，自動改用下面的 OPENAI_MODEL
 # Claude 常見選擇（2026 年 11 月官網價格，每一百萬 token 的美元價格）：
-#   "claude-sonnet-5-5"  目前使用。判斷力好，輸入 2、輸出 10；固定規則有快取，快取部分只要 0.1
+#   "claude-sonnet-5-6"  目前使用（2026-12-22 使用者指定）。輸入 2、輸出 10；固定規則有快取，快取部分只要 0.1
+#   "claude-sonnet-5-5"  上一代，單價一樣
 #   "claude-haiku-5-5"   最便宜，輸入 0.1、輸出 0.5，判斷力比 Sonnet 差一些
 #   "claude-opus-5-5"    更聰明但貴一倍（輸入 4、輸出 20），新聞判讀不需要
 # 也可以在 GitHub Secrets 設定 CLAUDE_MODEL 來覆蓋這裡的設定，不必改檔案
-CLAUDE_MODEL = (os.environ.get("CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-5"
-CLAUDE_MAX_TOKENS = 1024        # 單次回覆最多幾個 token（判讀結果很短，1024 綽綽有餘）
+CLAUDE_MODEL = (os.environ.get("CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-6"
+CLAUDE_MAX_TOKENS = 4096        # 單次回覆最多幾個 token（思考也算在裡面，太小會只思考、沒有答案；只是上限，用多少算多少）
+# Sonnet 5.6 不能關「思考」，用哪一檔：low 最省、medium 中（2026-12-22 使用者指定）、high 想最多也最貴；其他模型不帶這個設定
+CLAUDE_THINKING_EFFORT = "medium"
 
 # 常見選擇（都用同一把 OPENAI_API_KEY，價格為 2026 年 10 月 OpenAI 官網，每一百萬 token 的美元價格）：
 #   "gpt-6-luna"   目前使用。新一代最便宜的模型，比 gpt-4o-mini 還便宜（輸入 0.05、輸出 0.25 美元）
@@ -1708,6 +1711,8 @@ def claude_chat_json(messages, temperature=0.1, attempts=3):
     if chat:
         chat[-1]["content"] += "\n\n（請只輸出一個 JSON 物件，不要加任何說明文字或程式碼框。）"
     payload = {"model": CLAUDE_MODEL, "max_tokens": CLAUDE_MAX_TOKENS, "messages": chat}
+    if "sonnet-5-6" in CLAUDE_MODEL:
+        payload["output_config"] = {"effort": CLAUDE_THINKING_EFFORT}
     if not CLAUDE_STATE["no_temperature"]:
         payload["temperature"] = temperature
     if system_text:
@@ -1721,7 +1726,7 @@ def claude_chat_json(messages, temperature=0.1, attempts=3):
         tries += 1
         try:
             res = requests.post("https://api.anthropic.com/v1/messages",
-                                headers=headers, json=payload, timeout=60)
+                                headers=headers, json=payload, timeout=90)
             try:
                 data = res.json()
             except Exception:
