@@ -14,5 +14,13 @@
   "text": "Form 144 內部人預告賣股：WEBB MAYNARD G JR（董事），15,380 股（佔總股數 0.005%），約 $7.70M，依 03/05/2026 採用的 10b5-1 售股計畫",
   "ticker": "APP",
   "url": "https://www.sec.gov/Archives/edgar/data/1751008/000195917326008939/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-21",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：GARRETT CHASE（高階主管），4,000 股（佔總股數 0.003%），約 $261,219，依 02/25/2026 採用的 10b5-1 售股計畫",
+  "ticker": "VSAT",
+  "url": "https://www.sec.gov/Archives/edgar/data/797721/000195004726012535/xsl144X01/primary_doc.xml"
  }
 ]
