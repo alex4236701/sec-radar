@@ -1588,3 +1588,5 @@
 0001215588-26-000006|||2026-12-21|||SKIP|||DELL|||4
 0001959173-26-008930|||2026-12-21|||DIGEST|||KEYS|||144 Form 144 內部人預告賣股：Nersesian Ronald S.（董事），9,533 股（佔總股數 0.006%），約 $3.18M，依 09/10/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1601046/000195917326008930/xsl144X01/primary_doc.xml
 0001949846-26-000743|||2026-12-21|||SENT|||BKSY|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1753539/000194984626000743/xsl144X01/primary_doc.xml
+0001225208-26-009815|||2026-12-21|||SKIP|||CMI|||4
+0001959173-26-008939|||2026-12-21|||DIGEST|||APP|||144 Form 144 內部人預告賣股：WEBB MAYNARD G JR（董事），15,380 股（佔總股數 0.005%），約 $7.70M，依 03/05/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1751008/000195917326008939/xsl144X01/primary_doc.xml
