@@ -1,10 +1,3 @@
-2026-12-14T01:45:31+00:00|||PASS|||52afe598bebed8904cfb771c0967dd54|||3||||||ADP Says Private-Sector Hiring Climbed Again in November|||ADP：11月民間就業再度增加
-2026-12-14T01:45:31+00:00|||PASS|||e38d6212f5e3f51419537e8f6c8e9a94|||1-2||||||The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power|||
-2026-12-14T01:45:31+00:00|||PASS|||01e9738c62189ad3c04af9c9a94c0028|||1-2||||||As world leaders gather for the Group of 20 summit at President Trump's golf club, events featuring billionaires and entertainers are packing venues throughout Miami|||
-2026-12-14T01:45:31+00:00|||PASS|||08b897a6f23160d2d4bcc0b5ae1ae8a8|||1-2||||||JGBs Fall as Risk-on Sentiment Weighs|||
-2026-12-14T01:45:31+00:00|||PASS|||aa2a997c555980f7d8d07f27e793762c|||3||||||Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows|||金價小幅走高，市場權衡利率逆風與避險買盤
-2026-12-14T01:45:31+00:00|||PASS|||b3e64288ea8495512042bbb7974d9420|||1-2||||||Yen Consolidates, But May Strengthen Amid Forex Intervention Risks|||
-2026-12-14T01:45:31+00:00|||SENT|||5908ca72c7e89ccc32cbecdcb32d7dcb|||4||||||How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran's Covert War|||英國空軍基地遭笨拙攻擊，顯示伊朗對西方隱蔽戰進入新階段
 2026-12-14T02:45:29+00:00|||PASS|||e7b1400b190561687a9c77feede05f86|||3||||||Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks|||美國準退休族股票配置偏高，開始重新思考風險
 2026-12-14T02:45:29+00:00|||PASS|||8c008af3c76004c052bd280bd28297f6|||1-2||||||The Workers Teaching AI How to Run a Factory|||
 2026-12-14T02:45:29+00:00|||PASS|||da31bbe6ba0d7cf5a81c65a88f6aab2a|||3||||||Companies Got Workers to Use AI. Now They're Wondering Where the Return Is.|||企業讓員工用上 AI，現在卻在問回報在哪裡
@@ -792,3 +785,11 @@
 2026-12-20T22:45:43+00:00|||JUNK|||c35a0758adc49a73c338ff3366d48e83|||||||||Opinion | A Federal Reserve for Main Street|||
 2026-12-20T22:45:43+00:00|||JUNK|||6a084a5da48aa35d07874771fef7dcbb|||||||||Opinion | Vladimir Putin Takes Questions|||
 2026-12-20T23:45:30+00:00|||JUNK|||f4af8b5789576c000ce9105b25609bd6|||||||||Policy|||
+2026-12-21T01:45:34+00:00|||JUNK|||617fc716aaf7e1752eec46b1cfb760d2|||||||||Gold Rises on Improving Sentiment|||
+2026-12-21T01:45:34+00:00|||JUNK|||c09a080319f335d0acd5c7e02f3cc996|||||||||Oil Rises Amid Concerns Over Supply Disruptions in Middle East|||
+2026-12-21T01:45:34+00:00|||PASS|||4701ce1354011d1aeeb26677bacd162a|||1-2||||||Nikkei Rises 1.2%, Led by Electronics, Technology Stocks|||
+2026-12-21T01:45:34+00:00|||PASS|||cc065b28fed32e2db94ccae402109d10|||1-2||||||How Toys 'R' Us Rose From the Ashes of the Zombie Retailers|||
+2026-12-21T01:45:34+00:00|||PASS|||ec696f3439b0f051ee35c99decf16677|||1-2||||||Exclusive | RFK Jr. Is Lining Up Behind JD Vance for 2028|||
+2026-12-21T01:45:34+00:00|||PASS|||52a46c53a417f5df37eaa8cbe7383a59|||3||||||JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes|||日本公債期貨盤整，恐受日本央行進一步升息預期壓抑
+2026-12-21T01:45:34+00:00|||PASS|||f2c1acac186d8143a63f9ec0bc432b2a|||3||||||Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence|||市場對人工智慧情緒回升，亞股早盤上揚
+2026-12-21T01:45:34+00:00|||SENT|||1c4314f322dc9c607f9717a5cb2f03a7|||4||||||A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers|||40億美元收購案因壽險業監管趨嚴而告吹
