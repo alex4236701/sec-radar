@@ -1,6 +1,3 @@
-2026-12-14T19:45:33+00:00|||JUNK|||0812ebb211e8d59591a88ddb8e337441|||||||||U.S. Stocks Slip to Start the Week|||
-2026-12-14T19:45:33+00:00|||PASS|||c1a72ca2e6ca46989a4fb932fac58523|||1-2||||||China's Weary Underclass Turns Economic Bitterness Into Poetry|||
-2026-12-14T19:45:33+00:00|||PASS|||b5c9c867da515f916d271a2795432046|||3||||||Yen's 160 Level May No Longer Be Line in the Sand for Intervention|||日圓160關卡恐不再是日本干預匯市的底線
 2026-12-14T20:45:33+00:00|||JUNK|||d77d6c27934ba65dd63448a807257fa4|||||||||The Best Deals Online Right Now|||
 2026-12-14T20:45:33+00:00|||JUNK|||bb752b866192cb71a45eaf7ac1481409|||||||||U.S. Natural Gas Futures Slip As Rally Loses Steam|||
 2026-12-14T20:45:33+00:00|||JUNK|||0a7a4496e7d16e8e07291f42f2a3901b|||||||||Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar|||
@@ -792,3 +789,7 @@
 2026-12-21T19:25:32+00:00|||PASS|||68d60a580a6e1a748ab82f68753d245c|||1-2||||||U.K. Man Philip Young Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her|||
 2026-12-21T19:25:32+00:00|||PASS|||d657ca31fc4af111d23e3b5a9037cb14|||1-2||||||Comex Gold Settles 1.14% Lower at $3617.30|||
 2026-12-21T19:25:32+00:00|||PASS|||a3a872a6a656ae902946d04ce24f995f|||3||||||Volkswagen's Scout Motors Escalates Its Legal War Against Car Dealers|||福斯旗下Scout Motors對汽車經銷商提起新訴訟，法律戰升級
+2026-12-21T19:45:37+00:00|||JUNK|||2ec79720347fc1a7ddb099b7da93583a|||||||||Gold Futures Settle Lower As Yields Rise|||
+2026-12-21T19:45:37+00:00|||JUNK|||388241949cb62bc96ddce780e121faad|||||||||U.S. Stocks Extend Winning Streak, but AI Jitters Persist|||
+2026-12-21T19:45:37+00:00|||PASS|||fb31ccf6745a519ea8a3472d2e814d98|||3|||SPCX|||SpaceX Shares Donated by Elon Musk Land in Trump Accounts|||馬斯克捐贈的 SpaceX 股份存入川普帳戶，逾 900 萬個帳戶各獲 2 股
+2026-12-21T19:45:37+00:00|||PASS|||6d0d2df355d2a14facf9575cef907ad8|||1-2||||||Trump Administration Proposes Child-Care Money for Stay-at-Home Parents|||
