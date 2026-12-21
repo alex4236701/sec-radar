@@ -1,9 +1,3 @@
-2026-12-14T20:45:33+00:00|||JUNK|||d77d6c27934ba65dd63448a807257fa4|||||||||The Best Deals Online Right Now|||
-2026-12-14T20:45:33+00:00|||JUNK|||bb752b866192cb71a45eaf7ac1481409|||||||||U.S. Natural Gas Futures Slip As Rally Loses Steam|||
-2026-12-14T20:45:33+00:00|||JUNK|||0a7a4496e7d16e8e07291f42f2a3901b|||||||||Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar|||
-2026-12-14T20:45:33+00:00|||PASS|||8e0e74fc8d74a482e37e6d5715dba66e|||1-2||||||Buffett's Will Leaves Millions to Friends, Family—and a CNBC Anchor|||
-2026-12-14T20:45:33+00:00|||PASS|||1a35d0ac901740b9791fcfc8a355d179|||3||||||Berkshire Hathaway's Business Wire Is Replacing Its CEO|||波克夏旗下商業新聞通訊社（Business Wire）將換執行長
-2026-12-14T20:45:33+00:00|||PASS|||6fdec439ce2688afb3e3bf5d28f6a910|||3|||AAPL|||Apple Delays Two AI Features for Watches Designed to Listen In on Conversations|||蘋果延後兩項智慧手錶 AI 功能，這些功能可聆聽對話
 2026-12-14T21:45:35+00:00|||JUNK|||9b0f034c6dd4cfc69c9508c6b4fdf72f|||||||||U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow|||
 2026-12-14T21:45:35+00:00|||PASS|||c359252a313eb49a39f7cd1e0a3b7051|||3||||||Stellantis Will Idle Nine Plants to Realign North American Inventory|||Stellantis 將閒置北美九座工廠以調整庫存
 2026-12-14T21:45:35+00:00|||PASS|||8722cc9466e629125deb80663c215e8c|||3||||||Oil Futures End Little Changed as Gulf Risks Temper Oversupply Fears|||油價持平：中東風險對沖供給過剩疑慮
@@ -793,3 +787,5 @@
 2026-12-21T19:45:37+00:00|||JUNK|||388241949cb62bc96ddce780e121faad|||||||||U.S. Stocks Extend Winning Streak, but AI Jitters Persist|||
 2026-12-21T19:45:37+00:00|||PASS|||fb31ccf6745a519ea8a3472d2e814d98|||3|||SPCX|||SpaceX Shares Donated by Elon Musk Land in Trump Accounts|||馬斯克捐贈的 SpaceX 股份存入川普帳戶，逾 900 萬個帳戶各獲 2 股
 2026-12-21T19:45:37+00:00|||PASS|||6d0d2df355d2a14facf9575cef907ad8|||1-2||||||Trump Administration Proposes Child-Care Money for Stay-at-Home Parents|||
+2026-12-21T20:45:38+00:00|||JUNK|||aac390a0b026e3a9435b286e9feec18e|||||||||Crude Futures Settle Higher in Choppy Trade|||
+2026-12-21T20:45:38+00:00|||SENT|||d2e480cb5ee74b65891dd18f42c21abc|||4|||ABBV|||Genmab, AbbVie Say Experimental Therapy Cuts Risk of Death in Lymphoma Patients|||Genmab與艾伯維：實驗性療法可降低淋巴瘤患者死亡風險

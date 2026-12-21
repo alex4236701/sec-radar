@@ -1,31 +1,4 @@
 {
  "heartbeat": "2026-12-21",
- "pending": [
-  {
-   "fp": "d2e480cb5ee74b65891dd18f42c21abc",
-   "title": "Genmab, AbbVie Say Experimental Therapy Cuts Risk of Death in Lymphoma Patients",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGZHLXc4TzhFSGJBRWpsNmRzYlBkbnN4VFZ0X0wxNlFYcURJOUV1dFE4XzFQd3MwdlJUcE9wdXE4VHM0RXJabnF0OE9MNzI4RkZJN0xrSHN1LUZneWNtTzZIbXBuNFI2aTlveWdOSkt2elVVZHQ2bVRvMXRTOUtnU1ZjMW5tMWJORWNwa0VFNno0ekVPUHVVdzlVLWthT1hiTjladXF3TkFpRGZKaVE1QkZUS2h6aHVpYmZxQ2V3?oc=5",
-   "time": "2026-12-21T19:08:12+00:00",
-   "summary": "",
-   "section": "健康醫藥",
-   "exclusive": false,
-   "tracked": [
-    "ABBV"
-   ],
-   "ai": {
-    "id": 4,
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利多",
-    "zh": "Genmab與艾伯維：實驗性療法可降低淋巴瘤患者死亡風險",
-    "why": "臨床試驗顯示能降低死亡風險，對兩家藥廠的腫瘤產品線是正面訊號。",
-    "impact": "受惠：Genmab、艾伯維、血液腫瘤藥廠",
-    "tickers": [
-     "GMAB",
-     "ABBV"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
