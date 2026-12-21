@@ -1596,3 +1596,29 @@
 0000024741-26-000289|||2026-12-21|||SKIP|||GLW|||4
 0001628280-26-080638|||2026-12-21|||SKIP|||MRVL|||4
 0001950047-26-012535|||2026-12-21|||DIGEST|||VSAT|||144 Form 144 內部人預告賣股：GARRETT CHASE（高階主管），4,000 股（佔總股數 0.003%），約 $261,219，依 02/25/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/797721/000195004726012535/xsl144X01/primary_doc.xml
+0001950047-26-012546|||2026-12-21|||SENT|||CRUS|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/772406/000195004726012546/xsl144X01/primary_doc.xml
+0001683168-26-009702|||2026-12-21|||SENT|||UMAC|||例行｜【被動型大股東 13G】|||https://www.sec.gov/Archives/edgar/data/1956955/000168316826009702/xslSCHEDULE_13G_X02/primary_doc.xml
+0001921094-26-001356|||2026-12-21|||SENT|||AVGO|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1730168/000192109426001356/xsl144X01/primary_doc.xml
+0001921094-26-001355|||2026-12-21|||SENT|||AVGO|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1730168/000192109426001355/xsl144X01/primary_doc.xml
+0001819810-26-000149|||2026-12-21|||SENT|||RDW|||利多｜【內部人公開市場買進】|||https://www.sec.gov/Archives/edgar/data/1819810/000181981026000149/xslF345X06/wk-form4_1797888308.xml
+0001921094-26-001352|||2026-12-21|||DIGEST|||META|||144 Form 144 內部人預告賣股：Olivan Javier（高階主管），1,466 股（佔總股數 0.000%），約 $1.06M，依 11/17/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1326801/000192109426001352/xsl144X01/primary_doc.xml
+0000804328-26-000148|||2026-12-21|||SKIP|||QCOM|||4
+0001950047-26-012564|||2026-12-21|||DIGEST|||STX|||144 Form 144 內部人預告賣股：JOHN C MORRIS（高階主管），11,337 股（佔總股數 0.005%），約 $6.96M，依 01/29/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1137789/000195004726012564/xsl144X01/primary_doc.xml
+0000858877-26-000220|||2026-12-21|||SKIP|||CSCO|||4
+0001950047-26-012571|||2026-12-21|||DIGEST|||CIFR|||144 Form 144 內部人預告賣股：PATRICK KELLY（高階主管），100,000 股（佔總股數 0.022%），約 $746,130|||https://www.sec.gov/Archives/edgar/data/1819989/000195004726012571/xsl144X01/primary_doc.xml
+0001959173-26-008955|||2026-12-21|||DIGEST|||SNOW|||144 Form 144 內部人預告賣股：Raghunathan Vivek（高階主管），6,700 股（佔總股數 0.002%），約 $2.01M|||https://www.sec.gov/Archives/edgar/data/1640147/000195917326008955/xsl144X01/primary_doc.xml
+0001104659-26-139670|||2026-12-21|||DIGEST|||IBM|||S-3ASR S-3ASR 大型公司例行貨架登記（自動生效，真正發行時另有 424B 申報）|||https://www.sec.gov/Archives/edgar/data/51143/000110465926139670/tm2631636-1_s3asr.htm
+0001493152-26-057677|||2026-12-21|||SKIP|||PANW|||4
+0001950047-26-012540|||2026-12-21|||DIGEST|||OKTA|||144 Form 144 內部人預告賣股：ERIC KELLEHER（高階主管），134 股（佔總股數 0.000%），約 $30,000，依 06/12/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1660134/000195004726012540/xsl144X01/primary_doc.xml
+0001950047-26-012572|||2026-12-21|||DIGEST|||RBRK|||144 Form 144 內部人預告賣股：GREYLOCK 16-A LIMITED PARTNERSHIP（董事），18 股（佔總股數 0.000%），約 $2,486|||https://www.sec.gov/Archives/edgar/data/1943896/000195004726012572/xsl144X01/primary_doc.xml
+0001950047-26-012555|||2026-12-21|||DIGEST|||BB|||144 Form 144 內部人預告賣股：TIMOTHY DAVID JAMES FOOTE（高階主管），15,000 股（佔總股數 0.003%），約 $195,364|||https://www.sec.gov/Archives/edgar/data/1070235/000195004726012555/xsl144X01/primary_doc.xml
+0001950047-26-012549|||2026-12-21|||DIGEST|||BB|||144 Form 144 內部人預告賣股：JOHN J GIAMATTEO（高階主管、董事），100,000 股（佔總股數 0.017%），約 $1.29M|||https://www.sec.gov/Archives/edgar/data/1070235/000195004726012549/xsl144X01/primary_doc.xml
+0001969223-26-001301|||2026-12-21|||SENT|||FEIM|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/39020/000196922326001301/xsl144X01/primary_doc.xml
+0001950047-26-012541|||2026-12-21|||DIGEST|||SPCX|||144 Form 144 內部人預告賣股：Gwynne Shotwell（董事、高階主管），123,970 股（佔總股數 0.002%），約 $19.09M，依 06/23/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1181412/000195004726012541/xsl144X01/primary_doc.xml
+0001968582-26-001297|||2026-12-21|||DIGEST|||BKSY|||144 Form 144 內部人預告賣股：Henry Edward Dubois（高階主管），12,000 股（佔總股數 0.029%），約 $229,560，依 05/29/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1753539/000196858226001297/xsl144X01/primary_doc.xml
+0001950047-26-012561|||2026-12-21|||DIGEST|||BKSY|||144 Form 144 內部人預告賣股：CHRISTIANA LIN（高階主管），18,000 股（佔總股數 0.043%），約 $333,180，依 06/10/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1753539/000195004726012561/xsl144X01/primary_doc.xml
+0001213900-26-131390|||2026-12-21|||SKIP|||ELMT|||4
+0001213900-26-131389|||2026-12-21|||SKIP|||ELMT|||4
+0001959173-26-008958|||2026-12-21|||SENT|||ELMT|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/2101698/000195917326008958/xsl144X01/primary_doc.xml
+0001491154-26-000011|||2026-12-21|||SKIP|||DUK|||4
+0001707112-26-000013|||2026-12-21|||SKIP|||HOOD|||4
