@@ -1,11 +1,3 @@
-2026-12-14T07:45:33+00:00|||JUNK|||bac5c7c1d0d1ce2e4a24e84bfbc07dd9|||||||||Dollar Stays Firm on U.S. Rate-Rise Expectations|||
-2026-12-14T07:45:33+00:00|||PASS|||3e14be07b344a8e669b43a7c6aa6d27f|||3||||||Rio Tinto Expects Higher Output of Iron Ore, Copper in 2027|||力拓預期2027年鐵礦砂與銅產量提高
-2026-12-14T07:45:33+00:00|||PASS|||8fa450e81b5088ae2057f93f27158626|||1-2||||||Asian Equities Rise as Tech Stocks Rebound|||
-2026-12-14T07:45:33+00:00|||PASS|||839eb4c201997d6b9582fb2eda0c01a7|||1-2||||||Comex Gold Futures' Bullish Momentum Yet to Pick Up, Chart Shows|||
-2026-12-14T07:45:33+00:00|||PASS|||1e2c78c2037606a0926edc5fb7dad822|||3||||||Deutsche Bank Closes Long in Two- to 10-Year Treasury Spread, Ready to Re-Enter|||德意志銀行平倉2年與10年期公債利差多單，準備伺機重新進場
-2026-12-14T07:45:33+00:00|||PASS|||883d4286700d658091089bab3681ac68|||1-2||||||Japanese Shipping Companies Set to Benefit From High Energy Carrier Rates|||
-2026-12-14T07:45:33+00:00|||SENT|||07d0d9792dda467ba7613d891b0852eb|||4||||||U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes|||市場預期聯準會續升息，美國2年期與10年期公債殖利率差縮至兩年新低
-2026-12-14T07:45:33+00:00|||SENT|||fdfe61c21a69fc40734a9039c7c83e99|||4||||||ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance|||歐洲央行與英國央行本週預期跟進升息，但不會暗示2027年續升
 2026-12-14T08:16:52+00:00|||JUNK|||c4f8769336d7f0c340b1f6477e4a255a|||||||||Euro Unlikely to Sustain Gains on Upcoming ECB Decision|||
 2026-12-14T08:16:52+00:00|||JUNK|||4011278d9f320a16a1e5c5fe184bd641|||||||||Gold Slips on Rate-Hike Bets, With Focus on PPI Data|||
 2026-12-14T08:16:52+00:00|||DUP|||96a199077e5b163784bd86135a791eaf|||3|||MSFT|||Microsoft Suffers Second Major Outage in Four Weeks|||微軟四週內再度發生重大當機
@@ -794,3 +786,11 @@
 2026-12-21T03:45:50+00:00|||PASS|||36c8d94fc3b97de8ecb71a09be1bd950|||1-2||||||Australian Dollar May Have Further Room to Weaken in 2027|||
 2026-12-21T05:45:33+00:00|||PASS|||f9e8aa7f6a0cedb3cba1ee8020a1292d|||3||||||Asian Equities Rise Amid Improved AI Sentiment|||AI 投資情緒改善，亞洲股市週一上漲
 2026-12-21T05:45:33+00:00|||PASS|||cded2c14adc4cad766ca7894c58146c7|||3||||||European Indexes Fall Across Board After U.S. Stock Selloff|||美股下挫後，歐洲主要股指全面收低
+2026-12-21T07:45:32+00:00|||PASS|||16b5b3ec90066cbbf60c4ba4e59a4b10|||1-2||||||Comex Gold Futures Consolidating, Chart Shows|||
+2026-12-21T07:45:32+00:00|||PASS|||ae1d7bbc019c6856836b96709e2a8ec4|||3||||||U.S. 10-Year Treasury Yield Seen Settling Between 4.50% and 5.00%|||瑞銀預期美國10年期公債殖利率將落在4.5%至5%區間
+2026-12-21T07:45:32+00:00|||PASS|||e538182fe6e4907a0ac0a9354b2da4a0|||3||||||Novartis Autoimmune Disease Drug Misses Key Goal in Late-Stage Trial|||諾華自體免疫新藥ianalumab後期試驗未達主要目標
+2026-12-21T07:45:32+00:00|||PASS|||460de3c4a1122344b7845a1254240505|||3||||||Kering to Take $1.28 Billion Hit From Valentino Stake Write-Down|||開雲集團因Valentino持股減值將認列12.8億美元損失
+2026-12-21T07:45:32+00:00|||PASS|||f6bc7e74d3f4a9e98cbdbaebc938a1e7|||1-2||||||Euro Expected to Weaken Vs Dollar in 2027|||
+2026-12-21T07:45:32+00:00|||PASS|||5565d745e7f0f46ab91e7d88ef2dda32|||1-2||||||Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million|||
+2026-12-21T07:45:32+00:00|||PASS|||cf5c9dd26ef7b88ac5eeea988a40429d|||1-2||||||Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand|||
+2026-12-21T07:45:32+00:00|||SENT|||e3797f7aca9843e2e1ed7ac29ddf307a|||4||||||Altria, Japan Tobacco Raise Imperial Brands Bid to Roughly $37 Billion|||奧馳亞與日本菸草將帝國品牌收購報價提高至約370億美元
