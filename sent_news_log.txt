@@ -1,14 +1,4 @@
-@@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T22:30:42+00:00|||SENT|||2d828c67213dd7523887a44f1a2a8763|||WULF|||TeraWulf and Applied Digital bring $6.7 billion of AI data center junk bonds to market|||TeraWulf 與 Applied Digital 將 $6.7 billion 的 AI 資料中心垃圾債券推向市場
-2026-12-07T22:31:47+00:00|||PASS|||47869de03941b624b288d939a37db315|||TSLA|||Tesla's record $168 billion wipeout erases its entire SpaceX merger run
-2026-12-07T22:31:54+00:00|||PASS|||a5d681bf3aff55a7fb4600863a1eb2e6|||NVDA|||Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back
-2026-12-07T22:32:11+00:00|||SENT|||e030139812a8241f29bf345962933fd2|||ARM|||What Arm Holdings Short Seller Report Means For Shareholders|||Arm Holdings 做空機構報告對股東意味著什麼
-2026-12-07T22:33:10+00:00|||SENT|||cb8f4f015ef67eb41648167efc300c43|||HPE|||Hewlett Packard Enterprise Unveils AI Expansion, Led by $1.2 Billion Vultr Order|||Hewlett Packard Enterprise 公布 AI 擴張計畫，以 $1.2 Billion Vultr 訂單領軍
-2026-12-07T22:33:55+00:00|||PASS|||2b04ab55d84aac2813cc4aae4eec925b|||SPCX|||The Tesla-SpaceX Merger Is Put on Ice
-2026-12-07T22:33:56+00:00|||PASS|||30d2707fe0fa6cd91368bc876c780544|||SPCX|||Tesla's record $168 billion wipeout erases its entire SpaceX merger run
-2026-12-07T22:33:56+00:00|||PASS|||7f96fdd2d72bc323319f4ee012682091|||SPCX|||Watch The SpaceX-Tesla Merger Never Made Sense
-2026-12-07T22:33:57+00:00|||PASS|||d87c882d2b43b175fe38302fd800ea5f|||SPCX|||Dear SpaceX Stock Fans, Mark Your Calendars for December 8. A $105 Billion Wild Card Comes Into Play Tomorrow.
-2026-12-07T22:34:20+00:00|||PASS|||4ff2c3c9cafb1466e2163b2dccd7773b|||ETN|||Dana prices $1.7B senior notes offering to fund Eaton merger
+@@HEARTBEAT|||2026-12-22|||2026-10-21T13:41:10+00:00
 2026-12-07T23:30:49+00:00|||SENT|||2b94cb91e2d26d7a048cf2bc176a375a|||GOOGL|||Brave Sues Google Over Alleged Antitrust Violations|||Brave 控告 Google 涉嫌違反反壟斷法
 2026-12-07T23:31:38+00:00|||PASS|||356470c88cd3823c192a7f38226ac6fa|||META|||Meta says Australia's under-16 ban cost it 1.5 million Instagram and Facebook accounts
 2026-12-07T23:31:41+00:00|||PASS|||43bdd9516089aca504c67dd9c26253d3|||TSLA|||The Tesla-SpaceX Merger Is Put on Ice
@@ -1429,3 +1419,10 @@
 2026-12-21T21:34:03+00:00|||PASS|||9ddaa7f3d5f9a3627d57aba2b5091eb0|||SPCX|||SpaceX Starts Trump Account Gift That May Top $20 Billion (1)
 2026-12-21T21:34:47+00:00|||SENT|||94604f669392a25caa7492b21e418864|||IONQ|||IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69|||IonQ 剛賣出 $2 Billion 股票，這筆出售可能為股價墊底，邁向 $69
 2026-12-21T21:35:11+00:00|||PASS|||e0df9e1431ec6783980482be37c8bcab|||WM|||WM Sets Date for Fourth Quarter and Full-Year 2026 Earnings Call
+2026-12-21T22:31:29+00:00|||PASS|||f9eca7e173cea8d10c619ee5acde566d|||GLW|||Photonic Crystals Market Forecast to Grow from $64.3 Billion (2024) to $108.7 Billion by 2030, Profiling Corning, IPG Photonics, Lumentum & Other Key Players
+2026-12-21T22:32:05+00:00|||PASS|||fcbdfeaa60531033893874bb3e3fe525|||AMZN|||This Agent Points Shoppers to Buy Things via Amazon’s Alexa
+2026-12-21T22:32:09+00:00|||PASS|||73ae3c73917d930cd8e1aa4241dbfd08|||META|||Zuckerberg Stonewalling in Meta Restructuring Case, Funds Allege
+2026-12-21T22:32:18+00:00|||SENT|||0a7d8a125276e3ddae4f5a11c29441dd|||NVDA|||House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk|||Nvidia 聽證會後，眾議院一致通過出口管制法案，送交川普簽署
+2026-12-21T22:32:58+00:00|||PASS|||0ab7d93a633cbd544379182d2d275ae3|||LITE|||Photonic Crystals Market Forecast to Grow from $64.3 Billion (2024) to $108.7 Billion by 2030, Profiling Corning, IPG Photonics, Lumentum & Other Key Players
+2026-12-21T22:33:57+00:00|||PASS|||d8121cd3bcdac61e77f5daf0242b4c42|||SPCX|||SpaceX launches Starship in bid for first full rocket recovery
+2026-12-21T22:34:06+00:00|||SENT|||49c00f58743a0c29431fcf2c2d24bec5|||USAR|||USA Rare Earth warns of default risk on $1.6B government package (USAR:NASDAQ)|||USA Rare Earth 警告 $1.6B 政府支持方案存在違約風險 (USAR:NASDAQ)

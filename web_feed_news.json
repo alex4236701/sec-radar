@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-22T05:34:48+08:00",
+ "updated_at": "2026-12-22T06:34:07+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-c08dcb561adc1336",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "USAR",
+   "time": "2026-12-22 05:51",
+   "ts": "2026-12-22T06:34:06+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "USA Rare Earth 警告 $1.6B 政府支持方案存在違約風險 (USAR:NASDAQ)",
+   "title_en": "USA Rare Earth warns of default risk on $1.6B government package (USAR:NASDAQ)",
+   "summary": "• **【核心要點】**：USA Rare Earth 對外警告，與 $1.6B 政府支持方案相關的條款可能出現違約風險，標題沒有說明是哪些條件或觸發情境。\n• **【財務影響】**：標題未提及違約的具體條款或觸發條件。若真的違約，可能影響這筆 $1.6B 資金的取得，並增加財務與融資壓力；以小型公司來說，這筆金額相對規模很大。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYmRZZjRMZlkyMGpMZ09QelZLY1FlRUpTRmJwMDc1dlJYY2Y0SnN3ZS11a3czV2dxTmp6OE13OFIycmUxR3RDelJxYnF4enhUeXlZSUxkVjJIVnVZeHU3OWNjSFdSSVEtaDdHYUY0Y2YxeVpualRNdDh6Z1RvTHB1RXQ0QXkxTmxicmJOaFdfcUFGYnJ4TWxIa0huOWhhRTlYRktR?oc=5"
+  },
+  {
+   "id": "news-5e1eec16335f25d1",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-22 05:40",
+   "ts": "2026-12-22T06:32:18+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Nvidia 聽證會後，眾議院一致通過出口管制法案，送交川普簽署",
+   "title_en": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk",
+   "summary": "• **【核心要點】**：美國眾議院在 Nvidia 聽證會後全數通過出口管制法案，下一步送交川普總統簽署，簽署與否將決定法案能否生效。\n• **【財務影響】**：標題未提及金額或條款。出口管制立法可能限制 Nvidia 晶片的銷售對象與地區，對營收構成風險，實際影響要看法案細節。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWl9PMDRQWEtVNVRkWldjbERnNXg1aGplR1RsVUlPV3hfcm9XN0drUC1HS3l4Q01QTV9JMy0xbWwyeERlN01hZS12YXZ6cXM5VTg0Um95SFBzRW1rYUZYdi1BQ0RVZW5FZndSUkFDc2RQNEFZeTlRZk9EYlU5MkdLbExvbzkwMV9abE15ZWpRdmhMb2ZUVnJCTEdXQzlyb00za1g1NWhFeFVWdklkWHY0TkQ5Wk9sMGNzZENIdzYwYzhIbFg5X1JERkZHVUQxM3RaVWUxaUZUaFk0QUNMRm9BVTZ4YnBRUWpmclExZg?oc=5"
+  },
   {
    "id": "news-f85540cc85045d83",
    "kind": "news",
