@@ -1,7 +1,3 @@
-2026-12-14T15:45:34+00:00|||JUNK|||2114b5588ca59c8cfb610b8a42af6375|||||||||Stocks Extend Tentative Rebound|||
-2026-12-14T15:45:34+00:00|||JUNK|||ed4a670d277326a2d06dd8489c64b6bd|||||||||Treasury Yields Fall as Investors Watch Fedspeak|||
-2026-12-14T15:45:34+00:00|||PASS|||33f86f2249e137eb7e2766a774a01dc2|||1-2||||||Euro Could Remain Weak Versus Dollar Due to Political Uncertainty|||
-2026-12-14T15:45:34+00:00|||SENT|||2675a22458ab880c5fc11cc8497e19be|||4||||||The Dutch Are Mad at the U.S. for Policing Their China Chip Interests|||荷蘭不滿美國插手管制其對中國的晶片利益
 2026-12-14T16:45:40+00:00|||JUNK|||c3b354ba01815746d8efefec51d554fb|||||||||Gold Extends Retreat as Rate Expectations, Dollar Weigh|||
 2026-12-14T16:45:40+00:00|||PASS|||5f5e4e6370cd6e1c4958b3549ef166de|||3||||||U.K. Accuses Russia of Cyberattack Against Energy Sector|||英國指控俄羅斯對能源部門發動網路攻擊
 2026-12-14T16:45:40+00:00|||PASS|||69dd1d34e7758fa60720bb64387080dc|||3||||||Apollo Global's Athene Says Customer Data Accessed in Hack|||阿波羅旗下Athene表示客戶資料遭駭客存取
@@ -786,3 +782,10 @@
 2026-12-21T14:45:40+00:00|||PASS|||f016f4ce23e95f397e6780ef9b2ae961|||1-2||||||Amy Klobuchar Picks Kelly Morrison to Take Her Senate Seat|||
 2026-12-21T14:45:40+00:00|||PASS|||05c580827b1f780c0f6e52c9d653c678|||1-2||||||Great-Power Rivalry Has Arrived at the South Pole|||
 2026-12-21T14:45:40+00:00|||PASS|||9d6c2faa52c68fc0fd01641a478c0ccd|||1-2||||||Why Brand Managers Treat Fictional Mascots Like High-Maintenance Stars|||
+2026-12-21T15:45:38+00:00|||JUNK|||5dba9fe032b3e5c85931634e4a3464d8|||||||||Stock Market Today: Stocks Extend Winning Streak, But AI Jitters Persist|||
+2026-12-21T15:45:38+00:00|||JUNK|||f3775378da99e30349d9391179d9f4ef|||||||||Nasdaq Leads the Way as Stocks Extend Winning Streak|||
+2026-12-21T15:45:38+00:00|||PASS|||213b9bd87488c13ff176623bccdc299c|||1-2||||||The Top-Secret Demands of Kool-Aid Man and Other Corporate Mascots|||
+2026-12-21T15:45:38+00:00|||PASS|||5afb596c77bb8c6a058e1b1263d5730a|||3||||||Gold Futures Fall as Middle East Attacks Keep Inflation Risks High|||中東航運遭攻擊、通膨風險居高，黃金期貨走跌
+2026-12-21T15:45:38+00:00|||PASS|||65351a5eba9a098d513adb59772b21a5|||1-2||||||Eurozone Consumer Mood Brightens Slightly|||
+2026-12-21T15:45:38+00:00|||PASS|||db9a3d02964fa3e778ce2a34056c7ce5|||3||||||10-Year Treasury Yield Could Retest September Peak in Near Term, BMO Says|||BMO：10年期美債殖利率短期內可能重回9月高點
+2026-12-21T15:45:38+00:00|||NEWSDUP|||ec49f892e9ff64751572901ebdbfe926|||4|||NVDA|||EU Officials Set to Review Nvidia's $13 Billion Hugging Face Deal|||歐盟將審查輝達130億美元收購Hugging Face案
