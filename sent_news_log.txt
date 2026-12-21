@@ -1,16 +1,4 @@
 @@HEARTBEAT|||2026-12-21|||2026-10-21T13:41:10+00:00
-2026-12-07T21:31:41+00:00|||PASS|||279418e068755f7af9d91f79b96a9fd3|||TSLA|||SpaceX-Tesla Merger Fails to Launch
-2026-12-07T21:31:42+00:00|||PASS|||7e3a03d6ec3755d040d0f686846c28fc|||TSLA|||Watch The SpaceX-Tesla Merger Never Made Sense
-2026-12-07T21:31:42+00:00|||PASS|||29f42e1be37acb10a4e20867f0b6ab9b|||TSLA|||Watch Tesla-SpaceX Merger Collapse Leaves Investors at Crossroads
-2026-12-07T21:31:48+00:00|||PASS|||70caca71c2eabc06bfcef182fa8d31d5|||NVDA|||Nvidia's 'secret agreement,' shareholder lawsuit send stock lower
-2026-12-07T21:31:49+00:00|||PASS|||39057db624678c14895bcda37154cb95|||NVDA|||Cerebras Stock Plummets After Nvidia Filing Delay, NHN Cloud Security Breach
-2026-12-07T21:31:53+00:00|||PASS|||18bf180194e1ecacd27bf55be3677063|||MRVL|||Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It
-2026-12-07T21:32:42+00:00|||PASS|||09fc01de96751afe2316988b45d45048|||LITE|||Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It
-2026-12-07T21:33:43+00:00|||PASS|||8e5a680d15b460be3ac7198b82652155|||SPCX|||SpaceX-Tesla Merger Fails to Launch
-2026-12-07T21:33:43+00:00|||PASS|||a4bd760bdfe81838a147afea7c0adb02|||SPCX|||Watch Tesla-SpaceX Merger Collapse Leaves Investors at Crossroads
-2026-12-07T21:33:45+00:00|||PASS|||d6a8af26bf745cd8f39f80359a6dbb1b|||SPCX|||SpaceX-Tesla Merger Called Off: Time To Buy Both (NASDAQ:SPCX)
-2026-12-07T21:34:07+00:00|||PASS|||e142f5deb81b53714fea5a0b480c1ccf|||ETN|||Dana Stockholders Approve Combination with Eaton's Mobility Business
-2026-12-07T21:34:23+00:00|||PASS|||d7500d5d6584fdfa3e3c62c191cf9a98|||DUK|||How to buy North Carolina Tar Heels Duke's Mayo Bowl tickets
 2026-12-07T22:30:42+00:00|||SENT|||2d828c67213dd7523887a44f1a2a8763|||WULF|||TeraWulf and Applied Digital bring $6.7 billion of AI data center junk bonds to market|||TeraWulf 與 Applied Digital 將 $6.7 billion 的 AI 資料中心垃圾債券推向市場
 2026-12-07T22:31:47+00:00|||PASS|||47869de03941b624b288d939a37db315|||TSLA|||Tesla's record $168 billion wipeout erases its entire SpaceX merger run
 2026-12-07T22:31:54+00:00|||PASS|||a5d681bf3aff55a7fb4600863a1eb2e6|||NVDA|||Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back
@@ -1436,3 +1424,8 @@
 2026-12-21T20:33:57+00:00|||PASS|||fd6b39ceb1cdf8bd0096879ec76a25e8|||SPCX|||Musk, SpaceX Begin Trump Account Gift That Could Top $20 Billion
 2026-12-21T20:34:45+00:00|||PASS|||55ad7feea5322776fc77eda1446cdfd1|||ABBV|||Viking Therapeutics stock plummets as AbbVie signs deal for Chinese obesity drug
 2026-12-21T21:13:46+00:00|||PASS|||a3105117b88113520d743089e8eec6c6|||SPCX|||SpaceX Paid $60 Billion for Cursor. Its Users Keep Picking Claude Over Grok
+2026-12-21T21:33:55+00:00|||SENT|||2f4a5817d09b8cffa931c10eb7f90c34|||SPCX|||SpaceX launches 16th Starship, aiming for first 'tower-catch' of entire vehicle|||SpaceX 發射第 16 次 Starship，目標首次整機「發射塔捕獲」
+2026-12-21T21:33:58+00:00|||PASS|||7f34978afe656f2121bf46446a014920|||SPCX|||SpaceX’s Starship Launches in Test to Perform First Double Catch
+2026-12-21T21:34:03+00:00|||PASS|||9ddaa7f3d5f9a3627d57aba2b5091eb0|||SPCX|||SpaceX Starts Trump Account Gift That May Top $20 Billion (1)
+2026-12-21T21:34:47+00:00|||SENT|||94604f669392a25caa7492b21e418864|||IONQ|||IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69|||IonQ 剛賣出 $2 Billion 股票，這筆出售可能為股價墊底，邁向 $69
+2026-12-21T21:35:11+00:00|||PASS|||e0df9e1431ec6783980482be37c8bcab|||WM|||WM Sets Date for Fourth Quarter and Full-Year 2026 Earnings Call
