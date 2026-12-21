@@ -21,7 +21,7 @@ SEC 紀錄只有種類和連結，所以這支會到 SEC 網站讀推過卡片�
 1. SEC_REPORT_WEBHOOK_URL：SEC 日報頻道的 Discord webhook
 2. NEWS_REPORT_WEBHOOK_URL：新聞日報頻道的 Discord webhook
 3. ANTHROPIC_API_KEY、OPENAI_API_KEY、SEC_USER_AGENT：和其他雷達共用，不用另外設定
-4. 可選 REPORT_CLAUDE_MODEL：預設 claude-sonnet-5-5；想省錢改 claude-haiku-5-5（但會寫得比較簡略）；也可以填 claude-sonnet-5-6
+4. 可選 REPORT_CLAUDE_MODEL：預設 claude-sonnet-5-6；想省一點改 claude-sonnet-5-5，最省是 claude-haiku-5-5（但會寫得比較簡略）
 5. 可選 REPORT_WEB_SEARCHES：兩份報告各自最多上網搜尋幾次（預設 SEC 3 次、新聞 5 次）；設 0 = 都不上網
 """
 import json
@@ -43,8 +43,8 @@ UTC_TZ = mn.UTC_TZ
 SEC_REPORT_WEBHOOK_URL = (os.environ.get("SEC_REPORT_WEBHOOK_URL") or "").strip()
 NEWS_REPORT_WEBHOOK_URL = (os.environ.get("NEWS_REPORT_WEBHOOK_URL") or "").strip()
 SEC_USER_AGENT = (os.environ.get("SEC_USER_AGENT") or "").strip()
-# 2026-12-03 使用者嫌 Haiku 寫得太簡陋，改用 Sonnet 5.5；想省錢可在 Secrets 設 REPORT_CLAUDE_MODEL = claude-haiku-5-5
-REPORT_MODEL = (os.environ.get("REPORT_CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-5"
+# 2026-12-03 使用者嫌 Haiku 寫得太簡陋，改用 Sonnet 5.5；2026-12-22 使用者指定改用 Sonnet 5.6、思考「中」；想省錢可在 Secrets 設 REPORT_CLAUDE_MODEL = claude-haiku-5-5
+REPORT_MODEL = (os.environ.get("REPORT_CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-6"
 # 手動執行時可指定「往回看幾小時」（測試用）；空白 = 從上次日報之後開始
 LOOKBACK_HOURS = (os.environ.get("REPORT_LOOKBACK_HOURS") or "").strip()
 FORCE = (os.environ.get("REPORT_FORCE") or "").strip().lower() in {"1", "true", "yes", "y"}
@@ -77,20 +77,21 @@ CLAUDE_MAX_TOKENS = 16000     # 報告最長的回覆額度
 # 費用參考（美元／百萬 token，輸入／輸出；上網搜尋每次另收 0.01 美元，搜到的內容也算輸入）：
 #   claude-haiku-5-5   0.1 / 0.5   一份約 0.04～0.06 美元（2026-12-02 實測 SEC 日報：輸入 5.9 萬、輸出 3.5 千 token、搜 3 次）
 #   claude-sonnet-5-5  2 / 10      一份約 0.2～0.3 美元
-#   claude-sonnet-5-6  2 / 10      單價和 5.5 一樣，但不能關「思考」，思考也算輸出費用（已調到最低檔；實際一份多少還沒測過）
-#   一週 10 次（早晚各 5 次）× 兩份：Sonnet 約每月 20 美元，Haiku 約每月 5 美元；REPORT_WEB_SEARCHES=0 可再省搜尋費
+#   claude-sonnet-5-6  2 / 10      單價和 5.5 一樣，但不能關「思考」，思考也算輸出費用（實際一份多少還沒測過）
+#   一週 10 次（早晚各 5 次）× 兩份：Sonnet 5.5 約每月 20 美元，Haiku 約每月 5 美元；REPORT_WEB_SEARCHES=0 可再省搜尋費
 
 
-LOW_THINKING = {"output_config": {"effort": "low"}}     # 不能關思考的模型：讓它思考，但用最省的「低」檔
+# 不能關思考的模型（Sonnet 5.6）用哪一檔思考：low 最省、medium 中（2026-12-22 使用者指定）、high 想最多也最貴
+THINKING_EFFORT = {"output_config": {"effort": "medium"}}
 
 
 def thinking_settings(model):
     """
     控制「思考」的寫法每個模型不同，回傳要放進請求的設定：
-    Sonnet 5.6 不能關思考（硬要關會被退件），改成把思考調到最低；Sonnet 5.5 用 between_tools 關掉；其他用 disabled 關掉
+    Sonnet 5.6 不能關思考（硬要關會被退件），改用 THINKING_EFFORT 指定的檔位；Sonnet 5.5 用 between_tools 關掉；其他用 disabled 關掉
     """
     if "sonnet-5-6" in model:
-        return dict(LOW_THINKING)
+        return dict(THINKING_EFFORT)
     if "sonnet-5-5" in model:
         return {"thinking": {"type": "between_tools"}}
     return {"thinking": {"type": "disabled"}}
@@ -544,8 +545,8 @@ def claude_report(user_text, system_prompt, searches):
                     print(f"   ℹ️ {REPORT_MODEL} 不能用上網搜尋，改成只用雷達資料", flush=True)
                     continue
                 if res.status_code == 400 and "thinking" in lower and "thinking" in payload:
-                    payload.pop("thinking")    # 這個模型不能關思考：改成用最低檔思考
-                    payload.update(LOW_THINKING)
+                    payload.pop("thinking")    # 這個模型不能關思考：改用指定檔位思考
+                    payload.update(THINKING_EFFORT)
                     tries -= 1
                     print(f"   ℹ️ {REPORT_MODEL} 不能關思考，改成允許思考後重試", flush=True)
                     continue

@@ -41,24 +41,25 @@ WSJ_WEBHOOK_URL = (os.environ.get("WSJ_WEBHOOK_URL") or "").strip()
 LOG_FILE = "sent_wsj_log.txt"       # 每則看過的標題與結果（推了、不推、重複）
 STATE_FILE = "wsj_state.json"       # 等待中的星號新聞、上次警報時間、每日回報日期
 
-# 這支用的 Claude 模型（2026-12-01 使用者指定改用 Sonnet 5.5）：
-#   "claude-sonnet-5-5"  目前使用。判斷力好，輸入 2、輸出 10 美元／百萬 token，每月約 5 到 7 美元
-#   "claude-sonnet-5-6"  單價和 5.5 一樣，但不能關「思考」，思考也算輸出費用，程式會自動調到最低檔
+# 這支用的 Claude 模型（2026-12-22 使用者指定改用 Sonnet 5.6、思考「中」）：
+#   "claude-sonnet-5-6"  目前使用。輸入 2、輸出 10 美元／百萬 token；不能關「思考」，思考也算輸出費用，會比 5.5 貴一些
+#   "claude-sonnet-5-5"  單價一樣、可以關思考，每月約 5 到 7 美元
 #   "claude-haiku-5-5"   最便宜，輸入 0.1、輸出 0.5，每月約 0.5 美元，判斷力比 Sonnet 差一些
 # 也可以在 GitHub Secrets 新增 WSJ_CLAUDE_MODEL 來覆蓋，不必改檔案；只影響這支，不影響新聞雷達
-mn.CLAUDE_MODEL = (os.environ.get("WSJ_CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-5"
+mn.CLAUDE_MODEL = (os.environ.get("WSJ_CLAUDE_MODEL") or "").strip() or "claude-sonnet-5-6"
 
 
-LOW_THINKING = {"output_config": {"effort": "low"}}     # 不能關思考的模型：讓它思考，但用最省的「低」檔
+# 不能關思考的模型（Sonnet 5.6）用哪一檔思考：low 最省、medium 中（2026-12-22 使用者指定）、high 想最多也最貴
+THINKING_EFFORT = {"output_config": {"effort": "medium"}}
 
 
 def thinking_settings(model):
     """
     控制「思考」的寫法每個模型不同，回傳要放進請求的設定：
-    Sonnet 5.6 不能關思考（硬要關會被退件），改成把思考調到最低；Sonnet 5.5 用 between_tools 關掉；其他用 disabled 關掉
+    Sonnet 5.6 不能關思考（硬要關會被退件），改用 THINKING_EFFORT 指定的檔位；Sonnet 5.5 用 between_tools 關掉；其他用 disabled 關掉
     """
     if "sonnet-5-6" in model:
-        return dict(LOW_THINKING)
+        return dict(THINKING_EFFORT)
     if "sonnet-5-5" in model:
         return {"thinking": {"type": "between_tools"}}
     return {"thinking": {"type": "disabled"}}
@@ -386,7 +387,7 @@ WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一
 WSJ_CLAUDE_MAX_TOKENS = 4096    # 一批 25 則標題的回覆上限（只輸出 3 分以上的，通常一兩千就夠）
 WSJ_THINKING_MAX_TOKENS = 16000 # 模型會思考時的回覆上限（思考也算在裡面；只是上限，用多少算多少）
 WSJ_CLAUDE_TIMEOUT = 90         # 等 Claude 回覆最多幾秒
-WSJ_THINKING_TIMEOUT = 120      # 模型會思考時多等一點
+WSJ_THINKING_TIMEOUT = 180      # 模型會思考時多等一點
 
 
 def wsj_claude_json(system_text, user_text):
@@ -395,7 +396,7 @@ def wsj_claude_json(system_text, user_text):
     新聞雷達共用的呼叫沒有關掉「思考」，Haiku 5.5 預設會先思考，把 1024 的回覆額度用光、
     一個字都沒回（第一次上線的「Claude 回覆格式不對」就是這個）。這裡關掉思考、放寬回覆上限、
     不帶 temperature（Haiku 5.5、Sonnet 5.5、5.6 都不收）。
-    Sonnet 5.6 不能關思考：一開始就用最低檔思考、給更多額度和等待時間。其他不能關思考的模型，第一次被退件後自動改成同樣做法。
+    Sonnet 5.6 不能關思考：一開始就用指定的檔位思考、給更多額度和等待時間。其他不能關思考的模型，第一次被退件後自動改成同樣做法。
     失敗回傳 None，交給 OpenAI 備援。
     """
     st = mn.CLAUDE_STATE
@@ -431,7 +432,7 @@ def wsj_claude_json(system_text, user_text):
                 # 這個模型不能關思考：改成讓它思考，回覆上限加大，不算一次失敗
                 if res.status_code == 400 and "thinking" in lower and "thinking" in payload:
                     payload.pop("thinking")
-                    payload.update(LOW_THINKING)
+                    payload.update(THINKING_EFFORT)
                     payload["max_tokens"] = WSJ_THINKING_MAX_TOKENS
                     timeout = WSJ_THINKING_TIMEOUT
                     tries -= 1
@@ -463,7 +464,7 @@ def wsj_claude_json(system_text, user_text):
 
 
 def wsj_ai_json(system_text, user_text):
-    """先用 Claude（關掉思考，或調到最低），失敗再用新聞雷達的 OpenAI 備援"""
+    """先用 Claude（能關思考就關，不能關就用指定檔位），失敗再用新聞雷達的 OpenAI 備援"""
     if mn.ANTHROPIC_API_KEY and not mn.CLAUDE_STATE["fatal"]:
         content = wsj_claude_json(system_text, user_text)
         if content is not None:
