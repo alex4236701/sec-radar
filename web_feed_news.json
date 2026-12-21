@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T02:32:54+08:00",
+ "updated_at": "2026-12-22T03:20:10+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-7435faad91b9aa42",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "LRCX",
+   "time": "2026-12-22 03:08",
+   "ts": "2026-12-22T03:20:10+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Lam Research 因擬議的 AI 晶片出口限制回落 5% (LRCX)",
+   "title_en": "Lam Research retreats 5% amid proposed AI chip export restrictions (LRCX)",
+   "summary": "• **【核心要點】**：Lam Research 股價下跌 5%，原因是市場擔憂擬議中的 AI 晶片出口限制。標題沒有說明限制的具體內容、適用範圍與生效時間。\n• **【財務影響】**：標題未提及金額或條款。出口限制若最終落實，可能壓縮部分海外銷售，但目前只是提案階段，實際影響要看後續細節。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRXdxaklDaXR1d2ZaT3RFNkVmNVFhcElMcFRSYnFYVmxLWFBGY1Rqd3BLTi1LUUloRUY5YzFJYjVyTjVLZE9JRGFvVl9BVHNWbkxocXFrMFRkMnFDS1ZvekkxWEZhQ1dReEE2SE0teXR5amc1aHkwcjJBTzU3UFhBenM3Q3N0Q0VDeG15czVzUmJicDE4Z2x0TDR0a19UWUdVXzVPSVlxRlRDbDBRV056Uw?oc=5"
+  },
   {
    "id": "news-c1d1679e61a4944d",
    "kind": "news",

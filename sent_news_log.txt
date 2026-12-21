@@ -1423,3 +1423,7 @@
 2026-12-21T18:32:21+00:00|||PASS|||eef9be9299a04e848bfa4bca4b7186d9|||NVDA|||Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure
 2026-12-21T18:32:54+00:00|||SENT|||5282b6d473907b40c4337b01630074b7|||AMAT|||Applied Materials retreats 5% amid potential China export restrictions (AMAT)|||Applied Materials 因可能出現的中國出口限制回落 5% (AMAT)
 2026-12-21T18:33:15+00:00|||PASS|||be57c9eeb36a7f9b7d29f5725fd17f5d|||SMTC|||6 Big Funds Bought Semtech Last Quarter. It’s Down 33% Since. Time to Buy?
+2026-12-21T19:19:51+00:00|||PASS|||487aa04d05f6604fd3eac339743bcdac|||INTC|||What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?
+2026-12-21T19:20:10+00:00|||SENT|||bf1bb5c03c2af6e7e12394e25f8009e2|||LRCX|||Lam Research retreats 5% amid proposed AI chip export restrictions (LRCX)|||Lam Research 因擬議的 AI 晶片出口限制回落 5% (LRCX)
+2026-12-21T19:21:43+00:00|||PASS|||2e56487a15e5d8999bd48f12c2406837|||SPCX|||Billionaire Investor Quintupled a SpaceX Stake — Then a Merger Scare and a $100 Billion Unlock Left the Stock Flat
+2026-12-21T19:22:22+00:00|||PASS|||7bd658e69ce9cb56b3faf67fff783815|||NRG|||What Would A Short Seller Say About NRG Energy?
