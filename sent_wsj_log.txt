@@ -1,9 +1,3 @@
-2026-12-14T12:45:42+00:00|||JUNK|||d93bf793168526ac79841f59c8f85df2|||||||||A Market Downturn Could Change the Math for New Retirees | The 10-Point for Dec. 14|||
-2026-12-14T12:45:42+00:00|||JUNK|||89c2462f7733b8beaa12817ced46a42b|||||||||Health Care Roundup: Market Talk|||
-2026-12-14T12:45:42+00:00|||PASS|||e5215a67a435df68e175fd803170a80c|||3||||||This Year's Wave of Big M&A Shows No Signs of Slowing in 2027|||今年大型併購浪潮看來2027年仍不會減緩；伊坎力圖挽救搖搖欲墜的帝國
-2026-12-14T12:45:42+00:00|||PASS|||6ce5615ca460a61ec99ac2dd7d5168b5|||3||||||The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space|||新創公司Antares搶進軍事基地與太空的小型核反應爐市場
-2026-12-14T12:45:42+00:00|||PASS|||2207ba9d4e2ef866c8a1261babafdef8|||1-2||||||Companies Race to Instill AI Mentors With 'Tribal Knowledge'|||
-2026-12-14T12:45:42+00:00|||SENT|||b86eadbbf7d48bad5591fbccad9a3f79|||4||||||Putin to Dial In to G-20 as Trump's Foreign Policy Faces a Huge Test|||普丁將連線參加G20，川普外交政策面臨重大考驗
 2026-12-14T13:45:41+00:00|||PASS|||a8f21530f961f7e3666f152c96340b3e|||3||||||Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing|||波音 777X 再遇挫折：GE9X 引擎修正方案未通過測試
 2026-12-14T13:45:41+00:00|||SENT|||6205f5a2ef1e769a0b91dba14a5dee39|||4||||||Bristol Myers, J&J Shares Down After Blood Thinner Fails in Late-Stage Stroke Study|||抗凝血藥在晚期中風試驗失敗，必治妥施貴寶與嬌生股價下跌
 2026-12-14T14:45:34+00:00|||JUNK|||324f27c0fe887539043e7c632d4886d4|||||||||Stock Market Today: Nasdaq Jumps as Stocks Extend Rebound|||
@@ -780,3 +774,12 @@
 2026-12-21T11:45:43+00:00|||PASS|||2beee97b8dff36614175064a0b1dd9d2|||3||||||Goldman Says It Is Uncertain Whether Oil Market Is in Surplus|||高盛稱油市是否供過於求仍不確定
 2026-12-21T11:45:43+00:00|||PASS|||625bf7877a5e8815a2b8e8b8d6282967|||1-2||||||When Investors Try To Make Sense of the Unpredictable|||
 2026-12-21T11:45:43+00:00|||PASS|||f9c0cecbebcc21859952a51a3b2e7610|||3||||||The Mighty Dollar Will Dent Corporate Profits|||強勢美元將侵蝕企業獲利
+2026-12-21T12:45:50+00:00|||PASS|||8094ab4dac4251b7a3615d786e1c74b7|||1-2||||||The Secret Inner Lives of Corporate Mascots|||
+2026-12-21T12:45:50+00:00|||PASS|||d40e0d9683a1347349e2d623ac5c9b6c|||3||||||The Neighborhood Supermarket Is Missing Your Once-Frequent Trips|||社區超市流失昔日常客：克羅格、艾伯森等傳統連鎖降成本、換領導層並尋求降價
+2026-12-21T12:45:50+00:00|||PASS|||3348110a86fc41144ffeaa32d6edf570|||3||||||DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion|||杜邦以16.3億美元現金收購科爾伯格旗下醫療包裝商Nelipak
+2026-12-21T12:45:50+00:00|||PASS|||62d99231bd0088b725d82eede2919b41|||3||||||We Asked CFOs About the Big Risks Facing the Economy. Here's What They Said.|||財務長調查：經濟面臨哪些重大風險？網路攻擊讓執行長憂心
+2026-12-21T12:45:50+00:00|||PASS|||0e3f5611a506cd3387b1d601b39b0706|||1-2||||||OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'|||
+2026-12-21T12:45:50+00:00|||PASS|||2773527af7a75fcc9bc1831c2c76778b|||3||||||Capital One Nears Deal for Vehicle-Shopping Site Cars.com|||第一資本接近以9.93億美元收購汽車購物網站Cars.com
+2026-12-21T12:45:50+00:00|||PASS|||cb4c48fac1e9031eb1695316563dd529|||1-2|||NVDA|||The Morning Risk Report: Nvidia's China Boom Relied on Compliance Shortcuts, Lax Oversight|||
+2026-12-21T12:45:50+00:00|||SENT|||b7dc1c7c1d2b0de3d3674c9c37b1fb0f|||4|||NVDA|||Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China|||輝達透過與中國有關聯的企業，大舉拉抬東南亞銷售
+2026-12-21T12:45:50+00:00|||SENT|||b66797c2c477be6925dc806a6dd51dd1|||4||||||Daily Briefing: Wall Street's Appetite for Life Insurers in Question After Failed Deal|||併購案告吹後，華爾街對人壽保險業的胃口受質疑；信用市場未能印證科技股樂觀情緒
