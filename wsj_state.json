@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-22",
- "pending": []
+ "pending": [
+  {
+   "fp": "e625dc357638197620982b7436be78b1",
+   "title": "Oracle Says It's Fully Funded. It Needs OpenAI to Do the Same.",
+   "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_markets_main",
+   "time": "2026-12-22T10:30:00+00:00",
+   "summary": "The database giant has the money for its data center build-out, but getting paid back depends on its biggest AI customer.",
+   "section": "市場",
+   "exclusive": false,
+   "tracked": [
+    "ORCL"
+   ],
+   "ai": {
+    "id": 4,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "甲骨文稱資料中心資金已到位，但回收仍得靠 OpenAI 籌到錢",
+    "why": "凸顯甲骨文 AI 投資回收高度依賴最大客戶 OpenAI 的付款能力。",
+    "impact": "承壓：ORCL；留意 AI 資料中心供應鏈與相關債務",
+    "tickers": [
+     "ORCL"
+    ]
+   }
+  }
+ ]
 }
