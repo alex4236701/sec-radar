@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T09:35:21+08:00",
+ "updated_at": "2026-12-22T13:30:58+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-7b932863326b0f87",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MU",
+   "time": "2026-12-22 12:03",
+   "ts": "2026-12-22T13:30:58+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Micron 投資 US$500 million，GlobalWafers 2027 年產能接近售罄",
+   "title_en": "GlobalWafers nearly sells out 2027 capacity as Micron invests US$500 million",
+   "summary": "• **【核心要點】**：Micron 投資 US$500 million，消息同時指出矽晶圓廠 GlobalWafers 的 2027 年產能已接近全部賣完。\n• **【財務影響】**：對 Micron 是資金支出而非營收，可能有助確保矽晶圓供應；標題未說明投資形式、條款與付款時程。",
+   "source_name": "digitimes",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUTJTYWQxZktZU0FIaXluR2VkUjV1ajV0YmtPQmtnc20xdHdGdTJteVZNWlRDRHF4SmZoeURzTDVZT2FGR3RCVm9uOGRJcXJYNVhoWEVLZ0JDUFQySDVuQTJoMkpGMjdYaDF3MEZlekhDcDRuSnN3Q25UaUVnMHhxQ29mMVpycUpoT0czbHEwTlZkQVlPNGc?oc=5"
+  },
   {
    "id": "news-72a7fc4275e6ee78",
    "kind": "news",
