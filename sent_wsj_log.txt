@@ -1,4 +1,3 @@
-2026-12-15T20:45:36+00:00|||PASS|||b8715751bc680376b0892bf1a69a8f76|||1-2||||||Trump Holds Press Conference as G-20 Summit Wraps Up|||
 2026-12-15T21:45:32+00:00|||JUNK|||3b049ba81a74f1c203459f4a030b7484|||||||||U.S. Treasury Yields Decline Following Mixed Wholesale Price Data|||
 2026-12-15T21:45:32+00:00|||JUNK|||11d15dde0960e977a2841dd3362bf3ab|||||||||Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears|||
 2026-12-15T21:45:32+00:00|||JUNK|||de2d002018f46a340caa695f0a0201c0|||||||||U.S. Natural Gas Futures Extend Pullback|||
@@ -763,3 +762,12 @@
 2026-12-22T19:45:46+00:00|||PASS|||8b7448c4425b6b0750389b65bf7465bd|||1-2|||MSFT|||Microsoft Resolves Xbox Outage, Citing Server Issue|||
 2026-12-22T19:45:46+00:00|||PASS|||b20dae7f2a206a44b7b3ce9c5a2ff6e3|||1-2||||||Hegseth Called to Testify on Iran War as Democrats Prepare to Take Senate Control|||
 2026-12-22T19:45:46+00:00|||SENT|||5ad5bfbb00edced82f03f2ee1ab83c26|||4|||NVDA|||S&P Lowers Nvidia's Credit Rating|||標普調降輝達信用評等
+2026-12-22T20:45:32+00:00|||JUNK|||9657dfb11030ddd681d2c4d248037114|||||||||Oil Prices Rise as Middle East Shipping Risks Escalate|||
+2026-12-22T20:45:32+00:00|||JUNK|||fdcc3d9d3d2ce26c47fbc2ab21bd255b|||||||||Opinion | Putin Is No American Friend|||
+2026-12-22T20:45:32+00:00|||JUNK|||c72c72dd2b4df9593ac977548f5caa4e|||||||||Opinion | Generation Overgeneralized|||
+2026-12-22T20:45:32+00:00|||JUNK|||5640250705172694be93f9534162012e|||||||||Opinion | Event Contracts and the Authority to Regulate|||
+2026-12-22T20:45:32+00:00|||JUNK|||a9ed8285ecb11eb0144bb2333742aaa7|||||||||Opinion | Mamdani's Amazon Tax Only Hurts the Poor|||
+2026-12-22T20:45:32+00:00|||JUNK|||9933e7aec78a4f4fb928cc00ceb4c621|||||||||U.S. Natural Gas Futures Gain As Some Colder Weather Seen|||
+2026-12-22T20:45:32+00:00|||PASS|||1777a91603add358eef8d442a51a9727|||1-2|||NVDA|||Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks|||
+2026-12-22T20:45:32+00:00|||PASS|||fb7e22d30013b721ff74fcc17d71bc89|||1-2||||||Trump Says Red Cross Headquarters Will Become Part of the White House|||
+2026-12-22T20:45:32+00:00|||PASS|||34a1d2d47ed64d6e57909b56669aa33a|||1-2||||||Traveling Within the U.S.? Your Baby May Need an Early Measles Shot|||
