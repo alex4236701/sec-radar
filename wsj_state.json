@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-22",
- "pending": []
+ "pending": [
+  {
+   "fp": "b3b72addbba61640759c3842f49b1629",
+   "title": "Google's AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
+   "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology",
+   "time": "2026-12-22T01:00:00+00:00",
+   "summary": "The company is testing new ad products as it tries to monetize the AI overhaul of its core search function.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "GOOGL"
+   ],
+   "ai": {
+    "id": 4,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "Google 的 AI 回答正擠壓其金雞母廣告業務",
+    "why": "AI 改造搜尋衝擊核心廣告收入，公司正測試新廣告產品以求變現。",
+    "impact": "GOOGL；數位廣告與搜尋流量相關產業",
+    "tickers": [
+     "GOOGL"
+    ]
+   }
+  }
+ ]
 }
