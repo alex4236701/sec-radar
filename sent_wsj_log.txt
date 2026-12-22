@@ -1,7 +1,3 @@
-2026-12-15T15:45:33+00:00|||JUNK|||4050771a621687668ea678b2667fb72b|||||||||Stock Market Today: Dow Slips; Oracle Shares Rally After Earnings|||
-2026-12-15T15:45:33+00:00|||JUNK|||c53b706727b018143bc6676fcb3b36ac|||||||||U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data|||
-2026-12-15T15:45:33+00:00|||DUP|||62ddb2ccb62e26aeac3f400c253ac20f|||3||||||GM Reshuffles Leadership as CEO Succession Comes Into Focus|||通用汽車調整高層，執行長接班人選浮上檯面
-2026-12-15T15:45:33+00:00|||DUP|||448c54ebacb299ebcecb67d451dc3782|||3|||ORCL|||Oracle Earnings Give Nasdaq a Lift|||甲骨文財報帶動那斯達克上揚
 2026-12-15T16:45:45+00:00|||JUNK|||8e8a7d58d2939041e5cf6dfed9a37c97|||||||||The Chinese Fashion Brands Building Cult Followings Abroad|||
 2026-12-15T16:45:45+00:00|||JUNK|||0ba88b807bb43292bc3a95d5fb8048f3|||||||||Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks|||
 2026-12-15T16:45:45+00:00|||PASS|||c793d82767ca9fa02d05698adfb5f331|||1-2||||||The Wild Bets Feeding the Stock-Market Frenzy|||
@@ -764,3 +760,9 @@
 2026-12-22T14:45:35+00:00|||PASS|||92ee05cf0390e44e047dafc3a241c46c|||3||||||Dollar on Track for Best Year Since 2015|||美元指數今年漲約 8%，可望創 2015 年以來最佳年度表現
 2026-12-22T14:45:35+00:00|||PASS|||a24352faa79d15d0ebabece865f10c22|||1-2||||||U.S. Natural Gas Futures Recover Some Ground|||
 2026-12-22T14:45:35+00:00|||SENT|||32ee215c7faef82f6a8793f4d139dedb|||5||||||Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit|||波斯灣攻擊擴大，伊拉克與科威特境內目標遇襲
+2026-12-22T15:45:33+00:00|||PASS|||80b6fc9a8fac55a99708f17ca8a4bb9a|||1-2||||||Company Leaders Face Pivotal Year for AI|||
+2026-12-22T15:45:33+00:00|||DUP|||4a2dd88394a981bd79c24da829ee3abd|||4||||||Chip Restrictions Send Tech Stocks Lower|||晶片出口限制通過，科技股下跌、終止四連漲
+2026-12-22T15:45:33+00:00|||PASS|||285f61fdc9ead30b224a01c7ecfb4fb1|||1-2||||||What Americans need to know about today's brutal housing market|||
+2026-12-22T15:45:33+00:00|||PASS|||08a5d9606a6b140fada86f5af7822b90|||1-2||||||What to Know About a Brutal Housing Market|||
+2026-12-22T15:45:33+00:00|||PASS|||874b2a57f5f102229add0b509c0c804c|||3||||||U.S. Consumer Confidence Reverses from November Recovery|||美國消費者信心回落，指數降至92.2，扭轉11月回升
+2026-12-22T15:45:33+00:00|||SENT|||f3bf3b6cea6766cce4cd2017a8955c9d|||4|||TSLA|||Tesla Wins EU Approval for Assisted Driving Rollout|||特斯拉輔助駕駛功能獲歐盟批准推出
