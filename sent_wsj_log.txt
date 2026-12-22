@@ -774,3 +774,9 @@
 2026-12-22T21:45:36+00:00|||PASS|||e87084af322adf6bfbd759e49560eefd|||1-2||||||U.S. Stocks Fall as AI, War Worries Return|||
 2026-12-22T21:45:36+00:00|||PASS|||80b420722fd3aec3c951833de888d50a|||3||||||KB Home Sales Fall as Housing Market Worsens|||房市惡化，KB Home 第四季營收下滑 9%
 2026-12-22T21:45:36+00:00|||SENT|||eeb3fac722b80ca84aac25fa03bff958|||4||||||OpenAI Is Stumbling at Exactly the Wrong Time|||OpenAI 在最不該出錯的時刻陷入踉蹌
+2026-12-22T22:26:10+00:00|||JUNK|||b5be70764a00f868ec31523d59991a3b|||||||||Energy & Utilities Roundup: Market Talk|||
+2026-12-22T22:26:10+00:00|||JUNK|||d7538b9adb75063b859623be2d6b899b|||||||||Opinion | How Spotify Wrapped Ties Fans Together|||
+2026-12-22T22:26:10+00:00|||DUP|||c02f9a8608fd415444b794cb09c7153b|||4||||||Allies and Rivals Unite Against U.S. Chip Crackdown|||美國盟友與對手聯合反對美國晶片管制
+2026-12-22T22:26:10+00:00|||PASS|||7b79f1651a51d79080d89d9fcd9754d0|||1-2||||||Dow Drifts Into Red Amid Inflation Fears While Oracle Stock Jumps | Markets P.M. for Dec. 15|||
+2026-12-22T22:26:10+00:00|||PASS|||2a02395a71d17e6e307629d9832b6949|||1-2||||||Exclusive | Trump Says He Plans to Use Red Cross Headquarters for White House Office Space|||
+2026-12-22T22:26:10+00:00|||PASS|||8497de32f97f8ae8ccc984046e2bf8b7|||3||||||Wall Street's Greatest Fear for 2027? AI-Powered Cyberattacks|||華爾街對2027年最大的恐懼：AI驅動的網路攻擊
