@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "direction": "利空",
+   "id": "sec-0001859392-26-000122",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：德拉瓦州衡平法院審後裁定 BitGo 勝訴，判賠 1 億美元外加利息；Galaxy 不服，擬於終局判決後上訴。\n\n• **【財務影響】**：潛在現金支出逾 1 億美元，利息總額未揭露；文件也未說明是否已提列準備，最終金額與付款時點仍看上訴結果。",
+   "tag": "8-K (項目: 7.01)",
+   "ticker": "GLXY",
+   "tier": "alert",
+   "time": "2026-12-22 00:06",
+   "title_en": "",
+   "title_zh": "【8-K 公告解讀】",
+   "ts": "2026-12-23T00:06:04+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000122/glxy-20261222.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-0000765936-26-000012",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "• **【申報人】**：DEREK SCOTT FOX（高階主管）\n• **【預計賣出】**：64,452 股（佔總股數 0.210%），約 $1.55M，預計日期 12/22/2026\n• **【解讀】**：Form 144 是內部人「預告」要賣股，實際成交會在之後的 Form 4 揭露；常見原因包含既定的 10b5-1 售股計畫或股票獎酬變現。",
+   "tag": "144 (擬出售證券通知)",
+   "ticker": "ELMT",
+   "tier": "alert",
+   "time": "2026-12-22 00:05",
+   "title_en": "",
+   "title_zh": "【內部人預告賣股 Form 144】",
+   "ts": "2026-12-23T00:05:54+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/2101698/000076593626000012/xsl144X01/primary_doc.xml"
+  },
+  {
    "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1640147/000195917326008960/xsl144X01/primary_doc.xml",
    "kind": "sec",
@@ -5807,5 +5837,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-22T23:05:50+08:00"
+ "updated_at": "2026-12-23T00:06:04+08:00"
 }

@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-22
-@@AI|||2026-12-22|||3
+@@AI|||2026-12-22|||4
 0001777830-26-000022|||2026-11-23|||SKIP|||CRUS|||4
 0001683168-26-009073|||2026-11-23|||SENT|||UMAC|||留意｜【股東轉售登記】|||https://www.sec.gov/Archives/edgar/data/1956955/000168316826009073/umac_424b3.htm
 0001683168-26-009062|||2026-11-23|||SKIP|||UMAC|||4
@@ -1605,3 +1605,5 @@
 0001032553-26-000056|||2026-12-22|||SKIP|||CIEN|||4
 0001959173-26-008959|||2026-12-22|||DIGEST|||DELL|||144 Form 144 內部人預告賣股：Radakovich Lynn Vojvodich（董事），2,022 股（佔總股數 0.001%），約 $684,730，依 03/23/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1571996/000195917326008959/xsl144X01/primary_doc.xml
 0001959173-26-008960|||2026-12-22|||DIGEST|||SNOW|||144 Form 144 內部人預告賣股：Kleinerman Christian（高階主管），2,621 股（佔總股數 0.001%），約 $768,923，依 12/26/2025 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1640147/000195917326008960/xsl144X01/primary_doc.xml
+0000765936-26-000012|||2026-12-22|||SENT|||ELMT|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/2101698/000076593626000012/xsl144X01/primary_doc.xml
+0001859392-26-000122|||2026-12-22|||SENT|||GLXY|||利空｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/1859392/000185939226000122/glxy-20261222.htm
