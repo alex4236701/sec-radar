@@ -1,9 +1,3 @@
-2026-12-15T13:45:42+00:00|||PASS|||cc1274fecdb3bb4e68174a7352f02f10|||3||||||Brent Expected to Remain Near Current Levels by End-2027: BofA Survey|||美銀調查：投資人預期 2027 年底布蘭特油價維持近期水準
-2026-12-15T13:45:42+00:00|||PASS|||d8b6cccf91087a38021f877a56138e83|||1-2||||||The Morning Risk Report: The Dutch Are Angry at U.S. Chip Policing|||
-2026-12-15T13:45:42+00:00|||PASS|||a332bb870af32f6115e0676647bee7ec|||3||||||LME Tightens Aluminum Trading Restrictions to Ease Squeeze|||倫敦金屬交易所收緊鋁交易限制以緩解供應擠壓
-2026-12-15T13:45:42+00:00|||PASS|||9085ad9404624e3d66d56e7cf75eaa6a|||1-2||||||Two Passenger Jets Collide on Taxiway at JFK Airport|||
-2026-12-15T13:45:42+00:00|||SENT|||7876e8020855563c8258f11ff6491bb0|||4|||NVDA|||Behind the Nvidia Affair: How Beijing's Spies Find and Exploit Access|||輝達事件內幕：北京間諜如何尋找並利用管道
-2026-12-15T13:45:42+00:00|||SENT|||d6c85a1364ea289da7acf167b93ed85c|||4||||||BP to Cut Costs, Boost Shareholder Returns Under Renewed Strategy|||BP 啟動新策略：削減成本、提高股東回報
 2026-12-15T14:45:41+00:00|||JUNK|||9680dd0611a8c7363b526b6dddd9f14c|||||||||Stock Market Today: Oracle Earnings Give Nasdaq a Lift|||
 2026-12-15T14:45:41+00:00|||JUNK|||ce05f993da5a646bd1cce18b742e4919|||||||||U.S. Natural Gas Futures Edge Down in Early Trading|||
 2026-12-15T14:45:41+00:00|||JUNK|||d989d91f211ba21eb686e33cd1ed364a|||||||||Euro Could Fall Below $1.07 if Dollar Rises Further|||
@@ -771,3 +765,6 @@
 2026-12-22T12:45:34+00:00|||PASS|||6866ddc13c6b41385e81dbf3196daaa5|||3|||NVDA|||Jensen Huang Says He's '100% Back,' Commits to Prevent Chip Smuggling|||黃仁勳稱已「100% 回歸」，承諾防堵晶片走私
 2026-12-22T12:45:34+00:00|||PASS|||f37c15d9acf6ee57795bc259dd584f17|||1-2||||||P&G Links Retailers Closer to Factories to Keep Shelves Stocked, Cut Costs|||
 2026-12-22T12:45:34+00:00|||DUP|||485fd48ba62a8d5a8abfd9b9b21575b4|||4||||||The Morning Risk Report: Congress Passes Chip Export Controls|||晨間風險報告：美國國會通過晶片出口管制措施
+2026-12-22T13:45:59+00:00|||PASS|||801dc8dedf65ca4e0225c066d1215112|||3||||||Bombardier Trims 2026 Delivery, Revenue Forecasts After Labor Delays|||龐巴迪因勞資干擾延誤，下修 2026 年交機量與營收預測
+2026-12-22T13:45:59+00:00|||PASS|||528618c3f67c500a15c9b80f3bf1ba1b|||1-2||||||Dollar Overbought, But Limited Appetite for Profit-Taking|||
+2026-12-22T13:45:59+00:00|||SENT|||83a0ffdb3675c78f4922cf7a9d350334|||4||||||Shell to Sell Stake in Silicon Ranch to Apollo for $1.46 Billion|||殼牌將以 14.6 億美元向 Apollo 出售 Silicon Ranch 持股
