@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-22|||2026-10-21T13:41:10+00:00
-2026-12-08T15:30:46+00:00|||PASS|||3c192053ae6887b503fe424f1e689917|||MU|||‘Micron Just Needs to Buy Back the Whole Company,’ Says Gerber Kawasaki’s Ross Gerber. The Stock Has Soared 140% This Year. Here’s What It Means for a 65-Year-Old With $250,000 in Micron
-2026-12-08T15:31:00+00:00|||PASS|||f109868b46d18d83e81be5ce7d4a23c2|||AVGO|||Broadcom's AI boom faces next big test with Q4 earnings (AVGO:NASDAQ)
-2026-12-08T15:31:16+00:00|||SENT|||a6689fce74b680c0f9cbe7281b717657|||MSFT|||EU antitrust investigation concludes Microsoft and Amazon are "gatekeepers"
-2026-12-08T15:31:20+00:00|||PASS|||d559ca0093653383a3a882547ec105e1|||AMZN|||22 Cereals Sold at Walmart, Aldi, Amazon and Other Retailers Recalled After Reports of Choking
-2026-12-08T15:31:33+00:00|||PASS|||1fb2db5f4cdcac287ee5f015090f01dd|||TSLA|||Why Tesla's valuation may have been too hard to price for a SpaceX merger
-2026-12-08T15:32:45+00:00|||PASS|||e96dff6e1be4790e8aa253863a6a43d0|||CRWV|||CoreWeave stock rating maintained at Hold by Stifel after $9.5bn financing deal
-2026-12-08T15:33:28+00:00|||PASS|||aae72eb81c5ba9cabb79c2f61e5b4461|||AMPX|||Group14 and Amprius Scale U.S. Battery Supply Chain to Power Next-Gen Defense and Drone Applications
-2026-12-08T15:33:32+00:00|||PASS|||a485f224d1add992716590ebd2fec464|||SPCX|||Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.
 2026-12-08T16:30:49+00:00|||PASS|||7b99068294b9305ea48f063e5bc2e4f5|||MU|||Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says
 2026-12-08T16:31:01+00:00|||SENT|||beb50125f073fbca5bde14579bf7ab45|||VSH|||Vishay launches leaded MLCCs for automotive use By Investing.com|||Vishay 推出車用有引線 MLCC
 2026-12-08T16:31:26+00:00|||PASS|||362143fe4cbd2e7ca0029d5421c4cd30|||TSLA|||Tesla Merger Collapse Could Benefit SpaceX: Deutsche Bank - SpaceX (NASDAQ:SPCX)
@@ -1412,3 +1404,10 @@
 2026-12-22T14:34:24+00:00|||PASS|||9c4cbe149e52cfdf64cc7d1043792a62|||MP|||MP Materials, USA Rare Earth Stocks Rise With Pentagon's China Magnet Ban 10 Days Away
 2026-12-22T14:34:26+00:00|||PASS|||5f9ef3591345a4535fc7daf4f51a74f5|||USAR|||MP Materials, USA Rare Earth Stocks Rise With Pentagon's China Magnet Ban 10 Days Away
 2026-12-22T14:35:12+00:00|||PASS|||01a040cb727fa27a54e8aa6bb33944a6|||COIN|||Binance Posts $3B 2025 Profit, Twice Coinbase's, Before $6.3B Hack
+2026-12-22T15:31:52+00:00|||PASS|||371924080a46d49a713ba4709902165e|||COHR|||BofA’s Vivek Arya Upgraded Coherent to Buy With a $325 Target Last Week. Today It’s Tumbling 12% as Chip Stocks Sell Off on China Curbs
+2026-12-22T15:32:29+00:00|||PASS|||c38503fe8511bc7129824c15a001a376|||INTC|||Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent said to want over two million accelerators
+2026-12-22T15:32:30+00:00|||PASS|||fb873bf235e56278b785e4e8dbdf1de8|||INTC|||Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others
+2026-12-22T15:33:38+00:00|||PASS|||83ebf8236eb2d1b0c664595feea606c2|||CRWD|||ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price – Company Announcement
+2026-12-22T15:34:53+00:00|||PASS|||f00536a7557749dfb37cfdb86962f6fa|||CRCL|||Circle backs Variational with $300 million as Omni moves to Arc
+2026-12-22T15:35:11+00:00|||PASS|||be0b2f6d3d764722afa1c953b2570683|||ABBV|||Viking Therapeutics Crashes on AbbVie’s Raynovent Deal -- Time to Buy
+2026-12-22T15:35:38+00:00|||PASS|||f9cf7abb3da9ea9912a8a259c31dfdc1|||COST|||Costco's $489 million tariff refund is a win for shoppers
