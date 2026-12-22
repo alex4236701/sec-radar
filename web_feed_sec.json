@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/909832/000195917326008966/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "COST",
+   "tier": "digest",
+   "time": "2026-12-22 02:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Rubanenko Yoram（高階主管），2,474 股（佔總股數 0.001%），約 $2.58M",
+   "ts": "2026-12-23T02:06:00+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000195917326008966/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-0000765936-26-000014",
    "kind": "sec",
    "source_name": "SEC 144/A",
@@ -5852,5 +5867,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-23T01:06:10+08:00"
+ "updated_at": "2026-12-23T02:06:00+08:00"
 }

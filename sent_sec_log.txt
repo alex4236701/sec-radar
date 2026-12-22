@@ -1610,3 +1610,4 @@
 0001963781-26-000018|||2026-12-22|||SKIP|||CIEN|||4
 0001976408-26-001067|||2026-12-22|||SKIP|||TSEM|||4
 0000765936-26-000014|||2026-12-22|||SENT|||ELMT|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/2101698/000076593626000014/xsl144X01/primary_doc.xml
+0001959173-26-008966|||2026-12-22|||DIGEST|||COST|||144 Form 144 內部人預告賣股：Rubanenko Yoram（高階主管），2,474 股（佔總股數 0.001%），約 $2.58M|||https://www.sec.gov/Archives/edgar/data/909832/000195917326008966/xsl144X01/primary_doc.xml
