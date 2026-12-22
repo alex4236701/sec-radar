@@ -1,11 +1,4 @@
 @@HEARTBEAT|||2026-12-22|||2026-10-21T13:41:10+00:00
-2026-12-08T12:10:09+00:00|||PASS|||4c0912bd6e5825652a592dccded668d6|||TSLA|||Tesla stock falls after SpaceX merger cancellation triggers downgrade
-2026-12-08T12:12:53+00:00|||PASS|||deef10a1e12d8a2513fdc693e8549e11|||NEE|||Public hearings set for proposed Dominion Energy-NextEra merger in South Carolina
-2026-12-08T12:32:26+00:00|||PASS|||0614e7703047bfba17f1d7d01b93d604|||TSLA|||Morning Call Sheet: AI spending, Tesla-SpaceX merger fallout and Fed outlook
-2026-12-08T12:32:30+00:00|||SENT|||d9506f79a870025dbc89480bc83ddedb|||NVDA|||Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect|||Nvidia 承認其 SEC 文件對 Jensen Huang $26 billion 節稅策略的描述有誤
-2026-12-08T12:32:37+00:00|||PASS|||f68260d4331a0cd918a42442002a7f3a|||ARM|||Carestream Healthcare International Launches Its First Mobile 2D C-Arm System, Expanding Surgical Imaging Portfolio
-2026-12-08T12:34:02+00:00|||PASS|||5527c15993befa24902f631c6e32e8c8|||VIAV|||Hanyang University and VIAVI Collaborate on New Digital Twin-Based Testbed Initiative to Advance 6G Research
-2026-12-08T12:34:11+00:00|||PASS|||648cde1038f33b66818e02a10bac3591|||SPCX|||Morning Call Sheet: AI spending, Tesla-SpaceX merger fallout and Fed outlook
 2026-12-08T13:31:05+00:00|||SENT|||fa89691be4d1058d5d57b5f3f440205b|||VUZI|||Vuzix defense backlog reaches $3.6M with new orders By Investing.com|||Vuzix 國防業務在手訂單達 $3.6M，新增訂單入帳
 2026-12-08T13:31:16+00:00|||PASS|||e87d0d71d8a7fd827e57b022338b5681|||FCEL|||FuelCell Energy Inc. stock falls Monday, underperforms market
 2026-12-08T13:31:22+00:00|||PASS|||18a987caf7f10cb4671dd9add38b5c9c|||HON|||Honeywell Aerospace: Solid Core Operations, Heavy Spin-Off Hangover Keeps Me At Hold
@@ -1420,3 +1413,8 @@
 2026-12-22T11:34:25+00:00|||PASS|||93796b39f6465c20577ebc1b13537da6|||COIN|||Wedbush sees Coinbase exchange restructuring as positive, maintains $127 target
 2026-12-22T11:34:52+00:00|||PASS|||461e3ce8dc3c0299f792006e02a35b6e|||WMT|||Amazon, Walmart Deliveries Help Cash-Strapped Workers Cover Holiday Bills
 2026-12-22T11:34:55+00:00|||PASS|||07b5e7a9b731751085a8433665387d95|||COST|||Costco keeps cutting prices with Trump tariff refunds: 8 items to look for
+2026-12-22T12:31:17+00:00|||PASS|||e52615d761dc0d5bca1843dd72381ac5|||AMZN|||Amazon, Walmart Deliveries Help Cash-Strapped Workers Cover Holiday Bills
+2026-12-22T12:32:03+00:00|||PASS|||2d197f824d355e7211c182f1956f7903|||INTC|||Intel Brings Native FP8 Support To Next-Gen Xe35 Graphics In Mesa, Preparing Nova Lake-P And Crescent Island For AI Workloads
+2026-12-22T12:32:06+00:00|||SENT|||c28d89acb73e89fed0962fff639068cd|||INTC|||Intel lands China AI chip commitments potentially worth over $20 billion - report|||報導：Intel 拿下中國 AI 晶片承諾，潛在價值逾 $20 billion
+2026-12-22T12:33:38+00:00|||SENT|||8078b1778f9c1cb5425319c073cd791e|||NBIS|||Israel signs $780 million deal with Nebius for AI computing power|||Israel 與 Nebius 簽署 $780 million 的 AI 運算能力協議
+2026-12-22T12:34:24+00:00|||PASS|||5885007d0555c4b7dec8b90da3aed6d0|||SPCX|||SpaceX launches Starship and catches a Super Heavy Booster

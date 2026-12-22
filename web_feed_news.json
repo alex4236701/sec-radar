@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-22T18:33:08+08:00",
+ "updated_at": "2026-12-22T20:33:39+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-4d850ece9a3b459c",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NBIS",
+   "time": "2026-12-22 20:28",
+   "ts": "2026-12-22T20:33:38+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Israel 與 Nebius 簽署 $780 million 的 AI 運算能力協議",
+   "title_en": "Israel signs $780 million deal with Nebius for AI computing power",
+   "summary": "• **【核心要點】**：Israel 跟 Nebius 簽了一筆 $780 million 的協議，內容是 AI 運算能力，金額相當可觀。\n• **【財務影響】**：Nebius 可能是收款方，$780 million 有望挹注營收；標題未提及年限、認列時程、毛利或所需資本支出。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3BpelRxX2Joanp5YlJIZWxEMHFjWEFiQ0JrWFA2RnZoMlhZeWpvZlBKVUY2TVA3dnVGU1JzbnJtRjlZNW5tbkFPdXB2Y1d1cHNDTzhpVlFGNXlhTFFSWnM3SGhxSkhEWGswMzNDQ2NSY0Y5d0RjNXB4REFYZlFIWkVVN0FaMUZUb2FrM05nV2RNTW54Tm1GZmpmajZBZVo0SEY0ejMyRjBHWHROY0Z6N2gzeHE?oc=5"
+  },
+  {
+   "id": "news-0e7ac385634fd248",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "INTC",
+   "time": "2026-12-22 18:47",
+   "ts": "2026-12-22T20:32:06+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "報導：Intel 拿下中國 AI 晶片承諾，潛在價值逾 $20 billion",
+   "title_en": "Intel lands China AI chip commitments potentially worth over $20 billion - report",
+   "summary": "• **【核心要點】**：媒體報導指出，Intel 在中國拿到 AI 晶片的採購承諾，潛在價值超過 $20 billion，屬報導消息。\n• **【財務影響】**：Intel 是收錢方，若落實可能明顯增加營收；但金額屬潛在值，標題未提及客戶、認列時程或條款。",
+   "source_name": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbDdpZ1VGaTV2ZlRPdHhnR01zUld2T1RkM0V1RFhhT215MXFBNVp3REpoN21qZHFVenpZSER4dm5ucE5zNHFEZTFYeWpOTDloRFdtQVhnV0pCQm5QdXBhcWk5WVlhZUJnYVR2cjVVbnNiaGFPRUp4Sm1ETHpvVmRzSW5HbVVBeWhmZ0hOUFFBd2FrN3h1ZUxsLWExdmdmWmp4Y2NzSTA4ZTFVLWFqeEJsMkZLdk54RUZ1NlFSZUdNMDRxc0lUOGhWdm43N01RbUhwUmc?oc=5"
+  },
   {
    "id": "news-1d6c46f696a62970",
    "kind": "news",
