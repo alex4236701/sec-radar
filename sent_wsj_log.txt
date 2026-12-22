@@ -1,11 +1,3 @@
-2026-12-15T12:45:39+00:00|||PASS|||9300d74544985d7da0081140b48e7718|||3||||||AT&T Anticipates Customer Growth in Fourth Quarter|||AT&T 預期第四季客戶數成長
-2026-12-15T12:45:39+00:00|||DUP|||1d69d770e664c7b613e3b3d097298352|||3|||TSLA|||European Union Votes to Approve Tesla's Assisted-Driving Software|||歐盟投票通過特斯拉輔助駕駛軟體
-2026-12-15T12:45:39+00:00|||PASS|||848607b3601a1153943c8274f227c857|||1-2||||||Here at Trump's G-20, Tension Is Everywhere|||
-2026-12-15T12:45:39+00:00|||PASS|||d930a7eefc0c9ca7d04ae3bc99df1ade|||3||||||Hapag-Lloyd's Revised Offer for Zim Aims to Ease Israeli Concerns|||赫伯羅特修改對以星航運的收購報價以緩解以色列疑慮
-2026-12-15T12:45:39+00:00|||DUP|||f3bf3b6cea6766cce4cd2017a8955c9d|||3|||TSLA|||Tesla Wins EU Approval for Assisted Driving Rollout|||特斯拉獲歐盟批准推出輔助駕駛
-2026-12-15T12:45:39+00:00|||PASS|||6f6fc9b8e95b59b1a582f63c56470623|||1-2||||||Best Advice to Drive AI Adoption; Goldman Sets Deal Fee Record|||
-2026-12-15T12:45:39+00:00|||PASS|||acba7e05c752babc731c195a60604a22|||3||||||BP to Cut Costs, Boost Shareholder Returns Under Updated Strategy|||BP 更新策略：削減成本並提高股東回報
-2026-12-15T12:45:39+00:00|||SENT|||46017ebbdbea6e0d4bf441a8dd4c0607|||4||||||Pfizer Projects Lower 2027 Revenue, Profit|||輝瑞預估 2027 年營收與獲利下滑
 2026-12-15T13:45:42+00:00|||PASS|||cc1274fecdb3bb4e68174a7352f02f10|||3||||||Brent Expected to Remain Near Current Levels by End-2027: BofA Survey|||美銀調查：投資人預期 2027 年底布蘭特油價維持近期水準
 2026-12-15T13:45:42+00:00|||PASS|||d8b6cccf91087a38021f877a56138e83|||1-2||||||The Morning Risk Report: The Dutch Are Angry at U.S. Chip Policing|||
 2026-12-15T13:45:42+00:00|||PASS|||a332bb870af32f6115e0676647bee7ec|||3||||||LME Tightens Aluminum Trading Restrictions to Ease Squeeze|||倫敦金屬交易所收緊鋁交易限制以緩解供應擠壓
@@ -772,3 +764,10 @@
 2026-12-22T11:45:44+00:00|||PASS|||2b438a218cf819f7828e956f04f0e1f7|||3||||||Credit Markets Lack of Enthusiasm Worries Stock Investors|||信用市場反應冷淡，令股市投資人憂心
 2026-12-22T11:45:44+00:00|||PASS|||168e56d9fab9fdb3ef6a1bd453bde927|||3||||||Analysts Expect a 2027 Oil Glut. Not So Fast.|||分析師預期 2027 年石油供過於求，但恐言之過早
 2026-12-22T11:45:44+00:00|||SENT|||e625dc357638197620982b7436be78b1|||4|||ORCL|||Oracle Says It's Fully Funded. It Needs OpenAI to Do the Same.|||甲骨文稱資料中心資金已到位，但回收仍得靠 OpenAI 籌到錢
+2026-12-22T12:45:34+00:00|||JUNK|||1f65d456190c8747ff3cebb89374f130|||||||||Dollar Trades Steady Ahead of U.S. Data|||
+2026-12-22T12:45:34+00:00|||PASS|||a0b251df9fb3f248388c89a4b9d85ada|||1-2||||||You Asked About Xi Jinping's China. Here Are Some Answers.|||
+2026-12-22T12:45:34+00:00|||PASS|||d7ed830dfe63a58606be724086a1e232|||1-2||||||The Case For Moving Your Best Finance Employee Into a New Role|||
+2026-12-22T12:45:34+00:00|||PASS|||802651cc48d1eac0932881580374e520|||1-2||||||A Fed-Up Trump Is Looking for Credit|||
+2026-12-22T12:45:34+00:00|||PASS|||6866ddc13c6b41385e81dbf3196daaa5|||3|||NVDA|||Jensen Huang Says He's '100% Back,' Commits to Prevent Chip Smuggling|||黃仁勳稱已「100% 回歸」，承諾防堵晶片走私
+2026-12-22T12:45:34+00:00|||PASS|||f37c15d9acf6ee57795bc259dd584f17|||1-2||||||P&G Links Retailers Closer to Factories to Keep Shelves Stocked, Cut Costs|||
+2026-12-22T12:45:34+00:00|||DUP|||485fd48ba62a8d5a8abfd9b9b21575b4|||4||||||The Morning Risk Report: Congress Passes Chip Export Controls|||晨間風險報告：美國國會通過晶片出口管制措施
