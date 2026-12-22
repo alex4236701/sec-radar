@@ -764,3 +764,5 @@
 2026-12-22T16:45:52+00:00|||JUNK|||13918a64121902b804fff9e88e477eab|||||||||Treasury Yields Little Changed, European Yields Mostly Rise|||
 2026-12-22T16:45:52+00:00|||PASS|||fe1881061820ebedf7292f2089a735d0|||1-2||||||Canada Services PMI Weakens in November, Sixth Month Running in Contraction|||
 2026-12-22T16:45:52+00:00|||PASS|||633c483b9d2841d5355abb3174350ec2|||3||||||Market Volatility Crashes U.S. Consumer Confidence Recovery|||市場震盪重挫美國消費者信心復甦，指數降至92.2
+2026-12-22T17:13:58+00:00|||PASS|||65c9450206db6a17c6433b2e7d92b12b|||1-2|||MSFT|||Microsoft Says Xbox Outage Taking Longer Than Expected to Resolve|||
+2026-12-22T17:13:58+00:00|||PASS|||5836d314c9002d3e0110f121020ed336|||1-2||||||AI's Year of Uncertain Funding|||
