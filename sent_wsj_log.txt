@@ -1,9 +1,3 @@
-2026-12-15T09:45:35+00:00|||JUNK|||bf7e8457537849c3867be814c00fceab|||||||||Oil Slips as Global Surplus Prospects Outweigh Hormuz Risks|||
-2026-12-15T09:45:35+00:00|||JUNK|||682ac914f0fa3d3e40cb31199383a9c2|||||||||Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment|||
-2026-12-15T09:45:35+00:00|||PASS|||06d8dfafa6a98e2a6218b2884adf18d6|||1-2||||||Endeavour Mining Expands Burkina Faso Gold Mine Resources With New Discovery|||
-2026-12-15T09:45:35+00:00|||PASS|||faf70a29931c5e0b205562e1a3c68940|||3||||||European Gas Prices Down 10% on Week Amid Ample LNG Supplies|||歐洲天然氣週跌 10%，市場看好液化天然氣供應充足
-2026-12-15T09:45:35+00:00|||PASS|||a34feb94cdaffada27473dffc4dc7743|||3||||||Brightspeed Gets $2.5 Billion Bankruptcy Loan as It Files for Chapter 11|||Brightspeed 申請第 11 章破產保護，取得 25 億美元破產融資
-2026-12-15T09:45:35+00:00|||SENT|||9b7a583a7bebf83c7a4d6a103d228d78|||4||||||Energy Shock, Fed's Hawkish Policy Shift Fuel Dollar Strength|||能源衝擊與聯準會鷹派轉向推升美元，美元指數創 21 個月新高
 2026-12-15T10:45:34+00:00|||JUNK|||6caccce2a2c96c9a946675dd3d5d8fd4|||||||||U.S. Futures Rise Ahead of Inflation Data|||
 2026-12-15T10:45:34+00:00|||JUNK|||5456c6cdaabf53fa69c77213aca1c457|||||||||Stock Market Today: Oracle Earnings Give Stock Futures a Lift|||
 2026-12-15T10:45:34+00:00|||DUP|||95b33afeff95875087e5c0fa6a0cf686|||4||||||AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion|||阿斯特捷利康擬以最高112億美元收購美國肥胖症藥廠Rhythm
@@ -778,3 +772,4 @@
 2026-12-22T08:45:37+00:00|||PASS|||1ea8c5a9bad96c10927c5653956c46ce|||3||||||Reckitt Benckiser Trims Revenue Guidance Again|||利潔時再度下修營收成長財測，中國市場經營艱困
 2026-12-22T09:32:21+00:00|||PASS|||c2355731d0487be1bd49dbc0d16e952b|||3||||||Reckitt Benckiser Shares Fall After China Ad Crackdown Prompts Fresh Guidance Cut|||中國整頓社群行銷廣告，利潔時今年二度下修營收成長財測，股價重挫
 2026-12-22T09:32:21+00:00|||PASS|||9f4d5be5d24d30f99a3b093bb1d3e8bd|||1-2||||||Gold Futures at Lowest in Nearly Three Weeks|||
+2026-12-22T09:45:33+00:00|||JUNK|||f1b475817c113aba49fbe1978aa6c3ce|||||||||Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports|||
