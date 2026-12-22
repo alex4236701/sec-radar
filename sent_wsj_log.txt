@@ -1,4 +1,3 @@
-2026-12-15T05:39:32+00:00|||SENT|||70e2f0dbd307b8b2d95bff1a0602a26b|||4||||||U.S. and India Sign Trade Deal, With Tariff Details Still Unclear|||美印簽署貿易協議，關稅細節仍不明朗
 2026-12-15T06:45:33+00:00|||PASS|||894db34f612f7ea8410cf23978d35f02|||1-2||||||See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago|||
 2026-12-15T06:45:33+00:00|||PASS|||fe0f572c420044dc9d9dba50ae328770|||3||||||LA Times Owner's Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks|||洛杉磯時報老闆旗下金融科技公司，取得美股區塊鏈交易場所首度核准
 2026-12-15T07:45:38+00:00|||JUNK|||9f59f6f55af2c84e42a6dbd9413b8b5d|||||||||Sterling Falls Sharply After U.K. Jobs Data|||
