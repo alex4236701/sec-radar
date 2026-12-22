@@ -1424,3 +1424,7 @@
 2026-12-22T00:36:59+00:00|||PASS|||594615c145f38251a4fb1aea900a32cf|||COST|||Here is how Costco is passing on Trump’s tariff refunds to customers
 2026-12-22T00:37:00+00:00|||PASS|||3e8ca2894585046c1d649d6114faa35b|||COST|||Costco lowers prices on dozens of popular items after massive tariff refunds
 2026-12-22T00:37:01+00:00|||PASS|||749045afd28ebe63518887dca15f2efa|||COST|||Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?
+2026-12-22T01:34:36+00:00|||SENT|||28af93ff7fd2e7c9d88645648744b55f|||USAR|||USA Rare Earth risks losing $2.46 billion in government funding|||USA Rare Earth 面臨失去 $2.46 billion 政府資金的風險
+2026-12-22T01:35:04+00:00|||SENT|||6b2a821f69927db75c4d4df34a32cacd|||NRG|||Does Customer Data Breach Change The Bull Case For NRG Energy (NRG)?|||客戶資料外洩是否改變 NRG Energy (NRG) 的看多理由？
+2026-12-22T01:35:20+00:00|||SENT|||ff3509e85775547d55c6877cb9405415|||GLXY|||Delaware judge orders Galaxy Digital to pay BitGo $100 million over the dead merger|||Delaware 法官命令 Galaxy Digital 就告吹的併購案向 BitGo 支付 $100 million
+2026-12-22T01:35:52+00:00|||PASS|||dd6af2b7bc17722d5e7dea997310bc40|||COST|||Costco says tariff refunds will fund price cuts on some items

@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-22T07:33:43+08:00",
+ "updated_at": "2026-12-22T09:35:21+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-72a7fc4275e6ee78",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GLXY",
+   "time": "2026-12-22 08:56",
+   "ts": "2026-12-22T09:35:20+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Delaware 法官命令 Galaxy Digital 就告吹的併購案向 BitGo 支付 $100 million",
+   "title_en": "Delaware judge orders Galaxy Digital to pay BitGo $100 million over the dead merger",
+   "summary": "• **【核心要點】**：Delaware 法官下令 Galaxy Digital 因先前告吹的併購案，向 BitGo 支付 1 億美元。\n• **【財務影響】**：Galaxy 是付款方，1 億美元賠付可能壓低獲利與現金部位；標題未提付款時程、是否上訴或已提列準備。",
+   "source_name": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOURiYVR3Tk4zdEhJNjA1SVZtNWNIWkQ2TXhEdDRING8xSmlnVnZxeUZuU0FIbU00YUF0NXRBUVg0VUJ5eWFjUERUTkJUOFRLeFdWRm9JNFM0SVpmRFVoSjZKbXZxSmRaOWdWQVJWWl9GZGdtY2kzT2M0ZHRrLUNkRF9CLVk4QnF1REx5RnlVd29rbDN6dHpKc01EcElPMS1kU0h6QTB1NWZPcTZCY3Qw?oc=5"
+  },
+  {
+   "id": "news-939a5f95c60d269d",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NRG",
+   "time": "2026-12-22 08:17",
+   "ts": "2026-12-22T09:35:04+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "客戶資料外洩是否改變 NRG Energy (NRG) 的看多理由？",
+   "title_en": "Does Customer Data Breach Change The Bull Case For NRG Energy (NRG)?",
+   "summary": "• **【核心要點】**：Yahoo Finance 一篇評論文章提到 NRG Energy 涉及客戶資料外洩，標題未說明事發經過，仍需查證公司公告。\n• **【財務影響】**：標題未提及受影響人數、金額或時間；若外洩屬實，可能增加補救、訴訟或監管成本，輕重目前無法判斷。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaVdwQThqMlZvVEpsYjVHaVMzbUZqTW45aVMyZHJVeVR6TnRhVWpWOGxwSTVYVTFsRlNWeXZMbG9BNHNEb3Q0M3JrZG1ncG90UVlzY2Z1ak5IeDJZUTBsVW1qeTlEZ1dyazFlcUZpQVhpTWU0MzJFci12OWo5MkdjTFNSamNZYi1oOGNBdG5SQlZIXzQ?oc=5"
+  },
+  {
+   "id": "news-14c60edadf5df0b9",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "USAR",
+   "time": "2026-12-22 09:18",
+   "ts": "2026-12-22T09:34:36+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "USA Rare Earth 面臨失去 $2.46 billion 政府資金的風險",
+   "title_en": "USA Rare Earth risks losing $2.46 billion in government funding",
+   "summary": "• **【核心要點】**：報導指 USA Rare Earth 可能失去 $2.46 billion 政府資金，高於先前推播的 $1.6B 違約風險金額。\n• **【財務影響】**：若資金落空，可能造成重大資金缺口，並增加另行舉債或增資稀釋的壓力；標題未說明觸發條件及兩項金額差異。",
+   "source_name": "Mining.com.au",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kaDE4SkFBajJaS1ZDLXl1R0J0UXhuREpNLWZ6eFJvRTJLNTJ5UlBmNzhnUzlKeUcwSUVnY1BUTEcxZW5Kb1JLMjFPNTlGUUtzUTAxZVNwVnYwYy1ObVBPcF84Nm1kOVhzZVRfSlhtQWRuOGVy?oc=5"
+  },
   {
    "id": "news-bcb8d0d1dc5032c4",
    "kind": "news",
