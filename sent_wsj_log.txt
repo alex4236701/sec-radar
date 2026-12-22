@@ -1,12 +1,3 @@
-2026-12-15T22:45:33+00:00|||JUNK|||293aceb5818dfb73f2959ffb9dd06e99|||||||||Opinion | A French Connection That Changed My Life|||
-2026-12-15T22:45:33+00:00|||JUNK|||3670395536c516c1f6ded0509b128359|||||||||Opinion | Trump Bows to Russia—Again|||
-2026-12-15T22:45:33+00:00|||JUNK|||9d190ae8ce3d88f354b0e37c2a88c52c|||||||||Opinion | Time to Grab Putin's Assets|||
-2026-12-15T22:45:33+00:00|||JUNK|||df95fa6c75dc3d324e6331e70891423d|||||||||Opinion | Whatever Happened to Dating?|||
-2026-12-15T22:45:33+00:00|||PASS|||ef94eef044943d25cf28fa0c314e4871|||3||||||How a Tearful Chinese SUV Review Became a Symbol of Europe's Auto Industry Crisis|||中國理想汽車試駕影片爆紅，成歐洲車業危機象徵
-2026-12-15T22:45:33+00:00|||PASS|||b0f5d3f9747cbdbf7d52214e3798f825|||1-2||||||The WSJ Dollar Index Rises 0.03% to 100.33|||
-2026-12-15T22:45:33+00:00|||PASS|||0cf95ba2aa1af614d28a34339718b94c|||1-2||||||Venezuelans Sense a Democratic Opening With Political Prisoner Amnesty|||
-2026-12-15T22:45:33+00:00|||SENT|||5bf4cbeb3d449156535da76f058632a3|||4|||TSLA|||Tesla's Future Hangs on Self-Driving. Europe Is About to Test That Bet.|||特斯拉的未來押注自駕技術，歐洲即將檢驗這項賭注
-2026-12-15T22:45:33+00:00|||SENT|||e63f2145d9a9a2f4b50b6e57c3f58edc|||4||||||Dow Turns Red for 2026 as Fed Fears Drag Stocks|||聯準會緊縮疑慮拖累股市，道瓊今年轉為下跌
 2026-12-15T23:45:33+00:00|||JUNK|||08baa83ca0601e8c1c308376a713a800|||||||||Opinion | Anthropic's End of the Beginning|||
 2026-12-15T23:45:33+00:00|||PASS|||1ad234749ec698c37ccbe3eae6d787ea|||3||||||Trump Defends Putin Relationship as G-20 Summit Ends|||G20 峰會落幕，川普為與普丁的關係辯護
 2026-12-16T00:45:38+00:00|||JUNK|||9fefd8c8cefc8901d65266ddff4e27af|||||||||Gold Falls as Data Firms Fed Rate-Hike Case|||
@@ -780,3 +771,4 @@
 2026-12-22T22:26:10+00:00|||PASS|||7b79f1651a51d79080d89d9fcd9754d0|||1-2||||||Dow Drifts Into Red Amid Inflation Fears While Oracle Stock Jumps | Markets P.M. for Dec. 15|||
 2026-12-22T22:26:10+00:00|||PASS|||2a02395a71d17e6e307629d9832b6949|||1-2||||||Exclusive | Trump Says He Plans to Use Red Cross Headquarters for White House Office Space|||
 2026-12-22T22:26:10+00:00|||PASS|||8497de32f97f8ae8ccc984046e2bf8b7|||3||||||Wall Street's Greatest Fear for 2027? AI-Powered Cyberattacks|||華爾街對2027年最大的恐懼：AI驅動的網路攻擊
+2026-12-22T22:45:31+00:00|||SENT|||705d4c926e2a0dc56cc3e881229877e7|||4||||||Exclusive | Trump Expresses Reservations About Bill Restricting Chip Exports|||獨家：川普對限制晶片出口的法案表達保留態度
