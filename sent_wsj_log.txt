@@ -1,8 +1,3 @@
-2026-12-15T17:45:34+00:00|||JUNK|||46eabd235a42982eabdc8847ae550fd7|||||||||Opinion | A New Prime Minister Gives Israel a Chance to Reset|||
-2026-12-15T17:45:34+00:00|||PASS|||b84dafc21903fcda369d3cf7ff750f51|||3||||||The Wild Bets Feeding the Stock-Market Frenzy | The Intelligent Investor for Dec. 15|||推升股市狂熱的瘋狂押注｜聰明投資人 12 月 15 日
-2026-12-15T17:45:34+00:00|||PASS|||759c4b0839a8d125f1905d757fda1195|||3||||||BOJ Looks Unlikely to Intervene to Support Yen|||日本央行恐不會出手干預支撐日圓
-2026-12-15T17:45:34+00:00|||PASS|||2808c53715bb0f6e03e5c2bedc9e0efc|||1-2||||||Top Trump Officials Schmoozing With Lavrov Is the G-20's Viral Moment|||
-2026-12-15T17:45:34+00:00|||SENT|||2e1b56631634a2288061804ee36901e9|||4||||||BP Charts Path Toward Resumption of Share Buybacks|||BP 規劃恢復股票回購，槓桿降至目標後每年至少回購 20 億美元
 2026-12-15T18:45:37+00:00|||JUNK|||9b198ff5adcaa41d664e123bc92f626b|||||||||U.S. Stocks Fall Despite Oracle Rally|||
 2026-12-15T18:45:37+00:00|||JUNK|||50c40809e5e1a80c6c31266802e0e4ec|||||||||Opinion | The West's WTO Trade Gamble With China|||
 2026-12-15T18:45:37+00:00|||JUNK|||508de86c4099633b5dda0fa852879e92|||||||||Opinion | The Remedy to Venezuela's Empty Oil Fortune|||
@@ -766,3 +761,9 @@
 2026-12-22T16:45:52+00:00|||PASS|||633c483b9d2841d5355abb3174350ec2|||3||||||Market Volatility Crashes U.S. Consumer Confidence Recovery|||市場震盪重挫美國消費者信心復甦，指數降至92.2
 2026-12-22T17:13:58+00:00|||PASS|||65c9450206db6a17c6433b2e7d92b12b|||1-2|||MSFT|||Microsoft Says Xbox Outage Taking Longer Than Expected to Resolve|||
 2026-12-22T17:13:58+00:00|||PASS|||5836d314c9002d3e0110f121020ed336|||1-2||||||AI's Year of Uncertain Funding|||
+2026-12-22T17:45:36+00:00|||JUNK|||04179a3f60496e2958137a05899dfeae|||||||||Stock Market Today: Nvidia Downgrade, Chip Restrictions Send Tech Stocks Lower|||
+2026-12-22T17:45:36+00:00|||JUNK|||cdbc1efbd631b9225f2604d5292f0979|||||||||Opinion | Time for Trump to Oust Cuba's Miguel Díaz-Canel|||
+2026-12-22T17:45:36+00:00|||JUNK|||d330cf1438dbaf4379321d6e2f7de574|||||||||Opinion | How Trump Fed the Nvidia Scandal|||
+2026-12-22T17:45:36+00:00|||PASS|||7fa7181c69efe1d85028b0a782ff8d5d|||1-2||||||Stephanie Courtney's Mom Inspired Her Zany 'Flo' Character for Progressive|||
+2026-12-22T17:45:36+00:00|||PASS|||0dc0e88addbe9776e5196fd350b46886|||1-2||||||Trump Says His Library Foundation Will Buy Red Cross Headquarters|||
+2026-12-22T17:45:36+00:00|||PASS|||589589364c92309aa7d80927f4d488e5|||1-2||||||How JetBlue's $3.6 Billion Bet on Spirit Airlines Backfired|||
