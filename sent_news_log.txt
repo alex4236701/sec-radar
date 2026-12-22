@@ -1413,3 +1413,7 @@
 2026-12-22T16:34:51+00:00|||PASS|||925a908e18f35d452cdcc3a2f4bd660f|||VST|||Texas approves Amazon-Vistra nuclear co-location deal
 2026-12-22T16:35:37+00:00|||PASS|||d86bb6796086fda43595f364c6a21f04|||COST|||The tariff payback: Costco plans to selectively lower prices (COST)
 2026-12-22T16:35:39+00:00|||PASS|||a3acc4c1fc2aa82c7d95e75011ac0240|||COST|||Costco uses tariff refunds to lower prices on ground beef, toilet paper
+2026-12-22T17:05:16+00:00|||PASS|||9ecfce8582525d5dbe744bbda5d20d1d|||MSFT|||Microsoft Says Xbox Outage Taking Longer Than Expected to Resolve
+2026-12-22T17:08:21+00:00|||PASS|||32f138dfeccce04e6365dd6678d5fd24|||COIN|||Bullish raised to Buy equivalent at KBW, Coinbase cut to Hold equivalent (BLSH)
+2026-12-22T17:08:50+00:00|||PASS|||b0a59113d74e589ad8626a75b4c41845|||COST|||Costco Tariff Refunds Pass on Lower Prices to Customers - Costco Wholesale (NASDAQ:COST)
+2026-12-22T17:08:53+00:00|||PASS|||230c651c07b265875cf066e4b8eee8f1|||COST|||Costco price cuts coming for these items after $489M tariff refund - The Register-Guard
