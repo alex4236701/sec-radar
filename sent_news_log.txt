@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-22|||2026-10-21T13:41:10+00:00
-2026-12-08T17:30:49+00:00|||PASS|||04a3d52504be92a019847a2530617f16|||GOOGL|||Waymo Vehicle Involved in Hit-and-Run on California Highway Amid Driverless Freeway Ban
-2026-12-08T17:31:10+00:00|||PASS|||a64e871b333e8a0ca42d22299b798792|||VSH|||Vishay Intertechnology Axial and Radial Leaded MLCCs Simplify Assembly and Reduce the Risk of Cracking
-2026-12-08T17:31:14+00:00|||PASS|||c1bc315715ea611d08a5d930d7129362|||AVGO|||Broadcom's Stock May Surge Following Quarterly Results This Week (NASDAQ:AVGO)
-2026-12-08T17:31:40+00:00|||PASS|||16fd9875ff943200634302f63c2de8b8|||MSFT|||Neocloud Projects “Have Slipped.” Microsoft Has a $17.4 Billion Nebius Contract Riding on Them
-2026-12-08T17:33:34+00:00|||PASS|||6e098417cdaa34ea7299f27673fb837a|||NBIS|||Neocloud Projects “Have Slipped.” Microsoft Has a $17.4 Billion Nebius Contract Riding on Them
-2026-12-08T17:34:56+00:00|||SENT|||f2c61d320dcbc0c16344f03552ddc226|||NEE|||NextEra, Dominion to end South Carolina nuclear plant surcharge early in merger agreement|||NextEra、Dominion 在合併協議中同意提前終止南卡羅來納州核電廠附加費
 2026-12-08T18:31:10+00:00|||PASS|||fc5f96cfb0d680ce6e30cdc5191f2823|||CIEN|||Ciena (CIEN) Upgraded to Buy: Here's Why
 2026-12-08T18:31:34+00:00|||PASS|||e0789eba92ee4a72186763405a8821fe|||ECL|||Ecolab Inc. stock underperforms Monday when compared to competitors
 2026-12-08T18:31:47+00:00|||PASS|||79a62dc0292985606732eafbe826f022|||HON|||Honeywell adds OneWeb satellite service in bid for U.S. military aviation market
@@ -1417,3 +1411,6 @@
 2026-12-22T17:08:21+00:00|||PASS|||32f138dfeccce04e6365dd6678d5fd24|||COIN|||Bullish raised to Buy equivalent at KBW, Coinbase cut to Hold equivalent (BLSH)
 2026-12-22T17:08:50+00:00|||PASS|||b0a59113d74e589ad8626a75b4c41845|||COST|||Costco Tariff Refunds Pass on Lower Prices to Customers - Costco Wholesale (NASDAQ:COST)
 2026-12-22T17:08:53+00:00|||PASS|||230c651c07b265875cf066e4b8eee8f1|||COST|||Costco price cuts coming for these items after $489M tariff refund - The Register-Guard
+2026-12-22T17:30:50+00:00|||PASS|||987f970e50d9735351a2441740c6fc51|||MU|||US Stock Market Today: Nasdaq falls as AMD, Nvidia, Micron slide on China export curbs
+2026-12-22T17:32:15+00:00|||PASS|||1634a1e4b003808555f0cc461179f46d|||NVDA|||Nvidia's China Troubles Could Hand Intel A $22 Billion Opportunity. Trump Could Still Stand In Its Way.
+2026-12-22T17:35:24+00:00|||PASS|||e1565d8c543cbecc4fd51e1960a4e1a1|||COST|||Costco Tariff Refunds Pass on Lower Prices to Customers: Shoppers Save on Coffee, Beef, Christmas Trees and More
