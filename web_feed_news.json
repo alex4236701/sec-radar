@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T16:32:33+08:00",
+ "updated_at": "2026-12-22T17:32:04+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-9ee9408eee9477ff",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-22 16:52",
+   "ts": "2026-12-22T17:32:04+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "獨家：WhatsApp 因封鎖競爭對手的 AI agents，在印度面臨反壟斷審查",
+   "title_en": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "summary": "• **【核心要點】**：路透獨家報導，Meta 旗下 WhatsApp 因為封鎖競爭對手的 AI agents，在印度被反壟斷審查盯上。\n• **【財務影響】**：標題未提及罰款金額或條款；若審查升級，可能迫使 WhatsApp 開放對手 AI 接入，影響自家 AI 布局。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5"
+  },
   {
    "id": "news-51c22a9ab9066993",
    "kind": "news",

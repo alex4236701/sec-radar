@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2026-12-22|||2026-10-21T13:41:10+00:00
-2026-12-08T09:31:42+00:00|||PASS|||f49a9d7fbe3706ffb1396cd2464429cb|||TSLA|||Cathie Wood continues buying SpaceX despite Tesla merger collapse (SPCX:NASDAQ)
-2026-12-08T09:31:57+00:00|||SENT|||3c46dc82d020a0d4558ce12e8b2179b2|||NVDA|||Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit|||Nvidia 10-Q 延遲：據報部分董事會成員在週三截止日前要求更多時間，投資人訴訟持續
-2026-12-08T09:32:43+00:00|||PASS|||515f9f638c17f4dbd1dd029aa7bdabb2|||CSCO|||Cisco reports fiscal Q4 earnings today: Buy, hold, or wait for a pullback?
-2026-12-08T09:34:28+00:00|||PASS|||3028822bcbd0f8d3faaac2ef5cc730c9|||LLY|||Eli Lilly Uses $100 Billion GLP-1 Windfall to Chase New Cures (2)
 2026-12-08T10:30:46+00:00|||PASS|||61f66d447d6b087c3f70de8c7037cc9a|||MU|||Micron Should Buy Back Entire Company, Investor Says — Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring
 2026-12-08T10:31:58+00:00|||PASS|||8934b4455379216881c36cd7e471a18a|||INTC|||Colorful Teases Its Next-Gen Z990 Motherboards in iGame Vulcan, Ultra & Battle-AX Flavors – Built for Intel Core Ultra 4 with Enhanced Power & Cooling
 2026-12-08T10:32:58+00:00|||PASS|||94a2c31accb54859bfad6904a75692e4|||CRWV|||CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%
@@ -1421,3 +1417,7 @@
 2026-12-22T08:30:56+00:00|||PASS|||64736b9cc03d14b30dd28e48b8dbf22e|||MU|||Does Micron’s Massive Share Repurchase Plan Make the Stock a Buy? Here’s What Warren Buffett Might Have Said.
 2026-12-22T08:32:33+00:00|||SENT|||50052fd5adaf3cebcc3f931fe6ae99f9|||ASML|||ASML shares fall around 3% after House passes bill tightening AI export controls|||眾議院通過收緊AI出口管制法案後，ASML股價下跌約3%
 2026-12-22T08:35:12+00:00|||PASS|||260e8d678d9dc1bc55a6939cc4f6a86e|||ABBV|||VKTX Stock Faces Worst Year Since COVID Hit — AbbVie Deal Could Delay Buyout Hopes Until 2027, Says Analyst
+2026-12-22T09:32:04+00:00|||SENT|||c46479daccab75581a81c8c962e09ac3|||META|||EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents|||獨家：WhatsApp 因封鎖競爭對手的 AI agents，在印度面臨反壟斷審查
+2026-12-22T09:32:59+00:00|||PASS|||3bbed86b3422d986386c1a070860a356|||IFNNY|||Infineon Launches Fifth-Generation 100V GaN Transistors
+2026-12-22T09:33:13+00:00|||PASS|||11efc489e3f79ece82e5325f99633b6f|||PLTR|||Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits?
+2026-12-22T09:33:23+00:00|||PASS|||76e2aadd25f823bdc226a830f66eb990|||CRWD|||Hack attack: Cyber incidents go nearly vertical (CRWD)
