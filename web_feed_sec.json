@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1535527/000095010326019614/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CRWD",
+   "tier": "digest",
+   "time": "2026-12-21 09:58",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Michael Sentonas（高階主管），48,860 股（佔總股數 0.005%），約 $12.17M",
+   "ts": "2026-12-22T09:58:38+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326019614/xsl144X01/primary_doc.xml"
+  },
+  {
    "direction": "利多",
    "id": "sec-0001213900-26-130777",
    "kind": "sec",
@@ -5717,5 +5732,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-22T08:06:05+08:00"
+ "updated_at": "2026-12-22T09:58:38+08:00"
 }

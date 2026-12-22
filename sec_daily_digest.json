@@ -22,5 +22,13 @@
   "text": "Form 144 內部人預告賣股：Denis O'Leary（董事），27,334 股（佔總股數 0.003%），約 $6.59M",
   "ticker": "CRWD",
   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000196858226001293/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-21",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Michael Sentonas（高階主管），48,860 股（佔總股數 0.005%），約 $12.17M",
+  "ticker": "CRWD",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326019614/xsl144X01/primary_doc.xml"
  }
 ]
