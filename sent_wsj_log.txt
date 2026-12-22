@@ -1,15 +1,3 @@
-2026-12-15T11:45:40+00:00|||JUNK|||67bf6ae8055e973eb7ad6e57aa68f45a|||||||||Global Bond Yields Fall as Investors Await Europe's Central-Bank Meetings|||
-2026-12-15T11:45:40+00:00|||JUNK|||6678312966659d089a783c924693c220|||||||||Opinion | An Israeli Ambassador Will Return to Ireland|||
-2026-12-15T11:45:40+00:00|||PASS|||fb47744d99ab0420ce0cd452961e8e66|||1-2||||||Two Planes Collide on Taxiway at JFK Airport|||
-2026-12-15T11:45:40+00:00|||PASS|||7705c8caed52e239a54caf19552f1450|||3||||||Corporate power was everywhere at the G-20 summit in Miami. Read more in today's WSJ Economics newsletter:|||邁阿密G-20峰會企業影響力無所不在，關稅或趨穩
-2026-12-15T11:45:40+00:00|||PASS|||62c11705c0bc6aff04c94d37832c727e|||3||||||At G-20, It's Business Over Diplomacy|||G-20峰會上商業利益凌駕外交
-2026-12-15T11:45:40+00:00|||PASS|||46d75db20af0e550fabb223daba843ef|||1-2||||||Books Became His Mentors. As CEO, He Still Turns to One Author.|||
-2026-12-15T11:45:40+00:00|||PASS|||4021722e28c3994f18c612e1f7886431|||3||||||Eurozone Industrial Production Rises on Jump in Irish Output|||歐元區工業生產受愛爾蘭產出大增帶動上升
-2026-12-15T11:45:40+00:00|||PASS|||3f34f3592e83a90cd79cd7ba3c3da0ca|||1-2||||||More Americans Are Raiding 401(k) Piggy Banks|||
-2026-12-15T11:45:40+00:00|||PASS|||7e83be006245fbabf6c9724b892c56a2|||3||||||Stock Volatility Forces a Rethink on Retirement Portfolios|||股市波動迫使退休投資組合重新檢討
-2026-12-15T11:45:40+00:00|||PASS|||7195320628a61ec01fb5511ab79d29ff|||1-2||||||Eurozone Industrial Production Gains on Irish, French Output|||
-2026-12-15T11:45:40+00:00|||SENT|||b3495903a2b1786c09e77b95b806c7d3|||4|||ORCL|||Oracle Sits on an AI Knife-Edge|||甲骨文的AI布局走在鋼索上
-2026-12-15T11:45:40+00:00|||SENT|||3cad85b8fd3c0918d7211fd4a7088cde|||4||||||The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz|||荷莫茲海峽油輪遇襲，船上驚魂12小時
 2026-12-15T12:45:39+00:00|||PASS|||9300d74544985d7da0081140b48e7718|||3||||||AT&T Anticipates Customer Growth in Fourth Quarter|||AT&T 預期第四季客戶數成長
 2026-12-15T12:45:39+00:00|||DUP|||1d69d770e664c7b613e3b3d097298352|||3|||TSLA|||European Union Votes to Approve Tesla's Assisted-Driving Software|||歐盟投票通過特斯拉輔助駕駛軟體
 2026-12-15T12:45:39+00:00|||PASS|||848607b3601a1153943c8274f227c857|||1-2||||||Here at Trump's G-20, Tension Is Everywhere|||
@@ -774,3 +762,13 @@
 2026-12-22T10:45:33+00:00|||PASS|||3fc5cff50ce990247509cdef570b678e|||1-2||||||P&G Is Watching Store Shelves to Keep Products in Stock|||
 2026-12-22T10:45:33+00:00|||PASS|||59a1d819372445f4ba063205a959accd|||1-2||||||The Cola Wars Are Crushing a Cult Soda. Its Fans Aren't Going Down Without a Fight.|||
 2026-12-22T10:45:33+00:00|||SENT|||84ce2287057335c4761c79f13109ac4b|||4||||||Germany's SAP Sets Sights on $2.3 Billion AI Business-Planning Startup|||德國 SAP 洽購 AI 企業規劃新創 Pigment，規模上看 23 億美元
+2026-12-22T11:45:44+00:00|||JUNK|||6543b33cd37f841462b54d43dba5d1e3|||||||||Stock Market Today: Chip Restrictions Send Tech Stocks Lower|||
+2026-12-22T11:45:44+00:00|||JUNK|||89c2462f7733b8beaa12817ced46a42b|||||||||Health Care Roundup: Market Talk|||
+2026-12-22T11:45:44+00:00|||DUP|||f14975759ca68993230e41fe22bf861a|||4||||||Congress Cracks Down on U.S. AI Chips to China: What You Need to Know|||美國國會加強管制 AI 晶片輸中：重點整理
+2026-12-22T11:45:44+00:00|||PASS|||abe92e4f4478b3be5d2e6c604f2783d6|||1-2||||||America's Adversaries Are Building an Economy Beyond U.S. Reach|||
+2026-12-22T11:45:44+00:00|||PASS|||a82d87758943e63e9bed8330ed2dd8ef|||1-2||||||An End to Housing as an Economic Engine|||
+2026-12-22T11:45:44+00:00|||PASS|||abe791e65cd2ef3034bd70981a14c9a9|||1-2||||||The Near-Term Threat That's Moved From Plausible to Probable|||
+2026-12-22T11:45:44+00:00|||PASS|||3ca2df3bfccddd0fcde5924ddfc3fc06|||1-2||||||Dollar Looks Overvalued Against Euro and Sterling|||
+2026-12-22T11:45:44+00:00|||PASS|||2b438a218cf819f7828e956f04f0e1f7|||3||||||Credit Markets Lack of Enthusiasm Worries Stock Investors|||信用市場反應冷淡，令股市投資人憂心
+2026-12-22T11:45:44+00:00|||PASS|||168e56d9fab9fdb3ef6a1bd453bde927|||3||||||Analysts Expect a 2027 Oil Glut. Not So Fast.|||分析師預期 2027 年石油供過於求，但恐言之過早
+2026-12-22T11:45:44+00:00|||SENT|||e625dc357638197620982b7436be78b1|||4|||ORCL|||Oracle Says It's Fully Funded. It Needs OpenAI to Do the Same.|||甲骨文稱資料中心資金已到位，但回收仍得靠 OpenAI 籌到錢
