@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "direction": "利多",
+   "id": "sec-0001213900-26-130777",
+   "kind": "sec",
+   "source_name": "SEC 6-K",
+   "summary": "• **【核心要點】**：SEALSQ 發布股東信，給出 2027 年營收指引 4,500 萬至 5,500 萬美元，2026 年則預期至少 2,850 萬美元。\n\n• **【財務影響】**：2027 年中值約年增 75%，且不含併購；現金估約 5.8 億美元。1.5 億美元融資條件未見於節錄，稀釋幅度待查。",
+   "tag": "6-K (外國發行人重大備案)",
+   "ticker": "LAES",
+   "tier": "alert",
+   "time": "2026-12-18 08:06",
+   "title_en": "",
+   "title_zh": "【外國公司重大公告 6-K】",
+   "ts": "2026-12-22T08:06:04+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130777/ea0316006-6k_sealsq.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1535527/000196858226001293/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CRWD",
+   "tier": "digest",
+   "time": "2026-12-18 08:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Denis O'Leary（董事），27,334 股（佔總股數 0.003%），約 $6.59M",
+   "ts": "2026-12-22T08:05:48+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000196858226001293/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1535527/000195917326008951/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CRWD",
+   "tier": "digest",
+   "time": "2026-12-21 08:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Podbere Burt W.（高階主管），33,742 股（佔總股數 0.003%），約 $8.66M",
+   "ts": "2026-12-22T08:05:48+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000195917326008951/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1535527/000196858226001298/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CRWD",
+   "tier": "digest",
+   "time": "2026-12-21 08:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：George Kurtz（President, CEO、董事），74,740 股（佔總股數 0.007%），約 $19.07M",
+   "ts": "2026-12-22T08:05:47+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000196858226001298/xsl144X01/primary_doc.xml"
+  },
+  {
    "direction": "留意",
    "id": "sec-0001193125-26-505592",
    "kind": "sec",
@@ -5657,5 +5717,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-22T07:05:59+08:00"
+ "updated_at": "2026-12-22T08:06:05+08:00"
 }

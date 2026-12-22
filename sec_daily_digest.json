@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "date": "2026-12-21",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：George Kurtz（President, CEO、董事），74,740 股（佔總股數 0.007%），約 $19.07M",
+  "ticker": "CRWD",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/000196858226001298/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-21",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Podbere Burt W.（高階主管），33,742 股（佔總股數 0.003%），約 $8.66M",
+  "ticker": "CRWD",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/000195917326008951/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-18",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Denis O'Leary（董事），27,334 股（佔總股數 0.003%），約 $6.59M",
+  "ticker": "CRWD",
+  "url": "https://www.sec.gov/Archives/edgar/data/1535527/000196858226001293/xsl144X01/primary_doc.xml"
+ }
+]
