@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-23T02:32:35+08:00",
+ "updated_at": "2026-12-23T03:30:10+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-7c471bdec81e490a",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ECL",
+   "time": "2026-12-22 20:40",
+   "ts": "2026-12-23T03:30:09+08:00",
+   "direction": "利多",
+   "tag": "財報/財測更新",
+   "title_zh": "Ecolab 目標在 2030 年前達到 $4 Billion 資料中心營收",
+   "title_en": "Ecolab Targets $4 Billion in Data Center Revenue by 2030",
+   "summary": "• **【核心要點】**：Ecolab 喊出中長期目標，要在 2030 年把資料中心相關營收做到 $4 Billion，顯示這塊是接下來的成長重點。\n• **【財務影響】**：以 Ecolab 年營收百億美元級的規模，$4 Billion 占比不小，達標可能明顯推升營收；標題未提及目前基期與獲利率。",
+   "source_name": "THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ybVpxZ1BuMG1xd0FyMzRJNVNhcGhjX05pV3Zwb25iN19sSGxzTjd6c2d3Y1dXZVNIWUlFaEtoNTVHX3gtc2ZGRGd6cFJPSTg1Znk0NUE3SEU1Z2xoSjVtMVVDRkR6emc?oc=5"
+  },
+  {
+   "id": "news-95af8c9b72dc50fd",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AVGO",
+   "time": "2026-12-23 02:38",
+   "ts": "2026-12-23T03:29:52+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "UVA 就 Wi-Fi 技術向 Broadcom、AT&T 提起專利訴訟",
+   "title_en": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
+   "summary": "• **【核心要點】**：UVA 針對 Wi-Fi 技術提起專利訴訟，Broadcom 與 AT&T 被列為被告，目前屬於起訴階段。\n• **【財務影響】**：標題未提及求償金額或是否聲請禁制令；若 Broadcom 敗訴或和解，可能須支付賠償或授權費，影響程度尚無法判斷。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVlqVDJ2Ull5V2FNM2MtaEhBc0VoRDhEOGJ4TjR5OWR3TTc3NTBkMWR5ZXZmWVI0TVpwdUdvUUpweFM5cVJSa1RHZXMtTVlCdjhzM2Z2M3pKN3RYSzhOOEVmWXVhYnEwTUdtMW5PTVJlWFRVRWhmTE4tUTUyVTRlN3lsM2xVSVJpNDJERzk3MHdqSUU5ZVBOVWpna0NXOHVTbFg4ZktFTWNfdkY3cGk1V1FMM2hfYjJwYU5XYjEzcjI?oc=5"
+  },
   {
    "id": "news-bde735ca932c6e18",
    "kind": "news",
