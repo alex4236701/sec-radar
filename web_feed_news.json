@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T14:33:57+08:00",
+ "updated_at": "2026-12-22T15:30:51+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-279151ea92b2859e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-22 00:01",
+   "ts": "2026-12-22T15:30:51+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Google 較便宜的 Gemini Helium 推升 Alphabet 股價，雲端積壓訂單達 $561 Billion",
+   "title_en": "Google's Cheaper Gemini Helium Lifts Alphabet Stock as Cloud Backlog Hits $561 Billion",
+   "summary": "• **【核心要點】**：標題指出 Google 有價格較低的 Gemini Helium，Alphabet 股價受帶動上漲，並提到雲端積壓訂單達 $561 Billion。\n• **【財務影響】**：較低價模型可能有助擴大雲端 AI 使用量，但也可能壓低單價；標題未提及定價與營收貢獻，積壓訂單數字的統計時點也未說明。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdkttSnBEQ0JpTnpNNWgyUlNmeFZEQlZCSjBzcWViNzNhYlBpaFEwSFBicVpyQTFlZ3ZVdzNnNG9wSEF4ejJqeFdVT0lLMXcwc2NiaWk2U2NiSVZDelo2MkJNR0RRdHBaN1puZ3RLR3FyRDR2SnNDZ0d5Ukl3eUVqUG1tN1l2M2FmaHR0ZG4ySUVuM296dUZNSWlqY3cxTmkw?oc=5"
+  },
   {
    "id": "news-1424b4fc5ddd926b",
    "kind": "news",
