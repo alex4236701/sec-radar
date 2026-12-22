@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-23T04:33:42+08:00",
+ "updated_at": "2026-12-23T05:32:06+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-cccdb41dab1e1c88",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "WOLF",
+   "time": "2026-12-23 05:05",
+   "ts": "2026-12-23T05:32:05+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Wolfspeed 對 Navitas 的專利侵權訴訟暫停，等待專利局重新審查",
+   "title_en": "Wolfspeed Patent Infringement Lawsuit Against Navitas Paused for Patent Office Reexaminations",
+   "summary": "• **【核心要點】**：Wolfspeed 控告 Navitas 專利侵權的官司先暫停了，要等專利局重新審查後再看後續發展。\n• **【財務影響】**：標題未提及金額或條款；訴訟暫停可能讓 Wolfspeed 延後主張權利，重審結果也可能影響相關專利的效力。",
+   "source_name": "GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZWVZR0RBTkowZDROT0JDZ0pQRm44OWhlV1hVQ2FxcWxwM2FtNkgzeVJvekJOcmVCZEFyNHBMbU9EbTl6Q05DLU9HNm5ycGpoWVZyS2ExWFBVbXEyZDI1c1MyOWlzWF92d1VJbkExdmVwYUlEQ1RyN19oNV9XYWNBcFhLcDFiVl8yNFh0M0d1d2E5TDJzMmM4cE1uZVB5UXdDaFJWOEZpRHdPTGNzaUJ2ZGczSXpfNWlySk5WVDU1VVpSek94NktOZ0FsTnlnWnVoRWlHZTVodVRQUGhMbWsyWGVkSDg0ZHN2Nlk1UmFYNVl1cXUyN1pSWg?oc=5"
+  },
+  {
+   "id": "news-82dcdb3b1249eeb6",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MU",
+   "time": "2026-12-23 03:03",
+   "ts": "2026-12-23T05:30:50+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Micron 下跌 3%，國會將「史上最強出口管制方案」送交 Trump",
+   "title_en": "Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time”",
+   "summary": "• **【核心要點】**：美國國會已把一套被稱為「史上最強」的出口管制方案送交 Trump，消息中 Micron 股價下跌 3%。\n• **【財務影響】**：標題未提及條款或對 Micron 的適用範圍；出口管制可能影響晶片銷售市場，實際營收衝擊仍待確認。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWG94cHhiMm5LR2FKUlFUbmFROHlPN1pJdVhadDNrTmF4SnFnb29OalRmVmcwSGhNN0RNNWFCZVJnUmluZXFhU2VRdGcwMmZHM3pUODZKRTFUY252MTJXX0JfVkt6ZVBfdzNnQXNfajhsbGliQlQxYTRFc0t2Q2VnYkZoRnBJcTJGb3p1Zi1VaW42MlNjWE43M0dR?oc=5"
+  },
   {
    "id": "news-2800dbffd7a8edfb",
    "kind": "news",

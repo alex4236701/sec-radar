@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-22|||2026-10-21T13:41:10+00:00
-2026-12-08T21:31:02+00:00|||PASS|||ec64937fd998c6f886109fb3c1bc8672|||AVGO|||Broadcom Could Swing By $159 Billion After Earnings
-2026-12-08T21:31:21+00:00|||SENT|||9919e364272e93b5f443c4c5fbfa36a4|||RRX|||Regal Rexnord climbs as activist Jana takes stake, endorses division sales|||Regal Rexnord 走高，激進投資人 Jana 入股並支持出售部門
-2026-12-08T21:31:24+00:00|||PASS|||9dbe8806acf3ff83e2d26f1bd635371a|||RRX|||Regal Rexnord’s Plan for Unit Sales Endorsed by Activist Jana
-2026-12-08T21:32:00+00:00|||PASS|||1a373bd09223ee8e69496ad56a0e6934|||TSLA|||Tesla & SpaceX Merger Collapses: Both Stocks Fall - What's Next?
-2026-12-08T21:33:18+00:00|||SENT|||239723873cff623f79fe4ee7c9191418|||ZETA|||Zeta Global completes Tealium acquisition, adds $170M revenue By Investing.com|||Zeta Global 完成收購 Tealium，新增 $170M 營收
-2026-12-08T21:33:51+00:00|||PASS|||2d0d5c62b021a6d25ef194fd50bddb92|||SPCX|||Jim Chanos Sizes SpaceX’s Funding Needs: “That’s $1T.” Its 2027 Capex Alone Could Reach $240 Billion
-2026-12-08T21:33:52+00:00|||PASS|||3a8cf72ae4601462db78aebf3510835f|||SPCX|||New York Times sues SpaceX to stop Grok from stealing news in real time
-2026-12-08T21:33:53+00:00|||PASS|||42314dabd98666c33edaea4af0e4fab0|||SPCX|||Tesla & SpaceX Merger Collapses: Both Stocks Fall - What's Next?
-2026-12-08T21:34:36+00:00|||PASS|||18b7ac314e42fa982444f46a793af285|||CRCL|||AI agent safety startup White Circle closes $60M investment
-2026-12-08T21:34:59+00:00|||PASS|||53949705d0fb7fff424684664088c1ff|||WM|||Canada's competition regulator probes waste management firm GFL's buyout of peer
 2026-12-08T22:31:09+00:00|||PASS|||016fea1ef9c9b6d325e9591bb70645f8|||RRX|||Jana builds stake in Regal Rexnord, sees room for shares to rise
 2026-12-08T22:31:20+00:00|||PASS|||b8768f0dad481de5b3213d505d31d46e|||TSLA|||The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.
 2026-12-08T22:31:23+00:00|||PASS|||38afaa2a5e96ffc42a5bc83d37a7924b|||TSLA|||Tesla Walked Away From a SpaceX Merger Over Valuation. Its $2.9 Billion SpaceX Stake Didn’t Go Anywhere
@@ -1413,3 +1403,12 @@
 2026-12-22T20:33:05+00:00|||PASS|||9eedcfadd925eff4caaa4194d045f423|||CSCO|||Cisco Systems: 4,180-plus employees | The 10 Biggest Tech Company Layoffs Of 2026
 2026-12-22T20:33:41+00:00|||SENT|||e4b6fd9327cfbacd2c2c705e52160041|||CRWD|||CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks|||CrowdStrike 以 $43.9B 全股票收購 Zscaler：交易估算、綜效與風險
 2026-12-22T20:35:26+00:00|||PASS|||a7514af2d0617c36c95a0c159fc0ee55|||COST|||Tariff discounts at Costco. What the warehouse retailer is doing
+2026-12-22T21:30:50+00:00|||SENT|||7ff1897e92fdc3f89ebb0dac0bf5a83c|||MU|||Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time”|||Micron 下跌 3%，國會將「史上最強出口管制方案」送交 Trump
+2026-12-22T21:32:05+00:00|||SENT|||7ade61f1f196fad8287337daf7a34402|||WOLF|||Wolfspeed Patent Infringement Lawsuit Against Navitas Paused for Patent Office Reexaminations|||Wolfspeed 對 Navitas 的專利侵權訴訟暫停，等待專利局重新審查
+2026-12-22T21:32:24+00:00|||PASS|||b78f60d76ce8abe92eceb7ba54158f06|||AMZN|||Jared Moskowitz reports Amazon stock sale of $100,001-$250,000
+2026-12-22T21:32:31+00:00|||PASS|||53d85e0909b9a777301a8d7f46d7e013|||NVDA|||S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade
+2026-12-22T21:32:32+00:00|||PASS|||4dbc4474b3f7a6b3e14eff5632effcea|||NVDA|||Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”
+2026-12-22T21:32:37+00:00|||PASS|||02dfe0a723e234450b38d4b12e7d6def|||QCOM|||Qualcomm: About 1,500 employees | The 10 Biggest Tech Company Layoffs Of 2026
+2026-12-22T21:32:41+00:00|||PASS|||7038cfa050b8a105191d5bd263e3de59|||INTC|||AI Chip Export Curbs Might Change The Case For Investing In Intel (INTC)
+2026-12-22T21:32:54+00:00|||PASS|||568ae7226d60bb25a26ed8f0d5ef3784|||ASML|||ASML China export curbs outlook: scenarios, odds, and key triggers
+2026-12-22T21:32:56+00:00|||PASS|||db2dbefd98bbbf8c75ee9e7f9db27244|||AMAT|||Applied Materials earnings options implied move
