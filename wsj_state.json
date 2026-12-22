@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-22",
- "pending": []
+ "pending": [
+  {
+   "fp": "f3bf3b6cea6766cce4cd2017a8955c9d",
+   "title": "Tesla Wins EU Approval for Assisted Driving Rollout",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2N5Q3JPamY4c3luS3hPNEdpRmdtamVINDNLb3ByREplMS1GNVczcGVjZlFFUXRmWHdCU0M4ZV9VVGtoN09Jbm1pNW1TT0s3amtuUzI1NzJVMjdRd1Faenl1X2dGR0VaYXV1d1VOOVB3RDVmY0c3M1FwSE44Z1JkTTRNYjRRVDFZM09xbDMwUWpNM3dOeTZHS2VMbVJOZ2hibXVTN2EyUEdnWjFa?oc=5",
+   "time": "2026-12-22T14:12:00+00:00",
+   "summary": "",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "TSLA"
+   ],
+   "ai": {
+    "id": 5,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利多",
+    "zh": "特斯拉輔助駕駛功能獲歐盟批准推出",
+    "why": "歐盟放行有助特斯拉擴大軟體收入，並提升在歐洲的產品競爭力。",
+    "impact": "受惠：TSLA；承壓：歐洲車廠競爭壓力增加",
+    "tickers": [
+     "TSLA"
+    ]
+   }
+  }
+ ]
 }

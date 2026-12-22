@@ -1,15 +1,3 @@
-2026-12-15T14:45:41+00:00|||JUNK|||9680dd0611a8c7363b526b6dddd9f14c|||||||||Stock Market Today: Oracle Earnings Give Nasdaq a Lift|||
-2026-12-15T14:45:41+00:00|||JUNK|||ce05f993da5a646bd1cce18b742e4919|||||||||U.S. Natural Gas Futures Edge Down in Early Trading|||
-2026-12-15T14:45:41+00:00|||JUNK|||d989d91f211ba21eb686e33cd1ed364a|||||||||Euro Could Fall Below $1.07 if Dollar Rises Further|||
-2026-12-15T14:45:41+00:00|||PASS|||5226d37a1bcd8cb14b65951fc6ed2ddb|||3||||||DoorDash Merger Attracts Scrutiny From Congressional Democrats|||DoorDash 併購案遭國會民主黨議員關切
-2026-12-15T14:45:41+00:00|||PASS|||443f8ef817460655f53fb9f3fcba23e2|||1-2||||||Canada Housing Starts Rise in November but Trend Remains Flat|||
-2026-12-15T14:45:41+00:00|||PASS|||ebdfbc7c6c0353caa3a2167487c3bb11|||3|||META|||Meta Fined Nearly $300 Million in France Over Online Ad Practices|||Meta 因線上廣告做法在法國被罰近 3 億美元
-2026-12-15T14:45:41+00:00|||PASS|||cb09349c2a93a7edc710bd6a34c4ac3e|||1-2||||||Buena Vista or Byoona Vista: Do You Say the Names of These U.S. Cities Correctly?|||
-2026-12-15T14:45:41+00:00|||PASS|||c5696f527793888c7433c688a76cae71|||1-2||||||Business Wire Seeks a New CEO as AI Reshapes Corporate PR|||
-2026-12-15T14:45:41+00:00|||PASS|||f0e85a5468203ba29adb89292b89339e|||3||||||OpenAI Makes Pivotal Bet on Voice Interface|||OpenAI 押注語音介面
-2026-12-15T14:45:41+00:00|||DUP|||82d080e05da4a74b82645b123af2faa1|||4||||||BP Charts Path to Resume Share Buybacks Under Revamped Strategy|||BP 新策略下規劃重啟股票回購
-2026-12-15T14:45:41+00:00|||PASS|||0ac5aff06c991864470ce9c90f85c297|||3||||||Oil Futures Back in the Red on Oversupply Concerns|||供給過剩疑慮再度壓低油價
-2026-12-15T14:45:41+00:00|||SENT|||23d0af2a772072888eeb9d1e00391aeb|||4||||||GM Names Mark Reuss as Vice Chair, Sterling Anderson as President|||通用汽車任命 Reuss 為副董事長、Anderson 為總裁
 2026-12-15T15:45:33+00:00|||JUNK|||4050771a621687668ea678b2667fb72b|||||||||Stock Market Today: Dow Slips; Oracle Shares Rally After Earnings|||
 2026-12-15T15:45:33+00:00|||JUNK|||c53b706727b018143bc6676fcb3b36ac|||||||||U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data|||
 2026-12-15T15:45:33+00:00|||DUP|||62ddb2ccb62e26aeac3f400c253ac20f|||3||||||GM Reshuffles Leadership as CEO Succession Comes Into Focus|||通用汽車調整高層，執行長接班人選浮上檯面
@@ -768,3 +756,11 @@
 2026-12-22T13:45:59+00:00|||PASS|||801dc8dedf65ca4e0225c066d1215112|||3||||||Bombardier Trims 2026 Delivery, Revenue Forecasts After Labor Delays|||龐巴迪因勞資干擾延誤，下修 2026 年交機量與營收預測
 2026-12-22T13:45:59+00:00|||PASS|||528618c3f67c500a15c9b80f3bf1ba1b|||1-2||||||Dollar Overbought, But Limited Appetite for Profit-Taking|||
 2026-12-22T13:45:59+00:00|||SENT|||83a0ffdb3675c78f4922cf7a9d350334|||4||||||Shell to Sell Stake in Silicon Ranch to Apollo for $1.46 Billion|||殼牌將以 14.6 億美元向 Apollo 出售 Silicon Ranch 持股
+2026-12-22T14:45:35+00:00|||PASS|||5196d99a5452cdc004e955e0f3f49d7c|||1-2||||||Nathan Fielder and the Rise of a New Kind of Sex Symbol|||
+2026-12-22T14:45:35+00:00|||PASS|||b85ac161858331f00d3ecb71508e5261|||1-2||||||A Market Downturn Could Change the Math for New Retirees|||
+2026-12-22T14:45:35+00:00|||PASS|||33ff71175ba091b660d3b72213e6e210|||1-2||||||Canada Factory Sales Seen Up in November|||
+2026-12-22T14:45:35+00:00|||PASS|||0ec5de02816875d05deb7003da9b0825|||1-2||||||Scout Motors CEO Says Marketers Must Ditch Stereotypes to Reach the Top|||
+2026-12-22T14:45:35+00:00|||PASS|||321d9ba4012c7ef7a06e0fac179add3b|||3||||||Access Industries to Buy Brian Roberts's Stake in Versant Media|||Access Industries 將收購 Brian Roberts 持有的 Versant Media 股份
+2026-12-22T14:45:35+00:00|||PASS|||92ee05cf0390e44e047dafc3a241c46c|||3||||||Dollar on Track for Best Year Since 2015|||美元指數今年漲約 8%，可望創 2015 年以來最佳年度表現
+2026-12-22T14:45:35+00:00|||PASS|||a24352faa79d15d0ebabece865f10c22|||1-2||||||U.S. Natural Gas Futures Recover Some Ground|||
+2026-12-22T14:45:35+00:00|||SENT|||32ee215c7faef82f6a8793f4d139dedb|||5||||||Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit|||波斯灣攻擊擴大，伊拉克與科威特境內目標遇襲
