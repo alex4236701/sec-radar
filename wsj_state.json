@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-22",
- "pending": []
+ "pending": [
+  {
+   "fp": "5ad5bfbb00edced82f03f2ee1ab83c26",
+   "title": "S&P Lowers Nvidia's Credit Rating",
+   "url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=pls_whats_news_us_business_f",
+   "time": "2026-12-22T17:47:00+00:00",
+   "summary": "The company pointed to investigations into internal controls at the chip maker.",
+   "section": "商業",
+   "exclusive": false,
+   "tracked": [
+    "NVDA"
+   ],
+   "ai": {
+    "id": 3,
+    "score": 4,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "標普調降輝達信用評等",
+    "why": "標普點名內控調查，調降一級，公司治理疑慮升高",
+    "impact": "承壓：NVDA、AI 與半導體類股",
+    "tickers": [
+     "NVDA"
+    ]
+   }
+  }
+ ]
 }
