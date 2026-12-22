@@ -71,6 +71,26 @@
     "official_name": "Coinbase Global",
     "strict": true
   },
+  "COST": {
+    "created": "2026-12-22",
+    "cs_names": [],
+    "names": [
+      "Costco",
+      "Costco Wholesale"
+    ],
+    "official_name": "COSTCO WHOLESALE",
+    "strict": true
+  },
+  "CRWD": {
+    "created": "2026-12-22",
+    "cs_names": [],
+    "names": [
+      "CrowdStrike",
+      "Crowdstrike Holdings"
+    ],
+    "official_name": "CrowdStrike",
+    "strict": false
+  },
   "CVS": {
     "created": "2026-11-18",
     "cs_names": [
@@ -145,6 +165,16 @@
     "official_name": "Evergy",
     "strict": false
   },
+  "FFIV": {
+    "created": "2026-12-22",
+    "cs_names": [],
+    "names": [
+      "F5",
+      "F5 Networks"
+    ],
+    "official_name": "F5, INC.",
+    "strict": false
+  },
   "FROG": {
     "created": "2026-11-09",
     "cs_names": [],
@@ -193,6 +223,28 @@
       "Intuitive"
     ],
     "official_name": "INTUITIVE SURGICAL",
+    "strict": false
+  },
+  "KTOS": {
+    "created": "2026-12-22",
+    "cs_names": [],
+    "names": [
+      "Kratos",
+      "Kratos Defense",
+      "Kratos Defense & Security Solutions",
+      "Kratos Defense and Security"
+    ],
+    "official_name": "KRATOS DEFENSE & SECURITY SOLUTIONS",
+    "strict": false
+  },
+  "LAES": {
+    "created": "2026-12-22",
+    "cs_names": [],
+    "names": [
+      "SEALSQ",
+      "SealSQ Corp"
+    ],
+    "official_name": "SEALSQ",
     "strict": false
   },
   "LLY": {
@@ -297,6 +349,15 @@
     "official_name": "RISKIFIED",
     "strict": false
   },
+  "SAIL": {
+    "created": "2026-12-22",
+    "cs_names": [],
+    "names": [
+      "SailPoint"
+    ],
+    "official_name": "SailPoint",
+    "strict": true
+  },
   "SHOP": {
     "created": "2026-12-10",
     "cs_names": [],
@@ -396,6 +457,16 @@
       "WM"
     ],
     "official_name": "WASTE MANAGEMENT",
+    "strict": false
+  },
+  "WMT": {
+    "created": "2026-12-22",
+    "cs_names": [],
+    "names": [
+      "Walmart",
+      "Wal-Mart"
+    ],
+    "official_name": "Walmart",
     "strict": false
   },
   "XEL": {

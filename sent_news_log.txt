@@ -1,11 +1,4 @@
 @@HEARTBEAT|||2026-12-22|||2026-10-21T13:41:10+00:00
-2026-12-08T00:31:15+00:00|||PASS|||49f179e3609b968c751832e839a3e316|||GEV|||GE Vernova Stock Rises 20.1% YTD: Right Time to Buy the Stock?
-2026-12-08T00:31:19+00:00|||PASS|||d174b8cd050716c918056cd5d67bab55|||ECL|||Ecolab Earns CDP A Rating for Water Security for Eighth Consecutive Year
-2026-12-08T00:32:04+00:00|||PASS|||25adfcbec99f4004b9fa3056955ef5f5|||TSLA|||Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse
-2026-12-08T00:32:11+00:00|||SENT|||6755a0d352200e05c82718b902800597|||NVDA|||Nvidia stock sinks on SEC filing delay, DOJ investigation, and more|||Nvidia 股價因 SEC 申報延遲、DOJ 調查等消息下跌
-2026-12-08T00:32:36+00:00|||PASS|||da84e86affe134e15f88a4d9a7390c88|||SNDK|||SanDisk Unveils Two Guardian Series Storage Products
-2026-12-08T00:33:52+00:00|||PASS|||902ae88464ad4501ae3e4f579b067639|||HPE|||Hewlett Packard Enterprise (HPE) Lifts Outlook On AI Push But Is The Valuation Already Priced In
-2026-12-08T00:36:00+00:00|||PASS|||69adbeae3400d909dcefb414d846fcea|||CVS|||Healthcare Dealmakers—CVS Health's breakup, Oura's $625M virtual care purchase and more
 2026-12-08T02:23:36+00:00|||PASS|||9f5e631cae73d66d3e7f9176f5505bf3|||TSLA|||A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour
 2026-12-08T02:23:40+00:00|||PASS|||20f74f0a98a2d086bcd409b019fc25b3|||AMD|||Cathie Wood Buys SpaceX After Tesla Merger Talks Collapse, Adds AMD And CoreWeave
 2026-12-08T02:24:39+00:00|||PASS|||1b10f26b238381334efb45c435cf947c|||ORCL|||Artificial Intelligence as a Service (AIaaS) Market Forecast to Grow from $19.93 Billion (2025) to $102.69 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, Oracle & 17 Other Key Players
@@ -1424,3 +1417,10 @@
 2026-12-21T23:33:43+00:00|||SENT|||cf9229fbecd07cb176c11cd83d91dbd6|||NET|||Cloudflare Just Landed an $8.6 Billion Deal With a Mystery AI Lab. What It Means If You Own NET Stock.|||Cloudflare 剛拿下與神秘 AI 實驗室的 $8.6 Billion 交易,這對 NET 股東代表什麼
 2026-12-21T23:34:06+00:00|||PASS|||ec4667ae79ac329e99c8cc15404f0d29|||SPCX|||SpaceX launches Starship in bid for first full spacecraft recovery
 2026-12-21T23:34:10+00:00|||PASS|||d9b100f21981923f30b1f777cc2bceaa|||SPCX|||Elon Musk and SpaceX Begin $20 Billion Stock Giveaway to Kids
+2026-12-22T00:32:35+00:00|||PASS|||79abb344bda2824a417292a7486c9646|||AMZN|||Jeff Bezos Calls AI a Bubble While Amazon Spends $77 Billion a Quarter. Should Shareholders Worry?
+2026-12-22T00:32:42+00:00|||PASS|||6f019316bd4d3fdc53ebdd1b18dc2402|||AMD|||AMD Gained $63 Billion on a Headline, But Its Plan For 2027 Is the Real Reason to Buy.
+2026-12-22T00:32:54+00:00|||PASS|||90c77e1896c57772dba351b88a95ac26|||SKHY|||Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US
+2026-12-22T00:35:41+00:00|||PASS|||cf8ae3e23a00054a17d223740553b0d2|||KTOS|||Cathie Wood Is Dumping Nvidia to Buy Kratos, a Drone Stock Down 75%. Why You Shouldn’t Just Copy Her Trade.
+2026-12-22T00:36:59+00:00|||PASS|||594615c145f38251a4fb1aea900a32cf|||COST|||Here is how Costco is passing on Trump’s tariff refunds to customers
+2026-12-22T00:37:00+00:00|||PASS|||3e8ca2894585046c1d649d6114faa35b|||COST|||Costco lowers prices on dozens of popular items after massive tariff refunds
+2026-12-22T00:37:01+00:00|||PASS|||749045afd28ebe63518887dca15f2efa|||COST|||Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?
