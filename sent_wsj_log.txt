@@ -1,9 +1,3 @@
-2026-12-15T19:45:34+00:00|||JUNK|||2abab875bd7e16f2cf3ba671fb4f5e8e|||||||||Investing - Latest News and Analysis on Markets Data, Stock Moves and Bond Markets|||
-2026-12-15T19:45:34+00:00|||JUNK|||efc46c60048c61d9b87c9a4d2d4ce553|||||||||Gold Futures Gain as Yields, U.S. Dollar Slip|||
-2026-12-15T19:45:34+00:00|||PASS|||84147e897ad5e6a039b626e498cc5aa7|||3||||||On Trump's Own Turf, Canada, Mexico and Brazil Seek to Reduce Reliance on U.S.|||在川普的地盤上，加拿大、墨西哥與巴西尋求降低對美國依賴
-2026-12-15T19:45:34+00:00|||PASS|||7a37b40d730e7ebe89b04a49203e72c4|||1-2||||||The New Math on 'Carried Interest' Revives Democrats' Push to Raise Taxes on It|||
-2026-12-15T19:45:34+00:00|||PASS|||b3a564445a53fb825a73b67515613513|||3||||||First-Ever Blood Test That Looks for Dozens of Cancers Gets U.S. Approval|||史上首款可檢測數十種癌症的血液檢測獲美國核准
-2026-12-15T19:45:34+00:00|||PASS|||98268cba5f9d25db625994a430624ee2|||1-2||||||The Biotech Company Bringing Magic Mushrooms to Big Pharma|||
 2026-12-15T20:45:36+00:00|||PASS|||b8715751bc680376b0892bf1a69a8f76|||1-2||||||Trump Holds Press Conference as G-20 Summit Wraps Up|||
 2026-12-15T21:45:32+00:00|||JUNK|||3b049ba81a74f1c203459f4a030b7484|||||||||U.S. Treasury Yields Decline Following Mixed Wholesale Price Data|||
 2026-12-15T21:45:32+00:00|||JUNK|||11d15dde0960e977a2841dd3362bf3ab|||||||||Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears|||
@@ -763,3 +757,9 @@
 2026-12-22T18:45:34+00:00|||PASS|||be8cc46c71951ca4083656657db667e4|||1-2|||NVDA|||Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower|||
 2026-12-22T18:45:34+00:00|||SENT|||5cc2b9a631d3b4dac12583ee133892cb|||5|||NVDA|||Nvidia CEO Jensen Huang Says He's '100% Back,' Commits to Prevent Chip Smuggling|||輝達執行長黃仁勳稱自己「百分百回歸」，承諾防堵晶片走私
 2026-12-22T18:45:34+00:00|||SENT|||ae41e0a293037c95a51be3fde79c3baf|||4||||||U.S. Friends and Foes Align in Opposing Chip-Export Laws|||中國、日本、荷蘭齊聲反對美國晶片出口管制法案
+2026-12-22T19:45:46+00:00|||JUNK|||5580e78124bb74026848a180044ef266|||||||||Gold Futures Extend Losses to Three Sessions|||
+2026-12-22T19:45:46+00:00|||PASS|||9d2cdce6186781f7131ae1e9377dd470|||1-2||||||Trump Says Red Cross Building to Become Part of the White House|||
+2026-12-22T19:45:46+00:00|||PASS|||1972c7bc8f7ead6fb44af84ac33d8c36|||1-2||||||Diego Maradona's Doctor Sentenced to 10 Years in Prison in Soccer Star's Death|||
+2026-12-22T19:45:46+00:00|||PASS|||8b7448c4425b6b0750389b65bf7465bd|||1-2|||MSFT|||Microsoft Resolves Xbox Outage, Citing Server Issue|||
+2026-12-22T19:45:46+00:00|||PASS|||b20dae7f2a206a44b7b3ce9c5a2ff6e3|||1-2||||||Hegseth Called to Testify on Iran War as Democrats Prepare to Take Senate Control|||
+2026-12-22T19:45:46+00:00|||SENT|||5ad5bfbb00edced82f03f2ee1ab83c26|||4|||NVDA|||S&P Lowers Nvidia's Credit Rating|||標普調降輝達信用評等
