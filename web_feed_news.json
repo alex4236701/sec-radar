@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-22T22:30:49+08:00",
+ "updated_at": "2026-12-23T02:32:35+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-bde735ca932c6e18",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AMD",
+   "time": "2026-12-23 01:49",
+   "ts": "2026-12-23T02:32:33+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "晶片出口法案以331-0通過眾議院，AMD重挫8%：「史上最全面的出口管制立法」",
+   "title_en": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History”",
+   "summary": "• **【核心要點】**：晶片出口管制法案在眾議院以331比0通過，被形容為史上最全面的出口管制立法，AMD股價重挫8%。\n• **【財務影響】**：若法案完成立法，可能限制AMD晶片出口、壓抑相關營收；標題未提及管制對象、條款或影響金額。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHFuSEJXalBUX3p3MC16TzBZT3JIWE84ZHZKQ2JWSHM2djcwNkxGa3FGZFFIcUxydjc0dUxpS1NSVXhKSUFKeW8zNkkyVWk0STQyTEVjdTBubFI5NEpMZEdxTDNKNEZqRzRqZ3NISWdvTUo4MmpwLVZfOXBjeW1oZDkyY2d1ZVN5aXA0SXIwc0NsQQ?oc=5"
+  },
+  {
+   "id": "news-3104f01156e1a027",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-23 02:29",
+   "ts": "2026-12-23T02:32:26+08:00",
+   "direction": "留意",
+   "tag": "高層異動",
+   "title_zh": "Nvidia 董事會規劃設立「Interim Chief Operating Team」，作為 CEO 接班計畫的一部分",
+   "title_en": "Nvidia Board Plans ‘Interim Chief Operating Team’ As Part of CEO Succession Plan",
+   "summary": "• **【核心要點】**：The Information 報導，Nvidia 董事會規劃設立臨時營運團隊，作為執行長接班計畫的一環。\n• **【財務影響】**：標題未提及人選、時程或條款，對營收獲利暫無法判斷；但接班安排可能讓市場重新評估經營延續性與估值。",
+   "source_name": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTGx4TmNLWVRmcHF5TjJ0bmhpT2tNOFRQbjV0NlBPWG9ScEJ5LTR4WlhIdDl5MkVkNWRNWFZHbTczU1Q4WnloeTdybEhEamN3ZzNOQzNPN2J5dGFKMGdfSnlhenpmM0M1enJiZ1VLaG84OG9MelBuT3pOR19SSlEzRVZVRHlWMjNWTFVzM0RMV09keEpYbzNDVWZOajdqdWsxNXkxT2NDVy1BQ3ZUMG5hMUNwMA?oc=5"
+  },
+  {
+   "id": "news-415e9037200213b9",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COHR",
+   "time": "2026-12-23 01:19",
+   "ts": "2026-12-23T02:31:44+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "COHR 股價重挫，晶片出口限制擾動 AI 基礎設施交易，LITE、AXTI、AAOI 也下跌",
+   "title_en": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall",
+   "summary": "• **【核心要點】**：報導指晶片出口限制讓 AI 基礎設施類股受驚，Coherent 股價重挫，LITE、AXTI、AAOI 也一起下跌。\n• **【財務影響】**：出口限制可能影響相關銷售，但標題未提及限制內容、金額，也沒說明 Coherent 哪些產品或營收受波及。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXRCSlFaSEdSenJRYVFaQ0hOYjFIejlOMnczRUxKVlMyRHNYOVl6emsyN05FZktoZVE1Q0ZPRkdScUZJczU0V1U0MDRaRTRKZnFzWVhxdEw5N0tkYUFIRFhtUjdlRkdDRFZ0bXNHUVpMVjhhNXByaHFBc3ByOFJSdkdfRVBnSHJRRFlaVmk4RkVnaDNwakZjaDNB?oc=5"
+  },
   {
    "id": "news-b8799fe5baabedd1",
    "kind": "news",
