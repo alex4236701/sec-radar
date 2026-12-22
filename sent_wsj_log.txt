@@ -1,12 +1,3 @@
-2026-12-15T21:45:32+00:00|||JUNK|||3b049ba81a74f1c203459f4a030b7484|||||||||U.S. Treasury Yields Decline Following Mixed Wholesale Price Data|||
-2026-12-15T21:45:32+00:00|||JUNK|||11d15dde0960e977a2841dd3362bf3ab|||||||||Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears|||
-2026-12-15T21:45:32+00:00|||JUNK|||de2d002018f46a340caa695f0a0201c0|||||||||U.S. Natural Gas Futures Extend Pullback|||
-2026-12-15T21:45:32+00:00|||JUNK|||f27cc88ce24e78664175169830ec26d3|||||||||Oil Futures Extend Decline on Oversupply Expectations|||
-2026-12-15T21:45:32+00:00|||PASS|||1310b48a56ab6f2e4504b42d32837569|||3||||||Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says|||加拿大央行總裁：燃料成本下降已降低通膨風險
-2026-12-15T21:45:32+00:00|||PASS|||91813e10f5edf3bcc2d2770a320601b8|||1-2||||||Exclusive | Trump Administration Extends ACA Enrollment Period|||
-2026-12-15T21:45:32+00:00|||PASS|||1d5f656d7b58048675dcbfb5305fc2dc|||1-2||||||Dow Drifts Into Red Amid Inflation Fears|||
-2026-12-15T21:45:32+00:00|||PASS|||7b79f1651a51d79080d89d9fcd9754d0|||1-2||||||Dow Drifts Into Red Amid Inflation Fears While Oracle Stock Jumps | Markets P.M. for Dec. 15|||
-2026-12-15T21:45:32+00:00|||PASS|||15f0483be7caacdabe9f4dca2787c150|||1-2||||||Exclusive | Trump Weighs Tapping Bill Pulte for U.N. Ambassador Role|||
 2026-12-15T22:45:33+00:00|||JUNK|||293aceb5818dfb73f2959ffb9dd06e99|||||||||Opinion | A French Connection That Changed My Life|||
 2026-12-15T22:45:33+00:00|||JUNK|||3670395536c516c1f6ded0509b128359|||||||||Opinion | Trump Bows to Russia—Again|||
 2026-12-15T22:45:33+00:00|||JUNK|||9d190ae8ce3d88f354b0e37c2a88c52c|||||||||Opinion | Time to Grab Putin's Assets|||
@@ -771,3 +762,15 @@
 2026-12-22T20:45:32+00:00|||PASS|||1777a91603add358eef8d442a51a9727|||1-2|||NVDA|||Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks|||
 2026-12-22T20:45:32+00:00|||PASS|||fb7e22d30013b721ff74fcc17d71bc89|||1-2||||||Trump Says Red Cross Headquarters Will Become Part of the White House|||
 2026-12-22T20:45:32+00:00|||PASS|||34a1d2d47ed64d6e57909b56669aa33a|||1-2||||||Traveling Within the U.S.? Your Baby May Need an Early Measles Shot|||
+2026-12-22T21:45:36+00:00|||JUNK|||7abff7e5e5d5b132b2d77ae9e4917a6c|||||||||Opinion | A Belated Gift From My Late Father|||
+2026-12-22T21:45:36+00:00|||JUNK|||dda904eed8a473b734b9e874dd834059|||||||||Opinion | Musk Sets an Example for the Buffetts|||
+2026-12-22T21:45:36+00:00|||JUNK|||b4c9bef2aed549c9112c7c7ba73f49aa|||||||||Opinion | A Secular Christmas, for the Rest of Us|||
+2026-12-22T21:45:36+00:00|||JUNK|||46d3c54d60167dbcf5e162e52fd718e1|||||||||Opinion | It's the Rare Earths, Stupid|||
+2026-12-22T21:45:36+00:00|||JUNK|||287d7964e6dac2c86eaccfefe58e5816|||||||||Opinion | China's Advantage in the AI Race|||
+2026-12-22T21:45:36+00:00|||PASS|||fed85389c0bb8a00a3863234fd23013a|||3|||META,MSFT|||Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada|||資料中心在美國受阻，開發商轉向加拿大
+2026-12-22T21:45:36+00:00|||PASS|||0b4cbbf06c8dd053dff15a5beda5f6f6|||1-2||||||The Home Sellers Who Decked the Halls a Little Too Hard|||
+2026-12-22T21:45:36+00:00|||PASS|||9a84eafdedcf2e0ae7550c5aacdbd556|||1-2||||||Oil Futures Extend Gains As Middle East Attacks Multiply|||
+2026-12-22T21:45:36+00:00|||PASS|||c739b483c82bda8fdd221e041e8eca08|||3||||||SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns|||SharkNinja LED 面罩因安全疑慮面臨 FDA 評估
+2026-12-22T21:45:36+00:00|||PASS|||e87084af322adf6bfbd759e49560eefd|||1-2||||||U.S. Stocks Fall as AI, War Worries Return|||
+2026-12-22T21:45:36+00:00|||PASS|||80b420722fd3aec3c951833de888d50a|||3||||||KB Home Sales Fall as Housing Market Worsens|||房市惡化，KB Home 第四季營收下滑 9%
+2026-12-22T21:45:36+00:00|||SENT|||eeb3fac722b80ca84aac25fa03bff958|||4||||||OpenAI Is Stumbling at Exactly the Wrong Time|||OpenAI 在最不該出錯的時刻陷入踉蹌
