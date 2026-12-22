@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T03:30:10+08:00",
+ "updated_at": "2026-12-23T03:35:19+08:00",
  "source": "news",
  "items": [
   {
@@ -8,14 +8,29 @@
    "tier": "alert",
    "ticker": "ECL",
    "time": "2026-12-22 20:40",
-   "ts": "2026-12-23T03:30:09+08:00",
+   "ts": "2026-12-23T03:35:18+08:00",
    "direction": "利多",
    "tag": "財報/財測更新",
-   "title_zh": "Ecolab 目標在 2030 年前達到 $4 Billion 資料中心營收",
+   "title_zh": "Ecolab 目標 2030 年資料中心營收達 $4 Billion",
    "title_en": "Ecolab Targets $4 Billion in Data Center Revenue by 2030",
-   "summary": "• **【核心要點】**：Ecolab 喊出中長期目標，要在 2030 年把資料中心相關營收做到 $4 Billion，顯示這塊是接下來的成長重點。\n• **【財務影響】**：以 Ecolab 年營收百億美元級的規模，$4 Billion 占比不小，達標可能明顯推升營收；標題未提及目前基期與獲利率。",
+   "summary": "• **【核心要點】**：Ecolab 設定長期目標，希望到 2030 年資料中心相關營收達到 $4 Billion，看來要把這塊做成重要成長來源。\n• **【財務影響】**：以公司年營收約160億美元來看，這個目標分量不小，若達成可能明顯推升營收；但這是目標而非訂單，標題未提及獲利率或投資金額。",
    "source_name": "THE ELEC, Korea Electronics Industry Media",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ybVpxZ1BuMG1xd0FyMzRJNVNhcGhjX05pV3Zwb25iN19sSGxzTjd6c2d3Y1dXZVNIWUlFaEtoNTVHX3gtc2ZGRGd6cFJPSTg1Znk0NUE3SEU1Z2xoSjVtMVVDRkR6emc?oc=5"
+  },
+  {
+   "id": "news-acb172ac3bed3088",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COHR",
+   "time": "2026-12-23 03:11",
+   "ts": "2026-12-23T03:35:04+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "眾議院全票通過晶片出口管制，Coherent 重挫 13%，Astera Labs 下跌 7%",
+   "title_en": "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs",
+   "summary": "• **【核心要點】**：美國眾議院全票通過晶片出口管制措施，消息傳出之際 Coherent 股價重挫 13%，監管風險升高。\n• **【財務影響】**：標題未提及管制條款或受影響營收；若完成後續立法程序，可能限制相關出口銷售，需留意參議院進度。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRW9MSWRLYXJsSFNmRGdTVDNmWGRTSkkyY0FGSUlNMVF4YzlsUjVuQnlETVJVRy1nODRKOTlEb2F6bUo2eWhndTdwbDhOWXlHbG93XzJTNW0tWnh0ZXowaXJVQzFyZkljT1B5VlAxbF9yX0xFaEdaX2prdmM0V3R1aTlCUEtmZFhVTDZkd3BYZDIwTGxjYlZJRktR?oc=5"
   },
   {
    "id": "news-95af8c9b72dc50fd",
@@ -23,12 +38,12 @@
    "tier": "alert",
    "ticker": "AVGO",
    "time": "2026-12-23 02:38",
-   "ts": "2026-12-23T03:29:52+08:00",
+   "ts": "2026-12-23T03:34:54+08:00",
    "direction": "利空",
    "tag": "重大利空警報",
-   "title_zh": "UVA 就 Wi-Fi 技術向 Broadcom、AT&T 提起專利訴訟",
+   "title_zh": "UVA 就 Wi-Fi 技術對 Broadcom、AT&T 提起專利訴訟",
    "title_en": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
-   "summary": "• **【核心要點】**：UVA 針對 Wi-Fi 技術提起專利訴訟，Broadcom 與 AT&T 被列為被告，目前屬於起訴階段。\n• **【財務影響】**：標題未提及求償金額或是否聲請禁制令；若 Broadcom 敗訴或和解，可能須支付賠償或授權費，影響程度尚無法判斷。",
+   "summary": "• **【核心要點】**：路透報導，UVA 針對 Wi-Fi 技術提起專利訴訟，把 Broadcom 和 AT&T 一起列為被告。\n• **【財務影響】**：標題未提及求償金額、涉案專利或是否聲請禁令；若 Broadcom 敗訴或和解，可能要支付賠償或授權費。",
    "source_name": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVlqVDJ2Ull5V2FNM2MtaEhBc0VoRDhEOGJ4TjR5OWR3TTc3NTBkMWR5ZXZmWVI0TVpwdUdvUUpweFM5cVJSa1RHZXMtTVlCdjhzM2Z2M3pKN3RYSzhOOEVmWXVhYnEwTUdtMW5PTVJlWFRVRWhmTE4tUTUyVTRlN3lsM2xVSVJpNDJERzk3MHdqSUU5ZVBOVWpna0NXOHVTbFg4ZktFTWNfdkY3cGk1V1FMM2hfYjJwYU5XYjEzcjI?oc=5"
   },
