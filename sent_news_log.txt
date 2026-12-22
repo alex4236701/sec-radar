@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-22|||2026-10-21T13:41:10+00:00
-2026-12-08T06:31:44+00:00|||PASS|||b91ee11944a9a737bc0ffaf635c2ea12|||TSLA|||TSLA Stock Turns Green Overnight: Tesla’s Price Tag Reportedly Stalled SpaceX Merger — ARK Sees Talks Resuming After Earnings
-2026-12-08T06:31:51+00:00|||SENT|||13e864b5d9194408ab2d2ed142c6fc17|||NVDA|||Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro|||Nvidia 律師表示，他記得最早的中國晶片轉運疑慮可能涉及 Supermicro
-2026-12-08T06:32:55+00:00|||PASS|||da6cd95da002f0394742825a5006210c|||CRWV|||CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion
-2026-12-08T06:32:57+00:00|||PASS|||8d5a8aebe26cfd2afb7cc24a8557c341|||NBIS|||CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion
-2026-12-08T06:33:03+00:00|||PASS|||a63e3d5d663a5ec623abb2422eb7bff1|||PLTR|||Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role
 2026-12-08T07:34:22+00:00|||SENT|||d70f7ca7b9f3638d17ef2e7e5f648821|||SPCX|||The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement|||紐約時報控告 SpaceX 的 A.I. 部門侵犯著作權
 2026-12-08T07:35:05+00:00|||PASS|||ea208d386ff07a73a88111a7a64e1a76|||CRCL|||Circle K celebrates European coffee award as it unveils an enhanced coffee experience across Europe
 2026-12-08T08:33:47+00:00|||PASS|||ba4bdc692d56d72b8ccd591887ae5d89|||SPCX|||Cathie Wood continues buying SpaceX despite Tesla merger collapse (SPCX:NASDAQ)
@@ -1421,3 +1416,7 @@
 2026-12-22T05:31:53+00:00|||PASS|||8454066a9f2d0395671ceb11a4f5f480|||AMD|||US Congress passes sweeping AI chip export curbs targeting China; what does it mean for Nvidia, AMD and ASML?
 2026-12-22T05:32:29+00:00|||PASS|||bae173ab1f4ae27087cbc0bee578ced6|||ASML|||US Congress passes sweeping AI chip export curbs targeting China; what does it mean for Nvidia, AMD and ASML?
 2026-12-22T05:33:27+00:00|||PASS|||966bc34bdc564113e850a1711af282e4|||PANW|||Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle
+2026-12-22T06:30:52+00:00|||PASS|||0f6471613d38f6755606536f0e80e634|||GOOGL|||Vietnam's Volvo distributor acquires Google search rival Coc Coc
+2026-12-22T06:31:50+00:00|||PASS|||733700ef25edf476aabcc593c34c2088|||NVDA|||What US chip export controls will mean for Nvidia and the world
+2026-12-22T06:32:56+00:00|||PASS|||24c9aee1df9b8680b893a3ba2c16a252|||ORCL|||Oracle's $70 Billion AI Spending Plan Faces a New Test
+2026-12-22T06:33:57+00:00|||SENT|||40efc48ae75f449c527f558209a01ec3|||VSAT|||Viasat's $2.6 Billion Satellite Deal Could Reshape Its Financial Future|||Viasat 的 $2.6 Billion 衛星交易可能重塑其財務前景

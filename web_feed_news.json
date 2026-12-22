@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T13:30:58+08:00",
+ "updated_at": "2026-12-22T14:33:57+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-1424b4fc5ddd926b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "VSAT",
+   "time": "2026-12-21 22:55",
+   "ts": "2026-12-22T14:33:57+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Viasat 的 $2.6 Billion 衛星交易可能重塑其財務前景",
+   "title_en": "Viasat's $2.6 Billion Satellite Deal Could Reshape Its Financial Future",
+   "summary": "• **【核心要點】**：Yahoo Finance 報導 Viasat 有一筆 $2.6 Billion 的衛星交易，但標題沒說交易對象、內容和簽訂時間。\n• **【財務影響】**：金額達 $2.6 Billion，可能牽動財務結構；但標題未提及條款，也看不出 Viasat 是收款還是付款方，影響仍待確認。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdjJxOEdZRG9DeHJ2TDhiWFdPc3g5NVQxZUtCQVlUUzJaWllCM0NlODRaV1hYRDh2SkNSMldaN0RneGdxRGRfRzNnNExfNkR4Nnp1bVRxX0ltaHQtcjdCRldFcllfS0hJdEg0QTFsWW4yclBDM1JIb05TUHNkeVgwWTFHREJyWFJrem1zdThfWGlzTjlGNTJIZWNB?oc=5"
+  },
   {
    "id": "news-7b932863326b0f87",
    "kind": "news",
