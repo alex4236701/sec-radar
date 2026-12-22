@@ -1421,3 +1421,4 @@
 2026-12-22T01:35:04+00:00|||SENT|||6b2a821f69927db75c4d4df34a32cacd|||NRG|||Does Customer Data Breach Change The Bull Case For NRG Energy (NRG)?|||客戶資料外洩是否改變 NRG Energy (NRG) 的看多理由？
 2026-12-22T01:35:20+00:00|||SENT|||ff3509e85775547d55c6877cb9405415|||GLXY|||Delaware judge orders Galaxy Digital to pay BitGo $100 million over the dead merger|||Delaware 法官命令 Galaxy Digital 就告吹的併購案向 BitGo 支付 $100 million
 2026-12-22T01:35:52+00:00|||PASS|||dd6af2b7bc17722d5e7dea997310bc40|||COST|||Costco says tariff refunds will fund price cuts on some items
+2026-12-22T02:49:39+00:00|||PASS|||7d5ffaf2d19a72b714c5103b712aa419|||COST|||Costco cutting prices after tariff refund
