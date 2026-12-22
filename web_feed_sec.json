@@ -2,6 +2,36 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1640147/000195917326008960/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "SNOW",
+   "tier": "digest",
+   "time": "2026-12-22 23:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Kleinerman Christian（高階主管），2,621 股（佔總股數 0.001%），約 $768,923，依 12/26/2025 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-22T23:05:50+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008960/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1571996/000195917326008959/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "DELL",
+   "tier": "digest",
+   "time": "2026-12-22 23:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Radakovich Lynn Vojvodich（董事），2,022 股（佔總股數 0.001%），約 $684,730，依 03/23/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-22T23:05:48+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000195917326008959/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-0001876042-26-000331",
    "kind": "sec",
    "source_name": "SEC 8-K",
@@ -5777,5 +5807,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-22T21:06:00+08:00"
+ "updated_at": "2026-12-22T23:05:50+08:00"
 }

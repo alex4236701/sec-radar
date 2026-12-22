@@ -30,5 +30,21 @@
   "text": "Form 144 內部人預告賣股：Michael Sentonas（高階主管），48,860 股（佔總股數 0.005%），約 $12.17M",
   "ticker": "CRWD",
   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326019614/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-22",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Radakovich Lynn Vojvodich（董事），2,022 股（佔總股數 0.001%），約 $684,730，依 03/23/2026 採用的 10b5-1 售股計畫",
+  "ticker": "DELL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1571996/000195917326008959/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-22",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Kleinerman Christian（高階主管），2,621 股（佔總股數 0.001%），約 $768,923，依 12/26/2025 採用的 10b5-1 售股計畫",
+  "ticker": "SNOW",
+  "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008960/xsl144X01/primary_doc.xml"
  }
 ]
