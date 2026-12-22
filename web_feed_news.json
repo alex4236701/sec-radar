@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T21:34:56+08:00",
+ "updated_at": "2026-12-22T22:30:49+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-b8799fe5baabedd1",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "EOSE",
+   "time": "2026-12-22 22:14",
+   "ts": "2026-12-22T22:30:49+08:00",
+   "direction": "利多",
+   "tag": "併購/重大投資",
+   "title_zh": "Eos Energy 將出售最高 $148.5M 的 Section 45X 稅收抵免",
+   "title_en": "Eos Energy to sell Section 45X tax credits for up to $148.5M (EOSE:NASDAQ)",
+   "summary": "• **【核心要點】**：Eos Energy 要把 Section 45X 稅收抵免賣掉換錢，交易金額最高 $148.5M，標題沒有提到買家是誰。\n• **【財務影響】**：Eos 是收錢方，可能增加現金、補充營運資金，且出售稅收抵免本身通常不稀釋股權；實收金額可能低於 $148.5M 上限。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbi0wa0ZuRVBQTEhaeVZFZDc5M1lOWWhISWtTcDdNZWpUR1FacFdYRm9Ic25mTTg1SUp0SkRuZTVZT0l3ODFYa21zS3dCX2hBXzJTY1U3bVdhNVRYVWVadWY1Z0FYNkZrOWxrLVNKaFlZc0ZucVhaZHhDUE5VNUZmV21KeVRGN19DdkdScUF4Z1lWdDZVTUNNNjVHTWk?oc=5"
+  },
   {
    "id": "news-2dc17125834190e3",
    "kind": "news",

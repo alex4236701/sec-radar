@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-22|||2026-10-21T13:41:10+00:00
-2026-12-08T14:32:01+00:00|||PASS|||a0d98f1163bba1fee028a0db3b0c16f5|||QCOM|||Cinemo Joins Snapdragon Sound™ Apps & Agents Ecosystem to Bring Seamless Streaming Entertainment to Next-Generation Hearables
-2026-12-08T14:32:03+00:00|||PASS|||61f55179c346716f9bb95672b81dbfdf|||ARM|||VW to Fold Financial Arm Into Bank in Restructuring Push
-2026-12-08T14:33:36+00:00|||PASS|||91370473983c53350a1289b72c4c6ff4|||NBIS|||Cloudflare partners with Nebius to secure AI applications on the Nebius cloud
-2026-12-08T14:33:42+00:00|||PASS|||eeefcf646e5e2c3a86e085f926e72822|||CRM|||SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences
-2026-12-08T14:33:55+00:00|||PASS|||1de8b20e2a21ae3e1aa54d2070912929|||NET|||Cloudflare partners with Nebius to secure AI applications on the Nebius cloud
-2026-12-08T14:34:18+00:00|||PASS|||659f28fe31ec319476b4b1afc70a2a0c|||RKLB|||Rocket Lab Is Up 6% in a Year but 64% Off Its May High. Time to Buy Before Neutron Flies?
 2026-12-08T15:30:46+00:00|||PASS|||3c192053ae6887b503fe424f1e689917|||MU|||‘Micron Just Needs to Buy Back the Whole Company,’ Says Gerber Kawasaki’s Ross Gerber. The Stock Has Soared 140% This Year. Here’s What It Means for a 65-Year-Old With $250,000 in Micron
 2026-12-08T15:31:00+00:00|||PASS|||f109868b46d18d83e81be5ce7d4a23c2|||AVGO|||Broadcom's AI boom faces next big test with Q4 earnings (AVGO:NASDAQ)
 2026-12-08T15:31:16+00:00|||SENT|||a6689fce74b680c0f9cbe7281b717657|||MSFT|||EU antitrust investigation concludes Microsoft and Amazon are "gatekeepers"
@@ -1409,3 +1403,12 @@
 2026-12-22T13:34:55+00:00|||SENT|||4ff0c280f3e6e860b43529b411e0391f|||CRCL|||Hyperliquid Rival Teams Up With Circle in $300 Million Deal|||Hyperliquid 競爭對手與 Circle 合作，交易規模 $300 million
 2026-12-22T13:35:01+00:00|||PASS|||3ecd10c7e170094a52df9cc85de8f0b1|||COIN|||Coinbase swaps ID verification vendor after another data breach
 2026-12-22T13:35:19+00:00|||PASS|||1f01d8e2d7333e440ce9bc504ba27e28|||ISRG|||SORENSON INTRODUCES REDESIGNED LUMINA VIDEOPHONE EXPERIENCE, MAKING VRS SIMPLER AND MORE INTUITIVE
+2026-12-22T14:30:49+00:00|||SENT|||5454e9c21612778c63b179f18aeeb88e|||EOSE|||Eos Energy to sell Section 45X tax credits for up to $148.5M (EOSE:NASDAQ)|||Eos Energy 將出售最高 $148.5M 的 Section 45X 稅收抵免
+2026-12-22T14:30:56+00:00|||PASS|||c2510dfb657413b05e45d40a9b97c079|||MU|||Micron Fell After A Record Quarter, And That's The Opportunity (NASDAQ:MU)
+2026-12-22T14:30:58+00:00|||PASS|||c5f7bf9fbdb43b60520803ccb39d40c4|||MU|||Bet on These ETFs as Micron Shares Drop 6% Despite Q1 Earnings Beat
+2026-12-22T14:31:51+00:00|||PASS|||e87d0d71d8a7fd827e57b022338b5681|||FCEL|||FuelCell Energy Inc. stock falls Monday, underperforms market
+2026-12-22T14:32:02+00:00|||PASS|||35f7a051a5638ee93197be7e0baefbde|||META|||Meta To $880? Here Are 10 Top Analyst Forecasts For Tuesday
+2026-12-22T14:34:16+00:00|||PASS|||923c1afbf894b7f08e58383294d49d54|||SPCX|||Elon Musk Just Gave Away $1.5 Billion of SpaceX Stock to Kids’ Trump Accounts
+2026-12-22T14:34:24+00:00|||PASS|||9c4cbe149e52cfdf64cc7d1043792a62|||MP|||MP Materials, USA Rare Earth Stocks Rise With Pentagon's China Magnet Ban 10 Days Away
+2026-12-22T14:34:26+00:00|||PASS|||5f9ef3591345a4535fc7daf4f51a74f5|||USAR|||MP Materials, USA Rare Earth Stocks Rise With Pentagon's China Magnet Ban 10 Days Away
+2026-12-22T14:35:12+00:00|||PASS|||01a040cb727fa27a54e8aa6bb33944a6|||COIN|||Binance Posts $3B 2025 Profit, Twice Coinbase's, Before $6.3B Hack
