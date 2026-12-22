@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-22T17:32:04+08:00",
+ "updated_at": "2026-12-22T18:33:08+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-1d6c46f696a62970",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ASML",
+   "time": "2026-12-22 17:41",
+   "ts": "2026-12-22T18:33:08+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "ASML 警告美國新出口限制可能加劇全球晶片短缺",
+   "title_en": "ASML Warns New US Export Curbs May Worsen Global Chip Shortages",
+   "summary": "• **【核心要點】**：ASML 針對美國新的出口限制公開示警，認為相關措施可能讓全球晶片短缺情況進一步惡化。\n• **【財務影響】**：出口限制可能壓縮 ASML 可銷售的市場與營收；標題未提及限制內容、受影響金額或實施時程。",
+   "source_name": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5"
+  },
+  {
+   "id": "news-53c99a9c3661c538",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SKHY",
+   "time": "2026-12-22 17:08",
+   "ts": "2026-12-22T18:32:58+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Samsung、SK Hynix 中國晶圓廠面臨美國出口許可期限",
+   "title_en": "Samsung, SK Hynix face US export license deadline for China fabs",
+   "summary": "• **【核心要點】**：digitimes 報導，SK hynix 與 Samsung 的中國晶圓廠正面臨美國出口許可的期限，後續能否取得許可值得留意。\n• **【財務影響】**：標題未提及金額、期限日期或許可條款；若許可受限，依出口管制常理，可能影響中國廠營運與相關營收。",
+   "source_name": "digitimes",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTd6cmQxQ1VfTEJ0TmFJeFNZSVFaaUNLNVBndi1lSkdHb2s0LVNBZ0hkY2lVRFZ2VGs5UWQxdTVQYjhjQko3aWpzXy1EdnFlTXJaM19Ed1V0a3NlQmE4UTNZZlMxdmFsb3F3QjJFZzJSWHMwczRzRWhPNVdQUzl5Smttb2pCU21ydE1sOHJlZGQyUQ?oc=5"
+  },
   {
    "id": "news-9ee9408eee9477ff",
    "kind": "news",
