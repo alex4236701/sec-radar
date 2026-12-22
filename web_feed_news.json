@@ -1,7 +1,52 @@
 {
- "updated_at": "2026-12-23T05:32:06+08:00",
+ "updated_at": "2026-12-23T06:34:56+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-c86c49b7f28176ee",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CRCL",
+   "time": "2026-12-23 05:56",
+   "ts": "2026-12-23T06:34:55+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Circle 向 Hyperliquid 競爭對手投資 $100 Million",
+   "title_en": "Circle Invests $100 Million in Hyperliquid Competitor",
+   "summary": "• **【核心要點】**：Circle 投資 $100 Million 給 Hyperliquid 的一家競爭對手，先前已推播雙方 $300 Million 合作案，這次揭露投資金額。\n• **【財務影響】**：這筆 $100 Million 是 Circle 的投資支出，不是營收；標題未提及持股比例、付款方式或預期收益，回報仍待觀察。",
+   "source_name": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0tuSnhWN081UnVmdm1vV3Z2eWJQRl92OFZKMlo3TnZlVVpYTEU0OHctT2xDMEJ6LUJoMEVCdTZTYTFKZXZkTDh6R3pCLXZmaVhFZ0JfWl9DWGJaTEFqanJCSldwekNXUWhwY3hmN0xtbkF1VGkzQ0Mwc21wZFhlc3hZZ1l6VlJ5ZGhhTkJ1MmhDVTl0?oc=5"
+  },
+  {
+   "id": "news-877dff5c5265aba5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-23 04:20",
+   "ts": "2026-12-23T06:33:59+08:00",
+   "direction": "利多",
+   "tag": "產品/技術發表",
+   "title_zh": "觀看：SpaceX 在發射後回收整枚 Starship 火箭",
+   "title_en": "Watch SpaceX Recovers Entire Starship Rocket After Launch",
+   "summary": "• **【核心要點】**：Bloomberg 影片標題指出，SpaceX 在這次發射後回收了整枚 Starship 火箭，是先前發射消息之後的結果進展。\n• **【財務影響】**：整枚火箭回收若能持續並重複使用，可能降低單次發射成本、有利毛利；標題未提及金額或成本數字。",
+   "source_name": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRDAwSnNwdGttWjVPeDE4MElvd050LTdCSUNjVkRyWmI3QVhzY0tTa0tXelZXM3F4Yk9leWk0UWpjOEFqcHJXYVJJX2k4WGI1alk4WG5RV1JEaWhES3lZSmxJdjRzLWp6X2N6MW9DS1hxR1hWUnFjSUlqUEdUX085bGFaZTZLblVlRVJWT005WGNfTTdhTGdwVzA0WmdUdTRrd0IydWVwZnlVUQ?oc=5"
+  },
+  {
+   "id": "news-096c3e854b88f87f",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CAT",
+   "time": "2026-12-23 05:31",
+   "ts": "2026-12-23T06:31:38+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Caterpillar 投資人就 AI 資料中心需求強度提起訴訟",
+   "title_en": "Caterpillar Investor Sues Over AI Data Center Demand Strength",
+   "summary": "• **【核心要點】**：Bloomberg Law 報導，一名 Caterpillar 投資人提告，爭議焦點是 AI 資料中心需求的強度，標題沒有交代具體指控。\n• **【財務影響】**：標題未提及金額或條款；訴訟可能帶來法律風險，也可能讓市場重新檢視 AI 資料中心需求對營收的支撐。",
+   "source_name": "Bloomberg Law News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQVpKamM3NnpaaVJrVDVDT1M0UDI3cWtZa3U4aEVmLTFrX09WaWVBTzZFTGlwVHprWkFYM2tTVkF6cXZubUNSeFJwN0JrUTVQRWcxSjhkVHNEUjJMNE5OLWJuUXpVc295NnlSZFltZXpob21kdHRmWGN3YmF6azJfVUNzSjV2VUU0Snpzc0RwZE1TWC1GLU5VdFdEUXdVbkNUbjlRaVhxTXh2Sl92WTQ1aXFmVQ?oc=5"
+  },
   {
    "id": "news-cccdb41dab1e1c88",
    "kind": "news",
