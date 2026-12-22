@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T15:30:51+08:00",
+ "updated_at": "2026-12-22T16:32:33+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-51c22a9ab9066993",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ASML",
+   "time": "2026-12-22 15:49",
+   "ts": "2026-12-22T16:32:33+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "眾議院通過收緊AI出口管制法案後，ASML股價下跌約3%",
+   "title_en": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+   "summary": "• **【核心要點】**：美國眾議院通過一項收緊AI出口管制的法案，消息牽動ASML，股價下跌約3%，後續立法進展值得留意。\n• **【財務影響】**：出口管制若收緊，可能限制ASML對受管制市場的銷售、壓抑營收；標題未提及法案條款，影響金額無法判斷。",
+   "source_name": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDM?oc=5"
+  },
   {
    "id": "news-279151ea92b2859e",
    "kind": "news",
