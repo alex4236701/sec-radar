@@ -1,5 +1,3 @@
-2026-12-15T03:45:31+00:00|||PASS|||46887ccc7659e9da4d3e6976a7403f86|||3||||||Asian Currencies Mostly Weaken on Risk-Off Sentiment|||市場避險情緒升溫，亞洲貨幣多數走貶
-2026-12-15T03:45:31+00:00|||PASS|||f7693cea623461dc1b41c3cae5d12e1f|||1-2||||||On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare|||
 2026-12-15T04:45:31+00:00|||JUNK|||9b79318145b9350a655460156dd2b9e8|||||||||Yen Edges Higher Against Dollar as Intervention Risks Loom|||
 2026-12-15T04:45:31+00:00|||PASS|||d2118d1e262e7242d1d52fa9c190db1a|||1-2||||||Colombia Severs Diplomatic Ties with Cuba and Nicaragua|||
 2026-12-15T04:45:31+00:00|||SENT|||bb2c068c50c68967f8258da0f318c182|||4||||||China's Economy Sputters Further, Leaving Exports as the Only Plus|||中國經濟進一步失速，出口成為唯一亮點
@@ -786,3 +784,5 @@
 2026-12-22T02:45:34+00:00|||PASS|||f80add9fbfbd75f070688c649510e8e6|||1-2||||||Asian Equities Mixed as Investors Weigh Sustainability of AI Rally|||
 2026-12-22T02:45:34+00:00|||PASS|||ab4083d877a93c36155a3cefd42a149c|||1-2||||||Singapore Dollar Consolidates Ahead of Key U.S. Data|||
 2026-12-22T02:45:34+00:00|||SENT|||b3b72addbba61640759c3842f49b1629|||4|||GOOGL|||Google's AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business|||Google 的 AI 回答正擠壓其金雞母廣告業務
+2026-12-22T03:45:37+00:00|||PASS|||ec9ffd6cc57100057e0305358bd4eaf7|||1-2||||||Germany's Firewall Against the Far Right Is Beginning to Crumble|||
+2026-12-22T03:45:37+00:00|||PASS|||cc0e73f0c9a998787e8d105ef933ca04|||1-2||||||See How Mexico's Cartels Broke Into Pieces—and Came Back Deadlier|||
