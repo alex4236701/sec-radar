@@ -1057,9 +1057,22 @@ def build_8k_text(cik, f, index_info):
     return " ".join(parts)
 
 
+# 內文的條款標題，例如「Item 2.02 Results of Operations…」；「Item 2.02 of this Form 8-K」這種引用不算
+BODY_ITEM_PATTERN = re.compile(r"\bItem\s*(\d\.\d{2})\b[.:]?\s*(?-i:(?=[A-Z]))(?!Form\b)", re.I)
+
+
+def items_from_8k_body(cik, f):
+    """公司有時漏填條款，SEC 清單只標 9.01（附件），財報 2.02 只寫在內文（OSPN、CRDO、UCTT 都發生過）"""
+    text = fetch_text(filing_view_url(cik, f["accessionNumber"], f["primaryDocument"]))
+    return set(BODY_ITEM_PATTERN.findall(text))
+
+
 def handle_8k(ticker, f, cik, stats):
     items_str = f["items"]
     tokens = set(re.findall(r"\d+\.\d+", items_str))
+    if tokens == {"9.01"}:
+        tokens |= items_from_8k_body(cik, f)
+        items_str = ",".join(sorted(tokens))
     if tokens and not (tokens & (HIGH_IMPACT_8K_ITEMS | SECONDARY_8K_ITEMS)):
         for item, label in DIGEST_8K_ITEMS.items():
             if item in tokens:
