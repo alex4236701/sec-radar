@@ -2,6 +2,96 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-0001069258-26-000092",
+   "kind": "sec",
+   "source_name": "SEC 424B3",
+   "summary": "• **【判讀】**：登記讓既有股東（常見為私募投資人、可轉債或認股權證持有人）可以在市場上賣股，錢不進公司，但會增加賣壓。",
+   "tag": "424B3 (轉售說明書)",
+   "ticker": "KTOS",
+   "tier": "alert",
+   "time": "2026-12-22 06:06",
+   "title_en": "",
+   "title_zh": "【股東轉售登記】",
+   "ts": "2026-12-23T06:06:06+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000092/kratos-prosup424b3december.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1361113/000121390026131948/ea0316198-8k_varonis.htm",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "",
+   "tag": "Form 8-K 例行申報",
+   "ticker": "VRNS",
+   "tier": "digest",
+   "time": "2026-12-22 06:05",
+   "title_en": "",
+   "title_zh": "8-K 股東會投票結果（項目 5.07）",
+   "ts": "2026-12-23T06:05:58+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026131948/ea0316198-8k_varonis.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1660134/000196858226001300/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "OKTA",
+   "tier": "digest",
+   "time": "2026-12-22 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Todd McKinnon（董事、CEO），10,338 股（佔總股數 0.006%），約 $2.32M，依 04/08/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-23T06:05:57+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1660134/000196858226001300/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1769628/000195004726012601/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CRWV",
+   "tier": "digest",
+   "time": "2026-12-22 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：NITIN AGRAWAL（高階主管），57,483 股（佔總股數 0.012%），約 $3.15M，依 11/18/2025 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-23T06:05:45+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726012601/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1835632/000110465926140110/tm2630233-11_424b3.htm",
+   "kind": "sec",
+   "source_name": "SEC 424B3",
+   "summary": "",
+   "tag": "Form 424B3 例行申報",
+   "ticker": "MRVL",
+   "tier": "digest",
+   "time": "2026-12-22 06:05",
+   "title_en": "",
+   "title_zh": "424B3 併購換股說明書",
+   "ts": "2026-12-23T06:05:36+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926140110/tm2630233-11_424b3.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/320193/000195004726012600/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "AAPL",
+   "tier": "digest",
+   "time": "2026-12-22 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：JENNIFER NEWSTEAD（高階主管），22,564 股（佔總股數 0.000%），約 $7.72M，依 05/05/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-23T06:05:34+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000195004726012600/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-0001959173-26-008968",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -5882,5 +5972,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-23T05:05:31+08:00"
+ "updated_at": "2026-12-23T06:06:07+08:00"
 }

@@ -54,5 +54,45 @@
   "text": "Form 144 內部人預告賣股：Rubanenko Yoram（高階主管），2,474 股（佔總股數 0.001%），約 $2.58M",
   "ticker": "COST",
   "url": "https://www.sec.gov/Archives/edgar/data/909832/000195917326008966/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-22",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JENNIFER NEWSTEAD（高階主管），22,564 股（佔總股數 0.000%），約 $7.72M，依 05/05/2026 採用的 10b5-1 售股計畫",
+  "ticker": "AAPL",
+  "url": "https://www.sec.gov/Archives/edgar/data/320193/000195004726012600/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-22",
+  "form": "424B3",
+  "holding": false,
+  "text": "424B3 併購換股說明書",
+  "ticker": "MRVL",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926140110/tm2630233-11_424b3.htm"
+ },
+ {
+  "date": "2026-12-22",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：NITIN AGRAWAL（高階主管），57,483 股（佔總股數 0.012%），約 $3.15M，依 11/18/2025 採用的 10b5-1 售股計畫",
+  "ticker": "CRWV",
+  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726012601/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-22",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Todd McKinnon（董事、CEO），10,338 股（佔總股數 0.006%），約 $2.32M，依 04/08/2026 採用的 10b5-1 售股計畫",
+  "ticker": "OKTA",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/000196858226001300/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-22",
+  "form": "8-K",
+  "holding": false,
+  "text": "8-K 股東會投票結果（項目 5.07）",
+  "ticker": "VRNS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026131948/ea0316198-8k_varonis.htm"
  }
 ]
