@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-23|||2026-10-21T13:41:10+00:00
-2026-12-08T23:30:58+00:00|||PASS|||7c1323681db07496092302ce7740d1a9|||AVGO|||Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?
-2026-12-08T23:31:04+00:00|||PASS|||3b4144e1f8b8a92f1a87de7bbc53a28c|||FCEL|||FuelCell Energy Inc. stock falls Tuesday, underperforms market
-2026-12-08T23:32:16+00:00|||PASS|||b1c9a2f98259054d41671ed2ba9b069e|||TSLA|||Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says
-2026-12-08T23:32:24+00:00|||SENT|||b8fbc0fa9db07bef58ee829de682378e|||AMD|||AMD appoints Mark Papermaster as president and CTO, Forrest Norrod to retire|||AMD 任命 Mark Papermaster 為總裁兼 CTO，Forrest Norrod 將退休
-2026-12-08T23:32:46+00:00|||SENT|||fefb2b486758b2c9f78bdd52c60c47cb|||AMAT|||Applied Materials CEO Addresses $250 Million Export-Control Fine|||Applied Materials CEO 回應 $250 Million 出口管制罰款
-2026-12-08T23:33:05+00:00|||PASS|||9efd46465fc9da856a9a6eb58a913d3a|||CRDO|||Credo: Time To Buy The Fear In The AI Crash (NASDAQ:CRDO)
-2026-12-08T23:33:35+00:00|||PASS|||593fae2c25b87cb55ef9e59699624fb5|||CRM|||CRM Investors Have Opportunity to Join Salesforce, Inc. Fraud Investigation with SBS Law
-2026-12-08T23:33:37+00:00|||PASS|||6686dce07caf483267cf0a99da236961|||CRM|||Salesforce Eyes AI Agent Revenue as Top 10 Deals Hit $1.6 Billion
-2026-12-08T23:34:11+00:00|||PASS|||1e1be98d1513c6e14de0dfc44748f906|||SPCX|||Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says
-2026-12-08T23:34:12+00:00|||PASS|||2f343cb6c2bd56985d605593493d5fd2|||SPCX|||Watch Was Musk's Merger Miss a Win for SpaceX Investors?
 2026-12-08T23:39:40+00:00|||PASS|||a02a532872a9b95b63d6fcbe3f10fcb8|||MSFT|||Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'
 2026-12-08T23:39:46+00:00|||PASS|||6b3c29d991a49354f8c0970eb8c8df4f|||TSLA|||Ex-Tesla Worker Sues EV-Maker Claiming AI Monitoring, Harassment
 2026-12-09T00:30:59+00:00|||PASS|||afe60b23a03d74a62504f94ef51db840|||MU|||Micron: A look at memory ahead of Q1 2027 earnings
@@ -1408,3 +1398,5 @@
 2026-12-22T22:34:55+00:00|||SENT|||1448da24ef0bdbaad72068bc2809878a|||CRCL|||Circle Invests $100 Million in Hyperliquid Competitor|||Circle 向 Hyperliquid 競爭對手投資 $100 Million
 2026-12-22T22:35:37+00:00|||PASS|||21c4d58fd4765418094c4e895a1f7cae|||COST|||Costco lowering prices due to tariff refunds
 2026-12-22T22:35:41+00:00|||PASS|||538f6b1fcf16ee30a9212fd8fda7f0ba|||COST|||Costco's $489M tariff refund triggers sweeping price cuts
+2026-12-22T23:34:27+00:00|||PASS|||4cbb0a3c0610f67aaf134878f41f8bc7|||VST|||Vistra reports results from PJM capacity auction for 2029/2030 planning year
+2026-12-22T23:34:57+00:00|||PASS|||a91a373c5024526c564bce2039f43025|||OSCR|||Yellowstone creator Taylor Sheridan recalls refunding 17-year-old’s acting lesson — and now she has an Oscar
