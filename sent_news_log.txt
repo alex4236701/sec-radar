@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-23|||2026-10-21T13:41:10+00:00
-2026-12-08T23:39:40+00:00|||PASS|||a02a532872a9b95b63d6fcbe3f10fcb8|||MSFT|||Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'
-2026-12-08T23:39:46+00:00|||PASS|||6b3c29d991a49354f8c0970eb8c8df4f|||TSLA|||Ex-Tesla Worker Sues EV-Maker Claiming AI Monitoring, Harassment
 2026-12-09T00:30:59+00:00|||PASS|||afe60b23a03d74a62504f94ef51db840|||MU|||Micron: A look at memory ahead of Q1 2027 earnings
 2026-12-09T00:32:49+00:00|||PASS|||b97380de7cf0920f8876329ea010949c|||MRVL|||marvell aec architecture options
 2026-12-09T00:34:53+00:00|||PASS|||0038693475d7711c4959f61c32edd9b1|||SPCX|||Tesla Walked Away From a SpaceX Merger Over Valuation. Its $2.9 Billion SpaceX Stake Didn’t Go Anywhere
@@ -1400,3 +1398,5 @@
 2026-12-22T22:35:41+00:00|||PASS|||538f6b1fcf16ee30a9212fd8fda7f0ba|||COST|||Costco's $489M tariff refund triggers sweeping price cuts
 2026-12-22T23:34:27+00:00|||PASS|||4cbb0a3c0610f67aaf134878f41f8bc7|||VST|||Vistra reports results from PJM capacity auction for 2029/2030 planning year
 2026-12-22T23:34:57+00:00|||PASS|||a91a373c5024526c564bce2039f43025|||OSCR|||Yellowstone creator Taylor Sheridan recalls refunding 17-year-old’s acting lesson — and now she has an Oscar
+2026-12-22T23:56:20+00:00|||PASS|||41fd0b6d5176e734ea1ac1fade195c14|||AAOI|||Applied Optoelectronics (AAOI) Stock Looks Hard To Call On Export Curbs
+2026-12-22T23:57:06+00:00|||PASS|||68538aa410a26e528852ea2d3618175f|||SAIL|||SailPoint CEO On Massive Cyberattack, AI Agent Risk For Companies In 2027
