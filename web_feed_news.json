@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-22T20:33:39+08:00",
+ "updated_at": "2026-12-22T21:34:56+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-2dc17125834190e3",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CRCL",
+   "time": "2026-12-22 21:00",
+   "ts": "2026-12-22T21:34:55+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Hyperliquid 競爭對手與 Circle 合作，交易規模 $300 million",
+   "title_en": "Hyperliquid Rival Teams Up With Circle in $300 Million Deal",
+   "summary": "• **【核心要點】**：彭博報導，一家 Hyperliquid 的競爭對手與 Circle 展開合作，涉及一筆 $300 million 的交易，標題未點名該公司。\n• **【財務影響】**：交易規模 $300 million，但標題未說明由誰出資及分潤條款；合作可能增加 USDC 使用量，實際營收與成本影響仍無法判斷。",
+   "source_name": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTmp3MFhicVFpLXVFWFNjNW90RHU5R1lfYkZ0VWVsWmZUbHpuSUs2RVJNMzdkT0ZpMDVBLUlaYXpIb0lTcC11R2lIRTZGQlZBZkJhYjZDZ3FPcTk3SVZ5eW1nUW5fUUJ0eXRZRGhWZldEZm82Q1Nkck9XdWhfNjduM0pQZW9sNGw1RDZITWdQRFhiNVhjeU5TOXNhNFdSblhqZk01Q0R2ajRfbVZNZXc?oc=5"
+  },
   {
    "id": "news-4d850ece9a3b459c",
    "kind": "news",
