@@ -1,13 +1,3 @@
-2026-12-16T08:45:33+00:00|||JUNK|||f0b8b5c2988b25846460cc28c4115ba3|||||||||Dollar Continues to Rally on U.S. Rate-Rise Bets|||
-2026-12-16T08:45:33+00:00|||PASS|||8bef4808097002ef433c1eae3de0dc84|||1-2||||||Jefferies Comfortable With Longs in Rates But Wary of Five-Year Treasury Level|||
-2026-12-16T08:45:33+00:00|||PASS|||c132468de59c13b72dbb1355dd3368ec|||3||||||U.K. Inflation Holds Steady as BOE Officials Decide on Key Rate|||英國通膨持平，英國央行即將決定利率
-2026-12-16T08:45:33+00:00|||PASS|||ef27ac966e0576f1fb4f691e23add95d|||1-2||||||European Pharma Stocks Might Benefit From Market Tailwinds in 2027|||
-2026-12-16T08:45:33+00:00|||PASS|||a210cbca1999bd34c113c461a7324793|||3||||||Companies Tied to Dodgers Owner Mark Walter Get All-Clear in Federal Criminal Probe|||道奇隊老闆沃爾特旗下公司在聯邦刑事調查中不再是目標
-2026-12-16T08:45:33+00:00|||PASS|||4356b12650fdcbb35e268340f9227b29|||3||||||BT Group's Rescue Deal for Telecom Rival TalkTalk Cleared by U.K. Government|||英國政府放行 BT 集團救援 TalkTalk 交易
-2026-12-16T08:45:33+00:00|||DUP|||fbd2b67966a9a4ee09c3c4cf0573ec96|||3||||||European Indexes Decline, Following U.S., Asia|||歐洲股市走低，跟隨美亞股市
-2026-12-16T08:45:33+00:00|||PASS|||b83f02051de8dff25f5fd33ecb0eee8f|||1-2||||||Gold Down More Than 1% on Strong Dollar, Fed Rate-Hike Bets|||
-2026-12-16T08:45:33+00:00|||SENT|||7f896b9ffed3fc8bc968b07e8f884c60|||4|||NVDA|||The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips|||中國軍方對輝達晶片需求極其旺盛
-2026-12-16T08:45:33+00:00|||SENT|||196989d533187015116b2d04a0eaf982|||4|||AMZN|||AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers|||亞馬遜AWS與意法半導體擴大數十億美元AI資料中心供應協議
 2026-12-16T09:45:32+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
 2026-12-16T09:45:32+00:00|||JUNK|||44a6cb763e049521b0d5b985db468fde|||||||||Oil Rebounds After Tuesday's Losses Amid Gulf Shipping Threats|||
 2026-12-16T09:45:32+00:00|||JUNK|||0aee68c41874917c7336d9b890e080e1|||||||||U.S. Futures Rebound as Investor Sentiment Remains Mixed|||
@@ -768,3 +758,9 @@
 2026-12-23T04:45:53+00:00|||PASS|||5c82ae60905c2d69032ce04e604b1e86|||1-2||||||The Year Record Exports Couldn't Fix China's Broader Economic Troubles|||
 2026-12-23T05:45:35+00:00|||PASS|||f137ae1cec71998abc9fdf781102abfd|||3||||||Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth|||日本首相高市早苗擬推創紀錄預算，因應生活成本並提振成長
 2026-12-23T07:45:34+00:00|||PASS|||c92adff5b3dfd8f6c149b3e746dc3363|||1-2||||||Bank of Thailand Keeps Policy Rate Unchanged|||
+2026-12-23T08:45:35+00:00|||JUNK|||fea0cfc58c7ada2f9d611ad434c906ae|||||||||Markets & Finance|||
+2026-12-23T08:45:35+00:00|||JUNK|||faf49957cc4bd72f4d718799e40f0e6a|||||||||Dollar Rises Ahead of Key PCE Inflation Data|||
+2026-12-23T08:45:35+00:00|||JUNK|||4d62cbcb38b253edb21d803dcd69b67f|||||||||European Stock Indexes Open Higher as Banks Rally|||
+2026-12-23T08:45:35+00:00|||JUNK|||a7efb818ebfe5476463168b761faaf1d|||||||||Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data|||
+2026-12-23T08:45:35+00:00|||PASS|||21ecec0acd86c7842598530864037477|||1-2||||||U.S. Municipal Bonds Offer Attractive Entry Point|||
+2026-12-23T08:45:35+00:00|||PASS|||de17938cec0c20b3abca71069d2a9a66|||1-2||||||Bank of Thailand Holds Rates Steady as Scope for Easing Emerges|||
