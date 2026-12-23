@@ -1,4 +1,3 @@
-2026-12-16T20:45:42+00:00|||JUNK|||802fe88776d776c35eb291b738a812a0|||||||||Oil Futures Rebound Amid Gulf Shipping Threats|||
 2026-12-16T21:45:28+00:00|||JUNK|||5ceb7f96bdc465859791618276bfe6e8|||||||||Opinion | Lowering the Fiduciary Bar|||
 2026-12-16T21:45:28+00:00|||JUNK|||f9d7dbf4811e5f9c6dbabf729f30e569|||||||||Opinion | The Two-Tier Reality of Canadian Healthcare|||
 2026-12-16T21:45:28+00:00|||JUNK|||22d4a40bd28b3f9f7d71f8172e8a692d|||||||||Crude Futures Rebound on Middle East Risks, U.S. Inventory Draw|||
@@ -746,3 +745,7 @@
 2026-12-23T19:45:47+00:00|||PASS|||3881a04049752f3b3f8182b72e06d8ba|||3||||||Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say|||會議紀要：加拿大央行官員本月選擇升息而非按兵不動
 2026-12-23T19:45:47+00:00|||PASS|||c45acfa8b600a4c603dd3db060350847|||1-2||||||Arnault Family Proposes Tender Offer for Outstanding Christian Dior Shares|||
 2026-12-23T19:45:47+00:00|||DUP|||b4b0c5c35e0be4776a53f8d2da7680fd|||4||||||Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question|||美股主要指數走高；川普使晶片出口管制法案前景生變
+2026-12-23T20:45:45+00:00|||JUNK|||32dd9d95b94661873039e5ad3a6035a8|||||||||U.S. Natural Gas Futures Settle Lower|||
+2026-12-23T20:45:45+00:00|||JUNK|||ec72a798418506df4d5f0f9ef8769f1b|||||||||Oil Futures Retreat on Trump Comments, U.S. Stock Build|||
+2026-12-23T20:45:45+00:00|||PASS|||20f5e26d29313e4a727344672c0b9f39|||1-2||||||Bodyguard Sues American Express CEO, Claims He Made Racist Remarks|||
+2026-12-23T20:45:45+00:00|||SENT|||a05b73af9bac0bbb8d8840f264c58d1a|||4|||SPCX|||SpaceX Acknowledges Throttling Ukraine Drone Forces|||SpaceX 承認限制烏克蘭無人機部隊的網路服務
