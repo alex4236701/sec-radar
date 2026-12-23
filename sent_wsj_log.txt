@@ -1,16 +1,3 @@
-2026-12-16T21:45:28+00:00|||JUNK|||5ceb7f96bdc465859791618276bfe6e8|||||||||Opinion | Lowering the Fiduciary Bar|||
-2026-12-16T21:45:28+00:00|||JUNK|||f9d7dbf4811e5f9c6dbabf729f30e569|||||||||Opinion | The Two-Tier Reality of Canadian Healthcare|||
-2026-12-16T21:45:28+00:00|||JUNK|||22d4a40bd28b3f9f7d71f8172e8a692d|||||||||Crude Futures Rebound on Middle East Risks, U.S. Inventory Draw|||
-2026-12-16T21:45:28+00:00|||JUNK|||4a90dd4027f4ef240aec98c0280e596f|||||||||U.S. Stocks Rise After Tech Deals Ease AI Fears|||
-2026-12-16T21:45:28+00:00|||JUNK|||48131559bfda5cee920b35e38af37570|||||||||U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed|||
-2026-12-16T21:45:28+00:00|||PASS|||b36e2224bc3c37e300eb9d8295abdedb|||1-2||||||A New York Condo Fetches $73 Million in One of the Year's Priciest Deals|||
-2026-12-16T21:45:28+00:00|||PASS|||96a644af64dc774b2f5db355e929086d|||3||||||Uber Is Planning to Launch a Credit Card for Loyal Members Again|||Uber 計畫再度為忠實會員推出信用卡
-2026-12-16T21:45:28+00:00|||PASS|||2b8185434aac59ed542bd483076ac163|||3||||||Cost of Sentinel Nuclear-Armed Missile Has More Than Doubled, Air Force Says|||空軍表示哨兵核彈飛彈成本已增加逾一倍
-2026-12-16T21:45:28+00:00|||PASS|||df59e69f4e01c33facad9181e21226c3|||1-2||||||ABC Renews Jimmy Kimmel Late Night Deal for Another Year|||
-2026-12-16T21:45:28+00:00|||PASS|||951682402135767a61bb9ae7b7d8d7e3|||1-2||||||Tech Stocks Bounce Back|||
-2026-12-16T21:45:28+00:00|||PASS|||d12c8944b80394674fc8d404621e404d|||1-2||||||The U.S.'s total healthcare spending—by the government, individuals and businesses—grew to around $16,667 per American, new data shows|||
-2026-12-16T21:45:28+00:00|||PASS|||94b89bf80e86badb8ea58ef03e7e3eb9|||1-2||||||See the Relentless Rise of America's Healthcare Spending|||
-2026-12-16T21:45:28+00:00|||SENT|||a8a89a9b4df2002b5cf719937d246e26|||4||||||House Democrats Target AI With New Taxes and Regulations|||眾議院民主黨提出對人工智慧課稅與加強監管的新方案
 2026-12-16T21:55:22+00:00|||PASS|||beda0aeb5b32596332b296e796402be2|||3||||||Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks|||川普政府官員暗示將結束對摩根大通等大型銀行的「去銀行化」調查
 2026-12-16T21:55:22+00:00|||PASS|||d0d2e58a3cecf11c1b0bf9dd7dd688d4|||1-2||||||Learjet Pilots Changed Course to Avoid Weather Before Crash|||
 2026-12-16T22:45:35+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
@@ -749,3 +736,7 @@
 2026-12-23T20:45:45+00:00|||JUNK|||ec72a798418506df4d5f0f9ef8769f1b|||||||||Oil Futures Retreat on Trump Comments, U.S. Stock Build|||
 2026-12-23T20:45:45+00:00|||PASS|||20f5e26d29313e4a727344672c0b9f39|||1-2||||||Bodyguard Sues American Express CEO, Claims He Made Racist Remarks|||
 2026-12-23T20:45:45+00:00|||SENT|||a05b73af9bac0bbb8d8840f264c58d1a|||4|||SPCX|||SpaceX Acknowledges Throttling Ukraine Drone Forces|||SpaceX 承認限制烏克蘭無人機部隊的網路服務
+2026-12-23T21:45:42+00:00|||JUNK|||957db611111e8b58c6069c988754dff1|||||||||Opinion | Africa's Mistakes Hold Lessons for Americans|||
+2026-12-23T21:45:42+00:00|||JUNK|||4e7e381869000c6195d4db439570f28d|||||||||U.S. Stocks Rise as AI Optimism Returns|||
+2026-12-23T21:45:42+00:00|||JUNK|||ef11a0884496a96e6dd0397b3539c7b8|||||||||'Grand Theft Auto VI' Review: A World of Choices Worth the Wait|||
+2026-12-23T21:45:42+00:00|||PASS|||265b3f946cd396f90a3818060a5656be|||1-2||||||Chip Stocks Swing On Trump Question|||
