@@ -1,14 +1,3 @@
-2026-12-16T12:45:36+00:00|||PASS|||c12dbb43d872973e115085d208bc07b6|||1-2||||||Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe|||
-2026-12-16T12:45:36+00:00|||PASS|||a17b0481dfdef7a3185f25a683a2e0e5|||1-2||||||Three Tips for CFOs Seeking the CEO Role|||
-2026-12-16T12:45:36+00:00|||PASS|||7b9477a8dfbcb9460acd74eb5dd078b5|||1-2||||||Lutnick's Biggest Risk: A 'Code Red' Moment in the Senate|||
-2026-12-16T12:45:36+00:00|||PASS|||7d62fdf9d367085dd107ab11e2b1e80d|||3||||||First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal|||First Majestic Silver 以 26 億美元全股票收購 Endeavour Silver
-2026-12-16T12:45:36+00:00|||PASS|||0a4f6985ca3909e6a420f2492bf41e28|||1-2||||||U.S. Envoys Decline to Call War in Ukraine an Invasion|||
-2026-12-16T12:45:36+00:00|||PASS|||10f6408f10eb31a9567db34d99d58d5b|||3||||||Canada, Mexico and Brazil to Launch Trade Group to Curb Dependence on U.S.|||加拿大、墨西哥與巴西將成立貿易集團，降低對美國依賴
-2026-12-16T12:45:36+00:00|||PASS|||aa6fddb1b5909b29a0321c92a44dcbf1|||1-2||||||EU Accepts AliExpress Plan to Adapt to Online Content Rulebook|||
-2026-12-16T12:45:36+00:00|||PASS|||43117bb207d40f13f4ff46113abc129c|||3||||||Volkswagen Approves New Audi Plant in U.S.|||福斯核准在美國興建新 Audi 工廠
-2026-12-16T12:45:36+00:00|||PASS|||5b0b261bb09d1e8be8e2ecc8b17f36c9|||3|||NVDA|||EU Court Annuls Decision to Probe Nvidia's Run:ai Takeover|||歐盟法院撤銷調查輝達收購 Run:ai 的決定
-2026-12-16T12:45:36+00:00|||PASS|||a4fbbd3f8a359b4c7b6864f226c2bf9d|||3||||||CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks|||財務長預期 2027 年漲價 4.4%，通膨黏著
-2026-12-16T12:45:36+00:00|||PASS|||62e49eb1800c73d11a670f0646f63894|||1-2||||||The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices|||
 2026-12-16T13:45:37+00:00|||JUNK|||5591e574afbc4b9e575f638a030b3575|||||||||Stock Market Today: Nasdaq Futures Point to Positive Open After Selloff|||
 2026-12-16T13:45:37+00:00|||PASS|||bce89fde2a17882950283325e5c023b0|||3||||||Gold Weighed Down by Interest-Rates Outlook|||金價受升息預期壓抑續跌
 2026-12-16T13:45:37+00:00|||SENT|||20b0bfa602d5c3b95956702a3cc8acf9|||4||||||Databricks Hits $236 Billion Valuation With New Investment|||Databricks 新一輪募資估值達 2360 億美元
@@ -758,3 +747,6 @@
 2026-12-23T11:45:37+00:00|||PASS|||77a6f5ff607c396b4c0716456c33a65e|||1-2||||||A Fire Brought GoFundMe's CEO Closer to His Customers|||
 2026-12-23T11:45:37+00:00|||PASS|||65a5ad3b08ec4eb0a4add12be7ab7a0d|||1-2||||||Great Investing Expectations Are Boosting America's Economy|||
 2026-12-23T11:45:37+00:00|||PASS|||045935b46bd5da77802f79b58207c847|||1-2||||||U.S. Economic Sanctions Haven't Fazed Its Global Adversaries|||
+2026-12-23T12:45:33+00:00|||PASS|||dd7f4c881aa8e6b50b86546e822de921|||1-2||||||How Democrats Plan to Turn Trump's Presidency Upside Down|||
+2026-12-23T12:45:33+00:00|||PASS|||3d9ee5bc4db63e772f07ce342a72082d|||1-2||||||How AI Is Changing KPMG's Auditing Process|||
+2026-12-23T12:45:33+00:00|||PASS|||6c00dcec26e3d3951e90cef82d1929b3|||1-2||||||Scrapping Specialists Chase Windfall as Retired Nuclear Subs Clog Docks|||
