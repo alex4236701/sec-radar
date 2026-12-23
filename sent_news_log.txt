@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-23|||2026-10-21T13:41:10+00:00
-2026-12-09T01:32:05+00:00|||PASS|||9119e9d6faa919c68ca34e1e34706ac6|||AMD|||AMD Acquires Robotics Simulation Firm Robotec.ai
-2026-12-09T01:32:07+00:00|||PASS|||0a20ee2738140133fa741605294bf5fe|||MRVL|||Marvell CEO on Lumentum merger: Combined company effectively grew 2x from where we were a year ago
-2026-12-09T01:32:08+00:00|||PASS|||15671701eb10716a602e2ef5e32b501f|||MRVL|||Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off
-2026-12-09T01:32:56+00:00|||PASS|||193a1bd1d0f350f231e0e8c3bb5997bb|||LITE|||Marvell CEO on Lumentum merger: Combined company effectively grew 2x from where we were a year ago
-2026-12-09T01:32:57+00:00|||PASS|||7697086ba7fa04f1cb210d830f3c45a0|||LITE|||Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off
 2026-12-09T02:31:39+00:00|||SENT|||86944ccb66183711aae0e53e61800425|||ASML|||US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress|||美國對 Nvidia 晶片與 ASML 設備的出口限制預料將通過國會
 2026-12-09T02:33:59+00:00|||PASS|||931809f6d7b070c7d173355a9bd3d703|||CMI|||Cummins executive Bonnie Fetch acquires $16,459 in stock
 2026-12-09T03:31:25+00:00|||PASS|||1889965e61ede41f2d1af1b33f978cd6|||AAPL|||Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips
@@ -1398,3 +1393,7 @@
 2026-12-22T23:56:20+00:00|||PASS|||41fd0b6d5176e734ea1ac1fade195c14|||AAOI|||Applied Optoelectronics (AAOI) Stock Looks Hard To Call On Export Curbs
 2026-12-22T23:57:06+00:00|||PASS|||68538aa410a26e528852ea2d3618175f|||SAIL|||SailPoint CEO On Massive Cyberattack, AI Agent Risk For Companies In 2027
 2026-12-23T00:31:53+00:00|||PASS|||e1d8741a0ac098cec859e1c65ec44d12|||NVDA|||The Accidental Detective Who Discovered Banned Nvidia Chips Inside China
+2026-12-23T01:32:30+00:00|||PASS|||fc70456a66c5ee1f7f3e5fc6f6f58a90|||AAPL|||Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle
+2026-12-23T01:32:40+00:00|||PASS|||e626678de7b5a03829e65861c3ec1030|||INTC|||A $22 Billion Reason to Buy Intel Stock Today
+2026-12-23T01:32:41+00:00|||PASS|||31dc9c200cd24d089c4ad0d34679cdbb|||INTC|||Nvidia's China Troubles Could Hand Intel A $22 Billion Opportunity. Trump Could Still Stand In Its Way.
+2026-12-23T01:35:46+00:00|||PASS|||e706a18115e0288108ca17a08ece5cb3|||V|||Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa
