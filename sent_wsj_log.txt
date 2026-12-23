@@ -1,8 +1,3 @@
-2026-12-16T11:45:32+00:00|||DUP|||6267578f8cbdbb4641f15dabc2954033|||3|||NVDA|||China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans|||中國軍方不顧美國禁令，訂購輝達AI晶片用於機器人與無人機
-2026-12-16T11:45:32+00:00|||PASS|||2f8c97816e5115e6fc3bb8669642bed9|||1-2||||||The Lesson a New CEO Learned Fending Off a Takeover Bid|||
-2026-12-16T11:45:32+00:00|||PASS|||f3a39e180261a182bf323d0d805f32e8|||3||||||Trillion Dollar Companies Will Be Mediocre Investments|||兆美元市值公司將成為平庸的投資標的
-2026-12-16T11:45:32+00:00|||PASS|||a91213ad8a1b9d7e5423283398bb0815|||1-2||||||JD Vance Backs Companies Giving Workers Ownership Stakes to Build Wealth|||
-2026-12-16T11:45:32+00:00|||PASS|||33791effa9b2d67a9123e19df7edda19|||1-2||||||Dangerous Gases Impede Scramble to Save Trapped Indian Miners|||
 2026-12-16T12:45:36+00:00|||PASS|||c12dbb43d872973e115085d208bc07b6|||1-2||||||Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe|||
 2026-12-16T12:45:36+00:00|||PASS|||a17b0481dfdef7a3185f25a683a2e0e5|||1-2||||||Three Tips for CFOs Seeking the CEO Role|||
 2026-12-16T12:45:36+00:00|||PASS|||7b9477a8dfbcb9460acd74eb5dd078b5|||1-2||||||Lutnick's Biggest Risk: A 'Code Red' Moment in the Senate|||
@@ -759,3 +754,7 @@
 2026-12-23T10:45:33+00:00|||PASS|||e48ed190e240172287755f5d1ad5ebb5|||1-2||||||The Uncomfortable Economic Truth Behind Medicare-for-All|||
 2026-12-23T10:45:33+00:00|||SENT|||0b6753c4b9ad8d7225e75ce3b30245b2|||4||||||Bristol Myers/J&J Blood Thinner Fails in Late-Stage Stroke Study|||必治妥施貴寶與嬌生的抗凝血藥在中風後期試驗失敗
 2026-12-23T10:53:57+00:00|||PASS|||4cff98279fcb869da428f3fb9c731211|||1-2||||||U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment|||
+2026-12-23T11:45:37+00:00|||JUNK|||9f7c47222771f79a00879d7ad11c4722|||||||||Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Chip Bill|||
+2026-12-23T11:45:37+00:00|||PASS|||77a6f5ff607c396b4c0716456c33a65e|||1-2||||||A Fire Brought GoFundMe's CEO Closer to His Customers|||
+2026-12-23T11:45:37+00:00|||PASS|||65a5ad3b08ec4eb0a4add12be7ab7a0d|||1-2||||||Great Investing Expectations Are Boosting America's Economy|||
+2026-12-23T11:45:37+00:00|||PASS|||045935b46bd5da77802f79b58207c847|||1-2||||||U.S. Economic Sanctions Haven't Fazed Its Global Adversaries|||
