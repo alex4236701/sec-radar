@@ -734,3 +734,9 @@
 2026-12-23T22:45:34+00:00|||JUNK|||48c8b9ab2ea84b23907715f476a5b518|||||||||Opinion | Our Ignorable AI Mandarins|||
 2026-12-23T22:45:34+00:00|||JUNK|||de4d058a47b72f6c89f6002f66610e29|||||||||Opinion | Have Yourself an Irrational Little Christmas|||
 2026-12-23T22:45:34+00:00|||SENT|||cf5fb0ba817df93675292d6340b64d30|||5||||||U.S. Extends Trade Truce With China to July|||美國將對中貿易休戰延長至 7 月
+2026-12-23T23:29:57+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
+2026-12-23T23:29:57+00:00|||JUNK|||51d9f79fdd2a48751823a913bad82316|||||||||Opinion | Tariffs Aim at Canada, Hit an American Small Business|||
+2026-12-23T23:29:57+00:00|||JUNK|||9431a656093286327ffaade709d85777|||||||||Opinion | Japan Steps Up on Self-Defense|||
+2026-12-23T23:29:57+00:00|||PASS|||f0437958b79b25367d1e24bf88260b5b|||1-2||||||The New Shopping Scam: Fake Websites|||
+2026-12-23T23:29:57+00:00|||DUP|||7b402e02345abae40f2185d1d03324e4|||3|||SPCX|||SpaceX acknowledged it throttled some Ukrainian drone forces, and Anthropic's staff is struggling to keep up with AI agents. Read more in today's What's News newsletter:|||SpaceX 承認曾限制部分烏克蘭無人機部隊的網速（電子報摘要）
+2026-12-23T23:29:57+00:00|||DUP|||e556ff2ab198abd9fb9457695c8d705b|||4|||SPCX|||SpaceX Confirms It Was Behind Starlink Slowdowns In Ukraine|||SpaceX 證實烏克蘭的星鏈降速是其所為
