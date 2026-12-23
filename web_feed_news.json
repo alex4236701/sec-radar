@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-24T06:31:15+08:00",
+ "updated_at": "2026-12-24T07:32:22+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-488df3e5a6581fdc",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SKHY",
+   "time": "2026-12-24 07:03",
+   "ts": "2026-12-24T07:32:22+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "SK Hynix 表示將在 AI、半導體投資 $10 billion",
+   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "summary": "• **【核心要點】**：SK hynix 表示將投入 $10 billion 於 AI 與半導體領域，標題未說明投資地點、時程或具體標的。\n• **【財務影響】**：這是本公司的支出，可能增加資本支出或投資現金流出；標題未提及資金來源、分期方式或預期回報。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5"
+  },
   {
    "id": "news-a20ecc15f5c94b70",
    "kind": "news",
