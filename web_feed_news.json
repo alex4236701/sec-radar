@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-23T17:33:57+08:00",
+ "updated_at": "2026-12-23T19:32:24+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-cc692c6b0615831b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-23 18:26",
+   "ts": "2026-12-23T19:32:23+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "報導：SpaceX 明年有望購買 $250B 的 Nvidia 晶片",
+   "title_en": "SpaceX on track to buy $250B of Nvidia chips next year: report (NVDA)",
+   "summary": "• **【核心要點】**：Seeking Alpha 引述報導指出，SpaceX 明年有望向 Nvidia 購買高達 $250B 的晶片。\n• **【財務影響】**：Nvidia 是收款方，若屬實，可能大幅挹注明年營收；但目前僅為報導，標題未提及是否簽約、交貨時程或付款條款。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMFp5aFlVZ0JCajFJcW42X00wMlF1VTdzS0Y2WHl5RFhScmtHVDVjRWJ2NkdzcVpvQ2h1TzRGYUUtVy1HZWUydWNUN1gtV3ZBZ3RUWUp5Y0dnVTdRb2IyX2lPNi1nLTlNWDROQW5USTBzck5CbGZGYXV2VVhhVnZSQU9KUHBqNlJ0dEdqZmcxWWJxdw?oc=5"
+  },
   {
    "id": "news-ad226c803557f1b6",
    "kind": "news",
