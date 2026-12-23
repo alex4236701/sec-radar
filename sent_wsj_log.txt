@@ -1,7 +1,3 @@
-2026-12-16T18:45:35+00:00|||PASS|||4345a1cd4da38a6657c9c62c3e13dda1|||1-2||||||AliExpress Gets EU Nod on Plan to Adapt to Online Content Rulebook|||
-2026-12-16T18:45:35+00:00|||PASS|||a1d877ac79e3a438bf3fe34ef4b07c8c|||3||||||Giorgio Armani Sells 15% Stake to L'Oreal, EssilorLuxottica, Heirs Following Designer's Death Last Year|||亞曼尼出售15%股權給萊雅、依視路陸遜梯卡與繼承人
-2026-12-16T18:45:35+00:00|||PASS|||3bbfc25551286021e829ee77e33ec89f|||1-2||||||Democrats Prepare to Target Trump's Personal Lawyer, Boris Epshteyn|||
-2026-12-16T18:45:35+00:00|||SENT|||cef1f1820d352b20576f1b171a20a9f7|||4||||||The Dollar Is On an AI-Fueled Bull Run|||美元受AI熱潮推升，創近兩年新高，稱為「晶片美元」
 2026-12-16T19:45:31+00:00|||JUNK|||7ed248c4526597a6d415f74d36c418b4|||||||||Opinion | Europe's New Liability Regime Is a Threat to Americans|||
 2026-12-16T19:45:31+00:00|||JUNK|||9d2a63ff5378343e8f9b7a5bab587c66|||||||||Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up|||
 2026-12-16T19:45:31+00:00|||JUNK|||c45bd96e072e03d69e15594d18b9291e|||||||||U.S. Stocks Rise as Tech Bounces Back|||
@@ -749,3 +745,5 @@
 2026-12-23T17:45:38+00:00|||PASS|||bd11d178f0fc682f6722617ca37ab649|||1-2||||||L.A. Mansion With Rooftop Pickleball Court and Car Gallery Sells for $50 Million|||
 2026-12-23T17:45:38+00:00|||PASS|||68f3e1e69612e582ac8ac22fc54ca32a|||1-2||||||U.S. Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill|||
 2026-12-23T18:12:15+00:00|||SENT|||bad09f659f768e75d74af7000ff4c009|||4||||||Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion|||三星將美國半導體投資計畫提高至1,330億美元
+2026-12-23T18:45:36+00:00|||PASS|||97c86c44a6339dc41d51beb013d5508a|||1-2||||||U.S. Natural Gas Inventories Post 101 Bcf Weekly Draw|||
+2026-12-23T18:45:36+00:00|||PASS|||8ec3c7b6b18ae5c8c357754b3f52dedb|||1-2||||||Comex Gold Settles 0.38% Higher at $3602.60|||
