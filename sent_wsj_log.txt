@@ -1,12 +1,3 @@
-2026-12-16T16:45:36+00:00|||JUNK|||71008ef93602d332f4b730b306b85ed6|||||||||Stock Market Today: Nasdaq Gives Up Gains|||
-2026-12-16T16:45:36+00:00|||JUNK|||ab154577c126e8651a93b9cff0203691|||||||||U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall|||
-2026-12-16T16:45:36+00:00|||JUNK|||bfcf587cf779740b5c3f88e7fa88be67|||||||||U.S. Crude Oil Stockpiles Post Weekly Decline|||
-2026-12-16T16:45:36+00:00|||PASS|||9b05d8bb1ef591a009de4fccb685b5d3|||3||||||U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War|||美國特使稱戰俘交換是烏克蘭和談進展的跡象
-2026-12-16T16:45:36+00:00|||DUP|||ba48f6c1643aed5d9f04bb3af3bb4d73|||4|||MU,AAPL|||Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips|||蘋果與美光宣布數十億美元記憶體晶片合約
-2026-12-16T16:45:36+00:00|||PASS|||7d5188b1c8d795670f1be99e714212ed|||1-2||||||Workers with Bodycams Are Training AI to Do Their Jobs|||
-2026-12-16T16:45:36+00:00|||PASS|||5cf1725712b6aa915b23af11fe94ed47|||3||||||U.S. Retail Sales Gains Masked by Cheaper Gas in November|||11月美國零售銷售持平，汽油價格下跌掩蓋成長
-2026-12-16T16:45:36+00:00|||PASS|||cb788820f58cd9d12531dc8070bf9fe5|||1-2||||||A 500-Acre Napa Valley Estate Co-Owned by Chef Thomas Keller Asks $39 Million|||
-2026-12-16T16:45:36+00:00|||PASS|||35b5c8889510158985bec869b38122ba|||3||||||Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe|||沃爾特與TWG Global洽談和解刑事調查
 2026-12-16T17:45:34+00:00|||JUNK|||28d425f448675921f9d67716a142c02a|||||||||Stock Market Today: Stocks Rise in Midday Trading|||
 2026-12-16T17:45:34+00:00|||JUNK|||b0879c144fde36bb14a0184d22cddf24|||||||||Opinion | The Left's Christmas List|||
 2026-12-16T17:45:34+00:00|||PASS|||dff12c1605deb0e4a90f6c68dc14aa72|||1-2||||||The 'French Milei' Disrupting the Two-Horse Presidential Race|||
@@ -753,3 +744,9 @@
 2026-12-23T15:45:53+00:00|||PASS|||c8c63d6c068a5994f2b1273c39587c46|||1-2||||||Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents|||
 2026-12-23T15:45:53+00:00|||PASS|||c49372698e40fa5ac2f6d312d4b42f68|||3||||||The Era of Cheap Tech Is Over. AI Is Only Part of the Story.|||廉價科技時代結束，AI只是原因之一
 2026-12-23T15:45:53+00:00|||PASS|||e1788094c7ea0e784a10286fb26b5cc6|||1-2||||||'A Road to Foreclosure': How the Immigration Crackdown Is Sinking Landlords|||
+2026-12-23T16:45:56+00:00|||JUNK|||a7cb84b3a8d059937fd130f6a83e259b|||||||||Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill|||
+2026-12-23T16:45:56+00:00|||DUP|||9f1211653ca0b838d1b84397a30e5867|||5||||||Key inflation measure hits three-year high|||關鍵通膨指標升至三年新高
+2026-12-23T16:45:56+00:00|||PASS|||c93f323bd661ea5f16be057d2c1e119b|||1-2||||||European Indexes Follow U.S., Asia Lower|||
+2026-12-23T16:45:56+00:00|||PASS|||3c9baf6c5db2ed6f1a6ad853521940e5|||1-2||||||AI Is Killing Jobs, Just Not in the Way We Expected|||
+2026-12-23T16:45:56+00:00|||PASS|||81abaa191658c93ee4ba18856da99aab|||1-2||||||His $3.5 Million Montauk House Was Assembled Like an IKEA Bookcase|||
+2026-12-23T16:45:56+00:00|||PASS|||f7fdb75de9834f78ac2968524f92d625|||3||||||U.S. Crude Oil Supplies Post Weekly Increase|||美國原油庫存單週增加
