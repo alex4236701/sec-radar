@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-23T22:34:34+08:00",
+ "updated_at": "2026-12-23T23:31:45+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-dc254b22877410eb",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ONDS",
+   "time": "2026-12-23 22:41",
+   "ts": "2026-12-23T23:31:45+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Ondas 拿下 NATO 盟國 $60M 合約後，CEO 看好歐洲的「重大成長機會」",
+   "title_en": "Ondas CEO Sees ‘Major Growth Opportunity’ In Europe After Firm Lands $60M Contract From NATO Ally",
+   "summary": "• **【核心要點】**：Ondas 拿到一個 NATO 盟國的 $60M 合約，CEO 表示看到歐洲市場有重大成長機會。\n• **【財務影響】**：Ondas 是收款方，這筆 $60M 合約可能挹注營收；標題未提及認列時程、毛利或具體合約內容。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlQ5VFFZb29SVFN6YV93TG9fX2w4cnVoQlpreWRXTEdjd1VMdWRwaTJhQ2NJNEFwTGxCbGZFSDkyY3kzS2V5TDU1aVdDT2Z5V3NPWXZROUVYeTEyWTZVMVRCOFZxZWxYMDdUX2tBSW5KWVM0enlmQjF0MEdzQjZ0MXM3ZFZ1cGQ4Q1ROX1BkN2ltT21wUXZj?oc=5"
+  },
   {
    "id": "news-86f52d895557398a",
    "kind": "news",
