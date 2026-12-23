@@ -2,6 +2,36 @@
  "items": [
   {
    "direction": "利多",
+   "id": "sec-0001046179-26-000882",
+   "kind": "sec",
+   "source_name": "SEC 4",
+   "summary": "• **【申報人】**：Hsu Kuo-Chin（高階主管（VP））\n• **【公開市場買進】**：300 股，均價約 $359.00，合計約 $107,700\n• **【解讀】**：內部人自掏腰包在市場上買進（交易代碼 P），通常被視為對公司前景有信心的訊號。",
+   "tag": "4 (內部人持股變動)",
+   "ticker": "TSM",
+   "tier": "alert",
+   "time": "2026-12-23 19:06",
+   "title_en": "",
+   "title_zh": "【內部人公開市場買進】",
+   "ts": "2026-12-23T19:06:01+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/xslF345X06/wk-form4_1798023628.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/xslF345X06/wk-form4_1798023635.xml",
+   "kind": "sec",
+   "source_name": "SEC 4",
+   "summary": "",
+   "tag": "Form 4 例行申報",
+   "ticker": "TSM",
+   "tier": "digest",
+   "time": "2026-12-23 19:06",
+   "title_en": "",
+   "title_zh": "Form 4 內部人小額買進：Yuan Lipen（高階主管（VP））：1,000 股，均價 $62.85，約 $62,850",
+   "ts": "2026-12-23T19:06:01+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/xslF345X06/wk-form4_1798023635.xml"
+  },
+  {
+   "direction": "利多",
    "id": "sec-0001140361-26-049274",
    "kind": "sec",
    "source_name": "SEC 8-K",
@@ -6002,5 +6032,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-23T06:47:38+08:00"
+ "updated_at": "2026-12-23T19:06:03+08:00"
 }
