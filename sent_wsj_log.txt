@@ -1,12 +1,3 @@
-2026-12-16T15:45:41+00:00|||JUNK|||5abb22748cb676b60d4a3dfe3bf8f474|||||||||China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16|||
-2026-12-16T15:45:41+00:00|||JUNK|||593644b2b2d55f440dc3ac74fa12a1fa|||||||||Nasdaq Jumps on Chip Hopes|||
-2026-12-16T15:45:41+00:00|||PASS|||10c88140f9082427dec7da5f79731549|||1-2||||||This G-20 May Mark a Low for Global Cooperation|||
-2026-12-16T15:45:41+00:00|||DUP|||185369c0a098ba586b7176f470986bcc|||3||||||Akzo Nobel, Axalta Outline $25 Billion Merger Details|||阿克蘇諾貝爾與艾仕得公布250億美元合併細節
-2026-12-16T15:45:41+00:00|||PASS|||28232dd2436075f1869e0b6fc4013b60|||1-2||||||The Sky's the Limit for Manhattan's Trophy Offices|||
-2026-12-16T15:45:41+00:00|||DUP|||dd46f56b69dfe7403574a8098f22cad1|||3|||MU,AAPL|||Micron to Invest More Than $1 Billion in Virginia Expansion Under Apple Deal|||美光依蘋果協議投資逾10億美元擴建維吉尼亞廠
-2026-12-16T15:45:41+00:00|||PASS|||57e1f5c72b54195cc6fa8bdfda91aed9|||1-2||||||Euro Struggles as Markets Expect Limited ECB Rate Rises|||
-2026-12-16T15:45:41+00:00|||PASS|||ad747eb2dd3f2f843d25c31a4eac1122|||3||||||U.S., Europe Falter as Asia Prospers, Business Surveys Show|||企業調查：美歐經濟動能轉弱，亞洲受AI投資支撐
-2026-12-16T15:45:41+00:00|||DUP|||4483371bf6ae7da5e25cb15e8fab12d2|||3|||LLY|||Eli Lilly's GLP-1 Pill Receives Approval to Treat Type 2 Diabetes in Europe|||禮來GLP-1口服藥獲歐洲核准治療第二型糖尿病
 2026-12-16T16:45:36+00:00|||JUNK|||71008ef93602d332f4b730b306b85ed6|||||||||Stock Market Today: Nasdaq Gives Up Gains|||
 2026-12-16T16:45:36+00:00|||JUNK|||ab154577c126e8651a93b9cff0203691|||||||||U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall|||
 2026-12-16T16:45:36+00:00|||JUNK|||bfcf587cf779740b5c3f88e7fa88be67|||||||||U.S. Crude Oil Stockpiles Post Weekly Decline|||
@@ -753,3 +744,12 @@
 2026-12-23T14:45:37+00:00|||PASS|||275d5e3d1845e3ee65cd0d32c7c02eea|||3||||||Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran|||川普稱近期無攻打伊朗計畫，油價回吐漲幅
 2026-12-23T14:45:37+00:00|||SENT|||a8663c71f955ffcf03f04942c8ebc41c|||5||||||Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands|||奧馳亞與日本菸草提出最終方案，擬以385.8億美元收購英國帝國品牌
 2026-12-23T14:45:37+00:00|||SENT|||52d9d62a3b3041397d37bcc5c7798b35|||4||||||Key inflation measure hits 3-year high|||關鍵通膨指標升至三年高點，聯準會料續走升息路線
+2026-12-23T15:45:53+00:00|||JUNK|||f181e3e251847b5398f4e1020756dbce|||||||||Stock Market Today: Stocks Advance After Trump Casts Uncertainty Over Chip Bill|||
+2026-12-23T15:45:53+00:00|||JUNK|||2ea1bae8803e4d342edf6a6e841af9c6|||||||||U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment | The 10-Point for Dec. 23|||
+2026-12-23T15:45:53+00:00|||JUNK|||e44e852ac6c5cb27b45dbad8fa311e29|||||||||Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill|||
+2026-12-23T15:45:53+00:00|||JUNK|||8ae3c889b9710423208dd335ec9baf3b|||||||||Treasury, European Bond Yields Climb After U.S. PCE Data|||
+2026-12-23T15:45:53+00:00|||DUP|||1347aea702e2c6a6ca89e2e580176daa|||4||||||Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down|||獨家：川普稱限制對中晶片出口法案恐引發貿易戰、拖累股價
+2026-12-23T15:45:53+00:00|||PASS|||15c9316cfa1e59553b995902c3ab0047|||3||||||Third-Quarter U.S. GDP Grew in Third Estimate|||美國第三季GDP終值年增率4.3%，與前次估值持平
+2026-12-23T15:45:53+00:00|||PASS|||c8c63d6c068a5994f2b1273c39587c46|||1-2||||||Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents|||
+2026-12-23T15:45:53+00:00|||PASS|||c49372698e40fa5ac2f6d312d4b42f68|||3||||||The Era of Cheap Tech Is Over. AI Is Only Part of the Story.|||廉價科技時代結束，AI只是原因之一
+2026-12-23T15:45:53+00:00|||PASS|||e1788094c7ea0e784a10286fb26b5cc6|||1-2||||||'A Road to Foreclosure': How the Immigration Crackdown Is Sinking Landlords|||
