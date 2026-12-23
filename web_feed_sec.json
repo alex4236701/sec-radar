@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "direction": "例行",
+   "id": "sec-0001104659-26-140573",
+   "kind": "sec",
+   "source_name": "SEC SCHEDULE 13G",
+   "summary": "• **【申報人】**：MICRON TECHNOLOGY INC\n• **【持股比例】**：9.60%\n• **【解讀】**：13G 是被動型投資人（基金、機構）持股超過 5% 的申報，不打算介入經營。",
+   "tag": "SCHEDULE 13G (持股 5% 以上・被動)",
+   "ticker": "MU",
+   "tier": "alert",
+   "time": "2026-12-23 05:05",
+   "title_en": "",
+   "title_zh": "【被動型大股東 13G】",
+   "ts": "2026-12-24T05:05:29+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
    "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1640147/000195917326008975/xsl144X01/primary_doc.xml",
    "kind": "sec",
@@ -6062,5 +6077,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-24T00:05:46+08:00"
+ "updated_at": "2026-12-24T05:05:29+08:00"
 }
