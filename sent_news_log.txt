@@ -1363,3 +1363,6 @@
 2026-12-23T16:34:21+00:00|||PASS|||5aabbd39e36d6c65b9d7cef6f777ed04|||MP|||One Reason To Buy MP Materials Stock Now
 2026-12-23T16:34:24+00:00|||PASS|||5ce57283dd44aef88fba588e9ca6cc04|||MP|||MP Materials Climbs 6% as China Weighs Rare Earth Ban: Gavin Baker Calls DUV Curbs “Ill-Conceived”
 2026-12-23T16:35:41+00:00|||PASS|||5f616befc4d855b677fd48485f3e245c|||COST|||Costco Is Giving Shoppers Most of Its $489 Million in Tariff Refunds. Charlie Munger Told Shareholders in 2011 Why That Creates ‘Ferocious Customer Loyalty’
+2026-12-23T16:49:10+00:00|||PASS|||c49808f49c8c9e11a5513b397bfc7df6|||MSFT|||I'm the ex-VP of HR at Microsoft. If you decline a buyout offer, here's what to do in the next 30 days.
+2026-12-23T16:50:36+00:00|||PASS|||8d1f5a5c37f45b35d35d6fc72f499fa3|||NET|||Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off
+2026-12-23T16:52:20+00:00|||PASS|||42de84fde4dc0c2f26b7b9ec39fd09b2|||COST|||8 Things To Buy This Month At Costco While They’re On Sale
