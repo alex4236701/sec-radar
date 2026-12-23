@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-23|||2026-10-21T13:41:10+00:00
-2026-12-09T14:30:52+00:00|||PASS|||de001ded2269cb6027f1b79d7097497a|||GOOGL|||Digging into Google’s Quantum AI paper, Simple Tech acquires Hype — Live
-2026-12-09T14:31:47+00:00|||PASS|||507d89f6360342432ae13e78163ee23f|||MRVL|||marvell aec introduction slide
-2026-12-09T14:32:01+00:00|||PASS|||c3beff2afcc949e04879289c8c0b815a|||INTC|||Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
-2026-12-09T14:32:09+00:00|||SENT|||7329cfd8820e6b2d5de7828fa560caf5|||GFS|||GlobalFoundries secures $300M CHIPS Act R&D award|||GlobalFoundries 取得 $300M CHIPS Act 研發獎助
-2026-12-09T14:33:27+00:00|||PASS|||de4044d6e2e45ed8308cec06b179142b|||CRM|||Avochato Launches Slack Marketplace App, Connecting Business Texting, Calls and WhatsApp to Salesforce AgentExchange
-2026-12-09T14:34:02+00:00|||PASS|||12f758fc736d99b051ce698e49057541|||SPCX|||Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'
 2026-12-09T15:30:56+00:00|||PASS|||d5ab916aeb8349fde6b869276497cd7a|||MU|||Micron’s Buyback Window Opens Today: Why a Wall of Cash Could Put a Floor Under the Stock
 2026-12-09T15:31:04+00:00|||SENT|||b355795fc86fe0a44cb7ca9b7d6bb83d|||ONDS|||Ondas completes acquisition of Aran Defense, issues shares to finalize deal|||Ondas 完成收購 Aran Defense，發行股票以完成交易
 2026-12-09T15:31:46+00:00|||PASS|||f503ede58412b1239ecb80d0131f943f|||AMZN|||Amazon Could Burn $152B, but Remains TD Cowen’s Top Pick - Amazon.com (NASDAQ:AMZN)
@@ -1374,3 +1368,12 @@
 2026-12-23T12:34:58+00:00|||PASS|||f269c6feae9fd1ee214dcbede9ad4a11|||DUK|||Duke University cyberattack: What we know
 2026-12-23T13:34:29+00:00|||PASS|||e30ea13d79da04f6bfce9b375e3f0c79|||RKLB|||Rocket Lab launches NASA-funded mission to test cryogenic propellant management
 2026-12-23T13:35:19+00:00|||PASS|||ca571fcb8794ed2bbf85948257981a71|||LLY|||As Novo, Lilly launched oral GLP-1s in 2026, doctors' obesity preferences have evolved: Spherix
+2026-12-23T14:31:21+00:00|||PASS|||dcf8e4f22a5f560c35e97f57c394c0cb|||AVGO|||Broadcom Stock Falls on Chip Export Curbs. Why It Just Got Upgraded to Buy.
+2026-12-23T14:31:22+00:00|||PASS|||8bf644aff9feb277e9020524f8375c34|||AVGO|||Broadcom upgraded to Buy as revenue surges, margins remain stable: Erste
+2026-12-23T14:32:15+00:00|||SENT|||701241913e8a8bf6069a3bbf76c4da5d|||META|||Meta smart glasses could face Dutch ban over privacy backlash By Reuters|||Meta 智慧眼鏡可能因隱私爭議在荷蘭面臨禁令：Reuters
+2026-12-23T14:32:28+00:00|||SENT|||dfd90eae5e8cce71046fb874621fb641|||MRVL|||China’s Retaliation Target Might Be Marvell’s $115 Billion Deal for Lumentum|||中國的報復目標可能是 Marvell 對 Lumentum 的 $115 Billion 交易
+2026-12-23T14:33:11+00:00|||PASS|||cf566dd65b16dcae82e716f5f10770b9|||CSCO|||INE Launches ENCOR Practice Exam for Cisco CCNP Enterprise and CCIE Enterprise Infrastructure Candidates
+2026-12-23T14:33:32+00:00|||SENT|||1a5c3c7deb4f32ffe27cdfc6bcbd6ab4|||CRWV|||CoreWeave plans $6.1 billion Mississippi data center that will employ just 40 people|||CoreWeave 計畫興建 $6.1 billion 的 Mississippi 資料中心，僅僱用 40 人
+2026-12-23T14:33:51+00:00|||SENT|||67230bfcef89034f39d53bbedbdd07d6|||PANW|||Palo Alto Networks to acquire Terra Security in AI defense deal|||Palo Alto Networks 將收購 Terra Security，進行 AI 防禦交易
+2026-12-23T14:34:34+00:00|||SENT|||df1a5ad74a41478983adae88b6baa772|||USAR|||MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban|||China 考慮稀土出口禁令，MP Materials、USA Rare Earth 股價飆升
+2026-12-23T14:35:30+00:00|||PASS|||a7d6cbf585ff63f5920be9fa9912472b|||ISRG|||Intuitive Machines appoints former Northrop Grumman CFO David Keffer to board (LUNR)
