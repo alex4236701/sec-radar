@@ -1,16 +1,3 @@
-2026-12-16T10:45:36+00:00|||JUNK|||1aa1de1bce269d098f7dd7944728210a|||||||||Euro Falls Sharply on Stronger Dollar, Softer Eurozone PMI Data|||
-2026-12-16T10:45:36+00:00|||JUNK|||544c0acf6bcfe600e4f73cbf51c6a77e|||||||||Stock Market Today: Stock Futures Point to Positive Open After Dow Selloff|||
-2026-12-16T10:45:36+00:00|||JUNK|||bc75a7f47b8aec08b2624f200ef75a7e|||||||||U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data|||
-2026-12-16T10:45:36+00:00|||PASS|||dd83d9be690980781aef45e3f280ca56|||3||||||Canada's Antitrust Watchdog Eyes GFL Deal for Secure Waste|||加拿大反壟斷機構審查 GFL 收購 Secure Waste 一案
-2026-12-16T10:45:36+00:00|||PASS|||8592add3969c68c1a13e4883b854e148|||3||||||Volkswagen Pay Talks Fail, Increasing Risk of Strikes in January|||福斯勞資薪資談判破裂，一月恐有罷工風險
-2026-12-16T10:45:36+00:00|||PASS|||f430ecb10ac19b1552fb0373b854da73|||1-2||||||Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up.|||
-2026-12-16T10:45:36+00:00|||PASS|||87a22f676c8efcb394940f3918683bd7|||1-2||||||What Turns Americans Into Entrepreneurs|||
-2026-12-16T10:45:36+00:00|||PASS|||41d6e5c35a197eefe32e6f85824c0228|||1-2||||||Capital Account: The spirit of cooperation that drove the first Group of 20 summit in 2008 has since disintegrated|||
-2026-12-16T10:45:36+00:00|||PASS|||9652c1abc51d10f61b68f5a13f91d6ee|||1-2||||||Why some places are so good at pumping out entrepreneurs is key to understanding how to foster more of them—a group that has long been the lifeblood of the U.S. economy|||
-2026-12-16T10:45:36+00:00|||PASS|||022673a2ed225ca153c9b1bd8df27f4a|||1-2||||||Miami's G-20 Was Big on Glamour, Low on Cooperation|||
-2026-12-16T10:45:36+00:00|||PASS|||1bdc80ead30fbd83b32f5d066a3faa74|||1-2||||||Miami's Tallest Skyscraper Sends a 1,049-Foot Message About the City's Future|||
-2026-12-16T10:45:36+00:00|||PASS|||9a7a71e2e3f044546db286594fd63c86|||1-2||||||A Shortage of Radiologists Is Why You're Waiting So Long for Your Scan Results|||
-2026-12-16T10:45:36+00:00|||SENT|||60e6f82d3ca7ee32f21b19e5674af2a0|||4||||||Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report|||報導稱帝國品牌董事會拒絕奧馳亞與日本菸草的初步收購提議，股價創近十年高點
 2026-12-16T11:45:32+00:00|||DUP|||6267578f8cbdbb4641f15dabc2954033|||3|||NVDA|||China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans|||中國軍方不顧美國禁令，訂購輝達AI晶片用於機器人與無人機
 2026-12-16T11:45:32+00:00|||PASS|||2f8c97816e5115e6fc3bb8669642bed9|||1-2||||||The Lesson a New CEO Learned Fending Off a Takeover Bid|||
 2026-12-16T11:45:32+00:00|||PASS|||f3a39e180261a182bf323d0d805f32e8|||3||||||Trillion Dollar Companies Will Be Mediocre Investments|||兆美元市值公司將成為平庸的投資標的
@@ -760,3 +747,14 @@
 2026-12-23T09:45:38+00:00|||DUP|||4eb6d018cf648d647ca3799e4503918a|||4||||||Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War|||獨家：川普稱限制晶片輸中法案恐引發貿易戰
 2026-12-23T09:45:38+00:00|||PASS|||5934b247091c66363b73a6348c77a276|||1-2||||||Euro Faces Challenging Outlook Amid Strong Dollar, Fed Rate Expectations|||
 2026-12-23T09:45:38+00:00|||PASS|||864119837b42666195d30000af7de985|||1-2||||||Dollar Could Move on Any Surprises in U.S. PCE Data|||
+2026-12-23T10:45:33+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
+2026-12-23T10:45:33+00:00|||JUNK|||6add3f875d7a355fa1d8576924ea8dac|||||||||Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Fate of Chip Bill|||
+2026-12-23T10:45:33+00:00|||JUNK|||06839a4854f617da136ee783c16a8d46|||||||||Dollar's Scope to Rise Further Could Prove Limited|||
+2026-12-23T10:45:33+00:00|||PASS|||db51b703e64a7256dc99981cba62cf1b|||1-2||||||House Democrats Target Trump Allies, Including Susie Wiles's Daughters|||
+2026-12-23T10:45:33+00:00|||PASS|||70ff1bf0195f354e19559921be0b5aa2|||1-2||||||Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes|||
+2026-12-23T10:45:33+00:00|||PASS|||fcdd02e649b951e9a3398bad744789a6|||1-2||||||Europe's Booze Makers Can Keep the Good Times Going|||
+2026-12-23T10:45:33+00:00|||PASS|||a42c206efe0b3d37e6227a77ed18ec53|||3||||||European Defense Stocks Regain Momentum as Russia Threats Escalate|||俄羅斯威脅升高，歐洲國防股重拾動能
+2026-12-23T10:45:33+00:00|||PASS|||1bfd299f49cc9fac6b27c49904872329|||1-2||||||Expanding Medicare to everyone wouldn't solve the underlying factors that drive American healthcare costs so high, writes @greg.ip|||
+2026-12-23T10:45:33+00:00|||PASS|||e55fd253197c895f438e590809822caa|||1-2||||||Dad Drives a Porsche. So Does His 4-Year-Old.|||
+2026-12-23T10:45:33+00:00|||PASS|||e48ed190e240172287755f5d1ad5ebb5|||1-2||||||The Uncomfortable Economic Truth Behind Medicare-for-All|||
+2026-12-23T10:45:33+00:00|||SENT|||0b6753c4b9ad8d7225e75ce3b30245b2|||4||||||Bristol Myers/J&J Blood Thinner Fails in Late-Stage Stroke Study|||必治妥施貴寶與嬌生的抗凝血藥在中風後期試驗失敗
