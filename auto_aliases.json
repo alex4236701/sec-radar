@@ -319,6 +319,26 @@
     "official_name": "Oscar Health",
     "strict": false
   },
+  "OSPN": {
+    "created": "2026-12-23",
+    "cs_names": [],
+    "names": [
+      "OneSpan",
+      "Vasco Data Security"
+    ],
+    "official_name": "OneSpan",
+    "strict": false
+  },
+  "PAYS": {
+    "created": "2026-12-23",
+    "cs_names": [],
+    "names": [
+      "Paysign",
+      "3PEA International"
+    ],
+    "official_name": "Paysign",
+    "strict": true
+  },
   "PEG": {
     "created": "2026-11-09",
     "cs_names": [],
@@ -376,6 +396,16 @@
       "Solstice Advanced Materials"
     ],
     "official_name": "Solstice Advanced Materials",
+    "strict": false
+  },
+  "TDY": {
+    "created": "2026-12-23",
+    "cs_names": [],
+    "names": [
+      "Teledyne",
+      "Teledyne Technologies"
+    ],
+    "official_name": "TELEDYNE TECHNOLOGIES",
     "strict": false
   },
   "TLN": {
