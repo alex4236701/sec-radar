@@ -1353,3 +1353,4 @@
 2026-12-23T18:32:15+00:00|||PASS|||402a87fd755012ac5374bbdea34d8a39|||INTC|||Intel's $22 Billion China AI Chip Opportunity - Intel (NASDAQ:INTC), NVIDIA (NASDAQ:NVDA)
 2026-12-23T18:32:28+00:00|||PASS|||e9e25f74c101c71bee4acd41396f7b6e|||ASML|||Chip equipment stocks face biggest risk from tighter China export curbs (ASML)
 2026-12-23T18:34:13+00:00|||PASS|||7b23f29d8f16ede4ed51c86611ca692e|||PWR|||Quanta Services, Inc. (PWR) Has a $48 Billion Backlog as Demand for Power Infrastructure Surges
+2026-12-23T19:14:01+00:00|||PASS|||c82511359d476d60ed7c86d3197bfee6|||ETN|||Baron & Budd P.C. and Diab Chambers LLP Announce $285 Million Settlement With Southern California Edison for 15 Public Entities Affected by the 2025 Eaton Fire
