@@ -1,13 +1,3 @@
-2026-12-16T21:55:22+00:00|||PASS|||beda0aeb5b32596332b296e796402be2|||3||||||Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks|||川普政府官員暗示將結束對摩根大通等大型銀行的「去銀行化」調查
-2026-12-16T21:55:22+00:00|||PASS|||d0d2e58a3cecf11c1b0bf9dd7dd688d4|||1-2||||||Learjet Pilots Changed Course to Avoid Weather Before Crash|||
-2026-12-16T22:45:35+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
-2026-12-16T22:45:35+00:00|||JUNK|||94885882e95c81d3a19394e73aeec5e6|||||||||Tech, Media & Telecom Roundup: Market Talk|||
-2026-12-16T22:45:35+00:00|||JUNK|||6acb8c57eba0b25a764303eaef0a411e|||||||||Opinion | AI Makes Mathematicians Useful, Not Obsolete|||
-2026-12-16T22:45:35+00:00|||JUNK|||56293f157ead556832e150fb5618a456|||||||||Opinion | The Legal Fight Over Prediction Markets|||
-2026-12-16T22:45:35+00:00|||PASS|||31644f1eac513b5f5a367f88657dc3db|||3||||||Canada Says Shooting on U.S. Consulate Bears 'Hallmarks of Iranian Tradecraft'|||加拿大：美國領事館遭槍擊帶有伊朗情報作業特徵
-2026-12-16T22:45:35+00:00|||PASS|||0b450111aba2b9941875a4a7f721a38a|||3||||||Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market|||萊納第四季獲利、營收下滑，房市疲弱
-2026-12-16T22:45:35+00:00|||DUP|||0aaf267d38d2491beb6e05c5e92811a3|||4|||GOOGL|||Google Agrees to Record $1 Billion Settlement Over AI for Kids|||Google 同意以創紀錄10億美元和解兒童AI案
-2026-12-16T22:45:35+00:00|||SENT|||8f0eb568b0662b88e6232b551326bcaf|||3|||MU|||Tech Stocks Bounce Back as Micron Jumps While Dollar Strengthens on AI | Markets P.M. for Dec. 16|||美光大漲帶動科技股反彈，美元因 AI 題材走強
 2026-12-16T23:45:30+00:00|||JUNK|||68f4a15b185e1570fb3f231875d5a1eb|||||||||Opinion | Congressional Sanity on Chip Exports|||
 2026-12-16T23:45:30+00:00|||JUNK|||3b90898a0fbb2b202b1c59f642ab1b8d|||||||||Opinion | There's Gold—and Violence—in Balochistan's Hills|||
 2026-12-16T23:45:30+00:00|||PASS|||98a8d85448f9f129ee06078305101edb|||3||||||New Zealand Economy Weaker Than Expected in Third Quarter|||紐西蘭第三季經濟成長低於預期
@@ -740,3 +730,7 @@
 2026-12-23T21:45:42+00:00|||JUNK|||4e7e381869000c6195d4db439570f28d|||||||||U.S. Stocks Rise as AI Optimism Returns|||
 2026-12-23T21:45:42+00:00|||JUNK|||ef11a0884496a96e6dd0397b3539c7b8|||||||||'Grand Theft Auto VI' Review: A World of Choices Worth the Wait|||
 2026-12-23T21:45:42+00:00|||PASS|||265b3f946cd396f90a3818060a5656be|||1-2||||||Chip Stocks Swing On Trump Question|||
+2026-12-23T22:45:34+00:00|||JUNK|||f61639af7b39c8b086d18eded8eeeabb|||||||||Opinion | Taxi, the 9/11 Christmas Puppy|||
+2026-12-23T22:45:34+00:00|||JUNK|||48c8b9ab2ea84b23907715f476a5b518|||||||||Opinion | Our Ignorable AI Mandarins|||
+2026-12-23T22:45:34+00:00|||JUNK|||de4d058a47b72f6c89f6002f66610e29|||||||||Opinion | Have Yourself an Irrational Little Christmas|||
+2026-12-23T22:45:34+00:00|||SENT|||cf5fb0ba817df93675292d6340b64d30|||5||||||U.S. Extends Trade Truce With China to July|||美國將對中貿易休戰延長至 7 月
