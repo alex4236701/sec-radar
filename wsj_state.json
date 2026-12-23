@@ -1,31 +1,4 @@
 {
  "heartbeat": "2026-12-23",
- "pending": [
-  {
-   "fp": "c3349f599bc5cb7d9b4031ad3f731ebf",
-   "title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
-   "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?mod=rss_Technology",
-   "time": "2026-12-23T00:00:00+00:00",
-   "summary": "A San Francisco startup founder stumbled upon files indicating that Alibaba has cutting-edge hardware.",
-   "section": "科技",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 1,
-    "score": 4,
-    "dup": false,
-    "category": "產業",
-    "direction": "利空",
-    "zh": "意外的偵探：他如何發現遭禁的輝達晶片流入中國",
-    "why": "檔案顯示阿里巴巴持有尖端硬體，可能加深晶片走私與出口管制爭議。",
-    "impact": "承壓：NVDA、BABA、AI晶片供應鏈",
-    "tickers": [
-     "NVDA",
-     "BABA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }

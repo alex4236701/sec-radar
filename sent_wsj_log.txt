@@ -1,7 +1,3 @@
-2026-12-16T01:32:02+00:00|||JUNK|||3469178a513b7723044c8a2f2ccf8565|||||||||Oil Steady as Market Hopes for Gradual Supply Normalization|||
-2026-12-16T01:32:02+00:00|||PASS|||0bce812ec00fb909974a8b6696d678f8|||3||||||Yen Consolidates Against Dollar, But May Strengthen Before BOJ Meeting|||日圓兌美元盤整，日銀會議前可能走強
-2026-12-16T01:32:02+00:00|||PASS|||fc5dcd92e765f4b0ccc0dfe46bcf7ced|||3||||||As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart|||川習關係拉近，美中卻在政治力量下漸行漸遠
-2026-12-16T01:32:02+00:00|||PASS|||e1fc4287b370760f6ed9a695febe3173|||1-2|||GOOGL|||When Google's AI Told a Teen to Cut Off Her Parents|||
 2026-12-16T02:45:31+00:00|||JUNK|||c4be70d4d1eaab6d64bc08a0d9a0dcfe|||||||||Automotive Industry and Car News - Latest News and Analysis|||
 2026-12-16T02:45:31+00:00|||JUNK|||e12079e81b99f28ff4b2a3ff1dd93519|||||||||Asian Stocks Fall on AI Jitters, Inflation Worries|||
 2026-12-16T02:45:31+00:00|||PASS|||92931888d86c44b93337ed8ba62fd2dc|||1-2||||||Currency - The Latest Currency Markets News, Rates and Trends|||
@@ -772,3 +768,9 @@
 2026-12-23T00:45:33+00:00|||PASS|||96907a2f46084063f6357588e248ab02|||1-2||||||Nikkei Slips 0.3%, Dragged by Chip-Related Stocks|||
 2026-12-23T00:45:33+00:00|||PASS|||fc8f5ccb226744d11209ac68619542b9|||1-2||||||Asian Currencies Consolidate Ahead of Major U.S. Data|||
 2026-12-23T00:45:33+00:00|||PASS|||4c3984f67e684008b65c80dc9f7b282b|||1-2||||||JGBs Fall, Weighed by Higher Crude Oil Prices|||
+2026-12-23T01:45:32+00:00|||JUNK|||22107469ebf028c28667d7e951f6029e|||||||||Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027|||
+2026-12-23T01:45:32+00:00|||PASS|||1f6d623e7a54a9b28ae5e196e3dc1384|||1-2||||||Traveling Within the U. S.? Your Baby May Need an Early Measles Shot|||
+2026-12-23T01:45:32+00:00|||PASS|||db584ca5124a2fcf31c4233878a76398|||3||||||BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims|||BP 靠戰事推升的獲利，出資了結深水地平線漏油案剩餘賠償
+2026-12-23T01:45:32+00:00|||PASS|||ce1281f90a984c73a55dc3908541f74f|||1-2|||GOOGL|||They Ordered Google's Pricey Smartphones. They Got Empty Packages Instead.|||
+2026-12-23T01:45:32+00:00|||PASS|||7e83be006245fbabf6c9724b892c56a2|||1-2||||||Stock Volatility Forces a Rethink on Retirement Portfolios|||
+2026-12-23T01:45:32+00:00|||SENT|||c3349f599bc5cb7d9b4031ad3f731ebf|||4|||NVDA|||The Accidental Detective Who Discovered Banned Nvidia Chips Inside China|||意外的偵探：他如何發現遭禁的輝達晶片流入中國
