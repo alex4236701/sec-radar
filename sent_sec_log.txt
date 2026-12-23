@@ -1672,3 +1672,4 @@
 0001046179-26-000882|||2026-12-23|||SENT|||TSM|||利多｜【內部人公開市場買進】|||https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/xslF345X06/wk-form4_1798023628.xml
 0001418953-26-000011|||2026-12-23|||SKIP|||KEYS|||4
 0001104659-26-140294|||2026-12-23|||SENT|||NRG|||留意｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/1013871/000110465926140294/tm2632522d1_8k.htm
+0001959173-26-008975|||2026-12-23|||DIGEST|||SNOW|||144 Form 144 內部人預告賣股：Beaulier Jonathan Mead（高階主管），16,797 股（佔總股數 0.005%），約 $4.92M|||https://www.sec.gov/Archives/edgar/data/1640147/000195917326008975/xsl144X01/primary_doc.xml

@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1640147/000195917326008975/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "SNOW",
+   "tier": "digest",
+   "time": "2026-12-23 00:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Beaulier Jonathan Mead（高階主管），16,797 股（佔總股數 0.005%），約 $4.92M",
+   "ts": "2026-12-24T00:05:46+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008975/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-0001104659-26-140294",
    "kind": "sec",
    "source_name": "SEC 8-K",
@@ -6047,5 +6062,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-23T21:06:04+08:00"
+ "updated_at": "2026-12-24T00:05:46+08:00"
 }
