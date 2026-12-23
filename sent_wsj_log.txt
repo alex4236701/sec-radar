@@ -748,3 +748,4 @@
 2026-12-23T17:45:38+00:00|||PASS|||e7c2490c37d2e73c085e27621a77b6aa|||1-2||||||Exclusive | House Democrats Bulk Up Legal Office in Anticipation of Battles With White House|||
 2026-12-23T17:45:38+00:00|||PASS|||bd11d178f0fc682f6722617ca37ab649|||1-2||||||L.A. Mansion With Rooftop Pickleball Court and Car Gallery Sells for $50 Million|||
 2026-12-23T17:45:38+00:00|||PASS|||68f3e1e69612e582ac8ac22fc54ca32a|||1-2||||||U.S. Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill|||
+2026-12-23T18:12:15+00:00|||SENT|||bad09f659f768e75d74af7000ff4c009|||4||||||Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion|||三星將美國半導體投資計畫提高至1,330億美元
