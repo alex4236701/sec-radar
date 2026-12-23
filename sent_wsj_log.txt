@@ -1,6 +1,3 @@
-2026-12-16T23:45:30+00:00|||JUNK|||68f4a15b185e1570fb3f231875d5a1eb|||||||||Opinion | Congressional Sanity on Chip Exports|||
-2026-12-16T23:45:30+00:00|||JUNK|||3b90898a0fbb2b202b1c59f642ab1b8d|||||||||Opinion | There's Gold—and Violence—in Balochistan's Hills|||
-2026-12-16T23:45:30+00:00|||PASS|||98a8d85448f9f129ee06078305101edb|||3||||||New Zealand Economy Weaker Than Expected in Third Quarter|||紐西蘭第三季經濟成長低於預期
 2026-12-17T00:45:42+00:00|||PASS|||eee0a00049c8a2bb22941723242453e2|||3||||||iHeartMedia Taps Restructuring Advisers as Its Debt Prices Plunge|||iHeartMedia 債券價格重挫，聘請重組顧問
 2026-12-17T00:45:42+00:00|||PASS|||fb073bac1a3f7c3eae739dee908aa79c|||1-2||||||A Riverfront Compound on One of Aspen's Most Exclusive Streets Asks $89 Million|||
 2026-12-17T00:45:42+00:00|||PASS|||601e2ca1278f191144111fc587fbf296|||1-2||||||IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award|||
@@ -740,3 +737,4 @@
 2026-12-23T23:29:57+00:00|||PASS|||f0437958b79b25367d1e24bf88260b5b|||1-2||||||The New Shopping Scam: Fake Websites|||
 2026-12-23T23:29:57+00:00|||DUP|||7b402e02345abae40f2185d1d03324e4|||3|||SPCX|||SpaceX acknowledged it throttled some Ukrainian drone forces, and Anthropic's staff is struggling to keep up with AI agents. Read more in today's What's News newsletter:|||SpaceX 承認曾限制部分烏克蘭無人機部隊的網速（電子報摘要）
 2026-12-23T23:29:57+00:00|||DUP|||e556ff2ab198abd9fb9457695c8d705b|||4|||SPCX|||SpaceX Confirms It Was Behind Starlink Slowdowns In Ukraine|||SpaceX 證實烏克蘭的星鏈降速是其所為
+2026-12-23T23:45:45+00:00|||SENT|||185369c0a098ba586b7176f470986bcc|||5||||||Exclusive | Akzo Nobel, Axalta Outline $25 Billion Merger Details|||獨家：阿克蘇諾貝爾與艾仕得勾勒250億美元合併細節
