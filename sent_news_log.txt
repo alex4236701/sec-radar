@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-23|||2026-10-21T13:41:10+00:00
-2026-12-09T17:30:57+00:00|||PASS|||7aadeb68f7576c9ab4e1f97ddabd6e9e|||MU|||Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more
-2026-12-09T17:30:58+00:00|||PASS|||d757740f699dd869f1088d1048772fd7|||MU|||Micron shares jump 10% as CHIPS Act ban on share buybacks expires
-2026-12-09T17:31:06+00:00|||PASS|||a16e8de36af6eb52c405f9d59a645e6d|||ONDS|||Ondas (ONDS) Following Its Acquisition Push And What That Means For Valuation
-2026-12-09T17:31:31+00:00|||PASS|||d354c3e82f8739e07f55d3237e60e7a9|||RRX|||Regal Rexnord’s Unit Sales Plan Endorsed by Activist Jana
-2026-12-09T17:31:38+00:00|||PASS|||82b531760782386063e4a93418ab17f6|||AMZN|||Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
-2026-12-09T17:31:41+00:00|||PASS|||66ca0c777b5a37fe0da20834dfe0863e|||META|||Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
-2026-12-09T17:31:43+00:00|||PASS|||da07b8e4eed287d2236d2fbf32ec2a36|||AAPL|||NET Stock Falls In Overnight Trade: Apple Services Report Disruption, Outage Rumors Swirl — But Cloudflare Says No Widespread Outage
-2026-12-09T17:33:05+00:00|||PASS|||10d6ed755dfd3c8d622a3207877da046|||HPE|||HPE at Barclays tech conference: networking surge lifts outlook
-2026-12-09T17:33:32+00:00|||PASS|||1de6144a34321a68d6f904ec2c08f782|||NET|||How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach
-2026-12-09T17:33:32+00:00|||PASS|||4eefd5f61a21a8b93e280b2e48495864|||NET|||NET Stock Falls In Overnight Trade: Apple Services Report Disruption, Outage Rumors Swirl — But Cloudflare Says No Widespread Outage
 2026-12-09T18:30:51+00:00|||PASS|||1d7627de7c0c06263af5ebefa3709564|||MU|||Micron jumps 10% as $35 billion buyback authorization becomes available By Investing.com
 2026-12-09T18:30:52+00:00|||PASS|||051cb3f8ff54ed86e3e00316d8a76c07|||MU|||Micron Stock Is Soaring but the Buyback Party Hasn’t Even Begun
 2026-12-09T18:32:22+00:00|||PASS|||a53087199f34f9f29ae3314bb9e1c4cc|||AMZN|||Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head
@@ -1366,3 +1356,4 @@
 2026-12-23T16:49:10+00:00|||PASS|||c49808f49c8c9e11a5513b397bfc7df6|||MSFT|||I'm the ex-VP of HR at Microsoft. If you decline a buyout offer, here's what to do in the next 30 days.
 2026-12-23T16:50:36+00:00|||PASS|||8d1f5a5c37f45b35d35d6fc72f499fa3|||NET|||Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off
 2026-12-23T16:52:20+00:00|||PASS|||42de84fde4dc0c2f26b7b9ec39fd09b2|||COST|||8 Things To Buy This Month At Costco While They’re On Sale
+2026-12-23T17:33:25+00:00|||PASS|||3fa174476a83c8bf9ae0681db4b6161e|||NET|||Cloudflare says calls to its incident response team jumped 3,000% as AI hacking spreads
