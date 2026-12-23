@@ -1,12 +1,3 @@
-2026-12-16T09:45:32+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
-2026-12-16T09:45:32+00:00|||JUNK|||44a6cb763e049521b0d5b985db468fde|||||||||Oil Rebounds After Tuesday's Losses Amid Gulf Shipping Threats|||
-2026-12-16T09:45:32+00:00|||JUNK|||0aee68c41874917c7336d9b890e080e1|||||||||U.S. Futures Rebound as Investor Sentiment Remains Mixed|||
-2026-12-16T09:45:32+00:00|||PASS|||bd630a4f6ed488cfff035416e48006ca|||3||||||Bayer Partners With China's Ribo in Up to $1 Billion Deal for Heart Drugs|||拜耳與中國 Ribo 簽下最高 10 億美元心臟藥物合作案
-2026-12-16T09:45:32+00:00|||PASS|||a45c7369f1b861a102f6b9dd69eb84b5|||3||||||Ten-Year Bund Yield Pulls Lower, Euro Hits 21-Month Low Vs Dollar After German PMI Data|||德國 PMI 不如預期，歐元兌美元跌至 21 個月低點
-2026-12-16T09:45:32+00:00|||PASS|||eb24fa98d0288c7e3c284d118d391ce2|||3||||||Samsung Freezes Pay for Executives in Struggling Units|||三星凍結苦戰部門高層薪資，晶片業務仍強勁
-2026-12-16T09:45:32+00:00|||PASS|||dc21ed73949876581af38d9abd10bb7e|||3||||||Sweden's Riksbank Holds Key Rate, Keeps 2027 Hike in Play|||瑞典央行按兵不動，不排除 2027 年升息
-2026-12-16T09:45:32+00:00|||DUP|||ca01020d7f65acc71f27f187240c44f0|||4|||TSM|||TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus|||台積電選定德州，興建 226 億美元晶片廠區
-2026-12-16T09:45:32+00:00|||PASS|||e997b234a37a2d4f11c515ecc1a55447|||3||||||Europe Falters as Asia Prospers, Business Surveys Show|||商業調查顯示歐洲轉弱、亞洲受 AI 投資支撐
 2026-12-16T10:45:36+00:00|||JUNK|||1aa1de1bce269d098f7dd7944728210a|||||||||Euro Falls Sharply on Stronger Dollar, Softer Eurozone PMI Data|||
 2026-12-16T10:45:36+00:00|||JUNK|||544c0acf6bcfe600e4f73cbf51c6a77e|||||||||Stock Market Today: Stock Futures Point to Positive Open After Dow Selloff|||
 2026-12-16T10:45:36+00:00|||JUNK|||bc75a7f47b8aec08b2624f200ef75a7e|||||||||U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data|||
@@ -764,3 +755,8 @@
 2026-12-23T08:45:35+00:00|||JUNK|||a7efb818ebfe5476463168b761faaf1d|||||||||Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data|||
 2026-12-23T08:45:35+00:00|||PASS|||21ecec0acd86c7842598530864037477|||1-2||||||U.S. Municipal Bonds Offer Attractive Entry Point|||
 2026-12-23T08:45:35+00:00|||PASS|||de17938cec0c20b3abca71069d2a9a66|||1-2||||||Bank of Thailand Holds Rates Steady as Scope for Easing Emerges|||
+2026-12-23T09:45:38+00:00|||JUNK|||508dc8b3fecb08421dd7b0f37be206ed|||||||||Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran|||
+2026-12-23T09:45:38+00:00|||JUNK|||2324250d5d1b74bded5c6ee769b59c23|||||||||Stock Futures Largely Steady Ahead of U.S. Inflation Data|||
+2026-12-23T09:45:38+00:00|||DUP|||4eb6d018cf648d647ca3799e4503918a|||4||||||Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War|||獨家：川普稱限制晶片輸中法案恐引發貿易戰
+2026-12-23T09:45:38+00:00|||PASS|||5934b247091c66363b73a6348c77a276|||1-2||||||Euro Faces Challenging Outlook Amid Strong Dollar, Fed Rate Expectations|||
+2026-12-23T09:45:38+00:00|||PASS|||864119837b42666195d30000af7de985|||1-2||||||Dollar Could Move on Any Surprises in U.S. PCE Data|||
