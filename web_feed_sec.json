@@ -1,6 +1,96 @@
 {
  "items": [
   {
+   "direction": "留意",
+   "id": "sec-0001783879-26-000181",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：HOOD授予執行長Tenev 2,075萬股績效股票單位，分五批解鎖，股價目標278至834美元，考核期至2038年底。\n\n• **【財務影響】**：全數歸屬最多增發2,075萬股A類股；首批股價須漲約284%，且EPS、營收、平台資產三項至少兩項達標。",
+   "tag": "8-K (核心項目: 5.02,9.01)",
+   "ticker": "HOOD",
+   "tier": "alert",
+   "time": "2026-12-23 05:52",
+   "title_en": "",
+   "title_zh": "【8-K 重大申報】",
+   "ts": "2026-12-24T05:52:59+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000181/hood-20261217.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1108524/000195004726012638/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CRM",
+   "tier": "digest",
+   "time": "2026-12-23 05:52",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：SABASTIAN NILES（高階主管），454 股（佔總股數 0.000%），約 $70,279，依 09/14/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-24T05:52:41+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000195004726012638/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1819989/000195004726012630/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CIFR",
+   "tier": "digest",
+   "time": "2026-12-23 05:52",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：JAMES NEWSOME（董事），22,118 股（佔總股數 0.005%），約 $149,075",
+   "ts": "2026-12-24T05:52:40+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000195004726012630/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1674101/000195004726012632/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "VRT",
+   "tier": "digest",
+   "time": "2026-12-23 05:52",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：ANAND SANGHI（高階主管），107,591 股（佔總股數 0.028%），約 $19.55M，依 09/10/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-24T05:52:39+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000195004726012632/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/6281/000216953126000002/xslF345X06/wk-form4_1798061341.xml",
+   "kind": "sec",
+   "source_name": "SEC 4",
+   "summary": "",
+   "tag": "Form 4 例行申報",
+   "ticker": "ADI",
+   "tier": "digest",
+   "time": "2026-12-23 05:52",
+   "title_en": "",
+   "title_zh": "Form 4 員工／高管持股計畫統一買進（非主動買進）：1 份申報，合計 16 股，約 $5,773，均價 $364.10",
+   "ts": "2026-12-24T05:52:38+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/6281/000216953126000002/xslF345X06/wk-form4_1798061341.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-0001921094-26-001368",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "• **【合計預計賣出】**：約 $14.80M（2 份申報）\n1、Brazeal Mark David（高階主管）：12,657 股（佔總股數 0.000%），約 $5.05M，預計 12/23/2026\n2、TAN HOCK E（高階主管、董事、President and CEO）：25,000 股（佔總股數 0.001%），約 $9.75M，預計 12/23/2026\n• **【解讀】**：同一批人分帳戶申報，屬同一次賣股計畫；實際成交會在之後的 Form 4 揭露。",
+   "tag": "144 (擬出售證券通知・共 2 份)",
+   "ticker": "AVGO",
+   "tier": "alert",
+   "time": "2026-12-23 05:52",
+   "title_en": "",
+   "title_zh": "【內部人預告賣股 Form 144】",
+   "ts": "2026-12-24T05:52:22+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000192109426001368/xsl144X01/primary_doc.xml"
+  },
+  {
    "direction": "例行",
    "id": "sec-0001104659-26-140573",
    "kind": "sec",
@@ -6077,5 +6167,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-24T05:05:29+08:00"
+ "updated_at": "2026-12-24T05:52:59+08:00"
 }
