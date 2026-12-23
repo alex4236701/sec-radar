@@ -1,5 +1,3 @@
-2026-12-16T04:45:32+00:00|||JUNK|||a42cf6d09256842be7eeb48a0ac44a19|||||||||Energy, Oil, Gas, Nuclear & Renewables - Latest News and Analysis|||
-2026-12-16T04:45:32+00:00|||DUP|||10c5a55cefdfd5c5428e5b32b4bf5ba3|||5|||NVDA|||New York Attorney General Probes Nvidia Over Huang's Affairs, Megaspeed Dealings|||紐約州檢察長調查輝達：黃仁勳私人關係與 Megaspeed 交易
 2026-12-16T05:45:31+00:00|||PASS|||41f8f071eda24dea9820733ab155fecd|||1-2||||||Singapore Dollar Edges Lower Amid Risk-Off Sentiment|||
 2026-12-16T06:45:32+00:00|||JUNK|||f250d0e42ddaf066bb45cadff7634568|||||||||Asian Stocks Mixed as Investors Weigh Fed's Next Move|||
 2026-12-16T06:45:32+00:00|||PASS|||df4aadbfbc0e443bbd6d43b9e32490f4|||3||||||Guggenheim, Walter Insurers Are Told They Are No Longer Target, Subject in Criminal Probe|||Guggenheim、Walter 旗下保險公司獲告知不再是刑事調查的目標或對象
@@ -773,3 +771,7 @@
 2026-12-23T02:45:44+00:00|||SENT|||5b641bb81ce1d93ea2b5837ffa84d4c6|||4||||||Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed|||美國商務部遲未將Megaspeed等數十家公司列入黑名單，引發部門間分歧
 2026-12-23T03:45:31+00:00|||PASS|||a9acd0db16d10b7272dd0669fc559342|||1-2||||||In Ukraine's Far West Lies an Island of Normalcy—as Far From Russia as Possible|||
 2026-12-23T03:45:31+00:00|||PASS|||83d1fd0f29ae366aa42c8e28116cdeb0|||3||||||Wall Street Is Making More Money Than Ever on an Asian Stock Boom|||亞股熱潮帶旺，華爾街在亞洲賺得比以往更多
+2026-12-23T04:45:53+00:00|||JUNK|||3c905c260d73d1b746713d6a9fa69de5|||||||||Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96|||
+2026-12-23T04:45:53+00:00|||PASS|||2f867174cc23d3dbfa9393cfd7bc636d|||3||||||The AI Spending Spree Is Biting Back|||AI 支出狂潮開始出現反噬
+2026-12-23T04:45:53+00:00|||PASS|||18c8762201123fd44800de37884a63ad|||1-2||||||This year underscored a challenging reality for China: Industrial strength isn't enough to fix its wider economic troubles|||
+2026-12-23T04:45:53+00:00|||PASS|||5c82ae60905c2d69032ce04e604b1e86|||1-2||||||The Year Record Exports Couldn't Fix China's Broader Economic Troubles|||
