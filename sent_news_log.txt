@@ -1391,3 +1391,5 @@
 2026-12-23T03:32:55+00:00|||PASS|||f756c030ab57c1fca8518f534bbb82bc|||NOW|||Down 49%, ServiceNow Stock Is on Pace for Its Worst Year Ever. Time to Buy the Dip?
 2026-12-23T04:31:16+00:00|||PASS|||4b003a353112917640761eb20a5b101b|||MU|||“How Is That Sustainable?” Kelly Evans Asks of Micron’s $19 Billion, Seven-Day Buyback. Its Remaining $52 Billion Says It Isn’t
 2026-12-23T04:35:05+00:00|||PASS|||60c864db84edecd646cf97dfc9117e9a|||DHR|||Owens Cross Roads subpoenas DHR records in lawsuit against teen group home Pathway
+2026-12-23T05:33:34+00:00|||PASS|||54824cbd5499241a334cac0f3cfb3afe|||ORCL|||Are More Oracle Layoffs Coming? Some Execs Want to Cut Workforce to Below 100,000
+2026-12-23T05:35:05+00:00|||PASS|||198e6377a709011fbd67fad5d3aa8768|||COIN|||“Most Crypto Tokens Were Noise and Speculation,” Admits Coinbase’s CEO. Now Coinbase Has to Prove What Replaces Them
