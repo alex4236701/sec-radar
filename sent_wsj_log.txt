@@ -1,7 +1,3 @@
-2026-12-16T13:45:37+00:00|||JUNK|||5591e574afbc4b9e575f638a030b3575|||||||||Stock Market Today: Nasdaq Futures Point to Positive Open After Selloff|||
-2026-12-16T13:45:37+00:00|||PASS|||bce89fde2a17882950283325e5c023b0|||3||||||Gold Weighed Down by Interest-Rates Outlook|||金價受升息預期壓抑續跌
-2026-12-16T13:45:37+00:00|||SENT|||20b0bfa602d5c3b95956702a3cc8acf9|||4||||||Databricks Hits $236 Billion Valuation With New Investment|||Databricks 新一輪募資估值達 2360 億美元
-2026-12-16T13:45:37+00:00|||SENT|||082e47dfa15e45715befb2df1baebbb3|||4||||||Akzo Nobel, Axalta Outline Leadership, Structure Ahead of $25 Billion Merger|||阿克蘇諾貝爾與艾仕得公布 250 億美元合併後的領導團隊與架構
 2026-12-16T14:45:49+00:00|||JUNK|||30dc4c2c807bd8960c993db138102ab0|||||||||Stock Market Today: Nasdaq Jumps on Chip Hopes|||
 2026-12-16T14:45:49+00:00|||PASS|||fb505169304d6a9ed2a8992832ab06c1|||3||||||Brunello Cucinelli Hit by Possible Cyberattack|||Brunello Cucinelli疑遭網路攻擊並被勒索
 2026-12-16T14:45:49+00:00|||PASS|||3c5bfb53c1a1764672d554f8d1b517a4|||1-2||||||Three Things I Learned Living With AI Devices|||
@@ -750,3 +746,8 @@
 2026-12-23T12:45:33+00:00|||PASS|||dd7f4c881aa8e6b50b86546e822de921|||1-2||||||How Democrats Plan to Turn Trump's Presidency Upside Down|||
 2026-12-23T12:45:33+00:00|||PASS|||3d9ee5bc4db63e772f07ce342a72082d|||1-2||||||How AI Is Changing KPMG's Auditing Process|||
 2026-12-23T12:45:33+00:00|||PASS|||6c00dcec26e3d3951e90cef82d1929b3|||1-2||||||Scrapping Specialists Chase Windfall as Retired Nuclear Subs Clog Docks|||
+2026-12-23T13:45:36+00:00|||JUNK|||d8dda2892d8051dfd987465210ca1fce|||||||||Oil Prices Fall After Trump Rules out Immediate Military Action Against Iran|||
+2026-12-23T13:45:36+00:00|||PASS|||b9a12f2f18dc402b32da8ba1997d8425|||1-2||||||The Morning Risk Report: Executives Are Prime Targets for Foreign Spies, but Many Aren't Prepared|||
+2026-12-23T13:45:36+00:00|||PASS|||4d40d9ba0a2ccab2a57ebc5750d896c0|||3||||||Roche Pins Hopes for Oncology Business on Breast-Cancer Pill|||羅氏將腫瘤業務的希望押在乳癌口服藥上
+2026-12-23T13:45:36+00:00|||PASS|||43117bb207d40f13f4ff46113abc129c|||3||||||Volkswagen Approves New Audi Plant in U.S.|||福斯汽車批准在美國興建奧迪新廠
+2026-12-23T13:45:36+00:00|||PASS|||5bd31d9d472d783651df60706c17f57f|||1-2||||||Inside Anthropic, Humans Struggle to Keep Up With AI Agents|||
