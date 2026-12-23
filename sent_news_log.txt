@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-23|||2026-10-21T13:41:10+00:00
-2026-12-09T02:31:39+00:00|||SENT|||86944ccb66183711aae0e53e61800425|||ASML|||US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress|||美國對 Nvidia 晶片與 ASML 設備的出口限制預料將通過國會
-2026-12-09T02:33:59+00:00|||PASS|||931809f6d7b070c7d173355a9bd3d703|||CMI|||Cummins executive Bonnie Fetch acquires $16,459 in stock
 2026-12-09T03:31:25+00:00|||PASS|||1889965e61ede41f2d1af1b33f978cd6|||AAPL|||Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips
 2026-12-09T03:31:27+00:00|||PASS|||3cbf933cb51cabba3342ef0bb6d55ef5|||TSLA|||Cathie Wood Buys Tesla Stock After SpaceX Merger Talks Collapse — Ark Sells Nvidia, Adds AMD Shares
 2026-12-09T03:31:30+00:00|||PASS|||dc0a717f18b3ea6d236471631760f449|||AMD|||Cathie Wood Buys Tesla Stock After SpaceX Merger Talks Collapse — Ark Sells Nvidia, Adds AMD Shares
@@ -1397,3 +1395,6 @@
 2026-12-23T01:32:40+00:00|||PASS|||e626678de7b5a03829e65861c3ec1030|||INTC|||A $22 Billion Reason to Buy Intel Stock Today
 2026-12-23T01:32:41+00:00|||PASS|||31dc9c200cd24d089c4ad0d34679cdbb|||INTC|||Nvidia's China Troubles Could Hand Intel A $22 Billion Opportunity. Trump Could Still Stand In Its Way.
 2026-12-23T01:35:46+00:00|||PASS|||e706a18115e0288108ca17a08ece5cb3|||V|||Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa
+2026-12-23T02:30:48+00:00|||PASS|||6113b8541d14ebf6e77cd1e6dfd483c5|||MU|||Micron Technology (MU) After The House Passed New AI Chip Export Controls
+2026-12-23T02:31:57+00:00|||PASS|||2b40ad416411c5e947484008a0e1bb26|||TSLA|||Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges
+2026-12-23T02:32:05+00:00|||PASS|||5116cd0f556cf06e74a99a43e0bbb20e|||INTC|||He Was Nearly Kicked Out of College for Stealing a Pig, and a Professor Saved Him. In 1968 He Offered the School a Stake in His Start-Up. Today, That Start-Up Is Known as Intel
