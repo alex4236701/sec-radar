@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-24T00:31:33+08:00",
+ "updated_at": "2026-12-24T06:31:15+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-a20ecc15f5c94b70",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "WOLF",
+   "time": "2026-12-24 05:41",
+   "ts": "2026-12-24T06:31:14+08:00",
+   "direction": "利多",
+   "tag": "併購/重大投資",
+   "title_zh": "Micron 完成對 Wolfspeed 的 $200M 股權投資；取得 9.6% 流通股份",
+   "title_en": "Micron completes $200M equity investment in Wolfspeed; acquires 9.6% of outstanding shares",
+   "summary": "• **【核心要點】**：Micron 已完成對 Wolfspeed 的 $200M 股權投資，取得 9.6% 流通股份，成為持股比重不低的股東。\n• **【財務影響】**：若屬認購新股，Wolfspeed 可能因此增加約 $200M 資金，但原股東持股會被稀釋；標題未提及股份來源與資金用途。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaGZYbU9vY3dqT3p4RnVtYWhxbWhRR3p5aXVETk1EVHJOOUJKWlo1eG0xRmxrX2NUOXlaVjBNNmdDMWZ0QUkzLW1BSF93cUsxU2hUTTJVVHRUbHJPZ0FuRHhGdVdER0NGZFQ1ZjRpM1U3VV9CUHBSaW5uRTRmODJkRXhWYmlfQ3pkYjZwXzlBaFdBSXVETmduS0tmWVhZNkVRMlN1RnNWdERqbzFhRk9WV1ViR2h6Vlk1Undpd3diMTZjeS16?oc=5"
+  },
   {
    "id": "news-0254aa6d03f5c4d6",
    "kind": "news",
