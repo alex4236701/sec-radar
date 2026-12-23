@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-23",
- "pending": []
+ "pending": [
+  {
+   "fp": "a05b73af9bac0bbb8d8840f264c58d1a",
+   "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
+   "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?mod=rss_worldnews",
+   "time": "2026-12-23T19:12:00+00:00",
+   "summary": "Elon Musk’s company says its Pentagon-contracted service for Ukrainian forces was never intended to cover drones.",
+   "section": "國際",
+   "exclusive": false,
+   "tracked": [
+    "SPCX"
+   ],
+   "ai": {
+    "id": 2,
+    "score": 4,
+    "dup": false,
+    "category": "地緣政治",
+    "direction": "利空",
+    "zh": "SpaceX 承認限制烏克蘭無人機部隊的網路服務",
+    "why": "涉及戰場通訊與五角大廈合約，可能引發政治與監管審查。",
+    "impact": "承壓：SPCX；留意：國防、衛星通訊產業",
+    "tickers": [
+     "SPCX"
+    ]
+   }
+  }
+ ]
 }

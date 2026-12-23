@@ -1,8 +1,3 @@
-2026-12-16T19:45:31+00:00|||JUNK|||7ed248c4526597a6d415f74d36c418b4|||||||||Opinion | Europe's New Liability Regime Is a Threat to Americans|||
-2026-12-16T19:45:31+00:00|||JUNK|||9d2a63ff5378343e8f9b7a5bab587c66|||||||||Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up|||
-2026-12-16T19:45:31+00:00|||JUNK|||c45bd96e072e03d69e15594d18b9291e|||||||||U.S. Stocks Rise as Tech Bounces Back|||
-2026-12-16T19:45:31+00:00|||PASS|||f277125ccea54c3c9337133e2e963432|||1-2||||||Exoskeletons and Robotic Caregivers: Inside Japan's Bet on Age Tech|||
-2026-12-16T19:45:31+00:00|||SENT|||d1d9abbbcef2d70ce3182f6d6b0724bb|||4|||GOOGL|||Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement|||Google同意支付10億美元和解FTC，限制兒童使用AI功能
 2026-12-16T20:45:42+00:00|||JUNK|||802fe88776d776c35eb291b738a812a0|||||||||Oil Futures Rebound Amid Gulf Shipping Threats|||
 2026-12-16T21:45:28+00:00|||JUNK|||5ceb7f96bdc465859791618276bfe6e8|||||||||Opinion | Lowering the Fiduciary Bar|||
 2026-12-16T21:45:28+00:00|||JUNK|||f9d7dbf4811e5f9c6dbabf729f30e569|||||||||Opinion | The Two-Tier Reality of Canadian Healthcare|||
@@ -747,3 +742,7 @@
 2026-12-23T18:12:15+00:00|||SENT|||bad09f659f768e75d74af7000ff4c009|||4||||||Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion|||三星將美國半導體投資計畫提高至1,330億美元
 2026-12-23T18:45:36+00:00|||PASS|||97c86c44a6339dc41d51beb013d5508a|||1-2||||||U.S. Natural Gas Inventories Post 101 Bcf Weekly Draw|||
 2026-12-23T18:45:36+00:00|||PASS|||8ec3c7b6b18ae5c8c357754b3f52dedb|||1-2||||||Comex Gold Settles 0.38% Higher at $3602.60|||
+2026-12-23T19:45:47+00:00|||JUNK|||a667ab5e85cc90c4d4a80c9476baff82|||||||||Gold Futures Edge Up After PCE-Induced Dip|||
+2026-12-23T19:45:47+00:00|||PASS|||3881a04049752f3b3f8182b72e06d8ba|||3||||||Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say|||會議紀要：加拿大央行官員本月選擇升息而非按兵不動
+2026-12-23T19:45:47+00:00|||PASS|||c45acfa8b600a4c603dd3db060350847|||1-2||||||Arnault Family Proposes Tender Offer for Outstanding Christian Dior Shares|||
+2026-12-23T19:45:47+00:00|||DUP|||b4b0c5c35e0be4776a53f8d2da7680fd|||4||||||Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question|||美股主要指數走高；川普使晶片出口管制法案前景生變
