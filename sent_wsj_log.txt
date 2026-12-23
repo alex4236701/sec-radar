@@ -1,14 +1,3 @@
-2026-12-16T14:45:49+00:00|||JUNK|||30dc4c2c807bd8960c993db138102ab0|||||||||Stock Market Today: Nasdaq Jumps on Chip Hopes|||
-2026-12-16T14:45:49+00:00|||PASS|||fb505169304d6a9ed2a8992832ab06c1|||3||||||Brunello Cucinelli Hit by Possible Cyberattack|||Brunello Cucinelli疑遭網路攻擊並被勒索
-2026-12-16T14:45:49+00:00|||PASS|||3c5bfb53c1a1764672d554f8d1b517a4|||1-2||||||Three Things I Learned Living With AI Devices|||
-2026-12-16T14:45:49+00:00|||PASS|||67c900d47bfd8e2c2b6555b8e586d016|||3||||||States Sue AI Developers Over 'Increasingly Dangerous' Models|||多州起訴AI開發商，指模型日益危險
-2026-12-16T14:45:49+00:00|||PASS|||abad68c9dcd2587d9612a8e6a42534b5|||1-2||||||American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder|||
-2026-12-16T14:45:49+00:00|||PASS|||5b7a9e354b2d65f2674c4ce6284ca566|||3||||||U.S. Retail Sales Remained Stable in November|||美國11月零售銷售持平，符合預期
-2026-12-16T14:45:49+00:00|||PASS|||65e7653e0a2e32da3edbbe00993732f0|||1-2||||||Business Software As We Know It Is Changing Forever|||
-2026-12-16T14:45:49+00:00|||PASS|||7c8c72c0b9597d4e5d1e6da26dac0e88|||1-2||||||U.S. Envoys Oversee Largest Ukraine-Russia Prisoner Swap|||
-2026-12-16T14:45:49+00:00|||PASS|||e1d48d617b95354207a49827c2a60e79|||3||||||Oil Futures Pick Up From Four-Month Lows|||油價期貨自四個月低點反彈
-2026-12-16T14:45:49+00:00|||PASS|||70709176efae7d6a2a2724a11d1f2f2a|||1-2||||||Genesis's Latest Luxury Car Campaign Just Got Shortlisted for an Oscar|||
-2026-12-16T14:45:49+00:00|||SENT|||4d08e9441ce889a0618301c5a79edb72|||4||||||Fed's Bowman: I Am More Focused on Upside Risks to Inflation|||聯準會鮑曼：更關注通膨上行風險
 2026-12-16T15:45:41+00:00|||JUNK|||5abb22748cb676b60d4a3dfe3bf8f474|||||||||China's Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16|||
 2026-12-16T15:45:41+00:00|||JUNK|||593644b2b2d55f440dc3ac74fa12a1fa|||||||||Nasdaq Jumps on Chip Hopes|||
 2026-12-16T15:45:41+00:00|||PASS|||10c88140f9082427dec7da5f79731549|||1-2||||||This G-20 May Mark a Low for Global Cooperation|||
@@ -751,3 +740,16 @@
 2026-12-23T13:45:36+00:00|||PASS|||4d40d9ba0a2ccab2a57ebc5750d896c0|||3||||||Roche Pins Hopes for Oncology Business on Breast-Cancer Pill|||羅氏將腫瘤業務的希望押在乳癌口服藥上
 2026-12-23T13:45:36+00:00|||PASS|||43117bb207d40f13f4ff46113abc129c|||3||||||Volkswagen Approves New Audi Plant in U.S.|||福斯汽車批准在美國興建奧迪新廠
 2026-12-23T13:45:36+00:00|||PASS|||5bd31d9d472d783651df60706c17f57f|||1-2||||||Inside Anthropic, Humans Struggle to Keep Up With AI Agents|||
+2026-12-23T14:45:37+00:00|||JUNK|||b0be020761ffff4290ac2966894bbeab|||||||||Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill|||
+2026-12-23T14:45:37+00:00|||JUNK|||d80bd55535f938916ff3959820b29a36|||||||||U.S. Natural Gas Futures Lower Ahead of Storage Data|||
+2026-12-23T14:45:37+00:00|||JUNK|||a6e7beb1e9b79a953b65a1ae31c85746|||||||||Gold Slips as PCE Inflation Lands Above Expectations|||
+2026-12-23T14:45:37+00:00|||JUNK|||01361935e887f5f23983ccfd25f40eae|||||||||Dollar Rises After U.S. Inflation Data|||
+2026-12-23T14:45:37+00:00|||PASS|||a4cb66c3d98d19ff0627d2174d7dd502|||1-2||||||Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets|||
+2026-12-23T14:45:37+00:00|||PASS|||a1002bb6d7b518751817fc5756d7d611|||1-2||||||Canada GDP Tracking Weaker After Return to Growth in October|||
+2026-12-23T14:45:37+00:00|||PASS|||e5f15f0a1655457dc2a0641f9addf8fb|||1-2||||||Five Trends That Will Change Enterprise Tech in 2027|||
+2026-12-23T14:45:37+00:00|||PASS|||b9dfa26e55bb4b1841712cb6b216dc63|||3||||||Third-Quarter U.S. GDP Grew at 4.3% in Third Estimate|||美國第三季GDP第三次估值維持年增率4.3%
+2026-12-23T14:45:37+00:00|||PASS|||ae784ce400f58f8c9b4fa4cd5364172e|||3||||||U.S. Durable Goods Orders Fall More Than Expected in November|||美國11月耐久財訂單降幅超出預期
+2026-12-23T14:45:37+00:00|||PASS|||5319117bdd070f94ba57351a222c95eb|||3||||||U.S. Jobless Claims Were Unchanged Last Week|||美國上週初領失業金人數持平於18.1萬人
+2026-12-23T14:45:37+00:00|||PASS|||275d5e3d1845e3ee65cd0d32c7c02eea|||3||||||Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran|||川普稱近期無攻打伊朗計畫，油價回吐漲幅
+2026-12-23T14:45:37+00:00|||SENT|||a8663c71f955ffcf03f04942c8ebc41c|||5||||||Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands|||奧馳亞與日本菸草提出最終方案，擬以385.8億美元收購英國帝國品牌
+2026-12-23T14:45:37+00:00|||SENT|||52d9d62a3b3041397d37bcc5c7798b35|||4||||||Key inflation measure hits 3-year high|||關鍵通膨指標升至三年高點，聯準會料續走升息路線
