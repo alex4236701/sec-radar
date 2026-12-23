@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-23T23:31:45+08:00",
+ "updated_at": "2026-12-24T00:31:33+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-0254aa6d03f5c4d6",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GEV",
+   "time": "2026-12-23 23:59",
+   "ts": "2026-12-24T00:31:32+08:00",
+   "direction": "留意",
+   "tag": "高層異動",
+   "title_zh": "GE Vernova 任命 CEO Scott Strazik 為董事會主席",
+   "title_en": "GE Vernova Appoints CEO Scott Strazik Chair of the Board",
+   "summary": "• **【核心要點】**：GE Vernova 宣布任命現任執行長 Scott Strazik 為董事會主席，他在公司治理上的角色進一步擴大。\n• **【財務影響】**：屬公司治理層面的人事安排，標題未提及金額或條款，也看不出對營收、毛利、負債或股權稀釋有直接影響。",
+   "source_name": "the Electrical Distributor magazine",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1dfOUJNVzBYQVpjSFBScTVQVU9aRGIxWnQwcWxuZnNfNlN3ZjNZLWF0Q0JiWGQ5RlhaSkFGSVh6Q0tNa3pDaGEyeXVTVnBoUEFWcFYwMmdJMW03RU5MMHZBRndWREhCSWNFY29jWkprMzFaQ3BRS3gxWGhaQklDUWhn?oc=5"
+  },
   {
    "id": "news-dc254b22877410eb",
    "kind": "news",

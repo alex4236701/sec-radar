@@ -1,18 +1,4 @@
 @@HEARTBEAT|||2026-12-23|||2026-10-21T13:41:10+00:00
-2026-12-09T16:31:03+00:00|||PASS|||33042405fc0444913177709e6f81515b|||MU|||Micron advances 10% on expiration of buyback restriction (MU:NASDAQ)
-2026-12-09T16:31:04+00:00|||PASS|||8a2786917d7f4b643c27494616915fa9|||MU|||Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch
-2026-12-09T16:31:06+00:00|||PASS|||844d2e36a1fb20a2dad5b738f57b9fdf|||MU|||AI, chip stocks gain, Micron jumps on buyback freedom (MU:NASDAQ)
-2026-12-09T16:31:53+00:00|||PASS|||63ad802e42b9886f85bb0a8e9095e7f7|||AVGO|||Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch
-2026-12-09T16:32:19+00:00|||SENT|||47de5c84064d798e75b0daf3d5068521|||META|||Meta draws UK antitrust scrutiny after curbing rival AI tools on WhatsApp|||Meta 限制 WhatsApp 上的競爭對手 AI 工具，引來英國反壟斷審查
-2026-12-09T16:32:22+00:00|||PASS|||b4fa21e0f6b25ef77be42892bd48c600|||META|||Meta Faces U.K. Antitrust Investigation Over AI Agents
-2026-12-09T16:32:25+00:00|||PASS|||a52f672d40a948073c4b680f351d157c|||TSLA|||See How Musk Could Hit His $1 Trillion Tesla Pay Target
-2026-12-09T16:32:27+00:00|||PASS|||cdbfc76e6da760f76490781e678bf62b|||NVDA|||Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch
-2026-12-09T16:32:47+00:00|||PASS|||c6379eac88cc06c7065e536500b8c0c8|||ASML|||ASML expresses anxieties about US export controls
-2026-12-09T16:33:29+00:00|||PASS|||e7cc703343eecc3262a7c31840bb985e|||ORCL|||Oracle Stock Seen Facing 'Max Negative' Sentiment As Earnings Test Awaits
-2026-12-09T16:34:05+00:00|||PASS|||51cfea295132342e07f925abdfa79d7b|||AVAV|||AeroVironment soars 15% on a record $2 billion backlog
-2026-12-09T16:34:16+00:00|||SENT|||7d81936f028d0a4f7fddcef46e9b2576|||SPCX|||SpaceX Just Named This Industrial Stock in Plans for a $24 Billion AI Data Center|||SpaceX 剛點名這檔工業股，參與其 $24 billion AI 資料中心計畫
-2026-12-09T16:34:38+00:00|||PASS|||625a444a2dbc1469944ddc28a6290c8b|||CMI|||Jack Clayton’s debut century lifts Australia to 294-6, Cummins faces boos in 1st cricket test
-2026-12-09T16:35:12+00:00|||PASS|||9e2d42cdd29d864bd88511e2526e497b|||HUM|||Humana Rallies 64.4% YTD: Is It Too Late to Buy the Stock Now?
 2026-12-09T17:30:57+00:00|||PASS|||7aadeb68f7576c9ab4e1f97ddabd6e9e|||MU|||Midday Need to Know: Google expands Gemini enterprise, chip stocks rally on Micron’s buyback limits, & more
 2026-12-09T17:30:58+00:00|||PASS|||d757740f699dd869f1088d1048772fd7|||MU|||Micron shares jump 10% as CHIPS Act ban on share buybacks expires
 2026-12-09T17:31:06+00:00|||PASS|||a16e8de36af6eb52c405f9d59a645e6d|||ONDS|||Ondas (ONDS) Following Its Acquisition Push And What That Means For Valuation
@@ -1370,3 +1356,10 @@
 2026-12-23T15:33:07+00:00|||PASS|||bbeaa9958d16e81fe4955264f54ed385|||LITE|||Marvell-Lumentum Advisers Set for More Than $200 Million Pay Day
 2026-12-23T15:34:24+00:00|||PASS|||733d283145615071ef0783e7afd5723c|||MP|||Watch KB Home Falls on Outlook, MP Materials Rallies | Stock Movers
 2026-12-23T15:35:24+00:00|||PASS|||1550c47315dc3978dbac6bdf7f13c6db|||V|||Regulus Resources Inc. (TSX-V: REG) to Raise $3.59 Million in Private Placement
+2026-12-23T16:31:14+00:00|||PASS|||61c1b5d0dc039b38ef5c007147ccdbec|||AVGO|||Broadcom Stock Fell on Chip Export Curbs. Why It Just Got Upgraded to Buy.
+2026-12-23T16:31:19+00:00|||PASS|||3b4144e1f8b8a92f1a87de7bbc53a28c|||FCEL|||FuelCell Energy Inc. stock falls Tuesday, underperforms market
+2026-12-23T16:31:32+00:00|||SENT|||9c5af1efbb6a6872482895db7b071757|||GEV|||GE Vernova Appoints CEO Scott Strazik Chair of the Board|||GE Vernova 任命 CEO Scott Strazik 為董事會主席
+2026-12-23T16:32:07+00:00|||PASS|||98de8f94db338b822ab2be30f46ab9dd|||AMZN|||Is Now a Good Time to Buy Amazon Stock?
+2026-12-23T16:34:21+00:00|||PASS|||5aabbd39e36d6c65b9d7cef6f777ed04|||MP|||One Reason To Buy MP Materials Stock Now
+2026-12-23T16:34:24+00:00|||PASS|||5ce57283dd44aef88fba588e9ca6cc04|||MP|||MP Materials Climbs 6% as China Weighs Rare Earth Ban: Gavin Baker Calls DUV Curbs “Ill-Conceived”
+2026-12-23T16:35:41+00:00|||PASS|||5f616befc4d855b677fd48485f3e245c|||COST|||Costco Is Giving Shoppers Most of Its $489 Million in Tariff Refunds. Charlie Munger Told Shareholders in 2011 Why That Creates ‘Ferocious Customer Loyalty’
