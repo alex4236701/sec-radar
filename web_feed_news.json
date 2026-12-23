@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-23T06:34:56+08:00",
+ "updated_at": "2026-12-23T17:33:57+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-ad226c803557f1b6",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-23 16:37",
+   "ts": "2026-12-23T17:33:56+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "SpaceX 的 $50 Billion Arizona 資料中心面臨新一波檢視，檢察長 Kris Mayes 回擊：「要透明」",
+   "title_en": "SpaceX’s $50 Billion Arizona Data Center Faces Fresh Scrutiny as AG Kris Mayes Fires Back: ‘Be Transparen",
+   "summary": "• **【核心要點】**：SpaceX 在 Arizona 的 $50 Billion 資料中心又受到檢視，州檢察長 Kris Mayes 出面回應，喊話要求透明。\n• **【財務影響】**：屬 $50 Billion 大型投資案，若爭議升高，可能影響建設進度與資本支出規劃；標題未提及正式調查或處分。",
+   "source_name": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZ3lrWGtibnZXVjJ4UnJGdkxJam9jQjdIT0xPRnl5bE5HNnpVaVIxYUV5WU1FZzFlUDFrQTJxbXNCVFUxRW9ISk04blloeXB2LWlYWVRmcVFyc29RUVBsaVVGdmx6NEtvV3dob2NjeGczZ3ZlR3dHWk85Y0FQWVNOenpueGdhdlh2M3NWZWlEa2dJVFNkMldlS0pnYjFkQ3Fwd2M4LXJ3NmduWGk2dGs1OGV2NEw1MlRfMUE3VVpPekhyU2d1cXZkazBRdFByMFJJMDd0UWFGaXRiUHBwb3lSQmNTeG9XLTg1WkZabGJvMUt2ZUxyZGxIYm44MmQyR1lnXy1hWldieWt1Z3JP?oc=5"
+  },
   {
    "id": "news-c86c49b7f28176ee",
    "kind": "news",
