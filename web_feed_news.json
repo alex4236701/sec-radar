@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-24T07:32:22+08:00",
+ "updated_at": "2026-12-24T09:38:07+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-58cdb7e5cd85a30e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "PANW",
+   "time": "2026-12-24 09:27",
+   "ts": "2026-12-24T09:38:06+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Palo Alto Networks 將收購資安測試新創公司 Terra，據報金額為 $550M",
+   "title_en": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+   "summary": "• **【核心要點】**：Palo Alto Networks 要買下資安測試新創 Terra，這次新消息是傳出收購價約 $550M。\n• **【財務影響】**：本公司是付錢的買方，據報代價 $550M，相對公司規模屬中小型併購；標題未提及付款方式或營收貢獻。",
+   "source_name": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3dWSjY5czEwOFBGWFpvbVV4Z2pYUGRNRVgyUEJWSDB5VDRWTWNIbHJYM1hzRUlRNFBVY2JmOFRRaXBLVTY4dElfeTkxa1ZCbmdEeTVQalNOTndMM2N0OF9fY1pHM3RJUU1TNHprMUVNTF90WGQ4SEJnTlpfa2V6MDFwUktmZWp4MU9SQmY3a096Qk1ndlRhck5KOUdPeDJETUtmNzJDZWhaRDJRT3pWUTYxQ2xwcmc?oc=5"
+  },
   {
    "id": "news-488df3e5a6581fdc",
    "kind": "news",
