@@ -1,8 +1,3 @@
-2026-12-17T05:45:31+00:00|||JUNK|||978165927a9343e27d3b417edf8d7df3|||||||||Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook|||
-2026-12-17T05:45:31+00:00|||PASS|||0e4db11032dcfdc828fdd68f8467e3b2|||1-2||||||Trump Vetoes New Epstein Records Transparency Bill|||
-2026-12-17T05:45:31+00:00|||PASS|||733017d7c7ee967a902203062be7d158|||3||||||Australian Dollar's Slide Has Gone Too Far|||澳盟銀行：澳幣自8月下旬貶約9%，跌幅已過頭
-2026-12-17T05:45:31+00:00|||PASS|||e484f9807cb6963ecf0afbca2965b825|||3||||||Global Chip Industry Poised to Extend Strong Momentum|||大和預期全球晶片產業明年強勢動能持續
-2026-12-17T05:45:31+00:00|||SENT|||f4d7ff7659db765071d7055466c1a927|||4||||||Japanese Government Bonds Extend Losses After Weak 20-Year Auction|||日本公債在20年期標售疲弱後跌勢延伸
 2026-12-17T06:45:32+00:00|||JUNK|||10b33d4f6b51d96a36a58c83d8c2a51e|||||||||U.S. Treasury Yields Steady|||
 2026-12-17T07:45:32+00:00|||JUNK|||4eeac0b731d0d9d0128e66c24c3005cd|||||||||U.S. Treasury Yields Rise; Europe Focuses on German Funding Plans, BOE and ECB Meetings|||
 2026-12-17T07:45:32+00:00|||PASS|||bb474137870a8497fda5cc21219e79c9|||3||||||Novartis Gets Positive Results for Rhapsido in Skin-Disease Trial|||諾華Rhapsido皮膚病試驗取得正面結果
@@ -742,3 +737,4 @@
 2026-12-24T03:42:11+00:00|||PASS|||d38288cb2d349c47c977aabd6f072b59|||1-2||||||Latin America Is Running Out of Workers to Feed the World|||
 2026-12-24T03:42:11+00:00|||PASS|||725d36ec41c4d39532f26dbafa45c37c|||1-2||||||Vance's Vision of a Big Tent GOP Collides With a Party at War With Itself|||
 2026-12-24T04:45:34+00:00|||PASS|||b0f53bbf1971eab41668a2e9b23ede89|||1-2||||||Ex-Wife of Korean Tycoon Gets $700 Million in Latest Tech Billionaire Divorce|||
+2026-12-24T05:45:36+00:00|||PASS|||a1704be1ba0dd885c27729ec2a35caa7|||1-2||||||BOJ Governor Sees AI as Key Factor in Policymaking|||
