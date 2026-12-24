@@ -39,6 +39,18 @@
     "official_name": "AppLovin",
     "strict": true
   },
+  "BRK.B": {
+    "created": "2026-12-25",
+    "cs_names": [],
+    "names": [
+      "Berkshire Hathaway",
+      "Berkshire",
+      "Warren Buffett",
+      "Buffett"
+    ],
+    "official_name": "",
+    "strict": false
+  },
   "CEG": {
     "created": "2026-11-09",
     "cs_names": [

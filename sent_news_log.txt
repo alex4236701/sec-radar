@@ -1,11 +1,4 @@
 @@HEARTBEAT|||2026-12-24|||2026-10-21T13:41:10+00:00
-2026-12-10T15:44:46+00:00|||PASS|||ee0a693dc99c284613120084927e40ee|||MU|||Micron Stocks Rise 3.9% as CHIPS Act Limits Lift on $35.16 Billion Buyback
-2026-12-10T15:46:40+00:00|||PASS|||3af5d69fb5f204762e24d35ef9fc79d1|||IBM|||IBM Finally Puts a Price Tag on Its Quantum Computing Opportunity. It’s $30 Billion.
-2026-12-10T16:30:55+00:00|||PASS|||804d3780164cd7c7bb40c1750b9be5cd|||MU|||Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I’m Buying
-2026-12-10T16:31:07+00:00|||PASS|||22d178a5eaee61c3d9dcf496a3d49d59|||VSH|||Vishay Intertechnology Extends Voltage Ratings for GA….31G Automotive MLCC Soldering Series Up to 3 kV
-2026-12-10T16:31:46+00:00|||PASS|||0874569c66b1fe1e92bd911d256efd45|||GEV|||GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.
-2026-12-10T16:32:32+00:00|||PASS|||71a21ebd8b7063fbb37482e03a3af6e3|||AMZN|||Amazon.com (AMZN) Backs $10 Billion Raise To Speed 120 Satellite Launches
-2026-12-10T16:35:13+00:00|||PASS|||35d1bea7f6846fe2e28057f78d74aa2f|||QNT|||Quantinuum’s $14.6 Billion Price Tag On $29 Million Sales
 2026-12-10T17:31:50+00:00|||PASS|||b0914ca5d7be5f31b5a7ae3236f49daf|||GEV|||GE Vernova (GEV) Upgraded to Buy: What Does It Mean for the Stock?
 2026-12-10T17:32:03+00:00|||PASS|||2084056015f4af8a8f5cfd1a9d45a8be|||TSLA|||SpaceX Tried to Buy Tesla. If They Try Again, It Should Be the Other Way Around.
 2026-12-10T17:32:10+00:00|||SENT|||6daccbb782c5a9c80c2068ddd0d3b7ef|||NVDA|||Nvidia’s Private Investments Jumped From $8 Billion to $62 Billion in a Year|||Nvidia 的私人投資在一年內從 $8 Billion 躍升至 $62 Billion
@@ -1300,3 +1293,19 @@
 2026-12-24T15:32:21+00:00|||PASS|||8d7521560523c7436efef1a450bb24e6|||META|||Meta to Appeal Dutch Ban on Smartglasses Sale
 2026-12-24T15:32:44+00:00|||PASS|||f453a199d705d04f22ed7a03a96eba06|||ASML|||China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys
 2026-12-24T15:34:49+00:00|||PASS|||2f589deab0707640e87038b000d0c1dd|||CRCL|||Deadly shooting at Fight Circle on Horn Road in Rancho Cordova under investigation
+2026-12-24T16:30:48+00:00|||PASS|||9a37234c026ec79df64b8a1812033148|||GOOGL|||I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.
+2026-12-24T16:32:10+00:00|||PASS|||782ae21b21c4402064ca54f938d34558|||META|||Entergy Sues 14 Louisiana Owners for Meta AI Power Line
+2026-12-24T16:32:12+00:00|||PASS|||3e5a82ad737988429e532a8f7a9f86f2|||AAPL|||Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less
+2026-12-24T16:32:18+00:00|||SENT|||f261e516080be9adbf2c51f57a2f8407|||NVDA|||Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative|||Nvidia 以自身名義為 AI 熱潮提供 $118 billion 擔保，S&P 剛下調其債務評級，展望負面
+2026-12-24T16:32:20+00:00|||PASS|||38b49452ea50e24344c9c7c0cc8d4be1|||NVDA|||Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less
+2026-12-24T16:32:21+00:00|||PASS|||abfbfb8dc60cf4d5df2bea9402b48b30|||NVDA|||I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.
+2026-12-24T16:32:43+00:00|||PASS|||cded89e3b42cd5d1fa8ac9cb3aed366a|||KLAC|||Did Export Curbs Just Shift KLA's (KLAC) Investment Narrative?
+2026-12-24T16:34:10+00:00|||PASS|||e7d2b2fc525881f165ce46c07506962e|||MP|||Does Rare Earth Export Curbs Change The Bull Case For MP Materials Stock (MP)?
+2026-12-24T16:35:07+00:00|||PASS|||a237a6d67cd6880c2908058d865f1d75|||RSG|||EU approves two new nuclear power units for the Czech Republic
+2026-12-24T16:35:21+00:00|||PASS|||31a61310941298c244637e772d711469|||BRK.B|||‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?
+2026-12-24T16:35:22+00:00|||PASS|||6025ba2a286b96ad19c2640456d2f62a|||BRK.B|||Warren Buffett's Successor, Greg Abel, Is Entering 2027 With 56% of Berkshire Hathaway's $343 Billion Portfolio in 4 Proven Winners
+2026-12-24T16:35:23+00:00|||PASS|||9c4f1c88e05c6db4b2b62609abd039ad|||BRK.B|||Warren Buffett's Berkshire made an estimated $7 billion on BYD. Now Michael Burry owns the stock too
+2026-12-24T16:35:24+00:00|||PASS|||7d0765cdc430389c87e3f1dbb9c412a7|||BRK.B|||First Brands Founder Sues Berkshire Unit Over Coverage Delays
+2026-12-24T16:35:25+00:00|||PASS|||f4c286fb4122a83ead983307e5814463|||BRK.B|||Jimmy Buffett’s 1975 Single Inspires a Clever Spinoff as California City Declares ‘A Pirate Looks at 80 Day’
+2026-12-24T16:35:25+00:00|||PASS|||a045bb5edc7e3e96fd3f165e404f736c|||BRK.B|||Warren Buffett’s Apple Bet Turned $100,000 Into $1.2 Million. Berkshire’s Stake Was Worth $76 Billion at Last Count
+2026-12-24T16:35:26+00:00|||PASS|||5aa7f0bae901403013b615ab84d26565|||BRK.B|||Should You Invest $3,000 in the Company Warren Buffett Left Behind -- Berkshire Hathaway (BRKB) Stock -- Right Now?

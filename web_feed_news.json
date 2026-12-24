@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-24T22:34:55+08:00",
+ "updated_at": "2026-12-25T00:32:18+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-5321df77ffd57208",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-25 00:20",
+   "ts": "2026-12-25T00:32:18+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Nvidia 以自身名義為 AI 熱潮提供 $118 billion 擔保，S&P 剛下調其債務評級，展望負面",
+   "title_en": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+   "summary": "• **【核心要點】**：S&P 剛調降 Nvidia 的債務評級，展望列為負面；標題同時點出它為 AI 熱潮提供了 $118 billion 的擔保。\n• **【財務影響】**：$118 billion 擔保規模龐大，可能形成或有負債；降評可能推高舉債成本，負面展望代表評級有再下修風險。",
+   "source_name": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5"
+  },
   {
    "id": "news-bed68b3fc1abd445",
    "kind": "news",
