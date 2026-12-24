@@ -1,19 +1,3 @@
-2026-12-17T12:45:30+00:00|||JUNK|||2bdd3ce1f077d85233773b6c747c8090|||||||||Sterling Falls After BOE Leaves Rates Steady|||
-2026-12-17T12:45:30+00:00|||PASS|||d2cee19b1912885a66fe7d3c98fbd938|||1-2||||||Daily Briefing: iHeartMedia Rehires Advisers as Debt Comes Under Strain|||
-2026-12-17T12:45:30+00:00|||PASS|||89131712c080ab4d4bc550b548e48776|||3||||||Steelmaker Raises Bet on U.S. Oil Patch|||鋼鐵商加碼美國油田市場；賓士集團計畫在喬治亞州設奧迪廠
-2026-12-17T12:45:30+00:00|||PASS|||f1330a4a726aadc97d77d78ef29d95c3|||3||||||Optimum Communications Files for Chapter 11 Bankruptcy|||Optimum Communications聲請破產保護第11章
-2026-12-17T12:45:30+00:00|||PASS|||9ba7f2ff888ec782544d42c52f9050d9|||1-2||||||Automatic Military Draft Registration Is Set to Start Friday. The Plan Is Unclear.|||
-2026-12-17T12:45:30+00:00|||PASS|||5cd6a54e45117f22086b5f3d5deb4c2f|||1-2||||||Private-Equity Firms Back Volume I to Invest in the 'Culture Economy'|||
-2026-12-17T12:45:30+00:00|||PASS|||69a80713385fa139cd52eae721985e1d|||3||||||CGI Agrees to Buy French IT Services Firm Aubay in $1 Billion Deal|||CGI同意以約10億美元收購法國IT服務商Aubay
-2026-12-17T12:45:30+00:00|||PASS|||aa8c3931c4aef63c67a07a22357217fb|||1-2||||||CGI Agrees to Buy French IT Services Firm Aubay in Roughly €1 Billion|||
-2026-12-17T12:45:30+00:00|||PASS|||b32d8867c19e80b8fe7537350a5f408a|||3||||||Companies Are Revising Price Forecasts More Often, Contributing to Inflation's Stickiness|||企業更頻繁調整價格預期，加深通膨黏性
-2026-12-17T12:45:30+00:00|||DUP|||f3824a9efb94fff3f08e5470720b3f60|||4||||||The Bank of England left its key interest rate unchanged but officials said a rate rise early next year is possible|||英國央行維持利率不變，官員稱明年初可能升息
-2026-12-17T12:45:30+00:00|||PASS|||d1971b3d09f4b25f2a07dcf82ad37a4d|||3||||||Accenture Posts Higher Revenue as Bookings Climb|||埃森哲營收成長、訂單量攀升
-2026-12-17T12:45:30+00:00|||PASS|||aa24cf807c9bcc521dfbeacb73e12937|||1-2||||||U.K.'s Burnham Plans to Abolish 700-Year-Old House of Lords|||
-2026-12-17T12:45:30+00:00|||PASS|||c4b51abc27675ce7abbe5c39e6b0ec45|||3||||||Currys Shares Plunge on Subdued Sales Growth Ahead of Festive Shopping Rush|||Currys銷售成長放緩，股價重挫
-2026-12-17T12:45:30+00:00|||PASS|||e0d5670156c8a9011a672efbafaed8c7|||3||||||General Mills Logs Lower Sales Amid Ongoing Turnaround|||通用磨坊銷售下滑，轉型仍在進行
-2026-12-17T12:45:30+00:00|||SENT|||9ff8c02c7e84e140f0737fe5eb9246eb|||4||||||Bank of England Holds Rates Steady|||英國央行維持利率不變，暗示明年初可能升息
-2026-12-17T12:45:30+00:00|||SENT|||49ada8cdfcc617ce09333887e52c5453|||4||||||Merck, Moderna See Positive Results for Cancer Vaccine in Bladder-Cancer Study|||默沙東、莫德納癌症疫苗在膀胱癌研究中取得正面結果
 2026-12-17T13:45:32+00:00|||PASS|||0dd41b46bc157b078ad6188343a09fc7|||1-2||||||Gilt Yields Little Changed After BOE Keeps Rates on Hold|||
 2026-12-17T13:45:32+00:00|||PASS|||6e0bfc4e31125595be5d266d97c94fe4|||1-2||||||Will Warsh Backstop the Market?|||
 2026-12-17T13:45:32+00:00|||PASS|||d954bdd680331ec8bdbca76171ba8091|||3||||||Congress Approves New Air-Safety Mandates After Deadly D.C. Midair Crash|||國會通過新航空安全規定，要求2031年前裝設防撞技術
@@ -715,3 +699,7 @@
 2026-12-24T11:45:46+00:00|||PASS|||f858dd96d4f7510a5bad3b3acd5df977|||3|||NVDA|||Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore|||輝達前合作夥伴 Megaspeed 在新加坡面臨刑事指控
 2026-12-24T11:45:46+00:00|||PASS|||c2a94d4aebbcfa516f3671d905c5859d|||1-2||||||Four Charts That Defined Investing This Year|||
 2026-12-24T11:45:46+00:00|||PASS|||92db623b15cf0ec5c2129b74f6eab177|||1-2||||||Ukraine, Russia Begin Fragile Christmas Truce|||
+2026-12-24T12:45:35+00:00|||JUNK|||3b049ba81a74f1c203459f4a030b7484|||||||||U.S. Treasury Yields Decline Following Mixed Wholesale Price Data|||
+2026-12-24T12:45:35+00:00|||PASS|||174a64a24252905e40c67b47e2a191e9|||1-2||||||Is Trump Going to Invade Cuba?|||
+2026-12-24T12:45:35+00:00|||DUP|||e591e7484deeb83f2b42161c98dba8c2|||4||||||U.S., China Extend Trade Truce to July|||美中貿易休戰延長至七月
+2026-12-24T12:45:35+00:00|||PASS|||43f223614a3a088bab68fb936bf83093|||1-2||||||What We Learned About How CFOs Work With CEOs|||
