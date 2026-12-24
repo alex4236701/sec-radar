@@ -1,10 +1,3 @@
-2026-12-17T19:45:34+00:00|||PASS|||15424a4538121615f693be9d87ddcb16|||3||||||Last-Minute Import Surge Pushes Busiest U.S. Ports Toward Record Year|||最後一刻進口激增，美國最繁忙港口年度吞吐量朝紀錄邁進
-2026-12-17T19:45:34+00:00|||PASS|||0c7b2a643697f3bdf7ae78e5ac3a2dc7|||1-2||||||Trump Fires One of His Top Diplomats After Internal Clashes at U.N. Mission|||
-2026-12-17T19:45:34+00:00|||PASS|||9a6456a3a5cc9df30d04f0e0029de9e6|||1-2||||||Gold Futures Bounce Back As U.S. Dollar Relents|||
-2026-12-17T19:45:34+00:00|||PASS|||07fdb73d7d2e2ef7448654ff4963ea3d|||1-2||||||What Is the House of Lords and What Does It Do?|||
-2026-12-17T19:45:34+00:00|||PASS|||cf681f4b2c207283851fb97279687f75|||3|||TSLA|||Tesla Cybercab Crashes in Austin Suburb After Taking 'Evasive Action'|||特斯拉Cybercab在奧斯汀郊區採取閃避動作後撞上路障
-2026-12-17T19:45:34+00:00|||PASS|||1d2f83dcaa3ec7512e269561d094dcd7|||1-2||||||What's Next for the Epstein Files After Congress Overrides Trump's Veto|||
-2026-12-17T19:45:34+00:00|||SENT|||4a21ddadf9180d802613db29c99cfa38|||4||||||Saudi-Owned Vessel Sinks After Being Attacked Off East Africa|||沙烏地所屬船隻在東非外海遭攻擊沉沒，至少四名船員失蹤
 2026-12-17T20:45:31+00:00|||JUNK|||4b42804fcbf8d6c4e51b36ac805aa18a|||||||||Opinion | More Healthcare Woes From Across the Pond|||
 2026-12-17T20:45:31+00:00|||PASS|||83db47a6693aedf62a2feac625d7cb9c|||1-2||||||GOP-Led House and Senate Override Trump's Veto of Epstein Files Bill|||
 2026-12-17T20:45:31+00:00|||PASS|||b9dd572f970234dbc75b5c314c4f744e|||1-2||||||LaGuardia Controllers Suspended, Not Fired, for Leaving Work Before Deadly Crash|||
@@ -679,3 +672,8 @@
 2026-12-24T18:45:33+00:00|||PASS|||ac3f4cf682e71fe379f79edbc4dd8416|||1-2||||||Canada Producer Prices Drop 2.9% in November|||
 2026-12-24T18:45:33+00:00|||PASS|||98a8d85448f9f129ee06078305101edb|||1-2||||||New Zealand Economy Weaker Than Expected in Third Quarter|||
 2026-12-24T18:45:33+00:00|||PASS|||b795bec761b45242da498b52a5b84989|||1-2||||||Trade Truce Helps Extend Stock Rally|||
+2026-12-24T19:45:49+00:00|||JUNK|||d646ee33bc8c94abfec6d434236f58d8|||||||||U.S. Natural Gas Futures Settle Lower on Weather Outlook|||
+2026-12-24T19:45:49+00:00|||JUNK|||9961f1b5200486dc05fb7c72f17e2013|||||||||Oil Ends Week a Little Higher Amid Simmering Middle-East Risks|||
+2026-12-24T19:45:49+00:00|||JUNK|||4798c7ea4245b53ef76a71cb566f861f|||||||||Oil Futures End Mixed Ahead of Holiday Weekend|||
+2026-12-24T19:45:49+00:00|||PASS|||22988afe0c52dce8f66fdd2fb25baa61|||1-2||||||New York City Mansion Sells for a Record-Breaking $136.25 Million|||
+2026-12-24T19:45:49+00:00|||SENT|||4e01956d54f2b95a547265dbb3a6b9e7|||5||||||Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns|||川普將簽署限制晶片出口中國的法案，儘管仍有疑慮
