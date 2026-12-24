@@ -1,8 +1,4 @@
-@@HEARTBEAT|||2026-12-24|||2026-10-21T13:41:10+00:00
-2026-12-10T22:30:48+00:00|||PASS|||b181860ffdd77deee349d9ad34c7fafc|||GOOGL|||Watch Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans
-2026-12-10T22:31:44+00:00|||PASS|||6fc7672f534d1558177098e19b2fd96f|||META|||Watch Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans
-2026-12-10T22:32:18+00:00|||SENT|||70b38541729ed7435f607714064419cf|||TSLA|||SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.|||SpaceX 與 Tesla 剛取消合併。為何我現在不會買這兩檔股票
-2026-12-10T22:34:05+00:00|||SENT|||990dd99bdbe21c6ba747de3277821984|||SPCX|||Apollo CEO Marc Rowan: SpaceX Asked for $40 Billion and Got $44 Billion|||Apollo 執行長 Marc Rowan：SpaceX 要求 $40 Billion，結果拿到 $44 Billion
+@@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
 2026-12-10T23:31:06+00:00|||PASS|||76ac2f538e9ed84f9ebbff3d8d33877c|||FCEL|||FuelCell Energy Inc. stock falls Thursday, underperforms market
 2026-12-10T23:31:21+00:00|||PASS|||b505d334d3019793071ed8da0f59c887|||NVDA|||Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return
 2026-12-10T23:31:29+00:00|||SENT|||26a257ee15974914d2404ae7786de548|||NVDA|||Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee|||Nvidia 執行長 Huang 在向 House Intelligence Committee 提交的聲明中闡述全面出口管制
@@ -1308,3 +1304,7 @@
 2026-12-24T21:34:43+00:00|||SENT|||8d8e36cea6e86438598e78dee5dbbf72|||NEE|||NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal|||NextEra Energy (NEE) 在 $1.04 Billion 交易後將保留 XPLR Infrastructure 30% 股權
 2026-12-24T21:34:59+00:00|||PASS|||9d5a6ca8072c27f45fe0c4bc85c5c9a6|||LLY|||Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline
 2026-12-24T21:35:06+00:00|||PASS|||5743ed746d265216652a380b659ee155|||UNH|||Mark Cuban Tells Jon Stewart UnitedHealthcare ‘Has 3,000 Subsidiaries’ And Moves ‘$150 Billion’ Between Them
+2026-12-24T22:31:53+00:00|||SENT|||0a3435ab1a6a392c24c6bfa80039d729|||NVDA|||Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers|||美國政府祭出新限制後，Nvidia AI 晶片出現供過於求——二手市場受衝擊，能購買伺服器的客戶變少
+2026-12-24T22:33:45+00:00|||PASS|||13370aa80a51ae01292bddb5bb67c6da|||RKLB|||What Would A Short Seller Say About Rocket Lab?
+2026-12-24T22:34:39+00:00|||PASS|||d84770a02b7be289cf53ab67bd729360|||ABBV|||VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk
+2026-12-24T22:35:00+00:00|||PASS|||ed9f5dc84cb55fdf765930401d5df153|||WMT|||The Walmart Heiress Paying $13 Billion to Expand a Sports Empire

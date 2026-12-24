@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-25T05:34:44+08:00",
+ "updated_at": "2026-12-25T06:31:54+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-e3ea84d26f17aa3e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-25 05:30",
+   "ts": "2026-12-25T06:31:53+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "美國政府祭出新限制後，Nvidia AI 晶片出現供過於求——二手市場受衝擊，能購買伺服器的客戶變少",
+   "title_en": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+   "summary": "• **【核心要點】**：Tom's Hardware 報導，美國政府新限制出爐後，Nvidia AI 晶片在二手市場供過於求，伺服器買家變少。\n• **【財務影響】**：二手銷售不直接算 Nvidia 營收，但買家受限可能壓低晶片殘值、波及新品需求；標題未提及金額或限制內容。",
+   "source_name": "Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRFR3RmJIOFBsQTNhb29BYVBQUUZvVjVtNWZVWkJUNVFCbnh5YjVKSHN0bFRMVjZ5Y1Ywa09ibUNDUXZBSURPWjZzSlFINHo0d3pjWHpCUjNSRFJRQmNmV2ZjckUzME83cFZoUTIwb3NndFVkdlJodmVCcVd2QWhYTTYtMWtyaWJWdm52WXhPdFZxaEMwdDdfOUdFZWZjcmVEcVpwVnVfZHBPaDRIa1VzR0R4UHVsZ0NoNTZUdGtQRGhTR1dxSGRramdTOFE0ZHBwTVVLQ25BWUFfYXdtYWpZS1owQnlmajdTbExmN0NBYTJlN0VPaW5sbkVrR1pSVTZycUxBTEUtdw?oc=5"
+  },
   {
    "id": "news-b5546fc126e66ff4",
    "kind": "news",
