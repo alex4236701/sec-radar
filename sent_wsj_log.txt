@@ -1,13 +1,3 @@
-2026-12-17T21:29:26+00:00|||PASS|||e85ba56b2b6f6ca91067859cc4b65c99|||1-2||||||Comex Gold Settles 1.43% Lower at $3722.20|||
-2026-12-17T21:29:26+00:00|||PASS|||61bb935c79e9c958cb70ea504896f97e|||3||||||Kevin Warsh Opens Up About the Economy|||華許談美國經濟現況
-2026-12-17T21:29:26+00:00|||PASS|||ff08f821ca20ff81173b86f01c84e84b|||1-2||||||Tech Stocks Surge|||
-2026-12-17T21:29:26+00:00|||PASS|||ce1933efea9f30c4e00de9748b898dc1|||1-2||||||Tech Stocks Surge and Oil Gains | Markets P.M. for Dec. 17|||
-2026-12-17T21:29:26+00:00|||PASS|||2f57a76ec9510ef6c9f199be7da92606|||3|||AMZN|||NYC Council Passes Law That Changes How Amazon Delivers Packages|||紐約市議會通過法案，改變亞馬遜包裹配送方式
-2026-12-17T21:29:26+00:00|||PASS|||0d3e43058ba8228a4ea5e17f6eb4fa83|||3||||||U.S. Stocks Surge as AI Optimism Rekindles|||美股大漲，AI 樂觀情緒重燃
-2026-12-17T21:29:26+00:00|||SENT|||9b482639f89a4b3996d6c46410f8c1a9|||4||||||Activist Investor Elliott Ramps Up Pressure on PepsiCo|||活躍投資人 Elliott 加大對百事可樂施壓
-2026-12-17T21:45:35+00:00|||PASS|||7a1ea65ead56f7649732eb033f95d362|||1-2||||||'The Madness of Markets' Review: The Psychology of Investors|||
-2026-12-17T21:45:35+00:00|||DUP|||c9f15e152bc2e707a95e885883e40434|||3||||||Saudi-Owned Vessel Attacked Off East Africa|||沙烏地所屬船隻在東非外海遇襲，至少四名水手失蹤
-2026-12-17T21:45:35+00:00|||PASS|||37a4b3aabee0f46588601873a5f0d8b1|||3||||||Nike Sales, Profit Fall as Turnaround Continues at Slow Pace|||耐吉銷售與獲利下滑，轉型步調緩慢
 2026-12-17T22:45:32+00:00|||JUNK|||ae64b0f4cebe67939ce1ea0f222e0e54|||||||||Opinion | Ukraine Is Our War, Like It or Not|||
 2026-12-17T22:45:32+00:00|||JUNK|||66352ad6e2e1952a89f9b0b561e58806|||||||||Opinion | A New Era in American Nuclear Power|||
 2026-12-17T22:45:32+00:00|||JUNK|||732a9449cf493b30da8d3dd353d9031a|||||||||Opinion | The Kremlin vs. Christianity|||
@@ -674,3 +664,7 @@
 2026-12-24T20:45:30+00:00|||PASS|||c74f70ed3789e447751485831d342c4c|||1-2||||||U.S. Dollar Little Changed|||
 2026-12-24T20:45:30+00:00|||PASS|||6122db1a3aa0bf5a97f88ac56baffc84|||1-2||||||Persian Gulf Risks Put Brakes on Oil Price Slide|||
 2026-12-24T20:45:30+00:00|||PASS|||8f0eb568b0662b88e6232b551326bcaf|||1-2|||MU|||Tech Stocks Bounce Back as Micron Jumps While Dollar Strengthens on AI | Markets P.M. for Dec. 16|||
+2026-12-24T21:45:32+00:00|||PASS|||61c10560731e4c2f3b472353707c0da3|||1-2||||||Jim Carrey Sells Oceanfront Hawaii Home for $30 Million|||
+2026-12-24T21:45:32+00:00|||PASS|||a8dad91edaee018366bda9a224102021|||1-2||||||Winds and Rain Throw a Wrench in Holiday Travel|||
+2026-12-24T21:45:32+00:00|||PASS|||376d1f24167d1818a19d3393dce15561|||1-2||||||'Artificial' Offers Real Drama|||
+2026-12-24T21:45:32+00:00|||SENT|||4d09cfbb94a8b3aa67c00ca7441948c6|||4||||||Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up|||商務部長盧特尼克在警訊不斷下仍擱置對中晶片管制
