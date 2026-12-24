@@ -1,8 +1,3 @@
-2026-12-17T13:45:32+00:00|||PASS|||0dd41b46bc157b078ad6188343a09fc7|||1-2||||||Gilt Yields Little Changed After BOE Keeps Rates on Hold|||
-2026-12-17T13:45:32+00:00|||PASS|||6e0bfc4e31125595be5d266d97c94fe4|||1-2||||||Will Warsh Backstop the Market?|||
-2026-12-17T13:45:32+00:00|||PASS|||d954bdd680331ec8bdbca76171ba8091|||3||||||Congress Approves New Air-Safety Mandates After Deadly D.C. Midair Crash|||國會通過新航空安全規定，要求2031年前裝設防撞技術
-2026-12-17T13:45:32+00:00|||PASS|||b07b7b597de48673894f15f884110e5a|||3||||||Why Europe's Central Banks Are Cooling on Rate Hikes|||歐洲央行為何對升息轉趨降溫
-2026-12-17T13:45:32+00:00|||SENT|||cdfc3fac6d6605ecb7dc99a3867ecb4a|||4||||||The Bank of England held rates steady, while the ECB delivered what many expected to be the last rate rise of its cycle|||英國央行維持利率不變，歐洲央行升息並被預期為本輪最後一次
 2026-12-17T14:45:32+00:00|||JUNK|||08d140875827e95a4050344fff71f53f|||||||||Stock Market Today: Nasdaq Jumps on Tech Optimism|||
 2026-12-17T14:45:32+00:00|||JUNK|||a8e5aa24ac08ceb345bfe599d5f2020f|||||||||11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider|||
 2026-12-17T14:45:32+00:00|||JUNK|||0b212d1fe76cb0b5f0b1f75774a2aec4|||||||||Best High-Yield Savings Accounts of December 2026: Up to 5.00%|||
@@ -703,3 +698,7 @@
 2026-12-24T12:45:35+00:00|||PASS|||174a64a24252905e40c67b47e2a191e9|||1-2||||||Is Trump Going to Invade Cuba?|||
 2026-12-24T12:45:35+00:00|||DUP|||e591e7484deeb83f2b42161c98dba8c2|||4||||||U.S., China Extend Trade Truce to July|||美中貿易休戰延長至七月
 2026-12-24T12:45:35+00:00|||PASS|||43f223614a3a088bab68fb936bf83093|||1-2||||||What We Learned About How CFOs Work With CEOs|||
+2026-12-24T13:45:34+00:00|||JUNK|||e2f8ec12ae7ff6198bb276fcb4f38b27|||||||||Treasury Yields Fall After U.S.-China Trade Truce|||
+2026-12-24T13:45:34+00:00|||DUP|||5eb235a52a28d3aaa35a4bd0ced27204|||4||||||The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months|||美中貿易休戰再延長六個月
+2026-12-24T13:45:34+00:00|||PASS|||11102e3d61644af4458d7323eda43075|||1-2||||||Nike's Grasp on Elite Youth Basketball Is Starting to Slip|||
+2026-12-24T13:45:34+00:00|||PASS|||39ed0205b4642ecd09f026fe862c6ec5|||1-2||||||This Coming Year in AI, Cash Will Be King|||
