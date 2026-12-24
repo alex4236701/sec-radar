@@ -1,19 +1,4 @@
 @@HEARTBEAT|||2026-12-24|||2026-10-21T13:41:10+00:00
-2026-12-10T14:35:42+00:00|||SENT|||75fa82165d094ae2a4994ba246e7ca63|||HUM|||Humana rises as earnings outlook beats expectations, targets $42 in 2028 By Investing.com|||Humana 上漲，獲利展望優於預期，2028 年目標 $42
-2026-12-10T15:31:42+00:00|||SENT|||d36c76565b5f1d4f7c49203df96921a4|||META|||Meta’s Deal Is “Up to $27 Billion” Over 5 Years, Says a Nebius Executive. Bigger Than Microsoft’s|||Nebius 高層表示，Meta 的交易五年內「最高 $27 Billion」，規模大於 Microsoft 的
-2026-12-10T15:31:45+00:00|||PASS|||337aad0cbe09c35c0164ab490ed15d1e|||AAPL|||Apple Short Interest Climbs After Q4 Earnings
-2026-12-10T15:31:54+00:00|||SENT|||b8a52b6005141d7e4a9cae537d00d6f4|||NVDA|||Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen|||Nvidia 執行長黃仁勳將重返國會山莊，AI 晶片銷售調查持續擴大
-2026-12-10T15:32:04+00:00|||PASS|||06afe9a6d07feb79c095ccbd11002989|||INTC|||Verizon debuts Intel's Granite Rapids for 5G with Samsung
-2026-12-10T15:32:36+00:00|||PASS|||8c1973fbf4f0c8664dfa5d6065f288d8|||ASML|||ASML warns US China export curbs
-2026-12-10T15:32:38+00:00|||PASS|||a00ebae1cd4f8b6b7fc5beacd01409a8|||AMAT|||Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?
-2026-12-10T15:33:13+00:00|||PASS|||edfc389d3ceba5c781b8c919ff8213b8|||IFNNY|||Carborundum Universal to invest $141 million in silicon carbide wafer plant with Infineon
-2026-12-10T15:33:41+00:00|||SENT|||9002504700b8f21dde1e9f3e01f5f478|||IBM|||IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade|||IBM 展示其量子業務規模；預估十年內年營收潛力達 $30 Billion
-2026-12-10T15:34:01+00:00|||PASS|||773c49830a311392d72a647fe13ee1b4|||BB|||Why Investors Should Be Bullish Ahead Of BlackBerry’s Q3 Earnings (NYSE:BB)
-2026-12-10T15:34:20+00:00|||SENT|||051cd2592ed71a7ba3e09cd399f361f1|||SPCX|||SpaceX Denies Using Grain To Buy T-Mobile’s Airwaves — Calls AT&T’s Claim A ‘Laughable Conspiracy Theory’|||SpaceX 否認利用 Grain 購買 T-Mobile 的頻譜，稱 AT&T 的指控是「可笑的陰謀論」
-2026-12-10T15:34:25+00:00|||PASS|||2e9cf75cdaf9f1472d1b48f93b158e75|||PL|||Planet Labs Stock Surges Ahead of Q3 Earnings: What You Should Know
-2026-12-10T15:34:26+00:00|||PASS|||d33dafe531a74d2347c2d39939be5d1b|||PL|||Planet Labs climbs 7% ahead of Q3 results, with revenue estimates revised lower (PL:NYSE)
-2026-12-10T15:34:32+00:00|||PASS|||6fcbfbbee7ca44ea12a5bf3bc28cda4c|||USAR|||USA Rare Earth Sinks 13% in a Week as the Pentagon Reportedly Plans Waivers on Chinese Minerals. Time to Buy?
-2026-12-10T15:34:53+00:00|||PASS|||88c11c0255801ca04f0ea1d4a4537ba1|||CEG|||Oil services firm Constellation agrees merger with Foresea, eyeing US listing
 2026-12-10T15:44:46+00:00|||PASS|||ee0a693dc99c284613120084927e40ee|||MU|||Micron Stocks Rise 3.9% as CHIPS Act Limits Lift on $35.16 Billion Buyback
 2026-12-10T15:46:40+00:00|||PASS|||3af5d69fb5f204762e24d35ef9fc79d1|||IBM|||IBM Finally Puts a Price Tag on Its Quantum Computing Opportunity. It’s $30 Billion.
 2026-12-10T16:30:55+00:00|||PASS|||804d3780164cd7c7bb40c1750b9be5cd|||MU|||Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I’m Buying
@@ -1311,3 +1296,7 @@
 2026-12-24T14:32:21+00:00|||SENT|||d8751d53543f9f6f6cef3d19c402feeb|||SKHY|||SK Hynix Finished Its 20 Trillion Won Buyback Six Weeks Early. Who Buys the Stock Now?|||SK Hynix 提早六週完成 20 Trillion Won 庫藏股買回，現在誰來買這檔股票？
 2026-12-24T14:34:54+00:00|||SENT|||ff7d9e20752b604df9adca979886ce9c|||HOOD|||Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal|||Robinhood CEO Vlad Tenev 可能透過 Musk 式薪酬方案獲得 $17 billion
 2026-12-24T14:35:25+00:00|||PASS|||70b2a1152d1d1c6cf00cbf0abb80caeb|||COST|||Taiwan Costco says 870 members' records accessed in data breach
+2026-12-24T15:31:57+00:00|||PASS|||3462ccce0d70e2f5c25affa52000d2c4|||AVGO|||Broadcom: The $50 Billion Red Flag Doesn't Scare Me (NASDAQ:AVGO)
+2026-12-24T15:32:21+00:00|||PASS|||8d7521560523c7436efef1a450bb24e6|||META|||Meta to Appeal Dutch Ban on Smartglasses Sale
+2026-12-24T15:32:44+00:00|||PASS|||f453a199d705d04f22ed7a03a96eba06|||ASML|||China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys
+2026-12-24T15:34:49+00:00|||PASS|||2f589deab0707640e87038b000d0c1dd|||CRCL|||Deadly shooting at Fight Circle on Horn Road in Rancho Cordova under investigation
