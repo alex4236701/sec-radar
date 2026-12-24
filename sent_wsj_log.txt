@@ -1,16 +1,3 @@
-2026-12-17T14:45:32+00:00|||JUNK|||08d140875827e95a4050344fff71f53f|||||||||Stock Market Today: Nasdaq Jumps on Tech Optimism|||
-2026-12-17T14:45:32+00:00|||JUNK|||a8e5aa24ac08ceb345bfe599d5f2020f|||||||||11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider|||
-2026-12-17T14:45:32+00:00|||JUNK|||0b212d1fe76cb0b5f0b1f75774a2aec4|||||||||Best High-Yield Savings Accounts of December 2026: Up to 5.00%|||
-2026-12-17T14:45:32+00:00|||JUNK|||aa14aec3186d0ba968fb83c7a1774206|||||||||Current Home Equity Loan Rates|||
-2026-12-17T14:45:32+00:00|||JUNK|||046e014582efc8aea8db3a4474710da6|||||||||Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions|||
-2026-12-17T14:45:32+00:00|||PASS|||0fe573c2b59692eccbb76419f7bc34a4|||1-2||||||Blackstone's Most Secret Deal of the Year Isn't a Buyout. It's a Holiday Video.|||
-2026-12-17T14:45:32+00:00|||PASS|||8d31b630f812cd2fbaef1409e9cab1d8|||3||||||U.S. Housing Starts Fall More Than Expected|||美國11月新屋開工年減9.7%，降幅大於預期
-2026-12-17T14:45:32+00:00|||PASS|||45ec707cdca0642623f79d521203c5d8|||3||||||U.S. Import Prices Increased in November|||美國11月進口物價上漲0.8%
-2026-12-17T14:45:32+00:00|||PASS|||19a46fd5936b8887668de6e400f7a3ce|||1-2||||||Stellantis Recalls Nearly 88,000 Chrysler Vehicles Over Air Bag, Brake Issues, NHTSA Says|||
-2026-12-17T14:45:32+00:00|||PASS|||59c9c973e4d34053056c5f043656bcc4|||3||||||U.S. Jobless Claims Drop|||美國初領失業救濟金降至18.1萬人，優於預期
-2026-12-17T14:45:32+00:00|||PASS|||1c1935954850d1a93ee803e5c216becf|||1-2||||||Clean Cooking Eclipses Climate Change for World Leaders|||
-2026-12-17T14:45:32+00:00|||PASS|||ac3f4cf682e71fe379f79edbc4dd8416|||1-2||||||Canada Producer Prices Drop 2.9% in November|||
-2026-12-17T14:45:32+00:00|||SENT|||2c076898b21352d6bedcfe8ced7a092f|||4||||||Oil Climbs 3% as Shipping Attacks Threaten Resilient Gulf Flows|||航運遭攻擊威脅波灣供應，油價上漲3%
 2026-12-17T15:45:37+00:00|||PASS|||439d6dfcbd1a48aa310baedbf751a3b5|||1-2||||||Underlying Technology Demand Remains Strong|||
 2026-12-17T15:45:37+00:00|||PASS|||189529f6c0f6fcba21b160e4a93ba857|||3||||||Adobe Reports Higher Profit in First Release Under New CEO|||Adobe在新任執行長下首度財報，獲利優於前期
 2026-12-17T15:45:37+00:00|||DUP|||9ad06242693a6ec66533b80721a446d1|||3|||MU|||Micron to Invest $25B in Advanced Packing Site in New York|||美光將投資250億美元興建紐約先進封裝廠
@@ -702,3 +689,8 @@
 2026-12-24T13:45:34+00:00|||DUP|||5eb235a52a28d3aaa35a4bd0ced27204|||4||||||The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months|||美中貿易休戰再延長六個月
 2026-12-24T13:45:34+00:00|||PASS|||11102e3d61644af4458d7323eda43075|||1-2||||||Nike's Grasp on Elite Youth Basketball Is Starting to Slip|||
 2026-12-24T13:45:34+00:00|||PASS|||39ed0205b4642ecd09f026fe862c6ec5|||1-2||||||This Coming Year in AI, Cash Will Be King|||
+2026-12-24T14:45:35+00:00|||JUNK|||6af35bde21f6b44a058a0480d6f63a85|||||||||Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks | The 10-Point for Dec. 24|||
+2026-12-24T14:45:35+00:00|||JUNK|||b2d99b7355cab82d2eacd73699903633|||||||||Gold Futures Gain in Thin Pre-Christmas Trade|||
+2026-12-24T14:45:35+00:00|||JUNK|||6929a43239fcf80c04fcb634eb6af138|||||||||U.S. Natural Gas Futures Lower on Weather Outlook|||
+2026-12-24T14:45:35+00:00|||PASS|||8a2d4ecb3cbb6cdc49a6339d527a8e8d|||1-2||||||A Bathroom Confession Sparks a Debate Over His-and-Hers Toilets|||
+2026-12-24T14:45:35+00:00|||PASS|||300061c1e5127328783fce2773dea59e|||1-2||||||Canada Wholesale Sales Estimated to Have Risen in November|||
