@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-25T01:33:32+08:00",
+ "updated_at": "2026-12-25T02:33:55+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-4db3e527164a54b2",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-25 00:07",
+   "ts": "2026-12-25T02:33:55+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "SpaceX (SPCX) 計畫在 2027 年下 $250 Billion 晶片訂單，作為其迄今最大的 AI 押注",
+   "title_en": "SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet",
+   "summary": "• **【核心要點】**：報導指 SpaceX 計畫在 2027 年下達 $250 Billion 的晶片訂單，是它迄今最大的一筆 AI 押注，目前屬計畫階段。\n• **【財務影響】**：SpaceX 是付錢方，$250 Billion 是極龐大的支出，可能加重現金流與籌資壓力；標題未提及供應商、付款條款或資金來源。",
+   "source_name": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUpMWUxXVDgtdnIzMWNQN3lXRlNnV05faHAzaEFpZkVwMWwwSmRCV24wWDVIQVB5WmlYUmNYTURtR0MxX0dSMFBQbnBvdjhXQ081U1pGTlA2V010Q3Q0eXJROHdmckpaVHlzS0RVWGNBdlcwUjJIN3JtUkJxbHpwVWJIclI?oc=5"
+  },
   {
    "id": "news-6169e8391f3e5fac",
    "kind": "news",
