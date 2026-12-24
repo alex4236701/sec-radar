@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-24T14:32:05+08:00",
+ "updated_at": "2026-12-24T19:32:23+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-805036cd04d55736",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-24 19:19",
+   "ts": "2026-12-24T19:32:23+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "荷蘭法院下令 Meta 停止在荷蘭銷售智慧眼鏡",
+   "title_en": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands.",
+   "summary": "• **【核心要點】**：荷蘭法院下令 Meta 停止在當地銷售智慧眼鏡，先前傳出的可能禁售風險，如今有了法院命令。\n• **【財務影響】**：荷蘭的智慧眼鏡銷售收入可能中斷；若其他國家跟進，影響恐擴大。標題未提及金額、期限或上訴安排。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5"
+  },
   {
    "id": "news-2482267178e7d560",
    "kind": "news",
