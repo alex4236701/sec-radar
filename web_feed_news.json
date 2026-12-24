@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-25T00:32:18+08:00",
+ "updated_at": "2026-12-25T01:33:32+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-6169e8391f3e5fac",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "FTNT",
+   "time": "2026-12-25 01:09",
+   "ts": "2026-12-25T01:33:31+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Fortinet (FTNT) 透過收購一家 UK 資安公司新增企業級 DLP 功能",
+   "title_en": "Fortinet (FTNT) Adds Enterprise DLP Capabilities With A UK Security Acquisition",
+   "summary": "• **【核心要點】**：Fortinet 收購一家英國資安公司，藉此補上企業級資料外洩防護（DLP）功能，標題未點名收購對象。\n• **【財務影響】**：本公司是付錢的買方，標題未提及金額或條款；新增 DLP 功能可能擴大可銷售的產品範圍，營收貢獻仍無法判斷。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWUtkNTNtcFJqdEhUZU1vUVpKZGRTd2prNUpWcVJpY1dRR0NXOGdTRGJBNExMaEpXR3B4alFaWUU2VU5tSnRDU1dUeWo2RE1qN3hVb1pqb0VUMDJQS21QMmtHY2dGeEkwUmVYaWFRS05TUjN5U2VqSVBkdlc2ZC1yUk1FZXVsSFZYX0p4SUx6REYwZVpfUS1tV0FB?oc=5"
+  },
   {
    "id": "news-5321df77ffd57208",
    "kind": "news",
