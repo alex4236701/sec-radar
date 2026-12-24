@@ -1,5 +1,4 @@
 @@HEARTBEAT|||2026-12-24|||2026-10-21T13:41:10+00:00
-2026-12-10T04:31:42+00:00|||PASS|||f785bb34ddbb317aec2a4033e9d9d88d|||AMD|||AMD acquires Robotec.ai to expand physical AI and robotics simulation
 2026-12-10T05:31:52+00:00|||PASS|||323f672a052377a04291e2218521f5dd|||NVDA|||Nvidia’s delayed 10-Q: probes, potential fines, Jensen Huang’s pay cut
 2026-12-10T06:31:55+00:00|||SENT|||f3dc61088619cae6d04ebcec12d13ce0|||TSM|||TSMC’s November revenue jumps 63.5% y/y on AI demand By Reuters|||TSMC 11 月營收年增 63.5%，受 AI 需求推動 (路透)
 2026-12-10T06:31:57+00:00|||PASS|||64309193e11f930918ff8171fe72a421|||TSM|||TSMC’s November sales jump as AI chip demand stays strong
@@ -1330,3 +1329,5 @@
 2026-12-24T02:31:54+00:00|||PASS|||bf852f27533d7ce24411a7c1abdafe0b|||TSM|||Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus
 2026-12-24T03:31:44+00:00|||PASS|||c3404a710f21e8093f33205ce84fec36|||GEV|||Is GE Vernova (GEV) Fully Priced After Its Dividend And Buyback Boost?
 2026-12-24T03:32:27+00:00|||PASS|||eeb951514e314fa8fa27e6588e13568b|||SKHY|||SK Hynix commits US$10 billion to AI and chip fund
+2026-12-24T04:32:04+00:00|||PASS|||b157200af4f1239a74df9644ff55deb4|||SKHY|||Samsung, SK Hynix reportedly extend memory supply deals to seven years
+2026-12-24T04:35:05+00:00|||PASS|||8fd1d22082603dab0a3560537ef37e1f|||SHOP|||Shopify After the Sell-off: When to Buy, Hold, or Wait
