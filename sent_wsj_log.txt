@@ -1,12 +1,3 @@
-2026-12-17T18:45:32+00:00|||JUNK|||cae73cb8c6e4f3b8b6a85c9b700f9cb0|||||||||U.S. Treasury Yields Higher As Import Prices Rise, Housing Starts Remain Weak|||
-2026-12-17T18:45:32+00:00|||JUNK|||42d80a7541332395d430914b0f928fd8|||||||||Opinion | JD Vance Wants to Europeanize the GOP|||
-2026-12-17T18:45:32+00:00|||PASS|||b47f53cc889fa64f58934e9d8f806d60|||1-2||||||Errant Strike Inflames Debate Over Israel's Controversial Presence in Syria|||
-2026-12-17T18:45:32+00:00|||PASS|||e6c011909ec3576b27c799185599dfe6|||1-2||||||The Gentle Parenting Backlash Has Arrived|||
-2026-12-17T18:45:32+00:00|||PASS|||5168d242b08c6c1ff0d13af55267eefa|||1-2||||||Essay | The Gentle Parenting Backlash Has Arrived|||
-2026-12-17T18:45:32+00:00|||PASS|||8cdf4659dea6b66acfa40ff614959acb|||1-2||||||GOP-Led House Votes 415-5 to Override Trump's Veto of Epstein Files Bill|||
-2026-12-17T18:45:32+00:00|||PASS|||4837bd834c445f801ff60dc899b71f79|||3||||||Five Key Takeaways From Lutnick's Fiery Senate Hearing|||盧特尼克參議院聽證會火藥味濃厚，五大重點整理
-2026-12-17T18:45:32+00:00|||SENT|||17f0b939d1463b0767a2214eee4e4058|||4||||||Oil Extends Rally as Iran Steps Up Attacks on Shipping|||伊朗加強攻擊航運，油價延續漲勢，WTI 重回每桶 80 美元上方
-2026-12-17T18:45:32+00:00|||SENT|||703cf4caebf9ad4431d40342c678d28f|||4||||||Jeep Maker Stellantis Was in Disarray. Now It's Getting Even Worse.|||Jeep 母公司 Stellantis 陷入混亂且持續惡化，經銷商庫存堆積、將停工減產
 2026-12-17T19:45:34+00:00|||PASS|||15424a4538121615f693be9d87ddcb16|||3||||||Last-Minute Import Surge Pushes Busiest U.S. Ports Toward Record Year|||最後一刻進口激增，美國最繁忙港口年度吞吐量朝紀錄邁進
 2026-12-17T19:45:34+00:00|||PASS|||0c7b2a643697f3bdf7ae78e5ac3a2dc7|||1-2||||||Trump Fires One of His Top Diplomats After Internal Clashes at U.N. Mission|||
 2026-12-17T19:45:34+00:00|||PASS|||9a6456a3a5cc9df30d04f0e0029de9e6|||1-2||||||Gold Futures Bounce Back As U.S. Dollar Relents|||
@@ -682,3 +673,9 @@
 2026-12-24T17:45:34+00:00|||PASS|||d3696eb461dca280463e70a3686899e5|||1-2||||||Europe Races to Guard Its Energy Grid From Attack|||
 2026-12-24T17:45:34+00:00|||PASS|||680483eebd61c7c99ba4ff77cbf33e9b|||1-2||||||How 2026 Became the Year of AI Discomfort|||
 2026-12-24T17:45:34+00:00|||PASS|||f22b434d07a7b3e37643da78844aa8fa|||3||||||Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint|||福特提醒召回休旅車車主：若感到頭暈請就醫
+2026-12-24T18:45:33+00:00|||JUNK|||a86d410a1217df4b6a533eb807c4cd8a|||||||||Stocks Rise After U.S., China Extend Trade Truce|||
+2026-12-24T18:45:33+00:00|||JUNK|||e2d37cf75f95bd05630cedbd6ab62043|||||||||Gold Settles Higher as Oil Prices, Dollar Slip|||
+2026-12-24T18:45:33+00:00|||JUNK|||827344087368fe6dd8e222c75d685609|||||||||U.S. Stocks Climb as Santa Rally Window Opens|||
+2026-12-24T18:45:33+00:00|||PASS|||ac3f4cf682e71fe379f79edbc4dd8416|||1-2||||||Canada Producer Prices Drop 2.9% in November|||
+2026-12-24T18:45:33+00:00|||PASS|||98a8d85448f9f129ee06078305101edb|||1-2||||||New Zealand Economy Weaker Than Expected in Third Quarter|||
+2026-12-24T18:45:33+00:00|||PASS|||b795bec761b45242da498b52a5b84989|||1-2||||||Trade Truce Helps Extend Stock Rally|||
