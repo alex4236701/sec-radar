@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-24|||2026-10-21T13:41:10+00:00
-2026-12-10T00:31:31+00:00|||PASS|||2c959d730ee4c1da98c3fddf55970893|||META|||More Australian Kids on Instagram, Tiktok After Social Media Ban
-2026-12-10T00:33:12+00:00|||PASS|||bafe519494b07e184fbeda98fe0de403|||CRM|||Braze revenue grows 24% as Salesforce takeover offer puts focus on deal completion, UBS says
 2026-12-10T01:31:00+00:00|||PASS|||596e230955d5473f3b3b40767cd1102e|||MU|||Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move
 2026-12-10T01:32:31+00:00|||PASS|||76c42a49f6cfcdbd835d6b7ea181c398|||KLAC|||KLA expects to outgrow a US$200 billion equipment market in 2027 as its service business strains to staff new fabs
 2026-12-10T01:33:00+00:00|||PASS|||840d2bfbcacf15fb251ab3d055daa089|||POWI|||Power Integrations Launches First Compact, Plug-and-Play Gate Driver for High-Voltage Railway Applications
@@ -1329,3 +1327,5 @@
 2026-12-23T23:33:21+00:00|||PASS|||35077460c5d0eecbea3271bd3cee6d77|||CRM|||Salesforce (CRM) Deepens Its AI Push With A Security Acquisition
 2026-12-23T23:47:43+00:00|||PASS|||7b7d91596333ebe8497cbe259a5fae19|||AMAT|||Why Applied Materials (AMAT) Drew a Downgrade After Record Sales
 2026-12-23T23:49:56+00:00|||PASS|||b160f53c2d8d4624aeb600fd99205501|||DHR|||Danaher (DHR) Gained 16 Hedge Fund Holders as Recurring Sales Hit $5.4 Billion
+2026-12-24T00:31:38+00:00|||PASS|||fd26821ca0e16a7f4377403e3ef7b2de|||AVGO|||Hold Broadcom Near $391: Hock Tan’s $63B Financing Push — Trim Over $415, Reload at $345
+2026-12-24T00:34:17+00:00|||PASS|||e2cbef95a0cf9b17470d601dc71841de|||CRWD|||AhnLab Makes Frost Radar Debut Alongside CrowdStrike
