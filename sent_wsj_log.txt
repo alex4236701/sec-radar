@@ -1,11 +1,3 @@
-2026-12-17T22:45:32+00:00|||JUNK|||ae64b0f4cebe67939ce1ea0f222e0e54|||||||||Opinion | Ukraine Is Our War, Like It or Not|||
-2026-12-17T22:45:32+00:00|||JUNK|||66352ad6e2e1952a89f9b0b561e58806|||||||||Opinion | A New Era in American Nuclear Power|||
-2026-12-17T22:45:32+00:00|||JUNK|||732a9449cf493b30da8d3dd353d9031a|||||||||Opinion | The Kremlin vs. Christianity|||
-2026-12-17T22:45:32+00:00|||PASS|||41075bfc547f327b402e230155c1c287|||1-2||||||FCC Eases Local Ownership Rules for Broadcasters|||
-2026-12-17T22:45:32+00:00|||PASS|||3954e406ac6aa340c9616948516a00cc|||3|||NVDA|||See How Much Nvidia Stock Is Held by Members of Congress|||國會議員持有輝達股票至少1400萬美元，含調查委員會成員
-2026-12-17T22:45:32+00:00|||DUP|||7e14f8faddf5dd6a0b1efd00a1319cd9|||3|||BB|||BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue|||黑莓上調財測，車用與工業軟體需求推升獲利與營收
-2026-12-17T22:45:32+00:00|||PASS|||34210664ad22655ccf768063a936ef3f|||3||||||Novo Nordisk's Next Big Weight-Loss Bet Is Here|||諾和諾德下一個減重藥大賭注登場
-2026-12-17T22:45:32+00:00|||SENT|||76c0b61150191688b0d05b2aa38d344a|||4||||||Tech Stocks Soar as Investors Rush Back in to AI|||科技股強勢飆升，投資人回頭搶進AI，那斯達克大漲4.1%
 2026-12-17T23:45:43+00:00|||JUNK|||78deed9ea67da096d5916e5349b0ca2a|||||||||Financial Services Roundup: Market Talk|||
 2026-12-17T23:45:43+00:00|||JUNK|||be85eb6efbf1b0f61690eac569eb570f|||||||||Opinion | Two Cheers for the House of Lords|||
 2026-12-17T23:45:43+00:00|||JUNK|||9a180b060b03abbba93353ecca1a676d|||||||||Opinion | Amazon, Mamdani and the Socialist Method|||
@@ -668,3 +660,9 @@
 2026-12-24T21:45:32+00:00|||PASS|||a8dad91edaee018366bda9a224102021|||1-2||||||Winds and Rain Throw a Wrench in Holiday Travel|||
 2026-12-24T21:45:32+00:00|||PASS|||376d1f24167d1818a19d3393dce15561|||1-2||||||'Artificial' Offers Real Drama|||
 2026-12-24T21:45:32+00:00|||SENT|||4d09cfbb94a8b3aa67c00ca7441948c6|||4||||||Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up|||商務部長盧特尼克在警訊不斷下仍擱置對中晶片管制
+2026-12-24T22:45:39+00:00|||JUNK|||a4d0b4ecc5b281f7283ec863c0abe220|||||||||Opinion | America's Quiet Capitalist Boom|||
+2026-12-24T22:45:39+00:00|||PASS|||9a6456a3a5cc9df30d04f0e0029de9e6|||1-2||||||Gold Futures Bounce Back As U.S. Dollar Relents|||
+2026-12-24T22:45:39+00:00|||PASS|||653f04e3831a9f734258863b459fdb6c|||1-2||||||Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah|||
+2026-12-24T22:45:39+00:00|||PASS|||8bd94f1e193b243944de676f9d27d440|||1-2||||||The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work|||
+2026-12-24T22:45:39+00:00|||PASS|||49c6b73d7ca17a6bb86355c1196a447a|||1-2||||||The Perils of Pressuring the Fed|||
+2026-12-24T22:45:39+00:00|||DUP|||62576af5dfa8b276b15c823e78d36d1c|||4||||||Trump Will Reluctantly Sign Chip-Export Bill|||川普將勉強簽署晶片出口管制法案
