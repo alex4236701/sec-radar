@@ -1,10 +1,3 @@
-2026-12-17T08:45:33+00:00|||PASS|||16a51d56cd00f8c7bfcaf81c1eb334c8|||1-2||||||The Toll of Caring for Both Your Parents and Children|||
-2026-12-17T08:45:33+00:00|||PASS|||024c787d9c22cef741f8bc67e89aed38|||1-2||||||Gold Can Glitter Again, but Be Careful What You Wish For|||
-2026-12-17T08:45:33+00:00|||PASS|||669f60accbf83662871fe05bd253368b|||3||||||Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project|||Santos 與合作夥伴對 138.5 億美元巴布亞紐幾內亞 LNG 專案做出最終投資決定
-2026-12-17T08:45:33+00:00|||PASS|||1394a4f985d49297f01a6ff738d72605|||3||||||BOE Rate-Rise Expectations Could Support Sterling in Near Term|||市場預期英國央行升息，可能在短期支撐英鎊
-2026-12-17T08:45:33+00:00|||PASS|||36ee82f222ab17de45627e7a52aee081|||3||||||Philippine Central Bank Raises Rates for Fifth Time This Year|||菲律賓央行今年第五度升息，通膨維持多年高點
-2026-12-17T08:45:33+00:00|||PASS|||02ec18274f65e03eddc360d891e3831f|||3||||||Deutsche Boerse's Clearstream Ordered to Surrender $1.98 Billion in Iranian Assets|||法院裁定德交所旗下 Clearstream 須交出 19.8 億美元伊朗資產
-2026-12-17T08:45:33+00:00|||SENT|||9713cc308ab851773332dfabd0fcdab1|||4||||||Eurozone Bond Yields Rise as Market Anticipates ECB Interest-Rate Hike|||市場預期歐洲央行升息，歐元區公債殖利率上升
 2026-12-17T09:45:34+00:00|||JUNK|||c182cd1ab78e7a2db64c76db2012b1b6|||||||||Gold Rebounds But Remains Below $3,700 an Ounce|||
 2026-12-17T09:45:34+00:00|||JUNK|||da0476e5229cf283fecd5a38b2f9fc3b|||||||||U.S. Stock Futures Rise, Putting Major Indexes Back on Course for 2026 Gains|||
 2026-12-17T09:45:34+00:00|||PASS|||5e0278d4f8a5be5a7c7d5d46fa331f78|||3||||||European Indexes Open Higher on Tech Rebound|||歐股開盤走高，科技股反彈
@@ -732,3 +725,7 @@
 2026-12-24T04:45:34+00:00|||PASS|||b0f53bbf1971eab41668a2e9b23ede89|||1-2||||||Ex-Wife of Korean Tycoon Gets $700 Million in Latest Tech Billionaire Divorce|||
 2026-12-24T05:45:36+00:00|||PASS|||a1704be1ba0dd885c27729ec2a35caa7|||1-2||||||BOJ Governor Sees AI as Key Factor in Policymaking|||
 2026-12-24T07:45:31+00:00|||SENT|||931e1fc57ec49c3402ea48bdc81d1e6f|||5||||||Imperial Brands Signals Support for Altria, Japan Tobacco's $38.5 Billion Bid Proposal|||Imperial Brands 表態支持 Altria 與日本菸草 385 億美元收購提案
+2026-12-24T08:45:36+00:00|||JUNK|||ab2a05dea2ff7a9903fc253d3b082b34|||||||||Oil Extends Losses as Middle East Supply Concerns Ease|||
+2026-12-24T08:45:36+00:00|||JUNK|||aac61dc7a3b315f9a0bebe7de675644f|||||||||European Stock Indexes Rise as Stoxx 600 Extends Winning Streak|||
+2026-12-24T08:45:36+00:00|||DUP|||6f651fb7af1fbd1da5564ab34bedea47|||3||||||Anglo American Extends Chile Copper Mine Suspension as Work on Spills Continues|||英美資源因清理洩漏，延長智利銅礦停工
+2026-12-24T08:45:36+00:00|||PASS|||1905455473127133b62dd94ca4ab5cd1|||3||||||Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues|||英美資源延長智利銅礦停工，持續處理洩漏問題
