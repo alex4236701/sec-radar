@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-24|||2026-10-21T13:41:10+00:00
-2026-12-10T14:30:54+00:00|||PASS|||278e1117ecc21912852821b295af2f21|||GOOGL|||Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans
-2026-12-10T14:31:32+00:00|||PASS|||95403cb7e6160edc9fb843949066854f|||MSFT|||Microsoft’s 33-year-old Copilot chief says building AI takes people who are ‘1,000% all in’—and the 60,000-person buyout gave everyone else a way out
-2026-12-10T14:31:36+00:00|||PASS|||e351ae8a6a9c61acf4806168182b845f|||META|||Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans
-2026-12-10T14:33:18+00:00|||SENT|||07fa2a43314f2c11e4fbc88346a99a75|||LITE|||Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies|||Marvell Technology 預期 AI 成長持續到 2028 年，並為 $11 Billion 的 Lumentum 交易綜效辯護
-2026-12-10T14:33:40+00:00|||PASS|||bc726a9090035db7bc5c0cdecdeb3cb3|||ORCL|||Oracle: $288Bn In Additional Lease Commitments Have Been Priced Into The Risk Premium
-2026-12-10T14:34:00+00:00|||PASS|||dfb2125bdae2840c4c6259a5342cf931|||OKTA|||Exclusive: Speakeasy introduces ‘Okta for agents’ to manage identities
-2026-12-10T14:34:31+00:00|||PASS|||8e046d29080b2fcd14e327c25cc7568f|||VELO|||Velo3D Unveils Flow 8.0, Assure 4.0 and New Print Software to Help Aerospace, Defense and Energy Teams Run Fleets of Metal Printers
-2026-12-10T14:35:01+00:00|||PASS|||165aaf2fe00bc777405b85fa839b29ed|||CEG|||Offshore drillers Constellation and Foresea agree to merge
 2026-12-10T14:35:42+00:00|||SENT|||75fa82165d094ae2a4994ba246e7ca63|||HUM|||Humana rises as earnings outlook beats expectations, targets $42 in 2028 By Investing.com|||Humana 上漲，獲利展望優於預期，2028 年目標 $42
 2026-12-10T15:31:42+00:00|||SENT|||d36c76565b5f1d4f7c49203df96921a4|||META|||Meta’s Deal Is “Up to $27 Billion” Over 5 Years, Says a Nebius Executive. Bigger Than Microsoft’s|||Nebius 高層表示，Meta 的交易五年內「最高 $27 Billion」，規模大於 Microsoft 的
 2026-12-10T15:31:45+00:00|||PASS|||337aad0cbe09c35c0164ab490ed15d1e|||AAPL|||Apple Short Interest Climbs After Q4 Earnings
@@ -1312,3 +1304,10 @@
 2026-12-24T13:32:16+00:00|||PASS|||28a367732b502f9a367e3b74491e2c00|||META|||Meta Smart Glasses Banned in Netherlands Over Privacy Concerns
 2026-12-24T13:32:16+00:00|||PASS|||e252376a7001777b95b44c9e78ad2c8f|||META|||Mark Zuckerberg cut Eduardo Saverin's Facebook stake to 10% — that shrunk holding is now worth $40.4 billion
 2026-12-24T13:32:21+00:00|||PASS|||0ca82521ab5955f0f3dd34d71f33fc17|||NVDA|||Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years
+2026-12-24T14:31:47+00:00|||PASS|||219ab7aab10696aff20259f157c909ab|||META|||Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks
+2026-12-24T14:31:48+00:00|||PASS|||7ed49ad166d86710122cd07f41ad408b|||META|||Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued
+2026-12-24T14:31:49+00:00|||PASS|||454460bdd714f7c8f7a1d9815e2d016a|||META|||Meta Smart Glasses Banned in Netherlands on Privacy Concerns
+2026-12-24T14:31:51+00:00|||PASS|||497430a66b6f0ccabd577043410927af|||META|||Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines
+2026-12-24T14:32:21+00:00|||SENT|||d8751d53543f9f6f6cef3d19c402feeb|||SKHY|||SK Hynix Finished Its 20 Trillion Won Buyback Six Weeks Early. Who Buys the Stock Now?|||SK Hynix 提早六週完成 20 Trillion Won 庫藏股買回，現在誰來買這檔股票？
+2026-12-24T14:34:54+00:00|||SENT|||ff7d9e20752b604df9adca979886ce9c|||HOOD|||Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal|||Robinhood CEO Vlad Tenev 可能透過 Musk 式薪酬方案獲得 $17 billion
+2026-12-24T14:35:25+00:00|||PASS|||70b2a1152d1d1c6cf00cbf0abb80caeb|||COST|||Taiwan Costco says 870 members' records accessed in data breach

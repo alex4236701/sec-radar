@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-24T19:32:23+08:00",
+ "updated_at": "2026-12-24T22:34:55+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-bed68b3fc1abd445",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "HOOD",
+   "time": "2026-12-24 22:08",
+   "ts": "2026-12-24T22:34:54+08:00",
+   "direction": "留意",
+   "tag": "高層異動",
+   "title_zh": "Robinhood CEO Vlad Tenev 可能透過 Musk 式薪酬方案獲得 $17 billion",
+   "title_en": "Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal",
+   "summary": "• **【核心要點】**：標題指出，Robinhood 執行長 Vlad Tenev 在一項類似 Musk 模式的薪酬方案下，有可能賺得 $17 billion。\n• **【財務影響】**：金額龐大；若比照 Musk 式做法以股權支付，可能稀釋股東持股並增加薪酬費用。標題未提及發放條件與時程。",
+   "source_name": "Investing.com UK",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMG5KSVBsLVFuckdEbHJqaTBBeWN1elB5bVd2WmhPY0VPRFNXQ0p4WWxHX2dnWjkzMGl3dTNxcFV3bnl5WnAyODFyRjZBSFFsakpuY0xya1dVc0lTR2diWXIwYXluRDNsa29nNzIxaDUzYkE1UFE0YWUzZHFmaEFRY1YyWXZpSlRSaWlWWlRjbzA5Ul9ueEoxSml5WDU4THc5Z3VlWHAtMDhvem1zNHdZNXNYVzZpcGZBMzhkdXlmV3NOdw?oc=5"
+  },
+  {
+   "id": "news-56d06b1d4d3bd4aa",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SKHY",
+   "time": "2026-12-24 10:42",
+   "ts": "2026-12-24T22:32:21+08:00",
+   "direction": "留意",
+   "tag": "財報/財測更新",
+   "title_zh": "SK Hynix 提早六週完成 20 Trillion Won 庫藏股買回，現在誰來買這檔股票？",
+   "title_en": "SK Hynix Finished Its 20 Trillion Won Buyback Six Weeks Early. Who Buys the Stock Now?",
+   "summary": "• **【核心要點】**：SK hynix 規模 20 兆韓元的庫藏股買回已經做完，比標題所指的時程早了六週，公司這波買盤告一段落。\n• **【財務影響】**：這是公司付出現金買回自家股票，不是營收；流通股數可能減少，但買回結束後，股價可能少了一股支撐力道。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGJfYjVGNzdsSE9jM2VtVlZqN0g4OXMtQmRFNGpwdEdYSlIxaTh1TlVURVZQT0poSEFkWGZzWW5IOEpFazQ0dGVvbTkwUmtpZFZfNExsNmFOSkV6NjlvLUFrNzlvNUg4eWs1cHNUN2d2M2ZYZ2MtSWtlQ0gxT1Noa3NzMXVQS01zdmhkS0VnVTZZZ244c3pFcjV3?oc=5"
+  },
   {
    "id": "news-805036cd04d55736",
    "kind": "news",
