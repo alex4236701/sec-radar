@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-24|||2026-10-21T13:41:10+00:00
-2026-12-10T06:31:55+00:00|||SENT|||f3dc61088619cae6d04ebcec12d13ce0|||TSM|||TSMC’s November revenue jumps 63.5% y/y on AI demand By Reuters|||TSMC 11 月營收年增 63.5%，受 AI 需求推動 (路透)
-2026-12-10T06:31:57+00:00|||PASS|||64309193e11f930918ff8171fe72a421|||TSM|||TSMC’s November sales jump as AI chip demand stays strong
-2026-12-10T06:33:17+00:00|||PASS|||e9f8b8eedd67bc6c6fe4372d62eb04f0|||CRWV|||CoreWeave’s $9.5 Billion Financing Deal Changes the Equation for Investors
 2026-12-10T07:31:37+00:00|||PASS|||f307fe7110a2d7a00fc7fd5f29bd0770|||GLW|||Owens Corning: A Strong Investment Case Beyond Buyout Potential
 2026-12-10T07:32:02+00:00|||PASS|||7a7f9d69a899ea1c68a348d69b5fdda5|||NVDA|||Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips
 2026-12-10T07:32:11+00:00|||PASS|||f7205452885bfbc30fbb51074347d673|||TSM|||TSMC’s November sales jump 64% as AI chip demand remains strong (TSM:NYSE)
@@ -1331,3 +1328,5 @@
 2026-12-24T04:32:04+00:00|||PASS|||b157200af4f1239a74df9644ff55deb4|||SKHY|||Samsung, SK Hynix reportedly extend memory supply deals to seven years
 2026-12-24T04:35:05+00:00|||PASS|||8fd1d22082603dab0a3560537ef37e1f|||SHOP|||Shopify After the Sell-off: When to Buy, Hold, or Wait
 2026-12-24T05:33:06+00:00|||PASS|||1a5fd125cbf277bba6a91ab03ac14ae3|||IFNNY|||Infineon Signs 8-Inch SiC Wafer Supply Deal With Resonac
+2026-12-24T06:31:54+00:00|||PASS|||7a0e66fcc514d5d74a3c4b9c5136cd52|||META|||'People Spy on One Another': Meta Faces Potential Ban on Smart Glasses in the Netherlands
+2026-12-24T06:32:05+00:00|||SENT|||5f99891d1dd37ea0805b167b185e1ce6|||NVDA|||Chinese Firms Signed $512M for Banned Nvidia Chips: Report - NVIDIA (NASDAQ:NVDA)|||報導：中國公司簽下 $512M 訂單，購買遭禁的 Nvidia 晶片

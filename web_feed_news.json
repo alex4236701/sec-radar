@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-24T10:31:42+08:00",
+ "updated_at": "2026-12-24T14:32:05+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-2482267178e7d560",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-24 14:17",
+   "ts": "2026-12-24T14:32:05+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "報導：中國公司簽下 $512M 訂單，購買遭禁的 Nvidia 晶片",
+   "title_en": "Chinese Firms Signed $512M for Banned Nvidia Chips: Report - NVIDIA (NASDAQ:NVDA)",
+   "summary": "• **【核心要點】**：據 Benzinga 轉述報導，有中國公司簽約 $512M，購買受禁令限制的 Nvidia 晶片，消息尚待證實。\n• **【財務影響】**：這筆金額不能視為 Nvidia 營收，標題未指出賣方；可能引來更嚴的出口管制審查，對 Nvidia 構成監管風險。",
+   "source_name": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk94cE1CdkFiWjQ2dk9UWENZUnJrdW00SVdxelpBSmNkZzNVRlZrQmNPdWpuRGdKMVNzcnRxdDVEblVKaUJabW51U3pqMjhwemVaeGpoYmdPYTk0MGxuWEM4WXExR1c0N25wbUV1X0lLa1djSER2RlFhNXl5bmpVT2htQTRPU2g5WmwwMjJGejJHbXlkTklacHROMkkxeTlkeG5UZ19RVUtKRE52aDNHZTIzaDRnNkFzZFRTMXRESmctcWU5SFNWeDUtTHo?oc=5"
+  },
   {
    "id": "news-1b372fd3ef624cd3",
    "kind": "news",
