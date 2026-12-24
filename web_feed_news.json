@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-24T09:38:07+08:00",
+ "updated_at": "2026-12-24T10:31:42+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-1b372fd3ef624cd3",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSLA",
+   "time": "2026-12-24 02:39",
+   "ts": "2026-12-24T10:31:42+08:00",
+   "direction": "利多",
+   "tag": "產品/技術發表",
+   "title_zh": "Cybercab 自己開到：Tesla 開始在 Austin 向個人交付這款無方向盤車輛",
+   "title_en": "Cybercab Arrives On Its Own: Tesla Begins Personal Deliveries Of Steering-Wheel-Less Vehicle In Austin",
+   "summary": "• **【核心要點】**：Tesla 開始在 Austin 把沒有方向盤的 Cybercab 交到個人手上，標題指車輛是自行抵達。\n• **【財務影響】**：個人交付可能開始貢獻車輛銷售營收，也是自駕策略的重要進展；標題未提及售價、交付量或毛利。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcThLeTBaV29OYVd0M09oUVJFVGVzU2ZQRV9oWjRkOWlrWEV2YUx1My16dk5hZnY0ZlU1QXNic3BnZzcwZm9vR1M5c2lOVFhaTjE1MTQ2bVRzZjFPM2NMQzVyaDhjLTlkR0Y5d0ZidUt2ekVocUowUEpndFZsbTdXTFVLQjlTNW1zYXQ3aTR5TUVrQnF4c0tKN3FYQ2t2UQ?oc=5"
+  },
   {
    "id": "news-58cdb7e5cd85a30e",
    "kind": "news",
