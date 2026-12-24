@@ -1,12 +1,3 @@
-2026-12-17T15:45:37+00:00|||PASS|||439d6dfcbd1a48aa310baedbf751a3b5|||1-2||||||Underlying Technology Demand Remains Strong|||
-2026-12-17T15:45:37+00:00|||PASS|||189529f6c0f6fcba21b160e4a93ba857|||3||||||Adobe Reports Higher Profit in First Release Under New CEO|||Adobe在新任執行長下首度財報，獲利優於前期
-2026-12-17T15:45:37+00:00|||DUP|||9ad06242693a6ec66533b80721a446d1|||3|||MU|||Micron to Invest $25B in Advanced Packing Site in New York|||美光將投資250億美元興建紐約先進封裝廠
-2026-12-17T15:45:37+00:00|||PASS|||4523663f35445f3bed93c57565b43346|||1-2||||||Why Co-Branded Credit Cards Are So Hard for Big Brands to Keep|||
-2026-12-17T15:45:37+00:00|||PASS|||56016be8d1147105e48032c9c4313591|||1-2||||||Israel Debates Its Position in Syria After Errant Strike Kills U.N. Troops|||
-2026-12-17T15:45:37+00:00|||PASS|||a3e184efdc728de13ab9eb4e21ac4d1c|||1-2||||||The U.S. population just grew at the slowest pace in more than a century|||
-2026-12-17T15:45:37+00:00|||PASS|||94bfbc59d003d80a69859add8c948936|||3||||||U.S. Population Growth Stalls as More People Leave Nation Than Arrive|||美國人口成長停滯，離境人數多於入境
-2026-12-17T15:45:37+00:00|||PASS|||d0e4165d9d33fed82f3f5dca2eafd0f0|||3||||||Accenture Revenue Rises on Continued AI, Cybersecurity Demand|||埃森哲營收成長，受惠AI與資安需求
-2026-12-17T15:45:37+00:00|||SENT|||d0a940e809c0c0283f31800bb2f8656b|||4||||||Euro Firms as ECB Hikes Rates, Raises Inflation Forecasts|||歐洲央行升息並上調通膨預測，歐元走強
 2026-12-17T16:45:33+00:00|||JUNK|||22d820015d6ad8417470dd5166959d95|||||||||Stock Market Today: Nasdaq Jumps More Than 3% on Tech Optimism|||
 2026-12-17T16:45:33+00:00|||PASS|||90f102784f261b2138ebd9c3651570b7|||3||||||General Mills Says It Still Has Work to Do Despite Slight Sales Improvement|||通用磨坊：銷售略有改善但仍有許多工作要做
 2026-12-17T16:45:33+00:00|||PASS|||87b9f8d530755c07e65fae556cb53734|||1-2||||||New York Investor Emerges as the New King of San Francisco Hotels|||
@@ -694,3 +685,7 @@
 2026-12-24T14:45:35+00:00|||JUNK|||6929a43239fcf80c04fcb634eb6af138|||||||||U.S. Natural Gas Futures Lower on Weather Outlook|||
 2026-12-24T14:45:35+00:00|||PASS|||8a2d4ecb3cbb6cdc49a6339d527a8e8d|||1-2||||||A Bathroom Confession Sparks a Debate Over His-and-Hers Toilets|||
 2026-12-24T14:45:35+00:00|||PASS|||300061c1e5127328783fce2773dea59e|||1-2||||||Canada Wholesale Sales Estimated to Have Risen in November|||
+2026-12-24T15:45:31+00:00|||JUNK|||cbf344d8ffb943c6092c2c145873d3eb|||||||||Oil Futures Extend Decline in Light Pre-Holiday Trade|||
+2026-12-24T15:45:31+00:00|||JUNK|||23831650483fc77bac96d6cb099354be|||||||||Stocks Advance After U.S., China Extend Trade Truce|||
+2026-12-24T15:45:31+00:00|||PASS|||cabc4e8d8b7f50f3dcfa77a949aee605|||3|||META|||Meta to Appeal Dutch Ban on Smartglasses Sale|||荷蘭禁售 Meta 智慧眼鏡，Meta 將提出上訴
+2026-12-24T15:45:31+00:00|||PASS|||1625a64893605d79e4c94d003098db1c|||1-2||||||Inside the Burgeoning Business of Marketing Hope to Estranged Parents|||
