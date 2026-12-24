@@ -1,14 +1,3 @@
-2026-12-17T11:45:34+00:00|||JUNK|||62933a2951ef01f4eafd9bdf4d3cd2f0|||||||||Media|||
-2026-12-17T11:45:34+00:00|||PASS|||7b037447c5daf60af4ee10282d794675|||3||||||Australia Sues China-Linked Investors in Rare Earths Company|||澳洲起訴與中國有關聯的稀土公司投資人
-2026-12-17T11:45:34+00:00|||PASS|||ad6fe269121504217e11920d877cc365|||3||||||Gilts Yields, Sterling Likely to Fall if BOE Dampens 2027 Rate-Rise Bets|||若英國央行降溫 2027 年升息預期，英債殖利率與英鎊恐走低
-2026-12-17T11:45:34+00:00|||PASS|||a540c1fb167339521c74997f42b88e30|||1-2||||||Ugly Fights, Thin Skin—Bob Iger's 'Emotionally Charged' Leadership|||
-2026-12-17T11:45:34+00:00|||PASS|||49c6b73d7ca17a6bb86355c1196a447a|||1-2||||||The Perils of Pressuring the Fed|||
-2026-12-17T11:45:34+00:00|||PASS|||2eb7ee2cd7296b27c7ffd8dfc08033f7|||1-2||||||Kevin Warsh keeps the Trump administration close but still faces political pressure. Read more in today's WSJ Economics newsletter:|||
-2026-12-17T11:45:34+00:00|||PASS|||08fe383fa61e91a30a185ada568df803|||1-2||||||We're Watching the Wrong Stock Market Target|||
-2026-12-17T11:45:34+00:00|||PASS|||4c06ef7d957e40e80d97930a9614318f|||3||||||Chief Financial Officers Are Ready to Raise Prices in the New Year|||財務長們準備在新年度調漲售價
-2026-12-17T11:45:34+00:00|||PASS|||3ca72cdf29c21fcd04dd247bd71f6056|||3||||||CarMax Profit Gains as Turnaround Continues|||CarMax 獲利成長，轉型持續見效
-2026-12-17T11:45:34+00:00|||SENT|||4d09cfbb94a8b3aa67c00ca7441948c6|||4||||||Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up|||盧特尼克在警告不斷湧現之際仍擱置對中國晶片管制
-2026-12-17T11:45:34+00:00|||SENT|||db73a42593818dab5d573cf8c660430f|||4||||||TikTok Hit by Record $2 Billion EU Fine|||TikTok 因成癮性設計遭歐盟創紀錄 20 億美元罰款
 2026-12-17T12:45:30+00:00|||JUNK|||2bdd3ce1f077d85233773b6c747c8090|||||||||Sterling Falls After BOE Leaves Rates Steady|||
 2026-12-17T12:45:30+00:00|||PASS|||d2cee19b1912885a66fe7d3c98fbd938|||1-2||||||Daily Briefing: iHeartMedia Rehires Advisers as Debt Comes Under Strain|||
 2026-12-17T12:45:30+00:00|||PASS|||89131712c080ab4d4bc550b548e48776|||3||||||Steelmaker Raises Bet on U.S. Oil Patch|||鋼鐵商加碼美國油田市場；賓士集團計畫在喬治亞州設奧迪廠
@@ -718,3 +707,11 @@
 2026-12-24T10:45:34+00:00|||PASS|||374581360071ea2e5500a1f307508d7b|||1-2||||||Why This Year's Blockbuster IPOs Weren't a Win for Public Markets|||
 2026-12-24T10:45:34+00:00|||PASS|||b0934140b5a0a0d09c1d924fddf9df0b|||3||||||Your $1,000-a-Night Hotel Bill Is the Stock Market's New Winning Trade|||千美元一晚的房價，讓美國飯店業主股成為股市新贏家交易
 2026-12-24T10:45:34+00:00|||PASS|||23f7a152fd337ab55cc203217bd5110e|||1-2||||||Luxury Retreats and $1,000 Therapists: The Big Business of Family Estrangement|||
+2026-12-24T11:45:46+00:00|||JUNK|||a3472bcea829f492647934bbcfcac1c9|||||||||Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ|||
+2026-12-24T11:45:46+00:00|||PASS|||33ff9be7452279e22c8106033c17cb7c|||3||||||Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks|||川普考慮對古巴動用武力，高層顧問警告風險
+2026-12-24T11:45:46+00:00|||PASS|||b216eb1f8ce3faa6aad708827c004180|||1-2||||||Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue|||
+2026-12-24T11:45:46+00:00|||PASS|||617fdd5711c69b08fd9da5dce6a9edbb|||1-2||||||The CEO Trying to Change an Industry He Seems to Despise|||
+2026-12-24T11:45:46+00:00|||PASS|||c2ba870783a671ae02f537218f631ef4|||1-2||||||FTSE 100 Set for Sixth Straight Year of Gains|||
+2026-12-24T11:45:46+00:00|||PASS|||f858dd96d4f7510a5bad3b3acd5df977|||3|||NVDA|||Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore|||輝達前合作夥伴 Megaspeed 在新加坡面臨刑事指控
+2026-12-24T11:45:46+00:00|||PASS|||c2a94d4aebbcfa516f3671d905c5859d|||1-2||||||Four Charts That Defined Investing This Year|||
+2026-12-24T11:45:46+00:00|||PASS|||92db623b15cf0ec5c2129b74f6eab177|||1-2||||||Ukraine, Russia Begin Fragile Christmas Truce|||
