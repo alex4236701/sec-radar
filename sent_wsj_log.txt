@@ -1,16 +1,3 @@
-2026-12-17T10:31:35+00:00|||JUNK|||41913adeb18a473fdf046e0ca4fa9c62|||||||||Oil Prices to Trend Lower as Supplies Grow|||
-2026-12-17T10:31:35+00:00|||JUNK|||9e6946d51bc7d850bd9a5d7d9c8cfe7f|||||||||Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions|||
-2026-12-17T10:31:35+00:00|||JUNK|||f6771f827a522c8650f50e7865621c52|||||||||Stock Market Today: Nasdaq Futures Jump on Tech Optimism|||
-2026-12-17T10:31:35+00:00|||JUNK|||1340bc06808817e79ed9f4f8cc142dbc|||||||||Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows|||
-2026-12-17T10:31:35+00:00|||PASS|||66ea86572f45f568655e21a99d0417ca|||3||||||Australia's Zip Plans Nasdaq Listing for U.S. Payments Business|||澳洲支付公司 Zip 規劃以美國支付業務在那斯達克上市
-2026-12-17T10:31:35+00:00|||PASS|||b6a5dd04d765ce40f681297ddfc0a927|||3||||||Potential BOE Rate Hike Could Provide Limited Support to Sterling|||英國央行可能升息，對英鎊支撐有限
-2026-12-17T10:31:35+00:00|||SENT|||75c3349b203508fd3535df095ee05a8e|||4||||||Rubio's National Security Council Wrote Memo to Crack Down on Chip Smuggling|||魯比歐主導的國安會擬備忘錄，加強打擊晶片走私
-2026-12-17T10:31:35+00:00|||SENT|||69d5db740bb776cba38d2d5f97e64467|||4||||||Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals|||2026 年全球併購總值攀升至 5.6 兆美元，AI 超大型交易領軍
-2026-12-17T10:31:35+00:00|||SENT|||eaa0d92b24ea8c4cd2a73d5e027863a6|||4||||||Taiwan Raises Interest Rates for First Time Since 2024|||台灣央行兩年多來首度升息
-2026-12-17T10:45:43+00:00|||PASS|||cb881fef9632ab9de8989867502c2645|||3||||||The Search for Value in the Stock Market Has Become Really Weird|||股市尋找價值變得很奇怪：價值股史上第二次比成長股更貴
-2026-12-17T10:45:43+00:00|||PASS|||611828253958ec2cc81a657232dc0856|||3||||||The Investment Bargain for Those Who Think the Fed Will Fail on Inflation|||認為聯準會抗通膨會失敗的人，有一筆划算的投資：抗通膨債券
-2026-12-17T10:45:43+00:00|||PASS|||6ef5b2c2e2c5d1b222d0fa9608b93391|||3||||||Gold Is Headed for Its Weakest Year Since 2013. Here's What Could Turn It Around|||黃金恐迎來2013年以來最弱一年，明年有機會反彈
-2026-12-17T10:45:43+00:00|||PASS|||42fd0534db2cc3850f418b3f02c0d1fa|||1-2||||||Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws|||
 2026-12-17T11:45:34+00:00|||JUNK|||62933a2951ef01f4eafd9bdf4d3cd2f0|||||||||Media|||
 2026-12-17T11:45:34+00:00|||PASS|||7b037447c5daf60af4ee10282d794675|||3||||||Australia Sues China-Linked Investors in Rare Earths Company|||澳洲起訴與中國有關聯的稀土公司投資人
 2026-12-17T11:45:34+00:00|||PASS|||ad6fe269121504217e11920d877cc365|||3||||||Gilts Yields, Sterling Likely to Fall if BOE Dampens 2027 Rate-Rise Bets|||若英國央行降溫 2027 年升息預期，英債殖利率與英鎊恐走低
@@ -724,3 +711,10 @@
 2026-12-24T08:45:36+00:00|||DUP|||6f651fb7af1fbd1da5564ab34bedea47|||3||||||Anglo American Extends Chile Copper Mine Suspension as Work on Spills Continues|||英美資源因清理洩漏，延長智利銅礦停工
 2026-12-24T08:45:36+00:00|||PASS|||1905455473127133b62dd94ca4ab5cd1|||3||||||Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues|||英美資源延長智利銅礦停工，持續處理洩漏問題
 2026-12-24T09:45:36+00:00|||PASS|||50bc02ef80d704f25ae9995bd759b30d|||1-2||||||Euro Stays Weak Against Dollar on Expectations of January Fed Rate Hike|||
+2026-12-24T10:45:34+00:00|||JUNK|||fa30cc84c282b3c2789e8d3d7d29456b|||||||||Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce|||
+2026-12-24T10:45:34+00:00|||JUNK|||4ac78f77f5900bcea5091d9946a438ab|||||||||Stock Futures Edge Higher After U.S., China Extend Trade Truce|||
+2026-12-24T10:45:34+00:00|||JUNK|||5c8af7d38fa64075d4548e54556b3aae|||||||||Dollar Holds Near 21-Month High on January Fed Hike Bets|||
+2026-12-24T10:45:34+00:00|||DUP|||2b75b19095988f938922a8f9f8b5924e|||4||||||Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears|||Altria 與日本菸草收購案逼近，帝國品牌股價領漲富時100
+2026-12-24T10:45:34+00:00|||PASS|||374581360071ea2e5500a1f307508d7b|||1-2||||||Why This Year's Blockbuster IPOs Weren't a Win for Public Markets|||
+2026-12-24T10:45:34+00:00|||PASS|||b0934140b5a0a0d09c1d924fddf9df0b|||3||||||Your $1,000-a-Night Hotel Bill Is the Stock Market's New Winning Trade|||千美元一晚的房價，讓美國飯店業主股成為股市新贏家交易
+2026-12-24T10:45:34+00:00|||PASS|||23f7a152fd337ab55cc203217bd5110e|||1-2||||||Luxury Retreats and $1,000 Therapists: The Big Business of Family Estrangement|||
