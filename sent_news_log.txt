@@ -1313,3 +1313,5 @@
 2026-12-24T17:34:02+00:00|||PASS|||8cefdfa2dad19abb4a898864c648c9ee|||SPCX|||SpaceX Employee Died After Allegedly Being Forced to Work 80-Hour Weeks and Denied Medical Leave, Lawsuit Says
 2026-12-24T18:32:11+00:00|||PASS|||e7885c67e9c7bad9e8c52a56c31efc67|||TSLA|||‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week
 2026-12-24T18:33:55+00:00|||SENT|||80e997204b0f4143a97903e9678dc849|||SPCX|||SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet|||SpaceX (SPCX) 計畫在 2027 年下 $250 Billion 晶片訂單，作為其迄今最大的 AI 押注
+2026-12-24T19:01:00+00:00|||PASS|||855c5d26adeedc4261ace60e7aaef01d|||AMZN|||If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.
+2026-12-24T19:01:06+00:00|||PASS|||1082ef7cf3c1f06feb20a8044a56d025|||NVDA|||Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)
