@@ -1,11 +1,3 @@
-2026-12-18T11:45:34+00:00|||PASS|||9527fa67e8002841b93fe6279b078f9d|||1-2||||||A White Christmas Is the Last Thing Europe Needs|||
-2026-12-18T11:45:34+00:00|||PASS|||6389d24a8a91fafac4b4721c4183f634|||3||||||Russia's Central Bank Warns of Rate Rises in 2027|||俄羅斯央行按兵不動，暗示2027年可能升息
-2026-12-18T11:45:34+00:00|||DUP|||8f261d8ba836ce3990089c4352dd08c5|||3||||||China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports|||中國在AI晶片出口之爭中占上風
-2026-12-18T11:45:34+00:00|||PASS|||fed1de9d1cfdb41dc33390f217fa3228|||1-2||||||The Ex-CEO Who Saved Marvel From Doomsday|||
-2026-12-18T11:45:34+00:00|||PASS|||6b59fdfcf7820c10fb3d073ece844b63|||1-2||||||Cheap Stocks Are Now More Expensive Than Expensive Stocks|||
-2026-12-18T11:45:34+00:00|||PASS|||b0e5ae7e3e2a70551155a007b4f56ebb|||3||||||Housing Looks Awful. These Housing-Related Stocks Don't.|||房市看淡，但部分房屋相關股票表現仍佳
-2026-12-18T11:45:34+00:00|||SENT|||9a47e4e53347f9e12a9738a45033239e|||4||||||Markets Waver As Fed Decision Looms|||聯準會決議在即，市場震盪觀望
-2026-12-18T11:45:34+00:00|||SENT|||cf9c8d0d933064a26eddc2f0eeea7346|||4|||NVDA|||Nvidia's Smooth Profit Margins Deserve More Scrutiny|||輝達平穩的利潤率值得更嚴格檢視
 2026-12-18T12:45:53+00:00|||PASS|||e128d2021abd009971a996992b906f6c|||3||||||Fed Chairman Warsh's Strategy of Saying Less|||聯準會主席華許「少說為妙」的溝通策略
 2026-12-18T12:45:53+00:00|||PASS|||e1e85468a534bf2faf0748a89b5202f7|||1-2||||||Transforming Rolls-Royce's Business Lines|||
 2026-12-18T12:45:53+00:00|||PASS|||b7097cb331a65f1d44b168e0d4faa696|||3||||||Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal|||曼恩卡車巴士勞資協議後，擬在德國投資11億美元
