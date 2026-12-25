@@ -1,17 +1,4 @@
 @@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
-2026-12-11T13:32:31+00:00|||PASS|||27d812936d43241eb5dc671af91bf0b5|||TSLA|||Tesla Trades at 164x Forward Earnings, SpaceX at 45x. No Wonder the Merger Died
-2026-12-11T13:32:31+00:00|||PASS|||8b4fd44d6190497053190a8447d4bd89|||TSLA|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
-2026-12-11T13:32:33+00:00|||PASS|||38ea727f9d5148ecfdfdead2cbc2cdae|||TSLA|||Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse
-2026-12-11T13:32:41+00:00|||PASS|||1f0443ee0a9bc2ce46a6bc63a4536141|||INTC|||Intel-Arc-Pro-B70-Xe2-Core-Architecture
-2026-12-11T13:32:42+00:00|||PASS|||6d3dfbde2644d4840af761d18bf397e7|||TSM|||Taiwan Semiconductor's November sales show AI spending continues, Wedbush says (TSM:NYSE)
-2026-12-11T13:33:34+00:00|||PASS|||ef11518cbfa221da74b1b6c7687e2302|||CRWV|||CoreWeave (CRWV) And The $45 Billion Data Center Pause Shaking AI Funding
-2026-12-11T13:33:52+00:00|||PASS|||a5f49101bed4a6d8f906fd0c7c3e7ff7|||OKTA|||Okta For AI Agents | 10 Hottest New Cybersecurity Products Launched In 2026
-2026-12-11T13:34:14+00:00|||PASS|||7feea85d8750d5aa806cd2dbd711e939|||SPCX|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
-2026-12-11T13:34:15+00:00|||PASS|||d51ca9c00a2e7fd7a0ff1e4a45bc727b|||SPCX|||Arizona Officials Approve SpaceX Data Center. Will It Consume Tesla's Megapack Output?
-2026-12-11T13:34:16+00:00|||PASS|||cd23ac7a4e958d8eb25e38406120428d|||SPCX|||SpaceX says Arizona county approves supercomputer campus
-2026-12-11T13:34:18+00:00|||PASS|||5e7a69307825149f572479e198b04bd3|||RKLB|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
-2026-12-11T13:34:22+00:00|||PASS|||4588e465480b40da3e4124144ece9416|||VSAT|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
-2026-12-11T13:35:05+00:00|||PASS|||7b2bf3754fde3d58609332f19b57ca44|||LLY|||Niroda debuts with $195M to rival Vertex and Lilly in non-opioid pain space
 2026-12-11T14:31:25+00:00|||PASS|||89d368c6ee479b60997a64743e26180c|||AMZN|||How Amazon Could Benefit From Rivals’ $515B AI Spending Cut - Amazon.com (NASDAQ:AMZN)
 2026-12-11T14:31:47+00:00|||PASS|||2e08663eae1d72c63eeea629c5c3bbb6|||INTC|||Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
 2026-12-11T14:31:50+00:00|||PASS|||8c008c4344965fb8d07f6295151ec2b3|||INTC|||Intel Stock And Two AI Chip Names Facing Export Control Pressure
@@ -1271,3 +1258,4 @@
 2026-12-25T12:31:44+00:00|||PASS|||1e9f530bc1c487691a7562e6825c1c68|||FCEL|||Can FuelCell Energy Turn Its $4B Backlog Into Revenue Growth?
 2026-12-25T12:32:15+00:00|||PASS|||8eec580001889bcde566012b98bfe17c|||TSLA|||Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet
 2026-12-25T12:33:56+00:00|||PASS|||f07debc96b07cd13046412011ab3ebc2|||SPCX|||Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet
+2026-12-25T13:31:56+00:00|||PASS|||f880d62c06e4a5c7d6c241adc9647a1f|||MSFT|||Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It
