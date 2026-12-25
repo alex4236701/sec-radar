@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
-2026-12-11T12:31:32+00:00|||PASS|||a1de9113429bbed6a203a3121a7f9fbb|||NVDA|||Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing
-2026-12-11T12:31:33+00:00|||PASS|||9ae21e6bd0c142498743063303e6d1b5|||NVDA|||Nvidia’s $952 Billion Rally Fades as Markets Turn
-2026-12-11T12:33:23+00:00|||PASS|||6fb1fa6e5eb69928805bfb01420c57ba|||ORCL|||Buying Oracle? Watch Its Nearly $29 Billion Cash Gap
-2026-12-11T12:33:37+00:00|||PASS|||27f32076e72df46c1e4eee22e6215c93|||IBM|||IBM, AWS sign five-year strategic collaboration to help enterprises scale AI across APAC
-2026-12-11T12:34:08+00:00|||PASS|||5faa87a78abf859619de3b8514f173ed|||SPCX|||Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse
 2026-12-11T13:32:31+00:00|||PASS|||27d812936d43241eb5dc671af91bf0b5|||TSLA|||Tesla Trades at 164x Forward Earnings, SpaceX at 45x. No Wonder the Merger Died
 2026-12-11T13:32:31+00:00|||PASS|||8b4fd44d6190497053190a8447d4bd89|||TSLA|||SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
 2026-12-11T13:32:33+00:00|||PASS|||38ea727f9d5148ecfdfdead2cbc2cdae|||TSLA|||Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse
@@ -1273,3 +1268,6 @@
 2026-12-25T08:32:45+00:00|||PASS|||52bce60ff6ff4c7ba07fec6fe5cbbec0|||SMTC|||Can Semtech (SMTC) Sustain A Discount After Export Control Pressure?
 2026-12-25T10:32:08+00:00|||PASS|||df9d77cebe2f44849abf4abc0c29c5d6|||NVDA|||Should Export Curbs Require Action From Nvidia (NVDA) Investors?
 2026-12-25T11:32:35+00:00|||PASS|||65275c66256961aee8add2331f83d004|||INTC|||Intel’s $22 Billion China AI Opportunity Faces Major Regulatory Hurdles
+2026-12-25T12:31:44+00:00|||PASS|||1e9f530bc1c487691a7562e6825c1c68|||FCEL|||Can FuelCell Energy Turn Its $4B Backlog Into Revenue Growth?
+2026-12-25T12:32:15+00:00|||PASS|||8eec580001889bcde566012b98bfe17c|||TSLA|||Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet
+2026-12-25T12:33:56+00:00|||PASS|||f07debc96b07cd13046412011ab3ebc2|||SPCX|||Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet
