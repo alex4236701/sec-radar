@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
-2026-12-11T01:30:52+00:00|||PASS|||75ca2ae83864a724413dad9ffb2798c9|||ONDS|||Ondas Sential stock had a tough year, but its CEO touts its big revenue jump
-2026-12-11T01:31:27+00:00|||PASS|||db8e21af65e82e185f0936e62fc95ca5|||CIEN|||Ciena Corporation Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Ciena Corporation (CIEN)
-2026-12-11T01:31:51+00:00|||PASS|||482048d2f5fb39e3ee059a13afa04ba1|||AAPL|||Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.
-2026-12-11T01:31:53+00:00|||PASS|||1ec95e22b6ac6ff4d4233ef731e49120|||TSLA|||Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’
-2026-12-11T01:32:00+00:00|||PASS|||dad2756a30184f5b7db87014ea9d3ee9|||QCOM|||I've tested a pile of Snapdragon laptops this year, and Windows on Arm is finally what I'd tell a normal person to buy
-2026-12-11T01:33:46+00:00|||PASS|||7fbab6807fcf58467f354ec83f3cd9c1|||SPCX|||Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’
 2026-12-11T02:31:30+00:00|||PASS|||d6d3751b20cef39fb8390dd4e4e7a5af|||TSLA|||Musk's SpaceX And Tesla End Merger Talks
 2026-12-11T02:33:26+00:00|||PASS|||eaa2caf418640ac6b29cf68e5a4c8216|||RBRK|||Rubrik director Ravi Mhatre reports $424,556 stock sale
 2026-12-11T02:33:47+00:00|||PASS|||3f09995105eda7a909a49983859927aa|||SPCX|||Musk's SpaceX And Tesla End Merger Talks
