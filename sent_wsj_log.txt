@@ -1,14 +1,3 @@
-2026-12-18T15:45:38+00:00|||JUNK|||d76095d2ea9c6ed29d7cb9d3e7da883c|||||||||Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide|||
-2026-12-18T15:45:38+00:00|||JUNK|||526aeb489bf7eea8b44bff492589d55e|||||||||National Security|||
-2026-12-18T15:45:38+00:00|||JUNK|||0fd9d86161c893c3e0007e680baf64fd|||||||||Crude Oil Settles Lower Following EIA Report|||
-2026-12-18T15:45:38+00:00|||PASS|||4a57d3b83774b631e7c025b0c9966a77|||1-2||||||How Culver's CEO Julie Fussner Made the Leap From Marketing Chief to Top Boss|||
-2026-12-18T15:45:38+00:00|||PASS|||b114e2565cd8b4178c1b37ff2d6c651c|||1-2||||||Dan Carney, Pizza Hut Co-Founder Who Pioneered Fast-Food Franchising, Dies at 95|||
-2026-12-18T15:45:38+00:00|||PASS|||134383ccd20dcc43b953f62b4de62e2c|||3||||||Carnival Sales Rise on Cruise Demand|||嘉年華第四財季營收成長，看好明年訂房需求強勁
-2026-12-18T15:45:38+00:00|||PASS|||888bc5fc50adba254582347f813ec834|||3||||||Euro Could Stay Weak vs. Dollar in 2027|||丹斯克銀行：歐元2027年可能持續對美元偏弱
-2026-12-18T15:45:38+00:00|||PASS|||779eafa522afff2d4f3262a618894d51|||3||||||U.S. Consumer Mood Recovering From Tough 2026|||美國消費者信心12月回升，優於先前預期
-2026-12-18T15:45:38+00:00|||SENT|||0f05a48a8a2d8008307217adf503dada|||4||||||Treasury Yield Curve Flashes Recession Warning|||美債殖利率曲線發出衰退警訊
-2026-12-18T15:45:38+00:00|||SENT|||ff90371bb81e89543f8972d2e7458021|||4|||NVDA|||Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges|||輝達將黃仁勳薪酬降至1美元，並揭露新的法律挑戰
-2026-12-18T15:45:38+00:00|||SENT|||92d633063fa30c848b767f69ccc528e3|||4||||||Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply|||力拓斥資29億美元強化美國銅供應
 2026-12-18T16:45:38+00:00|||JUNK|||b29234421369de915c748b0a1b8b0ad9|||||||||U.S. Treasury Yields Higher Before Shortened Holiday Week|||
 2026-12-18T16:45:38+00:00|||DUP|||213d86778e70229c1b6b144b1dad62e1|||4||||||Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike|||通膨與聯準會升息衝擊市場，美債殖利率曲線趨平
 2026-12-18T16:45:38+00:00|||PASS|||e0bee3b56737789658e7b2e797b804c2|||1-2||||||Focus on January Weather Lifts Natural Gas|||
@@ -604,3 +593,4 @@
 2026-12-25T11:04:34+00:00|||JUNK|||c50fea805b2f38cc12b96d8b84beeccb|||||||||The Holiday Scandal on Fifth Avenue: People Who Don't Tip the Doormen|||
 2026-12-25T12:45:36+00:00|||PASS|||f526bd75d4f5e6e9a9e3692066f48643|||1-2||||||Ukrainians Celebrate Christmas Despite Blackouts and Missiles|||
 2026-12-25T13:45:33+00:00|||PASS|||5d867ab01e39e467c94b0d8ef71329f7|||1-2||||||A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.|||
+2026-12-25T15:45:33+00:00|||PASS|||94385c8b49f642e3f6fbfa330ba97c94|||3||||||The Premium Card War Is Coming With a Steep Price Tag for American Express|||高端信用卡大戰升溫，美國運通恐付出高昂代價
