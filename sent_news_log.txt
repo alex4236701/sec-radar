@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
-2026-12-11T08:31:54+00:00|||PASS|||60e268278651c433c70a10714ebf2e5f|||MSFT|||In Next 60 Days AI-Related Cyberattack Could Hit Critical Infrastructure, Microsoft's Brad Smith Warns: '
-2026-12-11T08:32:16+00:00|||SENT|||32d4542a08474c8a2d836e3dce717884|||NVDA|||Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap|||今日股市：Nasdaq 下跌；Nvidia 在 CEO 離任後下挫，財報即將公布
 2026-12-11T10:32:19+00:00|||PASS|||4e4738a88d20733c356e02b01b0ed0a3|||TSLA|||As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy
 2026-12-11T10:33:46+00:00|||SENT|||e3496d8f920e1b48f226b297cdbd27eb|||VRNS|||Verition Urges Varonis Board to Reassess $49.75 Proofpoint Acquisition|||Verition 敦促 Varonis 董事會重新評估 $49.75 的 Proofpoint 收購案
 2026-12-11T10:34:14+00:00|||PASS|||90b0ebb6a501eedf48333482c786b7e5|||SPCX|||As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy
@@ -1279,3 +1277,4 @@
 2026-12-24T23:34:01+00:00|||PASS|||cc310d7c2e54aac82cf84cb229269a9a|||USAR|||USA Rare Earth (USAR) Default Risk Hangs Over $1.6 Billion Funding Shift
 2026-12-25T03:30:47+00:00|||PASS|||3e9d84a73f190ce2bedc2f8dd7e88a74|||GOOGL|||AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero
 2026-12-25T03:32:00+00:00|||PASS|||e5c01237edefa01e33dd7c2643c467d9|||META|||AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero
+2026-12-25T08:32:45+00:00|||PASS|||52bce60ff6ff4c7ba07fec6fe5cbbec0|||SMTC|||Can Semtech (SMTC) Sustain A Discount After Export Control Pressure?
