@@ -1,5 +1,3 @@
-2026-12-18T23:45:37+00:00|||PASS|||2258dfe94393e415133d9dad8c896a14|||3||||||New Layoff Data Show Job Cuts Down 41% So Far This Year|||最新裁員數據顯示今年迄今裁員人數下降 41%
-2026-12-18T23:45:37+00:00|||PASS|||d09052911e7b8ea6e9fa411336771985|||1-2||||||The Latest Privacy Nightmare: AI Can Read Shredded Documents and Decode Passwords|||
 2026-12-19T00:45:49+00:00|||PASS|||e766ac695c17bb4f60b780fa678f08f7|||1-2||||||The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode|||
 2026-12-19T00:45:49+00:00|||PASS|||483162c0ec4c732baff1b463f590128d|||3||||||The Risk-Loving Lehman Alums Taking London Finance by Storm|||雷曼出身的冒險派正席捲倫敦金融圈：Marex 切入大型銀行不碰的領域
 2026-12-19T01:45:51+00:00|||JUNK|||0211c5de394c2a39579462121c68549e|||||||||Opinion | What's Coming for Howard Lutnick|||
