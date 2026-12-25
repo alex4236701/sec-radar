@@ -1,13 +1,3 @@
-2026-12-18T21:45:37+00:00|||JUNK|||b3b066358078096ef7631704513a9538|||||||||Opinion | A Sports Mogul's Bewildering Insurance Scandal|||
-2026-12-18T21:45:37+00:00|||JUNK|||c38be729cb1ab846ed34589877450ec2|||||||||Oil Futures End Week Higher on Stepped-Up Middle East Tensions|||
-2026-12-18T21:45:37+00:00|||JUNK|||16d14656a0fc43ff2722841dda45b124|||||||||Stocks Gain To Close out the Week|||
-2026-12-18T21:45:37+00:00|||JUNK|||5566771feb5fbb44db65d69956d7c856|||||||||U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment|||
-2026-12-18T21:45:37+00:00|||PASS|||51c27f294579e435ef2ec6bc55ff3ae4|||3||||||OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes|||OpenAI因研究員衝突，撤回夏季安全團隊改組
-2026-12-18T21:45:37+00:00|||PASS|||40150f704280496a0a1150fb8336926d|||1-2||||||Kroger Hires Former Walmart Executive To Pick Products And Set Prices|||
-2026-12-18T21:45:37+00:00|||PASS|||05b99dd22ab58af9e6ab0c6657464f37|||3||||||France's Government Survives No-Confidence Votes, Clearing Path for Budget|||法國政府挺過不信任投票，470億歐元預算案可望過關
-2026-12-18T21:45:37+00:00|||SENT|||36343eca3669aa23c590432506461eba|||4|||NVDA|||U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears|||美股下挫：通膨、輝達與AI融資疑慮齊發
-2026-12-18T21:45:37+00:00|||SENT|||41262d20697e8306268947e6a0e16447|||4||||||How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme|||花旗兩名員工促成銀行捲入10億美元俄羅斯融資案
-2026-12-18T21:45:37+00:00|||SENT|||67dafb628eec1a5ba4a235fe361f03a0|||5||||||Commerce Adds Chip, Cloud Firms to Blacklist After Lutnick Testimony|||商務部將晶片與雲端業者列入黑名單，盧特尼克作證後出手
 2026-12-18T22:45:37+00:00|||JUNK|||02238cb6a32bbb995f93c88aa49474f2|||||||||U.S. Stocks Mixed as Major Indexes Slide for the Week|||
 2026-12-18T22:45:37+00:00|||JUNK|||8a2e6f25c6c0efc03218383245062a64|||||||||Stocks Gain To Close out the Week | Markets P.M. for Dec. 18|||
 2026-12-18T22:45:37+00:00|||DUP|||bade5ee72c6d9bc1fd9ec49a806759e8|||4||||||Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony|||盧特尼克作證後，商務部將晶片與雲端業者列入黑名單
