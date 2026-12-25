@@ -1,9 +1,3 @@
-2026-12-18T10:45:34+00:00|||JUNK|||43b775ca7d1a5f32f4270dabdb5f3426|||||||||U.S. Stock Futures Slip as Micron Earnings Pull Nasdaq Lower|||
-2026-12-18T10:45:34+00:00|||JUNK|||656c6cd7fec5ea080a118e54966370c3|||||||||Stock Market Today: Micron Guidance Disappoints, Denting Momentum Behind Stocks|||
-2026-12-18T10:45:34+00:00|||JUNK|||9251411d0d156d8a28dc6fce150a5674|||||||||U.S. Treasury Yields Little Changed, European Bond Yields Fall|||
-2026-12-18T10:45:34+00:00|||PASS|||0deabb71fad711b7a39a6c700f10e545|||3|||AMZN|||He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani's Amazon Bill|||市長 Mamdani 的亞馬遜相關法案，讓最後一哩配送業者頭痛
-2026-12-18T10:45:34+00:00|||PASS|||f8e38e5c8b4689225bc56588640e48b6|||1-2||||||I Survived a 4:40 a.m. Workout Class—and Earned a New Respect for Early Birds|||
-2026-12-18T10:45:34+00:00|||SENT|||cac08c3ee8e203ad6b7a4cd2783c7808|||4||||||The Year That AI Tanked the Corporate Bond Market|||AI 如何重創企業債市場的一年
 2026-12-18T11:45:34+00:00|||PASS|||9527fa67e8002841b93fe6279b078f9d|||1-2||||||A White Christmas Is the Last Thing Europe Needs|||
 2026-12-18T11:45:34+00:00|||PASS|||6389d24a8a91fafac4b4721c4183f634|||3||||||Russia's Central Bank Warns of Rate Rises in 2027|||俄羅斯央行按兵不動，暗示2027年可能升息
 2026-12-18T11:45:34+00:00|||DUP|||8f261d8ba836ce3990089c4352dd08c5|||3||||||China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports|||中國在AI晶片出口之爭中占上風
@@ -635,3 +629,6 @@
 2026-12-25T08:45:46+00:00|||PASS|||e3f89a1e292e615b9cbe4c3c0f5d34ac|||1-2||||||Travel and Vacations - Latest News, Reviews and Recommendation|||
 2026-12-25T09:45:36+00:00|||JUNK|||62933a2951ef01f4eafd9bdf4d3cd2f0|||||||||Media|||
 2026-12-25T09:45:36+00:00|||JUNK|||b0879c144fde36bb14a0184d22cddf24|||||||||Opinion | The Left's Christmas List|||
+2026-12-25T10:45:32+00:00|||PASS|||30749fec4e6a37ee8485efdf59dd1cf9|||1-2||||||How a Prison Bible Study Shaped My Christian Faith|||
+2026-12-25T10:45:32+00:00|||PASS|||183b7495add776c46928645bda06d18d|||1-2||||||Essay | How a Prison Bible Study Shaped My Christian Faith|||
+2026-12-25T10:45:32+00:00|||PASS|||7c6358e49219b8b883509a76bc21c672|||3||||||This Year's Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit|||今年市場震盪劇烈，連主打抗風浪的對沖基金也受創
