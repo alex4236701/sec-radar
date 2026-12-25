@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-25T06:31:54+08:00",
+ "updated_at": "2026-12-25T22:34:48+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-9801465db4e1fb26",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COIN",
+   "time": "2026-12-25 22:24",
+   "ts": "2026-12-25T22:34:48+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "攻擊者發現漏洞後，加密貨幣交易所 Coinbase 遭利用損失 $80 million",
+   "title_en": "Coinbase exploited for $80 million after attacker identifies bug at crypto exchange",
+   "summary": "• **【核心要點】**：CoinDesk 報導，攻擊者找到 Coinbase 的程式漏洞並加以利用，涉及金額達 $80 million。\n• **【財務影響】**：標題未說明損失由公司或客戶承擔、能否追回；若由 Coinbase 吸收，可能衝擊獲利，資安信譽風險也需留意。",
+   "source_name": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ?oc=5"
+  },
   {
    "id": "news-e3ea84d26f17aa3e",
    "kind": "news",

@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
-2026-12-11T14:31:25+00:00|||PASS|||89d368c6ee479b60997a64743e26180c|||AMZN|||How Amazon Could Benefit From Rivals’ $515B AI Spending Cut - Amazon.com (NASDAQ:AMZN)
-2026-12-11T14:31:47+00:00|||PASS|||2e08663eae1d72c63eeea629c5c3bbb6|||INTC|||Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
-2026-12-11T14:31:50+00:00|||PASS|||8c008c4344965fb8d07f6295151ec2b3|||INTC|||Intel Stock And Two AI Chip Names Facing Export Control Pressure
-2026-12-11T14:33:23+00:00|||PASS|||dd70f0af11ae2f426400498db3859425|||NET|||Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday
-2026-12-11T14:33:46+00:00|||PASS|||df73112cf9341a85861ba0aef59ce937|||SPCX|||Forget SpaceX: Tesla Energy Wins From Colossus 3’s Potential $4 Billion Megapack Order
 2026-12-11T15:30:50+00:00|||PASS|||0e817dcdbea380c089af85e48551fc92|||MU|||‘Nobody Believes It’: Micron's Potential $130 Billion 'Rarely Seen' Buyback Could Drive 80% Stock Upside in 2 Years, Analyst Says
 2026-12-11T15:33:04+00:00|||PASS|||9d14b58097b565e72d7ec5c4b3586be2|||PANW|||Palo Alto Networks: Prisma AIRS 3.0 | 10 Hottest New Cybersecurity Products Launched In 2026
 2026-12-11T15:33:13+00:00|||PASS|||36561a319f3e30f5b152bbd4ff2c6d06|||NET|||Jefferies upgrades ’AI winner’ Cloudflare to Buy By Investing.com
@@ -1259,3 +1254,6 @@
 2026-12-25T12:32:15+00:00|||PASS|||8eec580001889bcde566012b98bfe17c|||TSLA|||Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet
 2026-12-25T12:33:56+00:00|||PASS|||f07debc96b07cd13046412011ab3ebc2|||SPCX|||Elon Musk's Tesla Had a Wild 2026: From Flying Roadster, SpaceX Merger Drama, Robotaxis to a $100 Billion Chip Bet
 2026-12-25T13:31:56+00:00|||PASS|||f880d62c06e4a5c7d6c241adc9647a1f|||MSFT|||Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It
+2026-12-25T14:31:28+00:00|||PASS|||b69ff78eff6cad3f55bf4ec2ed1ce468|||AVGO|||The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash
+2026-12-25T14:34:02+00:00|||PASS|||fb703d3f9cb50b0d1fee16497d7041e3|||SPCX|||Martina Navratilova Slams Elon Musk As $969 Billion-Worth Mogul’s SpaceX Admits Interfering With Starlink In Ukraine Amid Russia War
+2026-12-25T14:34:48+00:00|||SENT|||1ec1f229a35f533235d4ee89abdba22b|||COIN|||Coinbase exploited for $80 million after attacker identifies bug at crypto exchange|||攻擊者發現漏洞後，加密貨幣交易所 Coinbase 遭利用損失 $80 million
