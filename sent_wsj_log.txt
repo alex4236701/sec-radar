@@ -648,3 +648,4 @@
 2026-12-25T02:45:52+00:00|||PASS|||0a4bf1f11b5c4870c8ec9f2458a50d69|||1-2||||||While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home|||
 2026-12-25T03:22:25+00:00|||PASS|||11e55ad7701da7b7a689eae5330e8677|||3||||||Ambiguous Retirement Rule Clouds New York Fed Chief's Future|||退休規定模糊，紐約聯準銀行總裁去留添變數
 2026-12-25T03:22:25+00:00|||PASS|||87fb1661f1e8849805d9a3dde6c70f25|||1-2||||||The Long Battle to Dismantle an Alleged Training Network for China's Fighter Pilots|||
+2026-12-25T04:45:35+00:00|||PASS|||6a1a6037bd6f2861e890a7642cbdd9dd|||1-2||||||Some left-leaning cities are easing affordable-housing mandates for developers as high interest rates and rising construction costs stall projects|||
