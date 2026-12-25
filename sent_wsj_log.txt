@@ -1,11 +1,3 @@
-2026-12-18T17:45:36+00:00|||JUNK|||5311b440aac78256c5105612fa4709e9|||||||||Stock Market Today: Major Indexes Extend Gains|||
-2026-12-18T17:45:36+00:00|||JUNK|||4e23c7afebdafab928d00cc1bed68c31|||||||||China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports | The 10-Point for Dec. 18|||
-2026-12-18T17:45:36+00:00|||PASS|||3726d01607aa4e0bfd02b3655a36a390|||3||||||Why the Hottest Market for Home Sellers Right Now Is Chicago|||芝加哥成為當前屋主最搶手的賣房市場
-2026-12-18T17:45:36+00:00|||PASS|||4a700f508389ba8c68d8b458412b151e|||1-2||||||Burnham's Plan to Abolish the House of Lords Has Run Into a Problem: King Charles|||
-2026-12-18T17:45:36+00:00|||DUP|||d270a03f31b3da621d279fdce1016c3f|||3||||||While the highest mortgage rates in three years are cooling prices nationwide, Chicago and its suburbs are defying the trend|||三年來最高房貸利率讓全美房價降溫，芝加哥及郊區逆勢上漲
-2026-12-18T17:45:36+00:00|||PASS|||b514d069f503a36584892c1ce5b1f17c|||1-2||||||Exoskeletons and Sock Robots to Aid Japan's 100,000 Centenarians|||
-2026-12-18T17:45:36+00:00|||PASS|||5b313a80351397cd07aeecdd876d2461|||3||||||German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.'s Melrose|||德國航空引擎供應商MTU Aero評估收購英國Melrose
-2026-12-18T17:45:36+00:00|||PASS|||951c26540d1949d4bc5eaf2d780adaef|||1-2||||||Five Native American Tribal Nations, Kalshi Launch Prediction-Markets Platform|||
 2026-12-18T18:45:35+00:00|||PASS|||31d323b6b7afc7911abd32a74993a004|||1-2||||||Trump's Cabinet Keeps Contradicting Him on Russia and Putin|||
 2026-12-18T18:45:35+00:00|||PASS|||3f5000927039a6cd9df1603c8ae1e5be|||3||||||U.S. Growth Forecast Looks Rosier, CBO Says|||國會預算辦公室：美國經濟成長預測轉趨樂觀
 2026-12-18T18:45:35+00:00|||DUP|||544c2a90e19ff727bba6cbe46140e00e|||3||||||The Congressional Budget Office boosted its previous U.S. economic forecasts|||國會預算辦公室上調美國經濟預測
@@ -586,3 +578,10 @@
 2026-12-25T13:45:33+00:00|||PASS|||5d867ab01e39e467c94b0d8ef71329f7|||1-2||||||A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.|||
 2026-12-25T15:45:33+00:00|||PASS|||94385c8b49f642e3f6fbfa330ba97c94|||3||||||The Premium Card War Is Coming With a Steep Price Tag for American Express|||高端信用卡大戰升溫，美國運通恐付出高昂代價
 2026-12-25T16:45:50+00:00|||PASS|||f79c17bddef6da795baf73e79d2714ff|||1-2||||||No Contact, No Inheritance? Think Twice Before Cutting off Your Estranged Child|||
+2026-12-25T17:45:45+00:00|||JUNK|||cd59793d8b441cc4694762b5d71d8445|||||||||Opinion | Cuba's Long Wait for Liberty|||
+2026-12-25T17:45:45+00:00|||JUNK|||c6b0d805472b34370e0b15dc8dd37227|||||||||Opinion | Why Gentle Parenting Needs a New Makeover|||
+2026-12-25T17:45:45+00:00|||JUNK|||738bf84fc2b3460543466a363a7f4d94|||||||||Opinion | The Blind Spots in Rahm Emanuel's Middle East Thinking|||
+2026-12-25T17:45:45+00:00|||PASS|||20e60b6eab9a4450085883b6844f928a|||1-2||||||Essay | No Contact, No Inheritance? Think Twice Before Cutting off Your Estranged Child|||
+2026-12-25T17:45:45+00:00|||PASS|||e037d4c8c61acc2a646ff9aad0160416|||1-2||||||Every Business in America Wants to Know: Are You a Superuser?|||
+2026-12-25T17:45:45+00:00|||PASS|||5e51723e201abdf9462c3ad7c42312e6|||1-2||||||What Tucker Carlson's Absence From This Event Says About MAGA's Problems|||
+2026-12-25T17:45:45+00:00|||SENT|||e53a95f6ac27c3ed405a89be4ccb6de8|||4||||||Finland Says It Shot Down a Russian Missile Violating NATO Airspace|||芬蘭稱擊落侵犯北約領空的俄羅斯飛彈
