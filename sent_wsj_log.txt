@@ -1,12 +1,3 @@
-2026-12-18T14:23:27+00:00|||JUNK|||48ee480f9af7f4c87c7ee88be9c1f067|||||||||U.S. Natural Gas Futures Extend Selling|||
-2026-12-18T14:23:27+00:00|||JUNK|||f70625f8881198674561401011756a49|||||||||Crude Futures Mixed in Choppy Trade After Rally|||
-2026-12-18T14:23:27+00:00|||PASS|||ed26189d09e01c9295689a59040cae24|||3||||||Novo Nordisk Chair Steps Down from Role Overseeing Foundation|||諾和諾德董事長卸下基金會監督職務
-2026-12-18T14:23:27+00:00|||PASS|||259ec38cd62c988953dc91bf21d3fc0a|||1-2||||||Up, Down, Up! Don't Let This Manic Stock Market Drive You Crazy|||
-2026-12-18T14:23:27+00:00|||PASS|||e94d052b856cd5b3eb3a6ccd7de536c3|||3||||||Sterling Lifted by Prospect of February BOE Rate Hike|||市場預期英國央行2月升息，英鎊走升
-2026-12-18T14:23:27+00:00|||SENT|||1b366d703da0ccaebd5f0d6db645ec78|||4||||||Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough|||中國研究員宣稱AI有突破，引發加密演算法被破解的擔憂
-2026-12-18T14:45:41+00:00|||JUNK|||20960f25300c8ef547b28593356c0259|||||||||Stock Market Today: Micron Guidance Disappoints, Denting Tech Momentum|||
-2026-12-18T14:45:41+00:00|||PASS|||c07191542b95a014994d75c46855a66d|||3||||||Canada Retail Sales Ease Again After 1% Drop in October|||加拿大零售銷售在10月下滑1%後再度疲軟
-2026-12-18T14:45:41+00:00|||PASS|||6cdaceb4572c0351e37544d69d4beac5|||3||||||Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid|||利奧納多董事會批准可能增持Avio持股，同時Iceye收購要約持續
 2026-12-18T15:45:38+00:00|||JUNK|||d76095d2ea9c6ed29d7cb9d3e7da883c|||||||||Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide|||
 2026-12-18T15:45:38+00:00|||JUNK|||526aeb489bf7eea8b44bff492589d55e|||||||||National Security|||
 2026-12-18T15:45:38+00:00|||JUNK|||0fd9d86161c893c3e0007e680baf64fd|||||||||Crude Oil Settles Lower Following EIA Report|||
