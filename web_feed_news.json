@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-26T04:34:47+08:00",
+ "updated_at": "2026-12-26T06:32:20+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-df8066501c101a6a",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "INTC",
+   "time": "2026-12-25 15:16",
+   "ts": "2026-12-26T06:32:20+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Intel Tenstorrent 收購洽談",
+   "title_en": "Intel Tenstorrent acquisition talks",
+   "summary": "• **【核心要點】**：Startup Fortune 的標題提到 Intel 與 Tenstorrent 的收購洽談，目前只看到洽談消息，未見正式宣布成交。\n• **【財務影響】**：標題未提及金額或條款；若最後由 Intel 出手收購，可能增加現金支出或發行股份，實際影響要看交易方式。",
+   "source_name": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DbVRDdFBYVmJZNFh1WW9XU0trY2tsdWdYNlNpUENwV24xNjZHX3FmMnh3QUttQkFZN0x5cHhJakxYdnZtUjhabW9CQnJYNF9aVXEyZGltX1FFa1RwVUVzbEEwVHVpRjVkWUx4WTBuT0NZcV8yR2c?oc=5"
+  },
   {
    "id": "news-984b961bf76fa181",
    "kind": "news",
