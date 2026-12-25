@@ -1,10 +1,3 @@
-2026-12-18T22:45:37+00:00|||JUNK|||02238cb6a32bbb995f93c88aa49474f2|||||||||U.S. Stocks Mixed as Major Indexes Slide for the Week|||
-2026-12-18T22:45:37+00:00|||JUNK|||8a2e6f25c6c0efc03218383245062a64|||||||||Stocks Gain To Close out the Week | Markets P.M. for Dec. 18|||
-2026-12-18T22:45:37+00:00|||DUP|||bade5ee72c6d9bc1fd9ec49a806759e8|||4||||||Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony|||盧特尼克作證後，商務部將晶片與雲端業者列入黑名單
-2026-12-18T22:45:37+00:00|||DUP|||45cd3684f3e97d5de40ab9134d2b98ad|||3||||||Trump Signals He Wants Lisa Cook Out Ahead of White House Panel Findings|||川普在白宮小組結論出爐前暗示希望庫克下台
-2026-12-18T22:45:37+00:00|||PASS|||f67be3f1854beea359e7f9929145cdde|||1-2||||||Trump Foe Thomas Massie Gets His Hollywood Ending in Epstein Vote|||
-2026-12-18T22:45:37+00:00|||PASS|||c03c233d3a9782d42b5971ccb7a28331|||1-2||||||WSJ Dollar Index Rises 0.69% This Week to 100.65|||
-2026-12-18T22:45:37+00:00|||SENT|||6c13fde20125d248eb75e825d3fd43cd|||4||||||President Trump said that he would "like to" fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her|||川普稱「想要」開除聯準會理事庫克，並要求降息
 2026-12-18T23:04:30+00:00|||PASS|||65405f4f44671ea247ee5e7ee67042de|||1-2||||||Luigi Mangione Sentenced in CEO Killing|||
 2026-12-18T23:45:37+00:00|||PASS|||2258dfe94393e415133d9dad8c896a14|||3||||||New Layoff Data Show Job Cuts Down 41% So Far This Year|||最新裁員數據顯示今年迄今裁員人數下降 41%
 2026-12-18T23:45:37+00:00|||PASS|||d09052911e7b8ea6e9fa411336771985|||1-2||||||The Latest Privacy Nightmare: AI Can Read Shredded Documents and Decode Passwords|||
