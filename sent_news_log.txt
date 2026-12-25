@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
-2026-12-11T18:31:56+00:00|||PASS|||db2fcfbc1e0f3f25fff1fc00bb3df1a7|||MSFT|||Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed
-2026-12-11T18:31:58+00:00|||PASS|||518f24b036bfe637ea40eb659ee5b18e|||AMZN|||Amazon Could Be a Big Winner as AI Cloud Rivals Face $515B Spending Cut, Says Investor Joseph Carlson
 2026-12-11T19:30:50+00:00|||PASS|||29bf52991225a2a82fd12f27ddd622f5|||MU|||Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck
 2026-12-11T19:31:28+00:00|||PASS|||a245ed2dcce19ce050bb03f382768dc9|||AMZN|||Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
 2026-12-11T19:32:20+00:00|||PASS|||c31dd567bdd60913216eed6033cc8e71|||ARM|||Computing legend Chris Curry passes away at 80 — British co-founder of Acorn Computers whose engineers would go on to develop the Arm architecture
