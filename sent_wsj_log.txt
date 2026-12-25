@@ -1,12 +1,3 @@
-2026-12-18T02:45:35+00:00|||JUNK|||edd33a33fdc06cb8497715e922b093d2|||||||||Asian Stocks Rise on Renewed Tech Optimism|||
-2026-12-18T02:45:35+00:00|||PASS|||c0ee0f8e7de663be9006875d8a762e92|||1-2||||||The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier|||
-2026-12-18T02:45:35+00:00|||PASS|||3b8631ba3811070c714000905095bc72|||3||||||A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran|||天然氣危機讓伊朗學校停課、停電
-2026-12-18T02:45:35+00:00|||PASS|||11e55ad7701da7b7a689eae5330e8677|||3||||||Ambiguous Retirement Rule Clouds New York Fed Chief's Future|||退休規定模糊，紐約聯銀總裁去留添變數
-2026-12-18T02:45:35+00:00|||PASS|||b3284447f47604826126772fe15b65a3|||3||||||How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker|||康託菲茨傑拉從中型債券商變身川普2.0權力掮客，面臨國會審查
-2026-12-18T02:45:35+00:00|||PASS|||d7c59fc0f01742ae1593d178e230c28e|||3||||||Cyberattacks Affect Nearly 40 State Unemployment Offices|||近40州失業救濟辦公室遭網路攻擊
-2026-12-18T02:45:35+00:00|||SENT|||604d1125d12ce7aa340420163a4b96d4|||4||||||Fed Attempts to Slow Inflation Without Upsetting the Job Market|||聯準會試圖在不衝擊就業市場下壓低通膨
-2026-12-18T02:45:35+00:00|||SENT|||d1a97575c2f7070e6360d7cb74fcb0d6|||5||||||White House Blame Game Shows China's Strong Hand in Chip Export Fight|||白宮互相究責，凸顯中國在晶片出口管制角力中占上風
-2026-12-18T02:45:35+00:00|||SENT|||a81f7b7b5ebbfd8e3c00d09875144787|||4||||||John Williams holds one of the Fed's most powerful posts. His departure next year would give Chairman Kevin Warsh an opportunity to influence the choice of his successor a year sooner than expected.|||威廉斯明年離任，華許可提前影響紐約聯銀接班人選
 2026-12-18T03:45:33+00:00|||PASS|||1c23d0ca235ff233cebf27e94cc5fba4|||3||||||Asia's Tech-Related Currencies to Benefit From AI-Led U.S. Equity Rebound|||三菱日聯：亞洲科技相關貨幣有望受惠於AI帶動的美股反彈
 2026-12-18T04:45:59+00:00|||JUNK|||3db043f841c6109a74f229e31402cc45|||||||||Gold Could Gain Up to 20% Next Year, Industry Body Says|||
 2026-12-18T04:45:59+00:00|||PASS|||c775a69ff376d9812d7feadabf166256|||3||||||Natalie Harp Returns to Center Stage in Trump's Fed Drama|||娜塔莉·哈普重回川普聯準會風波的核心舞台
@@ -654,3 +645,5 @@
 2026-12-25T01:45:35+00:00|||PASS|||9c9c827b16b06496c28610f3246a328b|||1-2||||||Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills|||
 2026-12-25T01:45:35+00:00|||PASS|||2ab6a6c8055ae13e759b5f6e3c44515f|||1-2||||||Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates|||
 2026-12-25T01:45:35+00:00|||PASS|||65e871b501f94597b9fdd55dc7ebdbc3|||1-2||||||Blue Cities Are Scaling Back Their Affordable-Housing Mandates|||
+2026-12-25T02:45:52+00:00|||PASS|||2e6492906a7b14ecfa79903af48d99d8|||1-2|||AAPL|||How Apple Beat Its Rivals During a Turbulent Year in Tech|||
+2026-12-25T02:45:52+00:00|||PASS|||0a4bf1f11b5c4870c8ec9f2458a50d69|||1-2||||||While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home|||
