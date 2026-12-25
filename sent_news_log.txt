@@ -1,11 +1,4 @@
 @@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
-2026-12-11T00:32:16+00:00|||PASS|||1c609bdaa4e2dcdb421f974d14be237f|||TSLA|||Can Musk Earn $1T From Tesla Without a SpaceX Merger? - Tesla (NASDAQ:TSLA)
-2026-12-11T00:32:19+00:00|||PASS|||c942fed05215276d71464e66dcbd894a|||NVDA|||Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low
-2026-12-11T00:32:25+00:00|||PASS|||2bdd6de3dc82d86ed747b0e8f176d8d9|||ARM|||Acorn Computers co-founder Chris Curry ushered in the Arm processor
-2026-12-11T00:33:42+00:00|||PASS|||608a94ae61ac1bfe647832124685f7f9|||PLTR|||Thinking Machines Lab Strikes AI Partnership With Palantir
-2026-12-11T00:34:08+00:00|||PASS|||4688ab7fbf6447e996e59b9d50b7ec8b|||NET|||Their CEO Was ‘Worried’ About Bitcoin: Changpeng Zhao Mocks Cloudflare CEO as Major Outage Disrupts Internet Services
-2026-12-11T00:34:19+00:00|||PASS|||17ee936638bed8431d07555571386458|||RBRK|||Rubrik director Ravi Mhatre reports $424,556 stock sale By Investing.com
-2026-12-11T00:34:55+00:00|||PASS|||23985ee656eaab91c0a96c7e2d196058|||SPCX|||Can Musk Earn $1T From Tesla Without a SpaceX Merger? - Tesla (NASDAQ:TSLA)
 2026-12-11T01:30:52+00:00|||PASS|||75ca2ae83864a724413dad9ffb2798c9|||ONDS|||Ondas Sential stock had a tough year, but its CEO touts its big revenue jump
 2026-12-11T01:31:27+00:00|||PASS|||db8e21af65e82e185f0936e62fc95ca5|||CIEN|||Ciena Corporation Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Ciena Corporation (CIEN)
 2026-12-11T01:31:51+00:00|||PASS|||482048d2f5fb39e3ee059a13afa04ba1|||AAPL|||Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.
