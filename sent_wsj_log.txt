@@ -1,7 +1,3 @@
-2026-12-18T00:45:35+00:00|||JUNK|||dab225117fc0155406c184083278e384|||||||||'Dune' Was Supposed to Flop. Instead It's Turned Into a $1 Billion Franchise.|||
-2026-12-18T00:45:35+00:00|||PASS|||247ce2d3b68f18fc393b967b3ed1d356|||1-2||||||They Promised to Get a Million Migrants to Self-Deport. It Was a $1.4 Billion Bust.|||
-2026-12-18T00:45:35+00:00|||PASS|||c8cc8a0a4b80e3272d4eeb9ca31bab9b|||1-2||||||Rep. Ilhan Omar's Husband Explains Overstated Wealth in Ethics Probe Interview|||
-2026-12-18T00:45:35+00:00|||SENT|||d110d182607ac99e6deb042449a69b9a|||4||||||Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors|||銀行遭疑似來自中國與國家級駭客的AI驅動網路攻擊
 2026-12-18T00:59:30+00:00|||PASS|||981c38546aa98727f9534467f46c7ed5|||1-2||||||Designer Behind Trump's Washington Golf Course Renovation Cuts Ties With Project|||
 2026-12-18T00:59:30+00:00|||PASS|||7faf50ff3af5c55d4064e31738783398|||3||||||ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project|||埃克森美孚與夥伴對138.5億美元巴布亞液化天然氣專案做出最終投資決定
 2026-12-18T01:45:35+00:00|||JUNK|||003a4bd7abc6c9b27410d8f920786a1f|||||||||Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply|||
@@ -657,3 +653,8 @@
 2026-12-24T22:45:39+00:00|||PASS|||49c6b73d7ca17a6bb86355c1196a447a|||1-2||||||The Perils of Pressuring the Fed|||
 2026-12-24T22:45:39+00:00|||DUP|||62576af5dfa8b276b15c823e78d36d1c|||4||||||Trump Will Reluctantly Sign Chip-Export Bill|||川普將勉強簽署晶片出口管制法案
 2026-12-24T23:14:31+00:00|||PASS|||69d5db740bb776cba38d2d5f97e64467|||1-2||||||Exclusive | Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals|||
+2026-12-25T00:45:31+00:00|||JUNK|||214325a86dc5cdb5003a4167f5ddaa4a|||||||||Oil Futures Extend Losses on Supply Outlook|||
+2026-12-25T00:45:31+00:00|||JUNK|||78deed9ea67da096d5916e5349b0ca2a|||||||||Financial Services Roundup: Market Talk|||
+2026-12-25T00:45:31+00:00|||PASS|||ef2749a6b31c03ef910ceb3398d9eb61|||1-2||||||The Princeton Ph.D. Who Spent Two Years Searching for a Job Has Finally Got One|||
+2026-12-25T00:45:31+00:00|||PASS|||0b450111aba2b9941875a4a7f721a38a|||3||||||Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market|||房市疲弱，Lennar 第四季獲利與營收下滑
+2026-12-25T00:45:31+00:00|||PASS|||928c722301a45ad286d9d17efb218a17|||3||||||Japan's Record Budget Could Deepen Fiscal Concerns|||日本創紀錄預算案恐加深財政疑慮
