@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-25T22:34:48+08:00",
+ "updated_at": "2026-12-26T00:30:50+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-f751d5ad43474f44",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-25 22:37",
+   "ts": "2026-12-26T00:30:50+08:00",
+   "direction": "利多",
+   "tag": "併購/重大投資",
+   "title_zh": "Anthropic 達 $2.1 Trillion，Alphabet 持有其中 13.3%",
+   "title_en": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+   "summary": "• **【核心要點】**：標題指出 Anthropic 達到 $2.1 Trillion，而 Alphabet 持有 13.3% 股權，標題未說明這個數字的依據。\n• **【財務影響】**：按標題換算持股約值 $279bn，可能推升 Alphabet 投資價值與帳面利益，但不等於營收或現金入帳。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHJTNWxxWGYyaF9CSXpwRHdibk1BUlhSZmFoZHpLZEFMb3FlNHMzc3ZvXy02VUQ2aXUzTUtDV0JDaDkyMTgwRnJUU2NibXl6VG9Ld2EwLWFlY1phQjV1MUJ2M3pwRnlSTVNPUndkWHpCNGtfSy1UWlZpUDl1MktKQ2dqcFRlZ2FBTk9EMjB4RkFkWUZaamc?oc=5"
+  },
   {
    "id": "news-9801465db4e1fb26",
    "kind": "news",

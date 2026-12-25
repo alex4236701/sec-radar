@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
-2026-12-11T16:31:04+00:00|||SENT|||50a1910cc95a6a27699effa46b15035b|||VSH|||Vishay Intertechnology to form semiconductor joint venture with Kaynes Technology in India|||Vishay Intertechnology 將與 Kaynes Technology 在印度成立半導體合資公司
-2026-12-11T16:32:10+00:00|||PASS|||b6685fb4fa749178cf7a0d1141ced33b|||TSLA|||‘Massive Call Options,’ Says Wells Fargo’s Ken Gawrelski of Tesla’s Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart
-2026-12-11T16:33:17+00:00|||PASS|||66ab71361d34cfda3ee3390ab8cc4695|||DELL|||Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA’s Testimony and a Taiwan Export Probe
-2026-12-11T16:34:03+00:00|||PASS|||b7cbd6e3efcb4d2a3e2791211d92dc28|||SPCX|||SpaceX-inspired heat pump startup raises $320M to cool data centers
 2026-12-11T16:58:42+00:00|||SENT|||1c443e822f2be9b4abfdceb8dd54d391|||COIN|||Washington court says Coinbase staking is not a security, tosses $4 million state fine|||華盛頓法院裁定 Coinbase 質押服務不是證券，撤銷 $4 million 州政府罰款
 2026-12-11T17:31:29+00:00|||PASS|||46ce5ea8fe73fb47a850b25dfd55369c|||AAPL|||Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027
 2026-12-11T18:31:56+00:00|||PASS|||db2fcfbc1e0f3f25fff1fc00bb3df1a7|||MSFT|||Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed
@@ -1256,3 +1252,4 @@
 2026-12-25T15:31:02+00:00|||PASS|||1df620d95f87168c8e45084b33864fbe|||WOLF|||Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide
 2026-12-25T15:32:17+00:00|||PASS|||0ff679eb12440ccf9b2788310fb95d24|||SKHY|||SK Hynix’s Buyback Is Done. Next: $10 Billion for an AI Fund With No Named Targets. Bad Sign for Holders?
 2026-12-25T15:33:18+00:00|||PASS|||3760debd7e73ab1e804f701fe655be55|||CRM|||Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue
+2026-12-25T16:30:50+00:00|||SENT|||0a7258fd465be60bb3d43971d9d9af25|||GOOGL|||Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It|||Anthropic 達 $2.1 Trillion，Alphabet 持有其中 13.3%
