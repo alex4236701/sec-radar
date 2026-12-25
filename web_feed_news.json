@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-26T01:32:15+08:00",
+ "updated_at": "2026-12-26T04:34:47+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-984b961bf76fa181",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COIN",
+   "time": "2026-12-26 03:31",
+   "ts": "2026-12-26T04:34:46+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Coinbase 證實公司資金遭駭",
+   "title_en": "Coinbase Confirms Hack of Corporate Funds",
+   "summary": "• **【核心要點】**：Coinbase 證實公司自有資金遭到駭客攻擊，等於先前傳出的漏洞遭利用事件，現在有了公司方面的確認。\n• **【財務影響】**：公司資金受損可能直接衝擊獲利；本則標題未提金額，先前推播的報導稱約 $80 million，仍需留意實際損失與資安風險。",
+   "source_name": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUVkbmo0aDVYeUhBRFRFbVVaMmhmdWJQa0xYQlVQQnNxR3VIN0pRSXF3czFyWVpkSlkxR2E1T1RKNXRvY2x0ZHBxd3ZUekFkWmN4cnAwN0xZT0lmV2E4NzF1T2VacGlpUW44Q3NMNGRRWFo1cVlVM1B3TUtmYkY4VEEwN296Zw?oc=5"
+  },
   {
    "id": "news-2c16a46e042858c7",
    "kind": "news",
