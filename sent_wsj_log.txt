@@ -1,11 +1,3 @@
-2026-12-18T00:59:30+00:00|||PASS|||981c38546aa98727f9534467f46c7ed5|||1-2||||||Designer Behind Trump's Washington Golf Course Renovation Cuts Ties With Project|||
-2026-12-18T00:59:30+00:00|||PASS|||7faf50ff3af5c55d4064e31738783398|||3||||||ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project|||埃克森美孚與夥伴對138.5億美元巴布亞液化天然氣專案做出最終投資決定
-2026-12-18T01:45:35+00:00|||JUNK|||003a4bd7abc6c9b27410d8f920786a1f|||||||||Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply|||
-2026-12-18T01:45:35+00:00|||PASS|||9d6068861c572b7062babbde85f36aac|||1-2||||||How a Top CNBC Anchor Wound Up in Warren Buffett's Will|||
-2026-12-18T01:45:35+00:00|||PASS|||b2fc1c2a288ebb329ff4cdcd4f65f7fe|||1-2||||||Nikkei Rises 1.4%, Tracking Wall Street's Rally|||
-2026-12-18T01:45:35+00:00|||PASS|||a854f0bcf0357c15b0c6d963107f2933|||3||||||JGBs Fall Ahead of BOJ Meeting Outcome|||日本公債在日銀會議結果公布前下跌
-2026-12-18T01:45:35+00:00|||PASS|||f6f9d51ff97289c4dba32a77b26e8172|||3||||||Yen Consolidates Ahead of BOJ's Rate Decision|||日銀利率決議在即，日圓盤整
-2026-12-18T01:45:35+00:00|||PASS|||804cff5bfdf1d768d435d25eaff11604|||1-2||||||Gold Wavers as Markets Weigh Central Bank Decisions|||
 2026-12-18T02:45:35+00:00|||JUNK|||edd33a33fdc06cb8497715e922b093d2|||||||||Asian Stocks Rise on Renewed Tech Optimism|||
 2026-12-18T02:45:35+00:00|||PASS|||c0ee0f8e7de663be9006875d8a762e92|||1-2||||||The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier|||
 2026-12-18T02:45:35+00:00|||PASS|||3b8631ba3811070c714000905095bc72|||3||||||A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran|||天然氣危機讓伊朗學校停課、停電
@@ -658,3 +650,7 @@
 2026-12-25T00:45:31+00:00|||PASS|||ef2749a6b31c03ef910ceb3398d9eb61|||1-2||||||The Princeton Ph.D. Who Spent Two Years Searching for a Job Has Finally Got One|||
 2026-12-25T00:45:31+00:00|||PASS|||0b450111aba2b9941875a4a7f721a38a|||3||||||Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market|||房市疲弱，Lennar 第四季獲利與營收下滑
 2026-12-25T00:45:31+00:00|||PASS|||928c722301a45ad286d9d17efb218a17|||3||||||Japan's Record Budget Could Deepen Fiscal Concerns|||日本創紀錄預算案恐加深財政疑慮
+2026-12-25T01:45:35+00:00|||PASS|||c8cc8a0a4b80e3272d4eeb9ca31bab9b|||1-2||||||Rep. Ilhan Omar's Husband Explains Overstated Wealth in Ethics Probe Interview|||
+2026-12-25T01:45:35+00:00|||PASS|||9c9c827b16b06496c28610f3246a328b|||1-2||||||Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills|||
+2026-12-25T01:45:35+00:00|||PASS|||2ab6a6c8055ae13e759b5f6e3c44515f|||1-2||||||Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates|||
+2026-12-25T01:45:35+00:00|||PASS|||65e871b501f94597b9fdd55dc7ebdbc3|||1-2||||||Blue Cities Are Scaling Back Their Affordable-Housing Mandates|||
