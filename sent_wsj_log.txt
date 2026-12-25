@@ -1,7 +1,3 @@
-2026-12-18T07:45:37+00:00|||JUNK|||77dc5c6e6f933ae723e2193b33dc3552|||||||||Dollar's Recent Strong Rally Pauses|||
-2026-12-18T07:45:37+00:00|||PASS|||976f57cb06fc94de6900bdd1c089d6eb|||3||||||German Consumer Confidence Falls to Eight-Month Low on High Prices|||德國消費者信心意外降至八個月低點，高物價持續擠壓家庭支出
-2026-12-18T07:45:37+00:00|||PASS|||d1dca212ff788ed53c383f0fd1eed698|||1-2||||||U.K. Consumer Confidence Stalls Amid Holiday Season|||
-2026-12-18T07:45:37+00:00|||PASS|||ba73f01082a0d9c536e100cb8ceaddb8|||1-2||||||Singapore Stocks' Recent Correction Likely Offers Buying Opportunity|||
 2026-12-18T08:45:36+00:00|||JUNK|||e6840c2b32745e7f41f55fd8e2c46c9f|||||||||European Stock Markets Mixed With Techs Falling after Micron Earnings|||
 2026-12-18T08:45:36+00:00|||DUP|||cbba471c4947f845750977200501204e|||3|||MU|||Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism|||美光財測不如預期，亞股科技樂觀情緒降溫
 2026-12-18T08:45:36+00:00|||PASS|||dbdd752d85fc196d9dce0ae31576379e|||1-2||||||Eurozone Bond Yields Little Changed as Quiet Sessions Loom|||
