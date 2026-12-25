@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-26T00:30:50+08:00",
+ "updated_at": "2026-12-26T01:32:15+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-2c16a46e042858c7",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-25 22:44",
+   "ts": "2026-12-26T01:32:15+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "荷蘭法院禁止 Meta 智慧眼鏡與 AI 訓練，每日 $107,100 罰款自 Jan. 18 開始",
+   "title_en": "Dutch court bans Meta smart glasses and AI training — $107,100 daily fines start Jan. 18",
+   "summary": "• **【核心要點】**：荷蘭法院對 Meta 的禁令除了智慧眼鏡，這次標題還點名 AI 訓練，每日 $107,100 罰款自 1 月 18 日起算。\n• **【財務影響】**：罰款即使開罰滿一年約 3,900 萬美元，對 Meta 很小；較大風險是眼鏡銷售與 AI 訓練可能受限。",
+   "source_name": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLTNJQUxhOUhnT2RtVHFXTTdsWTlGQUNRTG1GaGlTcDhXZlE5UXZfQ3VqMzUxNWRLQUo1dW5NaEgtMU56ODNyUm02UEM3dlFCQUpQTUFPMXlNVnNjWmpuc3B1QVZqQ3I4dXdqYWdiVVBiZmJxYU5ZWHhEN2tkYlNGVi13QUpBby0tcnphMA?oc=5"
+  },
   {
    "id": "news-f751d5ad43474f44",
    "kind": "news",

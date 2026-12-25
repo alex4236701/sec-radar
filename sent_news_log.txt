@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-25|||2026-10-21T13:41:10+00:00
-2026-12-11T16:58:42+00:00|||SENT|||1c443e822f2be9b4abfdceb8dd54d391|||COIN|||Washington court says Coinbase staking is not a security, tosses $4 million state fine|||華盛頓法院裁定 Coinbase 質押服務不是證券，撤銷 $4 million 州政府罰款
-2026-12-11T17:31:29+00:00|||PASS|||46ce5ea8fe73fb47a850b25dfd55369c|||AAPL|||Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027
 2026-12-11T18:31:56+00:00|||PASS|||db2fcfbc1e0f3f25fff1fc00bb3df1a7|||MSFT|||Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed
 2026-12-11T18:31:58+00:00|||PASS|||518f24b036bfe637ea40eb659ee5b18e|||AMZN|||Amazon Could Be a Big Winner as AI Cloud Rivals Face $515B Spending Cut, Says Investor Joseph Carlson
 2026-12-11T19:30:50+00:00|||PASS|||29bf52991225a2a82fd12f27ddd622f5|||MU|||Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck
@@ -1254,3 +1252,7 @@
 2026-12-25T15:33:18+00:00|||PASS|||3760debd7e73ab1e804f701fe655be55|||CRM|||Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue
 2026-12-25T16:30:50+00:00|||SENT|||0a7258fd465be60bb3d43971d9d9af25|||GOOGL|||Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It|||Anthropic 達 $2.1 Trillion，Alphabet 持有其中 13.3%
 2026-12-25T16:48:22+00:00|||PASS|||7e8e86f4480435a27db72aaac25b7593|||COIN|||Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit
+2026-12-25T17:32:04+00:00|||PASS|||c62f4c9ed7490c18beff1a023adcb4fa|||HON|||Honeywell International Inc. stock outperforms competitors on strong trading day
+2026-12-25T17:32:07+00:00|||PASS|||c5546029986d0a675038777144086085|||RDW|||Navient says data in Redwire's 1.1 million loan record claim was already public
+2026-12-25T17:32:15+00:00|||SENT|||b637aad2da5598238f01e4030bae82c8|||META|||Dutch court bans Meta smart glasses and AI training — $107,100 daily fines start Jan. 18|||荷蘭法院禁止 Meta 智慧眼鏡與 AI 訓練，每日 $107,100 罰款自 Jan. 18 開始
+2026-12-25T17:32:20+00:00|||PASS|||0986bf40be73f4cb89287f60a8ec9536|||TSLA|||Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes (SPY)
