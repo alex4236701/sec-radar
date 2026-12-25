@@ -1,9 +1,3 @@
-2026-12-18T20:45:35+00:00|||PASS|||9810c4fb18170daa5387299736b6c1f7|||1-2||||||Comex Gold Ends the Week 0.95% Lower at $3720.60|||
-2026-12-18T20:45:35+00:00|||PASS|||12eff0959219390f784ee875779e9b63|||1-2||||||A Look Back at Those Who Died in 2026|||
-2026-12-18T20:45:35+00:00|||PASS|||39ce6d392a7e7ab2e4044e1c9dc412da|||1-2||||||House of the Week: A 1850s Stone Mansion Built for a Wisconsin Mayor|||
-2026-12-18T20:45:35+00:00|||PASS|||10691ca75c6a258654335acc49b8767e|||1-2||||||This Year's Biggest News Stories, From Artificial Intelligence to the Iran War to America's 250th, as Told by WSJ|||
-2026-12-18T20:45:35+00:00|||PASS|||12f52cb299096405f117345d342aa02d|||1-2||||||Million-Dollar Home Buyers Are Flocking to Three Chattanooga Mountains|||
-2026-12-18T20:45:35+00:00|||PASS|||eb4addfc0966fa25c41d72e0c759426a|||3||||||U.S. Natural Gas Futures End Week With Losses|||美國天然氣期貨本週收跌，抹去前一週漲幅
 2026-12-18T21:45:37+00:00|||JUNK|||b3b066358078096ef7631704513a9538|||||||||Opinion | A Sports Mogul's Bewildering Insurance Scandal|||
 2026-12-18T21:45:37+00:00|||JUNK|||c38be729cb1ab846ed34589877450ec2|||||||||Oil Futures End Week Higher on Stepped-Up Middle East Tensions|||
 2026-12-18T21:45:37+00:00|||JUNK|||16d14656a0fc43ff2722841dda45b124|||||||||Stocks Gain To Close out the Week|||
@@ -573,3 +567,10 @@
 2026-12-25T17:45:45+00:00|||PASS|||e037d4c8c61acc2a646ff9aad0160416|||1-2||||||Every Business in America Wants to Know: Are You a Superuser?|||
 2026-12-25T17:45:45+00:00|||PASS|||5e51723e201abdf9462c3ad7c42312e6|||1-2||||||What Tucker Carlson's Absence From This Event Says About MAGA's Problems|||
 2026-12-25T17:45:45+00:00|||SENT|||e53a95f6ac27c3ed405a89be4ccb6de8|||4||||||Finland Says It Shot Down a Russian Missile Violating NATO Airspace|||芬蘭稱擊落侵犯北約領空的俄羅斯飛彈
+2026-12-25T20:45:35+00:00|||JUNK|||637e5dbad9f72ea6faa2cf5f9792c62d|||||||||Opinion | I Miss Freshman English, Before ChatGPT|||
+2026-12-25T20:45:35+00:00|||JUNK|||53708c7de80cf7e478d3caa4f41b65bf|||||||||Opinion | The Benefit of High Credit-Card Interest|||
+2026-12-25T20:45:35+00:00|||JUNK|||7c30b7bbd9f191f19a77b947064d6e05|||||||||Opinion | Intelligence Bungles From Oswald to Comey and Brennan|||
+2026-12-25T20:45:35+00:00|||JUNK|||41281fd6233d948912a24b8e7f10ba8e|||||||||Opinion | The Cost of Auto Tariffs: $103 Billion|||
+2026-12-25T20:45:35+00:00|||JUNK|||59db02a6da215f1d0edbed4dd61ee72c|||||||||Opinion | My Brief Flicker of Architectural Talent|||
+2026-12-25T20:45:35+00:00|||PASS|||9a54fd72a0dba854484c3ad733942ee2|||3||||||These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.|||押注農業法案漏洞的公司，如今漏洞消失了
+2026-12-25T20:45:35+00:00|||PASS|||df36450f2e14b65ab1b9065338ef5030|||1-2||||||Vote for WSJ's House of the Month|||
