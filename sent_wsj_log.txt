@@ -1,12 +1,3 @@
-2026-12-18T16:45:38+00:00|||JUNK|||b29234421369de915c748b0a1b8b0ad9|||||||||U.S. Treasury Yields Higher Before Shortened Holiday Week|||
-2026-12-18T16:45:38+00:00|||DUP|||213d86778e70229c1b6b144b1dad62e1|||4||||||Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike|||通膨與聯準會升息衝擊市場，美債殖利率曲線趨平
-2026-12-18T16:45:38+00:00|||PASS|||e0bee3b56737789658e7b2e797b804c2|||1-2||||||Focus on January Weather Lifts Natural Gas|||
-2026-12-18T16:45:38+00:00|||PASS|||a4ad44ad6bb2982cb55856ce39f5486c|||1-2||||||The Farm Bill Just Passed. Here's What's in It.|||
-2026-12-18T16:45:38+00:00|||PASS|||29181ae45b8a372a1a9b215fa1a9b542|||1-2||||||House Panel Says GOP Lawmaker Received $450,000 in Mystery Cash|||
-2026-12-18T16:45:38+00:00|||PASS|||7c49b5f44a9b7d50be0b3d7935256c55|||3||||||Beyond Meat Founder Ethan Brown Ousted as President, CEO|||Beyond Meat 創辦人 Ethan Brown 遭撤換，卸下總裁與執行長職務
-2026-12-18T16:45:38+00:00|||PASS|||5d0e4019681629525cbb7f816f682ed6|||1-2||||||Canada Retail Sales Expected to Ease Again After 1% Drop in October|||
-2026-12-18T16:45:38+00:00|||SENT|||5268dedbafd4742ff694b49b51bfb01c|||5||||||A White House committee is preparing a report for President Trump on whether he has cause to fire Federal Reserve governor Lisa Cook, a senior White House adviser said|||白宮委員會準備報告，評估川普是否有理由解雇聯準會理事 Lisa Cook
-2026-12-18T16:45:38+00:00|||SENT|||a234326b319f4d012746fbcea96e7d68|||4||||||Trump Will 'Make the Call' on Fed's Lisa Cook After Hearing She Skipped, Hassett Says|||哈塞特：川普將對聯準會理事 Lisa Cook 去留「做決定」
 2026-12-18T17:45:36+00:00|||JUNK|||5311b440aac78256c5105612fa4709e9|||||||||Stock Market Today: Major Indexes Extend Gains|||
 2026-12-18T17:45:36+00:00|||JUNK|||4e23c7afebdafab928d00cc1bed68c31|||||||||China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports | The 10-Point for Dec. 18|||
 2026-12-18T17:45:36+00:00|||PASS|||3726d01607aa4e0bfd02b3655a36a390|||3||||||Why the Hottest Market for Home Sellers Right Now Is Chicago|||芝加哥成為當前屋主最搶手的賣房市場
@@ -594,3 +585,4 @@
 2026-12-25T12:45:36+00:00|||PASS|||f526bd75d4f5e6e9a9e3692066f48643|||1-2||||||Ukrainians Celebrate Christmas Despite Blackouts and Missiles|||
 2026-12-25T13:45:33+00:00|||PASS|||5d867ab01e39e467c94b0d8ef71329f7|||1-2||||||A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.|||
 2026-12-25T15:45:33+00:00|||PASS|||94385c8b49f642e3f6fbfa330ba97c94|||3||||||The Premium Card War Is Coming With a Steep Price Tag for American Express|||高端信用卡大戰升溫，美國運通恐付出高昂代價
+2026-12-25T16:45:50+00:00|||PASS|||f79c17bddef6da795baf73e79d2714ff|||1-2||||||No Contact, No Inheritance? Think Twice Before Cutting off Your Estranged Child|||
