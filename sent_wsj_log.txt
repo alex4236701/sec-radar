@@ -1,5 +1,3 @@
-2026-12-19T05:45:36+00:00|||JUNK|||f878aeb09a162e1b3e29a97f914a6d1a|||||||||Crude Oil Closes Lower as Rig Count Trends Above Average|||
-2026-12-19T05:45:36+00:00|||PASS|||05223efc7b668427ce2bd77480c43bba|||3||||||U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana|||美國派遣海軍陸戰隊前往關達那摩灣，川普對古巴施加軍事威懾
 2026-12-19T06:45:53+00:00|||JUNK|||2e94a19ad500d94d377fe33512f1eec3|||||||||Hollywood's Hardest Magic Trick: The $2 Billion TV Remake of 'Harry Potter'|||
 2026-12-19T06:45:53+00:00|||JUNK|||7612e84033b6f5f1a8b8039d9e25d9b5|||||||||Europe|||
 2026-12-19T10:45:37+00:00|||PASS|||5d76c2e781664f7533d38987407aeaf2|||3|||TSLA|||A $29,990 Car You Don't Even Drive? Meet Tesla's First Cybercab Buyers|||2萬9,990美元的無方向盤車：特斯拉Cybercab首批買家現身
@@ -551,3 +549,4 @@
 2026-12-26T03:21:42+00:00|||PASS|||abd214552383cb2226c83898e0630bdc|||1-2||||||A Migrant Family Returned to Trump's New Venezuela—and Soon Left|||
 2026-12-26T03:45:32+00:00|||PASS|||e77480aa27b03afa76a0694066b166b7|||3||||||North Korea's Hackers Used American AI to Steal Faces, Files and Crypto|||北韓駭客利用美國AI竊取臉部資料、檔案與加密貨幣
 2026-12-26T04:45:35+00:00|||PASS|||d92ec593a390e09b908103f305c01080|||1-2||||||Silicon Valley's 'Willy Wonka' Helps Tech Founders Cope with AI Angst|||
+2026-12-26T05:45:34+00:00|||PASS|||c9b4d1c0816ed6780c0c34d84f11973e|||1-2||||||Silicon Valley's 'Willy Wonka' Helps Tech Founders Escape AI Angst|||
