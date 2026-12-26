@@ -550,3 +550,4 @@
 2026-12-26T03:21:42+00:00|||PASS|||644644cc3cfd0ff42e9482f714f5e478|||1-2||||||Who Is Actually Running Cuba? These Are the Key Figures to Know|||
 2026-12-26T03:21:42+00:00|||PASS|||abd214552383cb2226c83898e0630bdc|||1-2||||||A Migrant Family Returned to Trump's New Venezuela—and Soon Left|||
 2026-12-26T03:45:32+00:00|||PASS|||e77480aa27b03afa76a0694066b166b7|||3||||||North Korea's Hackers Used American AI to Steal Faces, Files and Crypto|||北韓駭客利用美國AI竊取臉部資料、檔案與加密貨幣
+2026-12-26T04:45:35+00:00|||PASS|||d92ec593a390e09b908103f305c01080|||1-2||||||Silicon Valley's 'Willy Wonka' Helps Tech Founders Cope with AI Angst|||
