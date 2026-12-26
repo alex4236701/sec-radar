@@ -1,4 +1,3 @@
-2026-12-19T20:45:36+00:00|||PASS|||ba04026c9a47c29de86a7a657ec99033|||1-2||||||JD Vance Booed at Conservative Gathering Marked by Signs of MAGA Frustration|||
 2026-12-19T21:45:43+00:00|||PASS|||5a32c5f885bf20f642c5f55928fe31c3|||3||||||Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil|||加密貨幣動盪之際，資產代幣化成為阿布達比焦點
 2026-12-20T00:45:32+00:00|||PASS|||38c214016b586db37303b2f56db30808|||1-2||||||I Let AI Agents Manage My Portfolio. Here's How They Did.|||
 2026-12-20T00:45:32+00:00|||DUP|||ca5b7a60e15110daae5988bc590b0d57|||3||||||Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices|||帶有AI特徵的大規模網路攻擊襲擊各州失業救濟辦公室
@@ -548,3 +547,4 @@
 2026-12-26T16:38:59+00:00|||PASS|||1afafe4d3ffc134092dfc658cc50099c|||1-2||||||A $177,000 Music Room Renovation that Hits All the Right Notes|||
 2026-12-26T17:45:36+00:00|||JUNK|||4abb69e3744e0e4c39763ef365415ab7|||||||||DOGE Left Him Jobless. Now He Scours Africa for America's Next Basketball Star.|||
 2026-12-26T17:45:36+00:00|||SENT|||a705ba719964113b9eeb063d80c924a4|||4||||||Houthi Attack Kills 2 in Saudi Capital|||胡塞組織攻擊沙烏地首都，造成2死
+2026-12-26T20:45:45+00:00|||PASS|||3465d8a2970187f23d60ed1eaa70302c|||1-2||||||AI Is Killing Jobs, Just Not in the Way We Expected | Careers & Leadership for Dec. 23|||
