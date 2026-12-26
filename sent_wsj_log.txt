@@ -1,5 +1,3 @@
-2026-12-19T11:45:32+00:00|||PASS|||df5526db009c9927307c79094a5893d8|||3||||||Exclusive | Vance, in Interview, Warns of 'Revolution' if GOP Doesn't Embrace Populism|||獨家｜范斯受訪警告：若共和黨不擁抱民粹主義，恐面臨「革命」
-2026-12-19T11:45:32+00:00|||PASS|||cb0d794967b524e15c79dd570df05599|||1-2||||||News Quiz for Dec. 19, 2026|||
 2026-12-19T12:45:37+00:00|||PASS|||429981ba6e9992cdb5a32e2376c4fa77|||3||||||Trump Family's Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine|||川普家族阿聯酋合作夥伴被控在委內瑞拉金礦爭奪戰中獲優待
 2026-12-19T12:45:37+00:00|||SENT|||355e1dd9aa5a054afb7b4d3eb3f6a894|||4||||||Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide|||網路攻擊癱瘓全球企業營運，美國企業紛紛緊急應變
 2026-12-19T13:45:37+00:00|||JUNK|||c137a88bf5ae0bea318748cc7b5dee79|||||||||ICYMI: Our Favorite Features From 2026|||
@@ -549,3 +547,5 @@
 2026-12-26T09:45:49+00:00|||PASS|||5d0e4019681629525cbb7f816f682ed6|||1-2||||||Canada Retail Sales Expected to Ease Again After 1% Drop in October|||
 2026-12-26T10:36:09+00:00|||PASS|||2df94b822553602e89f31d22e7119fdc|||1-2||||||Sarah Huckabee Sanders Says Tax Cuts, Not Populism, Are the GOP's Way Back|||
 2026-12-26T10:36:09+00:00|||PASS|||3a7b4f6a3ae015200cfa64a2a9cb9d63|||1-2||||||Why the Year Ahead in Cars Looks Stranger Than You Think|||
+2026-12-26T11:45:35+00:00|||PASS|||931c39aec05a3bce0e6a3301caec6ce2|||3|||META|||Big Tech's Worst Nightmare Is a Lawyer From New Mexico|||大型科技公司的最大惡夢：一位來自新墨西哥州的律師
+2026-12-26T11:45:35+00:00|||PASS|||fbad0193a32c59532a94eab95707555f|||1-2||||||News Quiz for Dec. 26, 2026|||
