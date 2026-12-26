@@ -550,3 +550,5 @@
 2026-12-26T02:45:31+00:00|||PASS|||68c506db392399d4d6180b95b790a52d|||1-2||||||The 2026 Races That Could Determine Senate Control|||
 2026-12-26T02:45:31+00:00|||PASS|||5a08acb47d348e64386d350e733850ed|||3||||||Corporate America Keeps Raising Prices—and Customers Are Paying|||美國企業持續漲價，消費者照樣買單
 2026-12-26T02:45:31+00:00|||PASS|||95a06fc76a04ff740d79792518273c9e|||1-2||||||The Man Trying to Save AI Founders With Sword Fighting and a Real-Life 'Truman Show'|||
+2026-12-26T03:21:42+00:00|||PASS|||644644cc3cfd0ff42e9482f714f5e478|||1-2||||||Who Is Actually Running Cuba? These Are the Key Figures to Know|||
+2026-12-26T03:21:42+00:00|||PASS|||abd214552383cb2226c83898e0630bdc|||1-2||||||A Migrant Family Returned to Trump's New Venezuela—and Soon Left|||
