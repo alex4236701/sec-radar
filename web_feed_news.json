@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-26T10:30:55+08:00",
+ "updated_at": "2026-12-26T18:32:38+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-e68e38107b8ab92b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "RDW",
+   "time": "2026-12-26 12:07",
+   "ts": "2026-12-26T18:32:37+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Redwire Navient 勒索聲稱",
+   "title_en": "Redwire Navient extortion claim",
+   "summary": "• **【核心要點】**：Startup Fortune 標題出現涉及 Redwire 與 Navient 的勒索聲稱，尚未證實，提出者與具體內容都未交代。\n• **【財務影響】**：標題未提及金額或條款；若屬資安勒索且獲證實，可能帶來處理成本與資料外洩風險，需留意公司回應。",
+   "source_name": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NNkFwaGoxZnpRSVdiMFNwX2I3Wm54eUpYTk43OEREOVdhRTQxSkp4dFRMLUJ3QzUtcmtFdTNLZzY2SVExLW5lQ2FGRmx0QlF0M2Z5bG83Z2JCbzhldUM5aF9meW5DWnVIdTJaTHVkRXE?oc=5"
+  },
   {
    "id": "news-fc8736ee0756ab3d",
    "kind": "news",
