@@ -1,4 +1,3 @@
-2026-12-19T13:45:37+00:00|||JUNK|||c137a88bf5ae0bea318748cc7b5dee79|||||||||ICYMI: Our Favorite Features From 2026|||
 2026-12-19T15:45:37+00:00|||PASS|||066b5298dcf87e033d8f42939963c096|||3||||||We're Finally Seeing a Desire for National AI Regulation|||我們終於看到全國性AI監管的呼聲
 2026-12-19T15:45:37+00:00|||PASS|||07e2cb84390b971a0166843d1dd3b035|||1-2||||||Faces of Power: Black Lawmakers Wield Unprecedented Influence in New Congress|||
 2026-12-19T17:45:39+00:00|||PASS|||2ef7074d459653cc1ee0e131c4811aef|||1-2||||||He's a Roger Stone Protégé—and Congress Isn't Ready for Him|||
@@ -549,3 +548,5 @@
 2026-12-26T11:45:35+00:00|||PASS|||fbad0193a32c59532a94eab95707555f|||1-2||||||News Quiz for Dec. 26, 2026|||
 2026-12-26T12:45:48+00:00|||PASS|||114b1cd4d3750c77ec59721eb42f3f71|||1-2||||||Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.|||
 2026-12-26T12:45:48+00:00|||PASS|||92970501648d2c95af25477bf555f196|||3||||||Corporate America's Pricing Habits Pose a Challenge for the Fed|||美國企業的定價習慣為聯準會帶來挑戰
+2026-12-26T13:45:50+00:00|||JUNK|||799b2b203c64fc846c3d1acd0855f198|||||||||Corporate America's Pricing Habits Pose a Challenge for the Fed | The 10-Point for Dec. 26|||
+2026-12-26T13:45:50+00:00|||JUNK|||57eba8ec4d1b2d542588412f35cfc0a4|||||||||Inside Our Top Stories of 2026|||
