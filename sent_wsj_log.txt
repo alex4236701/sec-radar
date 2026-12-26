@@ -1,4 +1,3 @@
-2026-12-19T17:45:39+00:00|||PASS|||2ef7074d459653cc1ee0e131c4811aef|||1-2||||||He's a Roger Stone Protégé—and Congress Isn't Ready for Him|||
 2026-12-19T18:45:34+00:00|||PASS|||0eb12e823e61ddcde282428ce071cd14|||1-2||||||Rubio Targets Somali Refugees for Deportation|||
 2026-12-19T18:45:34+00:00|||PASS|||c82e06f3fa343368ca05f21ccea01949|||1-2||||||Three People Rescued After U.S. Strike on Suspected Drug Boat|||
 2026-12-19T18:45:34+00:00|||PASS|||0af1fad3971e767bcfd809a3f27bad88|||1-2||||||Exclusive | Three People Rescued Alive After U.S. Strike on Suspected Drug Boat|||
@@ -551,3 +550,5 @@
 2026-12-26T15:45:44+00:00|||PASS|||5bfbe246d67db77319e3f348f02cb64c|||1-2||||||Naples is contending with a problem that is spreading across Florida—an influx of wealthy people, many of them older, who drive up prices, and an exodus of working-age people|||
 2026-12-26T15:45:44+00:00|||PASS|||586ddb292b283b58d6399ca7a8e2d2fa|||1-2||||||Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers|||
 2026-12-26T16:38:59+00:00|||PASS|||1afafe4d3ffc134092dfc658cc50099c|||1-2||||||A $177,000 Music Room Renovation that Hits All the Right Notes|||
+2026-12-26T17:45:36+00:00|||JUNK|||4abb69e3744e0e4c39763ef365415ab7|||||||||DOGE Left Him Jobless. Now He Scours Africa for America's Next Basketball Star.|||
+2026-12-26T17:45:36+00:00|||SENT|||a705ba719964113b9eeb063d80c924a4|||4||||||Houthi Attack Kills 2 in Saudi Capital|||胡塞組織攻擊沙烏地首都，造成2死
