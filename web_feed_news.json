@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-26T06:32:20+08:00",
+ "updated_at": "2026-12-26T10:30:55+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-fc8736ee0756ab3d",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MU",
+   "time": "2026-12-26 10:06",
+   "ts": "2026-12-26T10:30:55+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Micron Technology (MU) 承諾投入 $3 Billion 以確保稀土供應",
+   "title_en": "Micron Technology (MU) Commits $3 Billion To Secure Rare Earth Supplies",
+   "summary": "• **【核心要點】**：Micron 承諾拿出 $3 billion 來確保稀土供應，不過標題沒交代合作對象、投入方式，也沒說分幾年執行。\n• **【財務影響】**：這筆錢是 Micron 付出去的，可能增加資本支出或採購現金流出，換取原料供應保障；付款時程與條款標題未提及。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNU1MRFFNNDJLY0ZLcXhVdGNJdE05bldJRFo3cWNpUjdNQWc3UGR1ZXl4ejRFV2hFSTBUcEJUV0IwbGtfMEhDWkRYaDlfM0Viay1sa3JQTEJleUVCWW1fb00zQ0NpN0t5LTZPUTNyNUwzLXozQmJOR3E2TVJNYzVhaUZLZzNlNmZjZEk3UG9CdjdHRlh5T2c?oc=5"
+  },
   {
    "id": "news-df8066501c101a6a",
    "kind": "news",
