@@ -550,3 +550,4 @@
 2026-12-26T13:45:50+00:00|||JUNK|||57eba8ec4d1b2d542588412f35cfc0a4|||||||||Inside Our Top Stories of 2026|||
 2026-12-26T15:45:44+00:00|||PASS|||5bfbe246d67db77319e3f348f02cb64c|||1-2||||||Naples is contending with a problem that is spreading across Florida—an influx of wealthy people, many of them older, who drive up prices, and an exodus of working-age people|||
 2026-12-26T15:45:44+00:00|||PASS|||586ddb292b283b58d6399ca7a8e2d2fa|||1-2||||||Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers|||
+2026-12-26T16:38:59+00:00|||PASS|||1afafe4d3ffc134092dfc658cc50099c|||1-2||||||A $177,000 Music Room Renovation that Hits All the Right Notes|||
