@@ -1,4 +1,4 @@
-@@HEARTBEAT|||2026-12-26|||2026-10-21T13:41:10+00:00
+@@HEARTBEAT|||2026-12-27|||2026-10-21T13:41:10+00:00
 2026-12-13T00:31:15+00:00|||PASS|||3b104201697ba2ecdea1f6741481d4dd|||AVGO|||Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.
 2026-12-13T00:31:15+00:00|||PASS|||c3ec9c5d15cf90fea361800b5045fd30|||AVGO|||Broadcom: Strong Earnings, But The $50 Billion Risk Remains (NASDAQ:AVGO)
 2026-12-13T00:31:35+00:00|||PASS|||24fc6f321081f7c94ecf408ab98b2d2f|||TSLA|||Is Tesla (TSLA) Building A $10 Billion Texas Solar And AI Hub?
@@ -1220,3 +1220,6 @@
 2026-12-26T17:33:27+00:00|||PASS|||730b57beef28325a4f48b655b3bacd85|||ORCL|||What Is Oracle (ORCL) Risking As Gulf Attacks And Export Curbs Hit AI Plans?
 2026-12-26T17:33:46+00:00|||PASS|||b99c14ae5d0f8c388b45f7fa55a48564|||OKTA|||Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy
 2026-12-26T17:34:12+00:00|||PASS|||dd31fa9d635c74aa4e2bbd7c5cb30ae2|||SPCX|||1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX's $2.8 billion gift, Treasury says
+2026-12-26T23:34:40+00:00|||PASS|||3557d5458aec64f32d110223c81cc04d|||COIN|||Coinbase hit by Christmas Day hack via deposit bug
+2026-12-26T23:34:41+00:00|||PASS|||cf6be342e7df77dc218d80055af0cbee|||COIN|||Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash
+2026-12-26T23:34:44+00:00|||PASS|||1d43981c3c876ba498730b8ed505e93e|||COIN|||Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data
