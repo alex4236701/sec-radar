@@ -1,10 +1,3 @@
-2026-12-19T01:45:51+00:00|||JUNK|||0211c5de394c2a39579462121c68549e|||||||||Opinion | What's Coming for Howard Lutnick|||
-2026-12-19T01:45:51+00:00|||PASS|||5a2c2fa16c4f4129d9b881f9bb5cd144|||1-2||||||Essay | In Defense of the House of Lords|||
-2026-12-19T01:45:51+00:00|||PASS|||f9b5e1382c3414c79388caca3431c295|||1-2||||||In Defense of the House of Lords|||
-2026-12-19T01:45:51+00:00|||PASS|||263a14d885f1e0f0e738cc74afd5566c|||1-2||||||U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana|||
-2026-12-19T02:38:54+00:00|||PASS|||eea742edbdd6c391ec8ef74c87d9d6e0|||3||||||Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out|||網路攻擊突然四處蔓延，企業執行長憂心忡忡
-2026-12-19T02:38:54+00:00|||PASS|||e91110cf95ebf531a7679c619e53cee0|||1-2|||AMZN|||Will These Glasses Help Amazon Deliver Your Packages Faster?|||
-2026-12-19T02:38:54+00:00|||PASS|||b881255699764ecf4eb426b4d6375246|||1-2||||||Ro Khanna Sets Out Long-Shot Case to Be the Left's Candidate in 2028|||
 2026-12-19T03:45:34+00:00|||PASS|||a9fca5b0b09b21e304ae973f3e7524e8|||1-2||||||Finance and Markets|||
 2026-12-19T03:45:34+00:00|||PASS|||1df134106c36ed64895d74687e729043|||1-2||||||This 77-Year-Old Granny Fled Russia's Kill Zone on a Prayer and a Robot Ambulance|||
 2026-12-19T03:45:34+00:00|||SENT|||3fe627ddafc38fc06d1612208e1f7e77|||4||||||Senate Struggles to Pass Megabill With Just Days Until Shutdown|||參議院在政府關門倒數數日之際，難以通過大型綜合法案
@@ -554,3 +547,6 @@
 2026-12-25T20:45:35+00:00|||PASS|||df36450f2e14b65ab1b9065338ef5030|||1-2||||||Vote for WSJ's House of the Month|||
 2026-12-25T23:12:25+00:00|||PASS|||8c4948d26310c75174423ac10ac95fe4|||3||||||Finland Says Russia Has Violated Its Airspace a Second Time This Week|||芬蘭稱俄羅斯本週二度侵犯其領空
 2026-12-26T01:45:31+00:00|||PASS|||b41c5a97928c44f54e6d187073a0cde6|||1-2||||||The Airport Lounge Arms Race Heats Up With a Club as Big as a Football Field|||
+2026-12-26T02:45:31+00:00|||PASS|||68c506db392399d4d6180b95b790a52d|||1-2||||||The 2026 Races That Could Determine Senate Control|||
+2026-12-26T02:45:31+00:00|||PASS|||5a08acb47d348e64386d350e733850ed|||3||||||Corporate America Keeps Raising Prices—and Customers Are Paying|||美國企業持續漲價，消費者照樣買單
+2026-12-26T02:45:31+00:00|||PASS|||95a06fc76a04ff740d79792518273c9e|||1-2||||||The Man Trying to Save AI Founders With Sword Fighting and a Real-Life 'Truman Show'|||
