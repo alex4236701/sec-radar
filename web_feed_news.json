@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-26T18:32:38+08:00",
+ "updated_at": "2026-12-27T01:32:12+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-f63345ccc7a744f8",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MRVL",
+   "time": "2026-12-25 17:49",
+   "ts": "2026-12-27T01:32:12+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Trump 將簽署晶片法案。Lumentum 的 $115 Billion Marvell 交易仍需北京批准",
+   "title_en": "Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval",
+   "summary": "• **【核心要點】**：標題指出，Lumentum 與 Marvell 有一筆 $115 Billion 的交易，目前仍要等北京批准這一關。\n• **【財務影響】**：交易金額達 $115 Billion，對 Marvell 估值影響重大；北京未批准前可能有變數，標題未提及付款方式等條款。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeEhqWWgyTmdYc19wM2N5dG1GSExDWHQxVDRJZ3J4LVBUaWF0WGdwZFBwQmZPOVY2dTdKZzJTbDdSVnozNVQ3dHBNWmo3NVl0ZHVkZ1U2YWRDVEdrVUxTLTFoenpGQ2tNb01IdzdXa1d2WWEyTS01aEg5QV9HV2VCYk9PLVZBanVPWUp0bWsxTG9tRTdBTWRia3Z3?oc=5"
+  },
+  {
+   "id": "news-02cd7a8a0c27dd05",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AMZN",
+   "time": "2026-12-26 22:04",
+   "ts": "2026-12-27T01:31:57+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "報導稱 Amazon 正與 Meta、OpenAI 洽談代理程式存取事宜",
+   "title_en": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
+   "summary": "• **【核心要點】**：The Information 報導，Amazon 正和 Meta、OpenAI 商談代理程式（agent）存取問題，目前仍在洽談階段。\n• **【財務影響】**：標題未提及金額或條款；若代理程式存取涉及 Amazon 購物平台，可能影響流量入口與相關收入，仍待後續確認。",
+   "source_name": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGFHVDd1TlR5NlhJNUJ0OGpWOGNEZUpjM0lsWGpGZ3EzZUVrZlloQnRZdlRPcDA5ZmJWTUp0N1QxUUIydTJXVGFjZkNjdU5SeHF6Vk9vRmd0bTB6VnZ3RmRUcFJMS2NQLUJrRzJjQnBzT1pDVHdoX1J4NkJfMk84WkRXbExRUFliZGVpMjJ0YlBiTmJk?oc=5"
+  },
   {
    "id": "news-e68e38107b8ab92b",
    "kind": "news",

@@ -1,25 +1,4 @@
 @@HEARTBEAT|||2026-12-26|||2026-10-21T13:41:10+00:00
-2026-12-12T11:30:51+00:00|||SENT|||d1693b60f3cd9ec092e1b7ca73b679c1|||MU|||Micron Stock Jumps Again. A $35 Billion Buyback Is Back in Play|||Micron 股價再度上漲，$35 billion 庫藏股計畫重回焦點
-2026-12-12T11:30:57+00:00|||SENT|||a91b439a32ec818726a41d269cb8e89d|||MU|||Micron’s 26 Supply Deals Brought “$32 Billion of Cash and Financial Commitments Upfront”, Says Its CEO. Tough to Walk Away From|||Micron 執行長：26 份供應協議預先帶來「$32 billion 的現金與財務承諾」，很難輕易抽身
-2026-12-12T11:32:30+00:00|||PASS|||a8bc809baee7ea028ab7d3987a3aebc1|||FCEL|||FuelCell Energy Inc. stock falls Friday, underperforms market
-2026-12-12T11:32:35+00:00|||PASS|||a3d0fed6e197dc33e075b67cf56c28c4|||ECL|||Ecolab Inc. stock outperforms competitors on strong trading day
-2026-12-12T11:32:45+00:00|||PASS|||8959d6467935bac6f3317a2ef24a1544|||TSLA|||After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed
-2026-12-12T11:32:46+00:00|||PASS|||7bf3cee9cf58a6f578d785a3345fc931|||TSLA|||Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform
-2026-12-12T11:32:48+00:00|||PASS|||8923359e72b33a10f3fb77cdc48c36e3|||NVDA|||Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China
-2026-12-12T11:33:59+00:00|||PASS|||9d4e9f6f4cbe5307e4882031e7d51b12|||IBM|||IBM quantum business $5 billion booked by decade
-2026-12-12T11:34:28+00:00|||PASS|||99f1545bf5de882f7c1f2a229e8c5366|||SPCX|||After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed
-2026-12-12T11:34:29+00:00|||PASS|||bc0a0363f13034b69b98aee1277d13b2|||SPCX|||Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform
-2026-12-12T17:30:50+00:00|||PASS|||fdb17dc5d2f18f32c038fd3fde57d92f|||MU|||Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due
-2026-12-12T17:30:51+00:00|||PASS|||c6af61428a2cc6820c32dfd9dbb62c94|||MU|||Nike, Oracle and Micron headline a crowded earnings week starting December 14
-2026-12-12T17:31:55+00:00|||PASS|||36e5ef41aa726c0b89ef50aeafcddb98|||COHR|||“Basically Completely Booked Out”: Coherent Is Up 32% in 2026 but Still Far Below Its June High. Time to Buy?
-2026-12-12T17:32:24+00:00|||PASS|||b3cea45f7b6aeb03a3799fe4f311219a|||MSFT|||Microsoft 365 outage hits desktop clients, company says
-2026-12-12T17:32:32+00:00|||PASS|||a47e719f4aa7c7eacebd9c2f1eb33207|||TSLA|||Tesla, GM battery supplier resumes after cyberattack halted production at every factory worldwide
-2026-12-12T17:32:33+00:00|||PASS|||63f26bfd2dd635bf8ad043e6cd0e2903|||NVDA|||SpaceX Is the Real Loser in Nvidia’s Rent-Not-Sell Plan. Here’s the $40 Billion Problem
-2026-12-12T17:32:40+00:00|||PASS|||51c6c8536b35040527c8ef99ab8be003|||INTC|||Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results, challenges AMD's X3D — unreleased next-gen Core Ultra 9 4970K BFC CPU chip leads AMD's 9950X3D2 in single-threaded perf but trails in multi-threaded w
-2026-12-12T17:33:32+00:00|||PASS|||97c01f9486b84db29929a6c25a3c962b|||ORCL|||Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due
-2026-12-12T17:33:32+00:00|||PASS|||d637054165d8f013801794f065ec2ffa|||ORCL|||Nike, Oracle and Micron headline a crowded earnings week starting December 14
-2026-12-12T17:34:12+00:00|||PASS|||f27d93926db303fa359a007b1a12c03f|||SPCX|||SpaceX Is the Real Loser in Nvidia’s Rent-Not-Sell Plan. Here’s the $40 Billion Problem
-2026-12-12T17:35:24+00:00|||SENT|||80d108dad9833f244489c3c26e6fcb54|||MA|||Mastercard's $16 Billion Buyback Signals Confidence as Interest Rates Rise|||Mastercard 的 $16 Billion 庫藏股顯示在利率上升之際的信心
 2026-12-13T00:31:15+00:00|||PASS|||3b104201697ba2ecdea1f6741481d4dd|||AVGO|||Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.
 2026-12-13T00:31:15+00:00|||PASS|||c3ec9c5d15cf90fea361800b5045fd30|||AVGO|||Broadcom: Strong Earnings, But The $50 Billion Risk Remains (NASDAQ:AVGO)
 2026-12-13T00:31:35+00:00|||PASS|||24fc6f321081f7c94ecf408ab98b2d2f|||TSLA|||Is Tesla (TSLA) Building A $10 Billion Texas Solar And AI Hub?
@@ -1229,3 +1208,15 @@
 2026-12-26T10:32:23+00:00|||PASS|||b272ce1b4514a9ca771890c4f344ab0c|||AVGO|||2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.
 2026-12-26T10:32:37+00:00|||SENT|||b632b2fe64c7cfdcf46f17419c7f3af3|||RDW|||Redwire Navient extortion claim|||Redwire Navient 勒索聲稱
 2026-12-26T10:32:43+00:00|||PASS|||cea2cca01ff7f6655e69a08daa71b767|||META|||What Does Meta Platforms (META) Dutch Smart Glasses Ban Mean For AI?
+2026-12-26T17:30:49+00:00|||PASS|||c1618cb8112675359e9213cdca14147f|||GOOGL|||GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit
+2026-12-26T17:30:50+00:00|||PASS|||44cb2d8f6947839efe20e97871e480e0|||GOOGL|||Truist Sees Google’s Outside TPU Sales Going to “About $120, $130 Billion.” That’s Great News for Alphabet
+2026-12-26T17:31:21+00:00|||PASS|||406614d7112c6e557932838c53ab0fb8|||CAT|||Should Record Q3 Results Require Action From Caterpillar (CAT) Investors?
+2026-12-26T17:31:44+00:00|||PASS|||7f2fec502caef94894bb94333c13e14c|||MSFT|||Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy
+2026-12-26T17:31:57+00:00|||SENT|||9672d0b9c4ab80b2821b4b7b3d0cb6c9|||AMZN|||Amazon in Talks With Meta, OpenAI on Agent Access, Report Says|||報導稱 Amazon 正與 Meta、OpenAI 洽談代理程式存取事宜
+2026-12-26T17:32:00+00:00|||PASS|||133eed4460dd4aff4ddfc406b27fa50a|||META|||Consumer Tech (Dec 21-24): Elon Musk's Neuralink Ready To Implant Device In Human, Meta Faces Sales Ban O
+2026-12-26T17:32:05+00:00|||PASS|||8dc391625f3ea4c8d971f3f26b33c4bd|||NVDA|||Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?
+2026-12-26T17:32:12+00:00|||SENT|||2afecf35249cdf36595a8e71237dae84|||MRVL|||Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval|||Trump 將簽署晶片法案。Lumentum 的 $115 Billion Marvell 交易仍需北京批准
+2026-12-26T17:33:24+00:00|||PASS|||b26d358f9168c2c55390604c2c15abee|||VRT|||Vertiv Holdings Co Is 16% of a $3.2 Billion Fund’s Stock Portfolio. It’s Fallen 23% Since Sept. 30
+2026-12-26T17:33:27+00:00|||PASS|||730b57beef28325a4f48b655b3bacd85|||ORCL|||What Is Oracle (ORCL) Risking As Gulf Attacks And Export Curbs Hit AI Plans?
+2026-12-26T17:33:46+00:00|||PASS|||b99c14ae5d0f8c388b45f7fa55a48564|||OKTA|||Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy
+2026-12-26T17:34:12+00:00|||PASS|||dd31fa9d635c74aa4e2bbd7c5cb30ae2|||SPCX|||1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX's $2.8 billion gift, Treasury says
