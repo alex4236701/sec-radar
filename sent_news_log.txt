@@ -1213,3 +1213,7 @@
 2026-12-27T18:33:39+00:00|||PASS|||bb3805ffc167c3004e4f7b2f7be8ad90|||RKLB|||Rocket Lab wraps up 2026 with Electron launch for confidential customer
 2026-12-27T19:33:53+00:00|||PASS|||5de590ca50f9dddee5ef9bd9d0c5125a|||SPCX|||A satellite CEO says Starlink's success has exposed a problem that his startup is trying to solve
 2026-12-27T19:34:36+00:00|||PASS|||4154e839aad9d35a5eeffef600114b08|||HOOD|||Robinhood's CEO Could Get $17.3 Billion. Buy The Stock?
+2026-12-27T20:51:21+00:00|||PASS|||811a14efc16645cc581c56f1dc0804ed|||WULF|||Lenders Fear Anthropic “Negative YoY Revenues Growth,” X User Says. TeraWulf’s $19.29 Billion of Projected Rent Has One Tenant
+2026-12-27T20:52:01+00:00|||PASS|||99d4ca718b43d4ba1ef9ec7f17eaed6f|||AMD|||Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm
+2026-12-27T20:52:06+00:00|||PASS|||67ce6c3c9a724b940fedb157cf4ec672|||ARM|||Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm
+2026-12-27T20:53:43+00:00|||PASS|||e65713b966f555869678aa801de83f40|||SPCX|||I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?
