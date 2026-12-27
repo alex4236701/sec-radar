@@ -1,5 +1,5 @@
 @@VERSION|||2
-@@HEARTBEAT|||2026-12-27
+@@HEARTBEAT|||2026-12-28
 @@AI|||2026-12-27|||0
 0001595888-26-000172|||2026-11-27|||SENT|||WULF|||例行｜【被動型大股東 13G】|||https://www.sec.gov/Archives/edgar/data/1083301/000159588826000172/xslSCHEDULE_13G_X02/primary_doc.xml
 0001104659-26-132343|||2026-11-27|||SENT|||NVTS|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1821769/000110465926132343/tm2630712d1_8k.htm
