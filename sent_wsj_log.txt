@@ -1,5 +1,3 @@
-2026-12-20T22:45:43+00:00|||JUNK|||c35a0758adc49a73c338ff3366d48e83|||||||||Opinion | A Federal Reserve for Main Street|||
-2026-12-20T22:45:43+00:00|||JUNK|||6a084a5da48aa35d07874771fef7dcbb|||||||||Opinion | Vladimir Putin Takes Questions|||
 2026-12-20T23:45:30+00:00|||JUNK|||f4af8b5789576c000ce9105b25609bd6|||||||||Policy|||
 2026-12-21T01:45:34+00:00|||JUNK|||617fc716aaf7e1752eec46b1cfb760d2|||||||||Gold Rises on Improving Sentiment|||
 2026-12-21T01:45:34+00:00|||JUNK|||c09a080319f335d0acd5c7e02f3cc996|||||||||Oil Rises Amid Concerns Over Supply Disruptions in Middle East|||
@@ -551,3 +549,5 @@
 2026-12-27T21:45:32+00:00|||JUNK|||cc2ea47b61093cef5a110111825e53f0|||||||||Opinion | Does Trump Have a Plan for Cuba?|||
 2026-12-27T21:45:32+00:00|||JUNK|||3a16857cdc85a80ec90eb526324e4e63|||||||||Opinion | How Founder CEOs Avoid Accountability|||
 2026-12-27T21:45:32+00:00|||JUNK|||626a0a8ef7457e86c0da72da94eeea68|||||||||Opinion | A Judicial Power Grab Threatens Companies Everywhere|||
+2026-12-27T22:45:30+00:00|||PASS|||98286a378b15f53cf2f9b6385f34b906|||1-2||||||Trump Plans to Ban Sending Money to Somalia|||
+2026-12-27T22:45:30+00:00|||SENT|||89c61747aa366cec36690876d2f7a7d6|||5||||||Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill|||國會通過晶片出口管制法案，川普警告中國犯台「不可避免」但將讓法案生效
