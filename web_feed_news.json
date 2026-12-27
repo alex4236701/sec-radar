@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-27T01:32:12+08:00",
+ "updated_at": "2026-12-27T20:32:11+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-e86ef3734c401668",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SKHY",
+   "time": "2026-12-27 20:07",
+   "ts": "2026-12-27T20:32:11+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "SK Hynix (NasdaqGS:SKHY) 公布 $10 Billion AI 與半導體基金",
+   "title_en": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
+   "summary": "• **【核心要點】**：SK Hynix 公布一檔規模 $10 billion 的基金，鎖定 AI 與半導體領域，標題沒有交代具體投資標的。\n• **【財務影響】**：本公司若出資屬於投資支出，可能占用現金；標題未提及自身出資金額、合作方、時程或報酬條件。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHVudWd6VnkwV3kySktzUUQ2REwyYzBxakJvQnZwY2FvVUJfekxxVmdNZjFfamJBRzBfVUtpZmRHRGk4MzF3RHU5RzFoN1VLWHRwTndIQ0ZSRDFmYTJKLU1Vd2xFZ0tvZTlvTWFybEZBeUlGbmF1MVducjZBT1RIbEU1YnBzZVZPd1FlYUxlT0tKM19PdW9DdklB?oc=5"
+  },
   {
    "id": "news-f63345ccc7a744f8",
    "kind": "news",

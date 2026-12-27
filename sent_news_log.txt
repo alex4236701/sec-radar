@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-27|||2026-10-21T13:41:10+00:00
-2026-12-13T06:33:01+00:00|||PASS|||c26472acc80da99220560e55f1c4e7dd|||AMZN|||Amazon and Ebay ban AI Toys from their websites
-2026-12-13T06:33:05+00:00|||PASS|||50935d1b77a7fec0dd9cd6e2a42100f3|||META|||Meta To Ban Third-Party AI Agents From WhatsApp Business API
-2026-12-13T06:33:06+00:00|||PASS|||465c62a4f405883e1663ec7379aa5abd|||AAPL|||Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.
-2026-12-13T06:33:08+00:00|||PASS|||832653622340fe301d1f3ff4b268180d|||TSLA|||Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.
-2026-12-13T06:34:42+00:00|||PASS|||e802671490de5a16964384f6535721a6|||SPCX|||SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.
-2026-12-13T06:34:59+00:00|||PASS|||d8764ac6c238aedabc6e8aaaab42ba32|||BE|||SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.
 2026-12-13T13:30:57+00:00|||SENT|||25d755f4c53b10c2ec4d7ad1b3ce6b54|||UMAC|||Unusual Machines’ CEO Bought Nearly $1 Million Worth of Shares as the Company Builds Inventory|||Unusual Machines 執行長買進近 $1 million 股票，公司同時在增加庫存
 2026-12-13T13:31:29+00:00|||PASS|||e0e5d3b6add97f27bb0cbfac74f19656|||AMZN|||AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond — fake admin keys slow attacks 2.5x and cut success by 21%
 2026-12-13T13:32:44+00:00|||SENT|||418286388b926d8e0f20af31c71902b1|||KLAC|||KLA Sees Chip Equipment Market Topping $200 Billion in 2027, Expects to Outgrow It|||KLA 預期 2027 年晶片設備市場將突破 $200 Billion，並預期成長快於市場
@@ -1219,3 +1213,7 @@
 2026-12-27T06:16:13+00:00|||PASS|||6845d8208f66e107e211a9546d72ebe1|||SKHY|||Notice of Investigation of SKHY: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
 2026-12-27T06:18:39+00:00|||PASS|||2c709786ecdb7555edf73435b9b999a8|||COIN|||Coinbase Calls Christmas Day Hack 'Small' as Blockchain Trackers Flag More Than $86 Million in Withdrawal
 2026-12-27T06:18:40+00:00|||PASS|||c361e78b1eb23d5318c67ef55055a103|||COIN|||Coinbase says hackers exploited bug to steal corporate cash
+2026-12-27T12:31:40+00:00|||PASS|||e6bf13f4aeb025398dc6b7da75f0887d|||AMD|||“Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?
+2026-12-27T12:32:11+00:00|||SENT|||20ce115b5567d8bf9f5989fbb6c2915d|||SKHY|||SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund|||SK Hynix (NasdaqGS:SKHY) 公布 $10 Billion AI 與半導體基金
+2026-12-27T12:33:05+00:00|||PASS|||b4b2b3334fe16f363c9bcd4c9a89bf56|||ORCL|||Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns
+2026-12-27T12:33:48+00:00|||PASS|||177bcefd1972db3ebd75ca0c68513e3e|||SPCX|||SpaceX Is “Worth Well Less Than $1 Trillion,” Warns Short Seller Jim Chanos. Who’s Right?
