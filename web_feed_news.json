@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-28T00:32:26+08:00",
+ "updated_at": "2026-12-28T02:31:32+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-64b0b9607638d95f",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSLA",
+   "time": "2026-12-28 01:20",
+   "ts": "2026-12-28T02:31:32+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "Tesla 以 $29,990 售出首輛 Cybercab，如今 1 月 2 日的交車量必須突破 477,000",
+   "title_en": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
+   "summary": "• **【核心要點】**：Tesla 賣出第一輛 Cybercab，售價 $29,990；標題同時指出，1 月 2 日的交車數字得超過 477,000。\n• **【財務影響】**：Cybercab 開始有銷售收入，但單輛金額對營收影響極小；標題未提及訂單量或毛利，後續放量情況仍待觀察。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlpvWWlaRFZUY0NXMzRIaUFLbUdaak4tYU9sZWFBdXB2ZkJGdHI2YmJZN1hyMmNiemNZQVFEdmFwOUV2ZEpFZ21DMm5qb1AzdDNVbzFXS013MUxsZFlidWhmLW5tOTlueTA1MnAwVEl3b2sxNGxPTGJHUEs3Tk5Md0pheGp2MmUweVZNeHFjUE5ieU9TNnotMg?oc=5"
+  },
   {
    "id": "news-5ba258522664c22b",
    "kind": "news",
