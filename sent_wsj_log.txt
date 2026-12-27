@@ -1,4 +1,3 @@
-2026-12-20T02:45:36+00:00|||PASS|||ccc4cd3f58fd549f7fba6384b1af7960|||1-2||||||The Mad Dash to Confirm Judges Before Trump's Window Closes|||
 2026-12-20T03:45:33+00:00|||PASS|||402176e8108ad370ad5233b6887479bc|||1-2||||||The CEO Is a Total Dork. That's Good.|||
 2026-12-20T03:45:33+00:00|||SENT|||0ae7ca4807c92b9a619b0e47f551cd2e|||4||||||Putin Loves Trump's Latest Peace Gambit—and Europe Is Spooked|||普丁樂見川普最新和平方案，歐洲憂心美國立場動搖
 2026-12-20T10:45:34+00:00|||PASS|||b8f0dd31e452623031e215151f2cf31d|||3||||||Nike's Comeback Remains a Shot in the Dark|||耐吉的復甦之路仍充滿不確定性
@@ -544,3 +543,6 @@
 2026-12-26T17:45:36+00:00|||SENT|||a705ba719964113b9eeb063d80c924a4|||4||||||Houthi Attack Kills 2 in Saudi Capital|||胡塞組織攻擊沙烏地首都，造成2死
 2026-12-26T20:45:45+00:00|||PASS|||3465d8a2970187f23d60ed1eaa70302c|||1-2||||||AI Is Killing Jobs, Just Not in the Way We Expected | Careers & Leadership for Dec. 23|||
 2026-12-26T23:45:42+00:00|||DUP|||637bc4fa25052061658c491ab8143a48|||4||||||Houthi Attack Kills Two in Saudi Capital|||胡塞武裝攻擊沙烏地首都，造成兩人死亡
+2026-12-27T02:45:33+00:00|||PASS|||5b63b9b6ebe3ff0ba7fc1725a1a3228d|||3||||||China Industrial Profit Growth Slows in November|||中國11月工業企業利潤成長放緩
+2026-12-27T02:45:33+00:00|||PASS|||1234f61da9c3666f05129872ee332c3d|||1-2||||||Your Home Insurance Claim Was Denied. Here's What to Do Next.|||
+2026-12-27T02:45:33+00:00|||PASS|||99911f72d3e5bce56f90fb1e460e69df|||1-2||||||Democrats Have a Fresh Opening on Immigration—and an Early Dilemma|||
