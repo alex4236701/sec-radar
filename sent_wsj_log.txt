@@ -1,7 +1,3 @@
-2026-12-20T17:45:35+00:00|||JUNK|||11d4d7f3b725e31f7367741e232b3d09|||||||||Opinion | A Chance for Peace With Syria|||
-2026-12-20T17:45:35+00:00|||PASS|||0a420022438f784d9cf3c4e782206c1f|||3||||||Congress Just Broke Its 65-Year Streak of Passing a Defense Bill|||國會打破65年慣例，未能通過國防授權法案
-2026-12-20T17:45:35+00:00|||PASS|||14863f9901eacdbab9746948ace52c7a|||1-2||||||Violent Demonstrations Signal Fresh Risks for Israel|||
-2026-12-20T17:45:35+00:00|||PASS|||1714363874689170bb66c0983ce0a945|||3||||||First, Don't Bury Anyone Alive—U.S. Firm Gets to Grips With Its New Congo Mine|||美國礦商Virtus Minerals著手讓剛果新銅鈷礦安全投產
 2026-12-20T18:45:51+00:00|||JUNK|||346bac05c376df26afe712c319447274|||||||||Opinion | Demand Alone Won't Lower Energy Expenses|||
 2026-12-20T18:45:51+00:00|||PASS|||f3c98b536e6b44bebddd9c6864a2c917|||3||||||First, Don't Bury Anyone Alive—U.S. Firm Comes to Grips With Its New Congo Mine|||別活埋任何人：美國公司Virtus Minerals面對剛果新礦場的現實挑戰
 2026-12-20T22:45:43+00:00|||JUNK|||c35a0758adc49a73c338ff3366d48e83|||||||||Opinion | A Federal Reserve for Main Street|||
@@ -542,3 +538,5 @@
 2026-12-27T14:45:34+00:00|||PASS|||0fa4cb32d9beff2f03a64973318e8418|||3||||||Israel Kills Top Hezbollah Military Commander in Lebanon|||以色列在黎巴嫩擊斃真主黨最高軍事指揮官
 2026-12-27T16:45:38+00:00|||JUNK|||e9d17019ec9b09851de44b6da81adddc|||||||||Opinion | The Marxist Approach to AI|||
 2026-12-27T16:45:38+00:00|||JUNK|||603bf7f2590bd6bda6132c869038f395|||||||||Opinion | Riyadh Sets Its Own Policy|||
+2026-12-27T17:45:33+00:00|||JUNK|||1967376d6d4cd890c922fd3b58bf6e34|||||||||Opinion | New Peril for Latin America's Dictators|||
+2026-12-27T17:45:33+00:00|||PASS|||cb845793c01c7a35d87e6ca17b079957|||1-2||||||Megacap Tech Stocks Are Back on Top. Just Don't Call Them the Magnificent Seven.|||
