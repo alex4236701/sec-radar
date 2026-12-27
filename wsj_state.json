@@ -1,34 +1,4 @@
 {
  "heartbeat": "2026-12-27",
- "pending": [
-  {
-   "fp": "3c5478983b43377a6e36865d85fef06b",
-   "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech's 2027 Champs.",
-   "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
-   "time": "2026-12-27T02:00:00+00:00",
-   "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
-   "section": "市場",
-   "exclusive": false,
-   "tracked": [
-    "GOOGL",
-    "AMZN",
-    "ORCL"
-   ],
-   "ai": {
-    "id": 3,
-    "score": 3,
-    "dup": false,
-    "category": "市場",
-    "direction": "利多",
-    "zh": "別再只看七巨頭：華爾街看好AI巨擘稱霸2027年科技股",
-    "why": "分析師押注亞馬遜、Alphabet、SpaceX、甲骨文，可作市場預期參考。",
-    "impact": "受惠：AMZN、GOOGL、ORCL、SpaceX及AI相關類股",
-    "tickers": [
-     "AMZN",
-     "GOOGL",
-     "ORCL"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
