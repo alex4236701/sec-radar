@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-27|||2026-10-21T13:41:10+00:00
-2026-12-13T00:31:15+00:00|||PASS|||3b104201697ba2ecdea1f6741481d4dd|||AVGO|||Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.
-2026-12-13T00:31:15+00:00|||PASS|||c3ec9c5d15cf90fea361800b5045fd30|||AVGO|||Broadcom: Strong Earnings, But The $50 Billion Risk Remains (NASDAQ:AVGO)
-2026-12-13T00:31:35+00:00|||PASS|||24fc6f321081f7c94ecf408ab98b2d2f|||TSLA|||Is Tesla (TSLA) Building A $10 Billion Texas Solar And AI Hub?
-2026-12-13T00:31:47+00:00|||PASS|||df7b63504ddc4a8134a836e69df26c20|||NVDA|||Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It
-2026-12-13T00:31:48+00:00|||PASS|||e2dbef2fe88ee954f19d6b36724d2c76|||NVDA|||Opinion: “$120 Was Probably the Floor” for Nvidia, per a Fund Manager. Time to Buy?
-2026-12-13T00:32:00+00:00|||PASS|||796126fafe70c742905c9a1c3ece4f92|||SKHY|||SKHY Investigation: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
-2026-12-13T00:33:23+00:00|||PASS|||9cc9e2b8c99fb6b9e870ddd364b51157|||NET|||Cloudflare’s President Sold $35 Million of Stock as Hack Rumors Hit
-2026-12-13T00:33:39+00:00|||PASS|||bb61014269750af7c0b07eccbfbe731c|||AVAV|||The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock
 2026-12-13T06:33:01+00:00|||PASS|||c26472acc80da99220560e55f1c4e7dd|||AMZN|||Amazon and Ebay ban AI Toys from their websites
 2026-12-13T06:33:05+00:00|||PASS|||50935d1b77a7fec0dd9cd6e2a42100f3|||META|||Meta To Ban Third-Party AI Agents From WhatsApp Business API
 2026-12-13T06:33:06+00:00|||PASS|||465c62a4f405883e1663ec7379aa5abd|||AAPL|||Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.
@@ -1223,3 +1215,7 @@
 2026-12-26T23:34:40+00:00|||PASS|||3557d5458aec64f32d110223c81cc04d|||COIN|||Coinbase hit by Christmas Day hack via deposit bug
 2026-12-26T23:34:41+00:00|||PASS|||cf6be342e7df77dc218d80055af0cbee|||COIN|||Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash
 2026-12-26T23:34:44+00:00|||PASS|||1d43981c3c876ba498730b8ed505e93e|||COIN|||Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data
+2026-12-27T06:15:28+00:00|||PASS|||93ad7f0289f19b919c7ae033408c0d79|||GOOGL|||If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy
+2026-12-27T06:16:13+00:00|||PASS|||6845d8208f66e107e211a9546d72ebe1|||SKHY|||Notice of Investigation of SKHY: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
+2026-12-27T06:18:39+00:00|||PASS|||2c709786ecdb7555edf73435b9b999a8|||COIN|||Coinbase Calls Christmas Day Hack 'Small' as Blockchain Trackers Flag More Than $86 Million in Withdrawal
+2026-12-27T06:18:40+00:00|||PASS|||c361e78b1eb23d5318c67ef55055a103|||COIN|||Coinbase says hackers exploited bug to steal corporate cash
