@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-27T20:32:11+08:00",
+ "updated_at": "2026-12-28T00:32:26+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-5ba258522664c22b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SKHY",
+   "time": "2026-12-28 00:00",
+   "ts": "2026-12-28T00:32:26+08:00",
+   "direction": "利多",
+   "tag": "產品/技術發表",
+   "title_zh": "SK Hynix 啟動次世代晶片量產",
+   "title_en": "SK Hynix launches next-gen chip mass production",
+   "summary": "• **【核心要點】**：SK hynix 宣布次世代晶片開始量產，不過標題與摘要沒有說明是哪一款產品，也沒提到客戶是誰。\n• **【財務影響】**：量產出貨可能挹注晶片銷售營收，依據是產品進入量產階段；標題未提及金額、產能或條款，影響幅度無法判斷。",
+   "source_name": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94Xzlia3Z4Wi1IMWZCdEtEUm9UQkpQLUVfbjhNU24xWDlBYmtqZng0ZXRZNDJ1SlNKallJWm1oOFY5dElaSmZZMmxGQU5GNldLSzN2aFFrNTlpTkhUYXl6dkxEd240dnBlUTJKNHZDWXJ5a3BXNWc?oc=5"
+  },
   {
    "id": "news-e86ef3734c401668",
    "kind": "news",

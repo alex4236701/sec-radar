@@ -1,17 +1,4 @@
 @@HEARTBEAT|||2026-12-27|||2026-10-21T13:41:10+00:00
-2026-12-13T13:30:57+00:00|||SENT|||25d755f4c53b10c2ec4d7ad1b3ce6b54|||UMAC|||Unusual Machines’ CEO Bought Nearly $1 Million Worth of Shares as the Company Builds Inventory|||Unusual Machines 執行長買進近 $1 million 股票，公司同時在增加庫存
-2026-12-13T13:31:29+00:00|||PASS|||e0e5d3b6add97f27bb0cbfac74f19656|||AMZN|||AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond — fake admin keys slow attacks 2.5x and cut success by 21%
-2026-12-13T13:32:44+00:00|||SENT|||418286388b926d8e0f20af31c71902b1|||KLAC|||KLA Sees Chip Equipment Market Topping $200 Billion in 2027, Expects to Outgrow It|||KLA 預期 2027 年晶片設備市場將突破 $200 Billion，並預期成長快於市場
-2026-12-13T13:33:22+00:00|||PASS|||ed247dec9f9b51766dc31fde6b2d8e68|||ORCL|||Oracle's Stock May See A Big Rally After It Reports Quarterly Results (NYSE:ORCL)
-2026-12-13T13:34:03+00:00|||SENT|||8b4fafad9599e75b75a38f3eefb22d6c|||SPCX|||Elon Musk’s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% Lower Power Bills|||Elon Musk 的 SpaceX 公布 $164 Billion 超級電腦擴建計畫，承諾創造 7,000 個工作並降低最多 40% 電費
-2026-12-13T16:31:58+00:00|||SENT|||9782d20f1af9bbc4894efd9b639da3b1|||META|||Meta Platforms (META) Draws UK Antitrust Probe As Muse Rolls Across Services|||Meta Platforms (META) 遭英國反壟斷調查，Muse 於各項服務推出
-2026-12-13T16:32:04+00:00|||PASS|||342d245c31703dbcfe620b90ca5686e7|||TSLA|||The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027.
-2026-12-13T16:32:12+00:00|||SENT|||e2ed905a6a276a7f4d47be2038672c1d|||NVDA|||Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3|||已刪除的 GitHub 錯誤回報貼文顯示，百度疑用 6,144 張遭禁運的 Nvidia B300 GPU 訓練 AI 模型——偽裝成「B30Z」的叢集，晶片數量是 DeepSeek 訓練 V3 時的 3 倍
-2026-12-13T16:33:24+00:00|||PASS|||a246a5ff927f71270033938e9c5a6cf4|||NBIS|||Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims
-2026-12-13T16:33:33+00:00|||PASS|||f7336c52e3f5e6046df1f68eabdcabc6|||IBM|||IBM quantum computing $30 billion revenue forecast
-2026-12-13T16:33:33+00:00|||PASS|||8ce57938d988da91f4ad3072b75a398d|||IBM|||IBM says quantum computing could bring in $30 billion a year within a decade
-2026-12-13T16:34:02+00:00|||PASS|||d594df110bae2c5e66e70713aa36031a|||SPCX|||The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027.
-2026-12-13T16:34:49+00:00|||PASS|||e0ec74b8e30b6e78cca67dd08e3ff78c|||LLY|||If You Invest $5,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030
 2026-12-13T17:30:47+00:00|||PASS|||a90dc71c11db5d672bf4304f11cd36ee|||MU|||Futures Due After Ugly Week; Oracle, Micron Earnings Loom
 2026-12-13T17:30:47+00:00|||PASS|||e76af756fee55549b957c09fad71a293|||MU|||Oracle Nike Micron earnings week December 14
 2026-12-13T17:33:17+00:00|||PASS|||25f265a4afefc0dea481a387e2189e16|||ORCL|||Futures Due After Ugly Week; Oracle, Micron Earnings Loom
@@ -1217,3 +1204,9 @@
 2026-12-27T12:32:11+00:00|||SENT|||20ce115b5567d8bf9f5989fbb6c2915d|||SKHY|||SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund|||SK Hynix (NasdaqGS:SKHY) 公布 $10 Billion AI 與半導體基金
 2026-12-27T12:33:05+00:00|||PASS|||b4b2b3334fe16f363c9bcd4c9a89bf56|||ORCL|||Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns
 2026-12-27T12:33:48+00:00|||PASS|||177bcefd1972db3ebd75ca0c68513e3e|||SPCX|||SpaceX Is “Worth Well Less Than $1 Trillion,” Warns Short Seller Jim Chanos. Who’s Right?
+2026-12-27T16:30:51+00:00|||PASS|||0baaf91eb27ea1bbd36314e4a40b8cf1|||GOOGL|||Is It a Good Idea to Buy Alphabet Stock Before 2027? Yes and No.
+2026-12-27T16:31:39+00:00|||PASS|||924bb9ac2f2978069e18f235c47b8486|||CAT|||CAT INVESTOR NOTICE: Caterpillar Inc. Investors with
+2026-12-27T16:31:45+00:00|||PASS|||e01b25cd35372726c6e9c10a9b969103|||MSFT|||Former Microsoft tester recalls the bugs that kept Windows printing on hold
+2026-12-27T16:31:50+00:00|||PASS|||2a63ef7235cace42fab23247e300a498|||AAPL|||Lovable, valued at $13.3 billion, lets non-coders build iPhone apps. Apple still has to approve them
+2026-12-27T16:32:02+00:00|||PASS|||a9f523994e20a7f20bc9819d0917b80f|||NVDA|||Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions
+2026-12-27T16:32:26+00:00|||SENT|||124e70a2030647e0097222ae6d15275c|||SKHY|||SK Hynix launches next-gen chip mass production|||SK Hynix 啟動次世代晶片量產
