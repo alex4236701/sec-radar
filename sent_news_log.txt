@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-27|||2026-10-21T13:41:10+00:00
-2026-12-13T17:30:47+00:00|||PASS|||a90dc71c11db5d672bf4304f11cd36ee|||MU|||Futures Due After Ugly Week; Oracle, Micron Earnings Loom
-2026-12-13T17:30:47+00:00|||PASS|||e76af756fee55549b957c09fad71a293|||MU|||Oracle Nike Micron earnings week December 14
-2026-12-13T17:33:17+00:00|||PASS|||25f265a4afefc0dea481a387e2189e16|||ORCL|||Futures Due After Ugly Week; Oracle, Micron Earnings Loom
-2026-12-13T17:33:23+00:00|||SENT|||9944cd2e50b06fadcbf25d17b6a6d073|||ORCL|||Oracle (ORCL) Chair Larry Ellison Testifies On Troubled $27 Billion VA Contract|||Oracle (ORCL) 董事長 Larry Ellison 就出問題的 $27 Billion VA 合約作證
-2026-12-13T17:33:26+00:00|||PASS|||b56180b37eaa1eefcb6d34e67aefe4b4|||ORCL|||Oracle Nike Micron earnings week December 14
 2026-12-13T19:30:47+00:00|||PASS|||7f06d4acef2840a23de6bb579a323718|||GOOGL|||Chewy wants to build a $15 billion pet health business as Google searches for pet insurance explode
 2026-12-13T19:32:00+00:00|||PASS|||48a1d49aaff2a6217b0a4dbb3d938155|||INTC|||Intel Arrow Lake CPU Sales Surge By 579% In November, According To Amazon US Data, Marking One Of The Biggest Jumps In Intel Processor Sales
 2026-12-13T20:34:11+00:00|||PASS|||66fe715e464f863fc1909e5f6612636d|||CRCL|||Donald Trump's Inner Circle Shrinks: Senior White House Aides Exit Following Susie Wiles' Departure and Stephen Miller's Takeover
@@ -1210,3 +1205,10 @@
 2026-12-27T16:31:50+00:00|||PASS|||2a63ef7235cace42fab23247e300a498|||AAPL|||Lovable, valued at $13.3 billion, lets non-coders build iPhone apps. Apple still has to approve them
 2026-12-27T16:32:02+00:00|||PASS|||a9f523994e20a7f20bc9819d0917b80f|||NVDA|||Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions
 2026-12-27T16:32:26+00:00|||SENT|||124e70a2030647e0097222ae6d15275c|||SKHY|||SK Hynix launches next-gen chip mass production|||SK Hynix 啟動次世代晶片量產
+2026-12-27T17:30:49+00:00|||PASS|||f05d69df2e2dd17ab9c73cffbc22a91f|||GOOGL|||Google Owns $279 Billion Of Anthropic. Buy Google Instead?
+2026-12-27T17:30:51+00:00|||PASS|||3890c02e0a3b53e1f0f3a9d6c2c3adc7|||MU|||The S&P 500’s earnings growth runs through Nvidia and Micron — for now
+2026-12-27T17:32:07+00:00|||PASS|||8d7ea30ba2922bafcf80d47b7cc1909c|||MSFT|||Microsoft, Nvidia And 4 Giants Earn $470 Billion More
+2026-12-27T17:32:10+00:00|||PASS|||1db09c3e973bf06e7603c6713c87a469|||META|||Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030
+2026-12-27T17:32:11+00:00|||PASS|||76dab51cc071938c526f6ab5686af4ff|||META|||Will Smart Glasses Ban Change Meta Stock Narrative
+2026-12-27T17:32:15+00:00|||PASS|||3e336cf125a68687da1efe210347d024|||NVDA|||Microsoft, Nvidia And 4 Giants Earn $470 Billion More
+2026-12-27T17:35:04+00:00|||PASS|||6ce84bb875db6d4254dd792b779f6fd6|||BRK.B|||Elon Musk Backs Claim Warren Buffett Was ‘Obituary-Maxing’ With His $160 Billion Will and Still Chasing Good Press From Beyond the Grave
