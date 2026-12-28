@@ -526,3 +526,7 @@
 2026-12-28T20:45:53+00:00|||PASS|||33f673ee168b2da5bfe80284791a2619|||1-2||||||Nasdaq Sent Lower By Cuba Strike, Chip Bill|||
 2026-12-28T20:45:53+00:00|||PASS|||307d412ec22bacb5b0765e6eb069310e|||1-2||||||U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand|||
 2026-12-28T20:45:53+00:00|||PASS|||e42812248b0fb7f923967108e62bbc0e|||1-2||||||Oil Settles Lower With Little Impact From U.S. Strikes on Cuba|||
+2026-12-28T21:45:37+00:00|||PASS|||2258dfe94393e415133d9dad8c896a14|||3||||||New Layoff Data Show Job Cuts Down 41% So Far This Year|||最新裁員數據：今年以來裁員人數減少41%
+2026-12-28T21:45:37+00:00|||PASS|||d7c1df5ebaa9b7582f35c6fbdc54112a|||1-2||||||Cuba Targets Dissent With Arrests, Surveillance and Snitching|||
+2026-12-28T21:45:37+00:00|||PASS|||d44de3081bbe432161014c20c2b15e60|||1-2||||||U.S. Treasury Yields Steady Amid U.S. Strike on Cuba|||
+2026-12-28T21:45:37+00:00|||PASS|||b7360195ea9547f21dfac3fc9c7232a2|||1-2||||||U.S. Stocks Decline Slightly After Cuba Strike|||
