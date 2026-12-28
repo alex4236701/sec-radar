@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-14T22:35:32+00:00|||SENT|||cc937a80edc2ea3816e380b44d28c340|||WM|||WM Announces Planned 9.3% Dividend Increase and $3 Billion Share Repurchase Authorization|||WM 宣布計畫將股息提高 9.3% 並授權 $3 Billion 庫藏股
-2026-12-14T22:35:37+00:00|||PASS|||52cf98ae06f7e6ed7cf2d55a300f1e87|||V|||EU backs visa ban for foreign personnel who served with Russian military
 2026-12-14T23:33:29+00:00|||PASS|||bfd855b4f56d755b0a11ca3ad073161f|||FTNT|||Fortinet Sees $25 Billion Industrial Security Opportunity as Critical Infrastructure Threats Grow
 2026-12-14T23:34:11+00:00|||PASS|||f89025515a4eeb900b135a98d0ac3f58|||TE|||T1 Energy Seeks Tariff Relief to Supercharge US Solar Manufacturing
 2026-12-15T00:31:29+00:00|||PASS|||030f642defe67ec73e13a9f94af95b59|||COHR|||BofA flips Marvell and Coherent to Buy as AI optics get picked over GPUs
@@ -1115,3 +1113,4 @@
 2026-12-28T20:34:14+00:00|||PASS|||e17f02d083d3c02c8c9ca9338fd43a24|||SPCX|||Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further
 2026-12-28T22:30:55+00:00|||SENT|||156fd731cd832f123462a1d7ed41af31|||WULF|||Terawulf completes $5.25 billion senior secured notes offering for data center project|||Terawulf 完成用於資料中心專案的 $5.25 billion 優先擔保票據發行
 2026-12-28T22:32:32+00:00|||PASS|||29507a97517acb6d669a950e8d01094d|||NVDA|||Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount
+2026-12-28T22:47:52+00:00|||PASS|||f9ee5b4fde71c413dedda113cf5a96ef|||GOOGL|||Google Accused In New Lawsuit Filed In Chicago Of Hiring Black Employees For Lower-Level Roles And Not Offering Promotions
