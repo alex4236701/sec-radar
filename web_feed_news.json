@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-29T06:30:55+08:00",
+ "updated_at": "2026-12-29T07:31:57+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-013b5bca3e141014",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AMZN",
+   "time": "2026-12-29 06:17",
+   "ts": "2026-12-29T07:31:57+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "風險生意：Amazon 傳聞中與 Nvidia 的 $80B 晶片貸款交易即將啟動",
+   "title_en": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+   "summary": "• **【核心要點】**：市場傳出 Amazon 與 Nvidia 有一筆 $80B 的晶片貸款交易即將啟動，標題點出有風險，目前仍屬傳聞。\n• **【財務影響】**：金額龐大；若屬實且由 Amazon 取得融資用晶片，可能增加負債或付款義務。標題未提及利率、期限等條款。",
+   "source_name": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaWtOaEtUdWRDaTRfNk1tNk4tcG9nM2xqZUtMcmJJdThmMldGeW95X1hsRzhydmFRcGJTdXl2Wm5ZSG1kbkZXa2Fpb1Fxc0dEcFhyNmtveVdWWk9jNUJ3VUZVLTMwRU9EZTFGcW8zUU9qXzliMWN4NWU0OWh3Zl9uQTFLaE9PQWJ6VURkUWVrNWk4YkphX3BoNllvbFhFWDUzSmdfSWZSU3dTRjR0YmFMaUJsVldNVjdEbV8xR2pLTGw2RTNCWDNVVTFvMFE?oc=5"
+  },
   {
    "id": "news-d589ac43701adcc2",
    "kind": "news",

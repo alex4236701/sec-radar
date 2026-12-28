@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-14T23:33:29+00:00|||PASS|||bfd855b4f56d755b0a11ca3ad073161f|||FTNT|||Fortinet Sees $25 Billion Industrial Security Opportunity as Critical Infrastructure Threats Grow
-2026-12-14T23:34:11+00:00|||PASS|||f89025515a4eeb900b135a98d0ac3f58|||TE|||T1 Energy Seeks Tariff Relief to Supercharge US Solar Manufacturing
 2026-12-15T00:31:29+00:00|||PASS|||030f642defe67ec73e13a9f94af95b59|||COHR|||BofA flips Marvell and Coherent to Buy as AI optics get picked over GPUs
 2026-12-15T00:31:58+00:00|||PASS|||bc73d2ae7369bd09647e348a6749d2c0|||MRVL|||BofA flips Marvell and Coherent to Buy as AI optics get picked over GPUs
 2026-12-15T00:32:00+00:00|||PASS|||063a75887ffbf65d009ec69486294f5d|||MRVL|||Marvell Q3 earnings guidance
@@ -1114,3 +1112,5 @@
 2026-12-28T22:30:55+00:00|||SENT|||156fd731cd832f123462a1d7ed41af31|||WULF|||Terawulf completes $5.25 billion senior secured notes offering for data center project|||Terawulf 完成用於資料中心專案的 $5.25 billion 優先擔保票據發行
 2026-12-28T22:32:32+00:00|||PASS|||29507a97517acb6d669a950e8d01094d|||NVDA|||Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount
 2026-12-28T22:47:52+00:00|||PASS|||f9ee5b4fde71c413dedda113cf5a96ef|||GOOGL|||Google Accused In New Lawsuit Filed In Chicago Of Hiring Black Employees For Lower-Level Roles And Not Offering Promotions
+2026-12-28T23:31:57+00:00|||SENT|||5bf6a95252c19b636c69197980aa6b76|||AMZN|||Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open|||風險生意：Amazon 傳聞中與 Nvidia 的 $80B 晶片貸款交易即將啟動
+2026-12-28T23:35:02+00:00|||PASS|||75a7748cc4508d5e0e0265030f0c026f|||COST|||COST Stock Investors — And Costco Shoppers — Get a Surprise From Tariff Refunds
