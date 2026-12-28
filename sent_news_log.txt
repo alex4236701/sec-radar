@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-14T12:30:50+00:00|||PASS|||4b6906e09117f2faf4be2c3cf7b0b879|||MU|||3 Crucial Things to Watch Ahead of Micron Earnings
-2026-12-14T12:31:20+00:00|||PASS|||9ee2a64e219733073304b9b71fc42ed7|||AVGO|||Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate
-2026-12-14T12:31:51+00:00|||PASS|||5f654d7b00e5a7da18d5a7c79e7cb10d|||MSFT|||Microsoft restores Azure Storage after multi-region outage
-2026-12-14T12:31:55+00:00|||PASS|||c5a14d6aa0d53be701102432851cec8a|||META|||Instagram, WhatsApp, Facebook back online after major outage
-2026-12-14T12:31:58+00:00|||PASS|||2b611dec5281e3903d89dc926c8f0a44|||META|||WhatsApp, Instagram, Facebook are down for users in Meta outage
-2026-12-14T12:32:11+00:00|||PASS|||5759f1b8ff27a2379a7c1c5905fdc247|||NVDA|||Nvidia Is Cheap by Its Own Historical Standards, but Is It Enough to Buy the Dip?
-2026-12-14T12:32:14+00:00|||PASS|||29a83cde97f29c1e5388a393c37419b2|||MRVL|||Marvell stock rating upgraded to Buy by BofA on AI infrastructure growth
-2026-12-14T12:32:30+00:00|||PASS|||c4e94d92c52d20afc6c0e55b1f9d58f8|||ASML|||China Removes ASML’s German Supplier From Export Control List
-2026-12-14T12:33:09+00:00|||PASS|||f3ae2d34dd7aa333714c52c601fd72f3|||ORCL|||Morning Call Sheet: Oracle earnings, AI credit risks and Fed outlook
-2026-12-14T12:34:01+00:00|||PASS|||4ff85be6fa442e5e98531c4d63f20f12|||SOLS|||Solstice Gold Announces Closing of $1.25M Upsized Private Placement
 2026-12-14T13:31:08+00:00|||PASS|||56dbffbc26bfbe7c75b23374c817cabf|||MU|||Micron likely to beat estimates amid strong contract pricing, Wedbush says (MU)
 2026-12-14T13:32:16+00:00|||PASS|||0da896d84543f292f646efc2ddb53c83|||MSFT|||UK nuclear fusion agency pulls plug on Microsoft services after cyberattack
 2026-12-14T13:32:44+00:00|||PASS|||43bb1b56fcffda0dc3701c83df69c72f|||META|||Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors
@@ -1167,3 +1157,10 @@
 2026-12-28T10:32:03+00:00|||PASS|||fb81b3b873660e8b81cb08b182491429|||META|||This Week in Chancery Court: Evidence in Meta Restructuring Case
 2026-12-28T10:32:13+00:00|||PASS|||5e6a501b8fe9096882a08a0800e98804|||INTC|||[News] CES 2027 Preview: NVIDIA May Outline Server Rental Plans, AMD, Intel CPU Updates, Samsung Humanoid Debut
 2026-12-28T11:33:57+00:00|||SENT|||6e73a758933494caacb612ce64852124|||SPCX|||'We Are Short SpaceX': Legendary Short Seller Jim Chanos Says Elon Musk's $1.75 Trillion Rocket Giant Is|||「我們正在放空 SpaceX」：傳奇放空者 Jim Chanos 稱 Elon Musk 的 $1.75 Trillion 火箭巨頭是……
+2026-12-28T12:32:16+00:00|||SENT|||88b889a2cd12d6a8c12c0d54065622ec|||RDW|||Redwire wins contract to supply computer for ESA servicing mission By Investing.com|||Redwire 贏得合約，為 ESA 服務任務供應電腦
+2026-12-28T12:32:21+00:00|||PASS|||d338195da16d7820976d9ef717f6ff06|||AMZN|||Amazon Looks Like a Deal—Even With $220 Billion in AI Spending
+2026-12-28T12:32:23+00:00|||PASS|||ece1a169b6dda96e45d3e1c9435a25f8|||AMZN|||Amazon turns farmland into $11 billion AI training complex with nearly 500,000 chips
+2026-12-28T12:32:28+00:00|||PASS|||bdfc08f260323469a12c73f6e62ba47f|||TSLA|||Tesla deliveries preview: Europe strength puts the annual record in sight (TSLA)
+2026-12-28T12:32:43+00:00|||PASS|||4b75f6d97936b20ec5c4f60846135602|||SNDK|||Is Sandisk Too Late to Buy After Its 195% Run in 2026?
+2026-12-28T12:34:22+00:00|||PASS|||69d12bba6e485b25b2ee5a2094d0cb9b|||SPCX|||Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On Tuesday With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot
+2026-12-28T12:35:11+00:00|||PASS|||62d87fc80d870b2f2d59abed39e56e78|||MOH|||Molina Healthcare of Michigan Invests $1.8 Million with Local Organizations to Address Healthcare Work Shortages, Hunger, Homelessness, Social Isolation and Other Factors Impacting Health Disparities
