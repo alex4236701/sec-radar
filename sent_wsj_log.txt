@@ -1,5 +1,3 @@
-2026-12-21T05:45:33+00:00|||PASS|||f9e8aa7f6a0cedb3cba1ee8020a1292d|||3||||||Asian Equities Rise Amid Improved AI Sentiment|||AI 投資情緒改善，亞洲股市週一上漲
-2026-12-21T05:45:33+00:00|||PASS|||cded2c14adc4cad766ca7894c58146c7|||3||||||European Indexes Fall Across Board After U.S. Stock Selloff|||美股下挫後，歐洲主要股指全面收低
 2026-12-21T07:45:32+00:00|||PASS|||16b5b3ec90066cbbf60c4ba4e59a4b10|||1-2||||||Comex Gold Futures Consolidating, Chart Shows|||
 2026-12-21T07:45:32+00:00|||PASS|||ae1d7bbc019c6856836b96709e2a8ec4|||3||||||U.S. 10-Year Treasury Yield Seen Settling Between 4.50% and 5.00%|||瑞銀預期美國10年期公債殖利率將落在4.5%至5%區間
 2026-12-21T07:45:32+00:00|||PASS|||e538182fe6e4907a0ac0a9354b2da4a0|||3||||||Novartis Autoimmune Disease Drug Misses Key Goal in Late-Stage Trial|||諾華自體免疫新藥ianalumab後期試驗未達主要目標
@@ -550,3 +548,5 @@
 2026-12-28T03:17:18+00:00|||JUNK|||343b19354bd10e76e55625249e325783|||||||||Gold Falls Amid Expectations for More Rate Hikes|||
 2026-12-28T03:17:18+00:00|||PASS|||eff69e15c266644d0c16e824c4f2d068|||1-2||||||China Has Edge Over U.S. as It Races to Bring Robots to Battlefield|||
 2026-12-28T04:45:42+00:00|||PASS|||21f466dc50a03b17017bef66e916c2af|||1-2||||||From Austin Progressive to Texas Governor: Gina Hinojosa's Tightrope Act Begins|||
+2026-12-28T05:45:35+00:00|||JUNK|||c6f10c386a3705aec6ae3c22b23ee9c5|||||||||Asian Stocks Fall as U.S. Chip-Export Curbs Loom|||
+2026-12-28T05:45:35+00:00|||SENT|||4cf004a25aefbddc8fb203b66335374e|||5||||||Trump Warns Chinese Attack on Taiwan 'Inevitable' Due to Chip Bill|||川普將讓晶片出口管制法案生效，警告中國攻台「不可避免」
