@@ -1,10 +1,3 @@
-2026-12-21T15:45:38+00:00|||JUNK|||5dba9fe032b3e5c85931634e4a3464d8|||||||||Stock Market Today: Stocks Extend Winning Streak, But AI Jitters Persist|||
-2026-12-21T15:45:38+00:00|||JUNK|||f3775378da99e30349d9391179d9f4ef|||||||||Nasdaq Leads the Way as Stocks Extend Winning Streak|||
-2026-12-21T15:45:38+00:00|||PASS|||213b9bd87488c13ff176623bccdc299c|||1-2||||||The Top-Secret Demands of Kool-Aid Man and Other Corporate Mascots|||
-2026-12-21T15:45:38+00:00|||PASS|||5afb596c77bb8c6a058e1b1263d5730a|||3||||||Gold Futures Fall as Middle East Attacks Keep Inflation Risks High|||中東航運遭攻擊、通膨風險居高，黃金期貨走跌
-2026-12-21T15:45:38+00:00|||PASS|||65351a5eba9a098d513adb59772b21a5|||1-2||||||Eurozone Consumer Mood Brightens Slightly|||
-2026-12-21T15:45:38+00:00|||PASS|||db9a3d02964fa3e778ce2a34056c7ce5|||3||||||10-Year Treasury Yield Could Retest September Peak in Near Term, BMO Says|||BMO：10年期美債殖利率短期內可能重回9月高點
-2026-12-21T15:45:38+00:00|||NEWSDUP|||ec49f892e9ff64751572901ebdbfe926|||4|||NVDA|||EU Officials Set to Review Nvidia's $13 Billion Hugging Face Deal|||歐盟將審查輝達130億美元收購Hugging Face案
 2026-12-21T16:45:37+00:00|||PASS|||303a92e66ea3e84d9ce7a52f60d92a66|||1-2||||||My Son Is Applying to College. Time to Abandon My Dignity.|||
 2026-12-21T16:45:37+00:00|||PASS|||56b8d1b6f94b471541c2484bcd8a7911|||3||||||Euro Could Struggle Against Dollar Due to Strong U.S. Economy|||美國經濟強勁，歐元兌美元恐面臨壓力
 2026-12-21T16:45:37+00:00|||SENT|||973c552272a2e274396213064b45cd72|||4||||||Imperial Brands Turns Down Altria, Japan Tobacco's Sweetened $37 Billion Bid|||帝國品牌拒絕奧馳亞與日本菸草加碼後約370億美元的收購報價
@@ -531,3 +524,8 @@
 2026-12-28T14:45:35+00:00|||JUNK|||2eb3800ee2a289eb7b74398193349c22|||||||||U.S. Treasury Yields Higher as Investors Seek Safer Assets|||
 2026-12-28T14:45:35+00:00|||JUNK|||47796f90e5150f7d91850b36d5e66431|||||||||U.S. Natural Gas Futures Fall on Warmer Weather Forecasts|||
 2026-12-28T14:45:35+00:00|||PASS|||ae437742f98fa4dc050e5d9a5f64ae43|||1-2||||||Oil Futures Edge Up as U.S. Strike on Cuba Adds Some Risk|||
+2026-12-28T15:45:36+00:00|||JUNK|||2eee7feb40e23c9f73be5cb15ada1425|||||||||Stock Market Today: Cuba Strike, Chip Bill Send Nasdaq Lower|||
+2026-12-28T15:45:36+00:00|||JUNK|||80d41b6d2497e4eb7d2c2a0da3fcfca4|||||||||Gold, Silver Prices Fall in Post-Holiday Trading|||
+2026-12-28T15:45:36+00:00|||PASS|||6c5c66d70103a4e5412abc0aeb2da680|||1-2||||||Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba|||
+2026-12-28T15:45:36+00:00|||PASS|||6b764227a5b27329b755e4a3318f13e0|||1-2||||||What We Know About the U.S. Strike on Cuba|||
+2026-12-28T15:45:36+00:00|||SENT|||5a886b7e567b465d4491820b6e5fe11d|||4||||||Iran Rejects U.S. Move for Direct Negotiations Over War|||伊朗拒絕美方提出的戰爭直接談判
