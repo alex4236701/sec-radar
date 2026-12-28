@@ -1,5 +1,3 @@
-2026-12-21T20:45:38+00:00|||JUNK|||aac390a0b026e3a9435b286e9feec18e|||||||||Crude Futures Settle Higher in Choppy Trade|||
-2026-12-21T20:45:38+00:00|||SENT|||d2e480cb5ee74b65891dd18f42c21abc|||4|||ABBV|||Genmab, AbbVie Say Experimental Therapy Cuts Risk of Death in Lymphoma Patients|||Genmab與艾伯維：實驗性療法可降低淋巴瘤患者死亡風險
 2026-12-21T21:46:00+00:00|||JUNK|||d77d6c27934ba65dd63448a807257fa4|||||||||The Best Deals Online Right Now|||
 2026-12-21T21:46:00+00:00|||JUNK|||3f163d3ca6716462efbe834f848ec7d1|||||||||Stocks Climb but Tech Is Mixed|||
 2026-12-21T21:46:00+00:00|||JUNK|||7809e1da7e61b8f21631f40712900176|||||||||Stocks Climb but Tech Is Mixed | Markets P.M. for Dec. 21|||
@@ -524,3 +522,7 @@
 2026-12-28T19:45:34+00:00|||PASS|||1ca63dc5e0a13f4ba68cc7ab432cfaf4|||3||||||Airlines Cancel, Reroute Flights Following Strike on Cuba|||美軍打擊古巴後，FAA禁止美國航機進入古巴領空，航空公司取消或改道航班
 2026-12-28T19:45:34+00:00|||PASS|||8cb0e9fd3db418d24f6e76128f4bf7ea|||1-2||||||Dollar Strengthens After U.S. Attack on Cuba|||
 2026-12-28T19:45:34+00:00|||PASS|||eeaa012dc8878d47447d38b00b782dcf|||1-2||||||AI's Impact on Jobs Is Becoming Clearer|||
+2026-12-28T20:45:53+00:00|||JUNK|||a436cd2d8ae17cd23eab2f6f7a41ea02|||||||||Opinion | Third-Country Deportations Are Lawful and Necessary|||
+2026-12-28T20:45:53+00:00|||PASS|||33f673ee168b2da5bfe80284791a2619|||1-2||||||Nasdaq Sent Lower By Cuba Strike, Chip Bill|||
+2026-12-28T20:45:53+00:00|||PASS|||307d412ec22bacb5b0765e6eb069310e|||1-2||||||U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand|||
+2026-12-28T20:45:53+00:00|||PASS|||e42812248b0fb7f923967108e62bbc0e|||1-2||||||Oil Settles Lower With Little Impact From U.S. Strikes on Cuba|||
