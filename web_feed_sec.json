@@ -2,6 +2,81 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1642896/000195004726012678/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "IOT",
+   "tier": "digest",
+   "time": "2026-12-28 06:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：ADAM ELTOUKHY（高階主管），21,484 股（佔總股數 0.006%），約 $926,820，依 03/27/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-29T06:06:14+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642896/000195004726012678/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1713683/000196858226001304/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "ZS",
+   "tier": "digest",
+   "time": "2026-12-28 06:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Kevin Rubin（高階主管），2,085 股（佔總股數 0.001%），約 $603,441，依 03/24/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-29T06:06:12+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000196858226001304/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1561550/000195004726012677/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "DDOG",
+   "tier": "digest",
+   "time": "2026-12-28 06:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：ALEXIS T LEQUOC（董事、高階主管），49,961 股（佔總股數 0.015%），約 $9.83M，依 06/15/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-29T06:06:11+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1561550/000195004726012677/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-0001950047-26-012675",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "• **【申報人】**：JOSEPH CUMELLO（高階主管）\n• **【預計賣出】**：12,361 股（佔總股數 0.009%），約 $3.30M，預計日期 12/28/2026，依 10/13/2025 採用的 10b5-1 售股計畫\n• **【解讀】**：Form 144 是內部人「預告」要賣股，實際成交會在之後的 Form 4 揭露；常見原因包含既定的 10b5-1 售股計畫或股票獎酬變現。",
+   "tag": "144 (擬出售證券通知)",
+   "ticker": "CIEN",
+   "tier": "alert",
+   "time": "2026-12-28 06:05",
+   "title_en": "",
+   "title_zh": "【內部人預告賣股 Form 144】",
+   "ts": "2026-12-29T06:05:57+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/936395/000195004726012675/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-0001628280-26-081321",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：TeraWulf子公司發行52.5億美元、利率10.25%、2031年到期的擔保債，折價97.5發行，用於興建肯塔基州資料中心。\n\n• **【財務影響】**：按面額估年息約5.38億美元，扣費前募得約51.19億；本金半年攤還，還債壓力重，靠20年租約支撐。",
+   "tag": "8-K (核心項目: 1.01,2.03,9.01)",
+   "ticker": "WULF",
+   "tier": "alert",
+   "time": "2026-12-28 06:05",
+   "title_en": "",
+   "title_zh": "【8-K 重大申報】",
+   "ts": "2026-12-29T06:05:52+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1326801/000192109426001371/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -6242,5 +6317,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-29T05:05:37+08:00"
+ "updated_at": "2026-12-29T06:06:14+08:00"
 }

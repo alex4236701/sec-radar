@@ -22,5 +22,29 @@
   "text": "Form 144 內部人預告賣股：Olivan Javier（高階主管），1,466 股（佔總股數 0.000%），約 $1.06M，依 11/17/2025 採用的 10b5-1 售股計畫",
   "ticker": "META",
   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001371/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-28",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ALEXIS T LEQUOC（董事、高階主管），49,961 股（佔總股數 0.015%），約 $9.83M，依 06/15/2026 採用的 10b5-1 售股計畫",
+  "ticker": "DDOG",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561550/000195004726012677/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-28",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Kevin Rubin（高階主管），2,085 股（佔總股數 0.001%），約 $603,441，依 03/24/2026 採用的 10b5-1 售股計畫",
+  "ticker": "ZS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713683/000196858226001304/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-28",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ADAM ELTOUKHY（高階主管），21,484 股（佔總股數 0.006%），約 $926,820，依 03/27/2026 採用的 10b5-1 售股計畫",
+  "ticker": "IOT",
+  "url": "https://www.sec.gov/Archives/edgar/data/1642896/000195004726012678/xsl144X01/primary_doc.xml"
  }
 ]
