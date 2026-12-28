@@ -1,9 +1,3 @@
-2026-12-21T18:45:34+00:00|||JUNK|||fce3c67b8b190c93ba07f9957f0dc102|||||||||European Stock Indexes Higher as Industrials, Banks Gain|||
-2026-12-21T18:45:34+00:00|||JUNK|||d182d403d4c533799ffa16715c6fa0fd|||||||||Opinion | The Iran War Will Raise Your Grocery Bill|||
-2026-12-21T18:45:34+00:00|||JUNK|||4aeac55c104b0843373e11fdc4747237|||||||||Best Car Insurance Companies of 2026|||
-2026-12-21T18:45:34+00:00|||PASS|||565913b05dfd742dd56fbb3bf9bea4aa|||3||||||AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach|||FCC 調查資料外洩後，AT&T 同意投入 7,500 萬美元強化資安
-2026-12-21T18:45:34+00:00|||PASS|||e4f22671b6c61c5817e449398061a6da|||1-2||||||They Bought a 'Lemon' for $1.2 Million. Then Came the $2 Million Overhaul.|||
-2026-12-21T18:45:34+00:00|||PASS|||76a987a2cc8295574e169ec033b23770|||3||||||Democrats Prepare Early Push to Restore Obamacare Subsidies|||民主黨提前啟動行動，要恢復《平價醫療法案》補助
 2026-12-21T19:25:32+00:00|||JUNK|||35f15a205040faba085bc96c638c7885|||||||||Opinion | Notable & Quotable: Chevalier|||
 2026-12-21T19:25:32+00:00|||JUNK|||c4345b32ab6cf35ddcdaf32ec591b64d|||||||||Opinion | Don't Let the Saudis Subvert the Abraham Accords|||
 2026-12-21T19:25:32+00:00|||PASS|||68d60a580a6e1a748ab82f68753d245c|||1-2||||||U.K. Man Philip Young Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her|||
@@ -533,3 +527,5 @@
 2026-12-28T17:45:34+00:00|||PASS|||858204214085e1986e2ab0aac2e4f8b9|||1-2||||||Cuba Strike, Chip Bill Send Nasdaq Lower|||
 2026-12-28T17:45:34+00:00|||PASS|||72a3b506edd2b1bcf2edc8ca265139e2|||1-2||||||In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven|||
 2026-12-28T17:45:34+00:00|||DUP|||623d9d78e775dac2bed92e86fa399d4e|||3|||COIN|||Coinbase Loses Estimated $86 Million in Christmas Day Hack|||Coinbase 耶誕節遭駭，估計損失 8,600 萬美元
+2026-12-28T18:45:36+00:00|||PASS|||9c2815155c35230e1b644e8cf50e4367|||1-2||||||Stronger Dollar Pressures Commodities and Crypto|||
+2026-12-28T18:45:36+00:00|||PASS|||5f466e8b512f65c28db62cba23a329e4|||1-2||||||Trump's Rationale That Cuba Posed Drone Threat to U.S. Draws Scrutiny|||
