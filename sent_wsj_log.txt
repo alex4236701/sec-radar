@@ -1,8 +1,3 @@
-2026-12-21T09:38:47+00:00|||JUNK|||85336ba6bc856dcd844bf00abb0704b9|||||||||Gold Falls Ahead of U.S. Inflation Data|||
-2026-12-21T09:38:47+00:00|||JUNK|||e99e1dc4bdbcdc7dd9a3d4caf6b09760|||||||||Stock Futures Edge Higher Ahead of Holiday-Shortened Week|||
-2026-12-21T09:38:47+00:00|||PASS|||94a3fcc09994274f9f0b0ef508ae1eec|||1-2||||||European Indexes Start Shortened Holiday Week Mostly Higher|||
-2026-12-21T09:38:47+00:00|||PASS|||09e33ce2218577d2ddb25914be81d552|||1-2||||||U.A.E.-Based Sarwa to Offer U.K. Stocks In Expanded Investment Range, CEO Says|||
-2026-12-21T09:38:47+00:00|||PASS|||c40fd8e00803109828688dc991d7167e|||3||||||IHH Healthcare Drops Pursuit of TPG's Malaysian Hospital Assets|||IHH 醫療放棄收購 TPG 的馬來西亞醫院資產
 2026-12-21T10:45:35+00:00|||JUNK|||77ff1fd5cfa9a87d2998f2b380ce4ec7|||||||||Stock Market Today: Tech Stocks Look Poised to Extend Rally|||
 2026-12-21T10:45:35+00:00|||JUNK|||22af18297562c1c9101e34d35b686168|||||||||See How AI Is Making Chess Faster, Wilder and More Popular Than Ever|||
 2026-12-21T10:45:35+00:00|||PASS|||25f9c5b0974d3820649381740cb52b19|||1-2||||||'Dune' Crosses a 'Political Red Line' in China With Nod to Dalai Lama|||
@@ -542,3 +537,8 @@
 2026-12-28T07:45:31+00:00|||SENT|||d1764bd8fa2a4378105c6e5c4c6f1521|||4|||NVDA|||Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips|||新加坡起訴Megaspeed，涉非法轉移搭載輝達AI晶片的伺服器
 2026-12-28T08:45:53+00:00|||JUNK|||2321b077c8ee22d0a6a681cc667a325e|||||||||Oil Edges Higher on U.S.-Iran Talks Report|||
 2026-12-28T08:45:53+00:00|||SENT|||13639de4da4072293d3420f73c71d48b|||5||||||Financial Markets Mixed After Trump Says U.S. Launches Strike Against Cuba|||川普稱美國對古巴發動打擊，金融市場漲跌互見
+2026-12-28T09:45:36+00:00|||JUNK|||97d5dd7cf16bff665d27e490b8332b5e|||||||||Oil Rises After Trump Says U.S. Struck Cuba|||
+2026-12-28T09:45:36+00:00|||JUNK|||1c57f1a5909867eefb549ba31aaffb46|||||||||Stock Futures Fall After Trump Says U.S. Struck Cuba|||
+2026-12-28T09:45:36+00:00|||JUNK|||1220f42fb2fd157746d31ef414d2a28a|||||||||U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba|||
+2026-12-28T09:45:36+00:00|||DUP|||8026778bbee22e63de8185b4eb3204f4|||3||||||U.S. Cruise Stocks Fall in Early Extended Hours After Cuba Strike|||美國打擊古巴後，美國郵輪股盤前盤後延長交易下跌
+2026-12-28T09:45:36+00:00|||PASS|||d9aa4a3e38424fe60db55b6881a29bb6|||1-2||||||Hotel Stocks Mostly Up After Cuba Strikes|||
