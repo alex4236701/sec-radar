@@ -1,12 +1,3 @@
-2026-12-21T12:45:50+00:00|||PASS|||8094ab4dac4251b7a3615d786e1c74b7|||1-2||||||The Secret Inner Lives of Corporate Mascots|||
-2026-12-21T12:45:50+00:00|||PASS|||d40e0d9683a1347349e2d623ac5c9b6c|||3||||||The Neighborhood Supermarket Is Missing Your Once-Frequent Trips|||社區超市流失昔日常客：克羅格、艾伯森等傳統連鎖降成本、換領導層並尋求降價
-2026-12-21T12:45:50+00:00|||PASS|||3348110a86fc41144ffeaa32d6edf570|||3||||||DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion|||杜邦以16.3億美元現金收購科爾伯格旗下醫療包裝商Nelipak
-2026-12-21T12:45:50+00:00|||PASS|||62d99231bd0088b725d82eede2919b41|||3||||||We Asked CFOs About the Big Risks Facing the Economy. Here's What They Said.|||財務長調查：經濟面臨哪些重大風險？網路攻擊讓執行長憂心
-2026-12-21T12:45:50+00:00|||PASS|||0e3f5611a506cd3387b1d601b39b0706|||1-2||||||OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'|||
-2026-12-21T12:45:50+00:00|||PASS|||2773527af7a75fcc9bc1831c2c76778b|||3||||||Capital One Nears Deal for Vehicle-Shopping Site Cars.com|||第一資本接近以9.93億美元收購汽車購物網站Cars.com
-2026-12-21T12:45:50+00:00|||PASS|||cb4c48fac1e9031eb1695316563dd529|||1-2|||NVDA|||The Morning Risk Report: Nvidia's China Boom Relied on Compliance Shortcuts, Lax Oversight|||
-2026-12-21T12:45:50+00:00|||SENT|||b7dc1c7c1d2b0de3d3674c9c37b1fb0f|||4|||NVDA|||Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China|||輝達透過與中國有關聯的企業，大舉拉抬東南亞銷售
-2026-12-21T12:45:50+00:00|||SENT|||b66797c2c477be6925dc806a6dd51dd1|||4||||||Daily Briefing: Wall Street's Appetite for Life Insurers in Question After Failed Deal|||併購案告吹後，華爾街對人壽保險業的胃口受質疑；信用市場未能印證科技股樂觀情緒
 2026-12-21T13:45:37+00:00|||PASS|||08352ea192b8d50ba9cdd88ca23bc717|||1-2||||||Washington Is Anything but Quiet Ahead of Christmas|||
 2026-12-21T13:45:37+00:00|||PASS|||c6b48db8a78bf9e897df157e1e85eef2|||3||||||U.S. Dollar Index Eases Back After String of Weekly Gains|||美元指數在連續數週上漲後回落
 2026-12-21T13:45:37+00:00|||PASS|||e4fe2680a5df8db7a361657ecfbcb677|||3||||||Businesses Race to Get Ahead of Encryption-Cracking AI|||企業競相防範能破解加密的AI
@@ -543,3 +534,5 @@
 2026-12-28T12:25:33+00:00|||PASS|||dfad7fdd7fe9634e311a6ac960529460|||1-2||||||Oil Rises After U.S. Strike on Cuba|||
 2026-12-28T12:25:33+00:00|||DUP|||0a3c2d728afd8928c7a65adf0f864c08|||4||||||What Trump Told WSJ About the Strikes on Cuba|||川普向華爾街日報談美國對古巴的打擊行動
 2026-12-28T12:25:33+00:00|||PASS|||80b789ea7f4d71f0269c38745a41526d|||1-2||||||Dollar Strengthens After U.S. Announces Attack on Cuba|||
+2026-12-28T12:45:32+00:00|||DUP|||d3f0ba2f48f284bb2ed564c6d26758c8|||4||||||With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan|||川普批評晶片法案，牽動中國與台灣敏感神經
+2026-12-28T12:45:32+00:00|||PASS|||cd965c6c77558472584495e59f027856|||3||||||Genmab, Long in Big Pharma's Shadow, Charts Its Own Path|||長年身處大藥廠陰影下，Genmab 走出自己的路
