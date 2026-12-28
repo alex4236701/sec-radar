@@ -1,8 +1,3 @@
-2026-12-21T11:45:43+00:00|||PASS|||dc06d3f251d7ea847a79e76394fd464c|||1-2||||||AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027|||
-2026-12-21T11:45:43+00:00|||PASS|||c34b6ea60da73230f003474a5b766761|||3||||||U.S. PCE Inflation Data Could Move Treasury Yields, Dollar|||美國 PCE 通膨數據公布在即，可能牽動公債殖利率與美元
-2026-12-21T11:45:43+00:00|||PASS|||2beee97b8dff36614175064a0b1dd9d2|||3||||||Goldman Says It Is Uncertain Whether Oil Market Is in Surplus|||高盛稱油市是否供過於求仍不確定
-2026-12-21T11:45:43+00:00|||PASS|||625bf7877a5e8815a2b8e8b8d6282967|||1-2||||||When Investors Try To Make Sense of the Unpredictable|||
-2026-12-21T11:45:43+00:00|||PASS|||f9c0cecbebcc21859952a51a3b2e7610|||3||||||The Mighty Dollar Will Dent Corporate Profits|||強勢美元將侵蝕企業獲利
 2026-12-21T12:45:50+00:00|||PASS|||8094ab4dac4251b7a3615d786e1c74b7|||1-2||||||The Secret Inner Lives of Corporate Mascots|||
 2026-12-21T12:45:50+00:00|||PASS|||d40e0d9683a1347349e2d623ac5c9b6c|||3||||||The Neighborhood Supermarket Is Missing Your Once-Frequent Trips|||社區超市流失昔日常客：克羅格、艾伯森等傳統連鎖降成本、換領導層並尋求降價
 2026-12-21T12:45:50+00:00|||PASS|||3348110a86fc41144ffeaa32d6edf570|||3||||||DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion|||杜邦以16.3億美元現金收購科爾伯格旗下醫療包裝商Nelipak
@@ -542,3 +537,6 @@
 2026-12-28T10:45:36+00:00|||PASS|||cd2aaa092dffce2fa6d9de705a48ed06|||1-2||||||Mexico's Drug Lords Can't Shake Their Cute Nicknames|||
 2026-12-28T10:45:36+00:00|||PASS|||421f63133b2fa5f1afc2adb2a1a93819|||1-2||||||Americans Are Commuting Longer for Far-Flung Houses They Can Afford|||
 2026-12-28T10:45:36+00:00|||SENT|||e1aa1570519b115ce6d06e7571b978ec|||4||||||Anglo American Extends Los Bronces Operations Halt Indefinitely|||英美資源無限期延長 Los Bronces 礦場停工
+2026-12-28T11:45:35+00:00|||PASS|||d3630136a605a917e944f2d46dee19a3|||1-2||||||Japanese Yen Hits Five-Month Low Versus Dollar|||
+2026-12-28T11:45:35+00:00|||DUP|||ff3404bc50015a1167d02531b2478141|||5||||||Trump's Military Attack on Cuba|||川普對古巴發動軍事攻擊，並警告中國攻台可能「不可避免」
+2026-12-28T11:45:35+00:00|||PASS|||00926b7e7c3e89df8460128fbb2266e1|||1-2||||||Profiting From Wild Swings in Asian Markets|||
