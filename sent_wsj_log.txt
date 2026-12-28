@@ -540,3 +540,6 @@
 2026-12-28T11:45:35+00:00|||PASS|||d3630136a605a917e944f2d46dee19a3|||1-2||||||Japanese Yen Hits Five-Month Low Versus Dollar|||
 2026-12-28T11:45:35+00:00|||DUP|||ff3404bc50015a1167d02531b2478141|||5||||||Trump's Military Attack on Cuba|||川普對古巴發動軍事攻擊，並警告中國攻台可能「不可避免」
 2026-12-28T11:45:35+00:00|||PASS|||00926b7e7c3e89df8460128fbb2266e1|||1-2||||||Profiting From Wild Swings in Asian Markets|||
+2026-12-28T12:25:33+00:00|||PASS|||dfad7fdd7fe9634e311a6ac960529460|||1-2||||||Oil Rises After U.S. Strike on Cuba|||
+2026-12-28T12:25:33+00:00|||DUP|||0a3c2d728afd8928c7a65adf0f864c08|||4||||||What Trump Told WSJ About the Strikes on Cuba|||川普向華爾街日報談美國對古巴的打擊行動
+2026-12-28T12:25:33+00:00|||PASS|||80b789ea7f4d71f0269c38745a41526d|||1-2||||||Dollar Strengthens After U.S. Announces Attack on Cuba|||
