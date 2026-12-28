@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-29T02:31:47+08:00",
+ "updated_at": "2026-12-29T06:30:55+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-d589ac43701adcc2",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "WULF",
+   "time": "2026-12-29 06:14",
+   "ts": "2026-12-29T06:30:55+08:00",
+   "direction": "利空",
+   "tag": "資本融資與稀釋警報",
+   "title_zh": "Terawulf 完成用於資料中心專案的 $5.25 billion 優先擔保票據發行",
+   "title_en": "Terawulf completes $5.25 billion senior secured notes offering for data center project",
+   "summary": "• **【核心要點】**：TeraWulf 宣布已完成 $5.25 billion 優先擔保票據發行，這筆募資是為了資料中心專案。\n• **【財務影響】**：屬舉債而非發行新股，負債大增、利息支出可能加重，但有助專案資金到位；標題未提及利率與到期日。",
+   "source_name": "Investing.com UK",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmJzYklSNmU4MGtXamVrTHc3QVRvUDBJeTU5WEdOaUllNXZQVWdTMXVhajRnRXNxSzVxcWFxUW04ckJDRDRua3pKQkR2TFVoMU96aEYtUGlLZWxDdGtIcVdNZjhnVlJva0R2TG1vMzJaUFBNMTdVMkFqTUtoZWUwa2dMYkJPTmpPTVdQLWRkQ1Z4STVmQkcwLTAwWmszX3VNWjQySGREeUNTQi1HcXJhZjg1b09WdEgtTHAzX0hDM0RUWWc3VElMVkdTaFNFNHZiLTFCb3Bld1REWXRXOXc?oc=5"
+  },
   {
    "id": "news-616da05d677e389b",
    "kind": "news",
