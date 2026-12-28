@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-13T23:58:31+00:00|||PASS|||c367751c949e58bdb828e10e1170a7c7|||MU|||Stock Futures Are Rising Ahead of Oracle, Micron Earnings
-2026-12-13T23:59:41+00:00|||SENT|||716ec50e4fa48bbf262d0cd92f3a9ca1|||ALAB|||Astera Labs Sees Steady Demand as Scorpio Hits $1 Billion Run Rate|||Astera Labs 看到需求穩定，Scorpio 達到 $1 billion 年化營收規模
-2026-12-14T00:00:08+00:00|||PASS|||98a4ddebd73bd2ab82502dfc1539cdf4|||ORCL|||Stock Futures Are Rising Ahead of Oracle, Micron Earnings
-2026-12-14T00:31:40+00:00|||PASS|||b6d7461a28a99c73657b3dde5bfda6d4|||MSFT|||Microsoft flags outage in Azure services By Investing.com
-2026-12-14T00:31:42+00:00|||PASS|||eeb12c39fbee245f6460f54e6643fd10|||MSFT|||Microsoft flags outage in Azure services
 2026-12-14T01:31:46+00:00|||PASS|||9b4adc58fe1753a054df9986986e7674|||MSFT|||India’s IndiGo Cancels Flights Amid Microsoft Services Outage
 2026-12-14T01:31:50+00:00|||PASS|||ebdd50e7d6f9309e58c4f8a5c30bcec1|||META|||An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose
 2026-12-14T01:31:54+00:00|||PASS|||684899cf1c11138a4eef98bbb6bb86a3|||NVDA|||An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose
@@ -1210,3 +1205,5 @@
 2026-12-27T21:34:25+00:00|||PASS|||e1ae4dc6730e274c42d9def4565475b7|||CRCL|||Day 1 at the Circle K Classic: Calgary Buffaloes put defence first in bid for another title
 2026-12-27T21:34:29+00:00|||PASS|||b6201e2963c961190e0216c638c3697a|||COIN|||Coinbase says hackers exploited bug to steal corporate cash By Reuters
 2026-12-27T23:31:15+00:00|||PASS|||04b45a2b5af3616919173b2695a58fb5|||GOOGL|||I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?
+2026-12-28T00:32:00+00:00|||PASS|||e9827d03adc9591b2229c8a5ffea461e|||TSLA|||Tesla FSD approval status in Japan
+2026-12-28T00:34:45+00:00|||PASS|||c0009035b72b757c71237fffc7a8f589|||SPCX|||The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027
