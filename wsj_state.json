@@ -1,30 +1,4 @@
 {
  "heartbeat": "2026-12-28",
- "pending": [
-  {
-   "fp": "d1764bd8fa2a4378105c6e5c4c6f1521",
-   "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-   "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=pls_whats_news_us_business_f",
-   "time": "2026-12-28T06:07:00+00:00",
-   "summary": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "NVDA"
-   ],
-   "ai": {
-    "id": 1,
-    "score": 4,
-    "dup": false,
-    "category": "產業",
-    "direction": "利空",
-    "zh": "新加坡起訴Megaspeed，涉非法轉移搭載輝達AI晶片的伺服器",
-    "why": "涉案伺服器近1.62億美元，輝達晶片流向與出口管制審查壓力可能升高",
-    "impact": "承壓：NVDA、AI伺服器供應鏈",
-    "tickers": [
-     "NVDA"
-    ]
-   }
-  }
- ]
+ "pending": []
 }
