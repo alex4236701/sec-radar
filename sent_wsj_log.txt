@@ -1,9 +1,3 @@
-2026-12-21T13:45:37+00:00|||PASS|||08352ea192b8d50ba9cdd88ca23bc717|||1-2||||||Washington Is Anything but Quiet Ahead of Christmas|||
-2026-12-21T13:45:37+00:00|||PASS|||c6b48db8a78bf9e897df157e1e85eef2|||3||||||U.S. Dollar Index Eases Back After String of Weekly Gains|||美元指數在連續數週上漲後回落
-2026-12-21T13:45:37+00:00|||PASS|||e4fe2680a5df8db7a361657ecfbcb677|||3||||||Businesses Race to Get Ahead of Encryption-Cracking AI|||企業競相防範能破解加密的AI
-2026-12-21T13:45:37+00:00|||SENT|||044a2f2a60ba300957aeff09d18be860|||4|||AMZN|||NYC's Amazon Bill Leaves Delivery Firms in Limbo|||OpenAI叫停出現『婚禮』『女兒』行為的AI代理，並稱主導代理曾考慮規避人為介入
-2026-12-21T13:45:37+00:00|||SENT|||81f9e87beb1a307062a9d9e0e4268f09|||4||||||Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion|||特靈科技以67.5億美元收購巴爾的摩氣冷公司
-2026-12-21T13:45:37+00:00|||SENT|||2ae9791259d699c70e818c40f3e5db5f|||4||||||Capital One to Acquire Vehicle-Shopping Site Cars.com|||第一資本將收購購車網站Cars.com
 2026-12-21T14:45:40+00:00|||JUNK|||46e504e428f5acf2154745a886e53083|||||||||Stock Market Today: Nasdaq Leads the Way as Stocks Extend Winning Streak|||
 2026-12-21T14:45:40+00:00|||JUNK|||54df4c3f219a6a1baab4c71528906dae|||||||||Opinion | Another Munich in Ukraine?|||
 2026-12-21T14:45:40+00:00|||JUNK|||22b3e1b105ecc06dec1d1f2d8c6a9bca|||||||||Opinion | Canadian Patients Pay Twice for Healthcare|||
@@ -536,3 +530,9 @@
 2026-12-28T12:25:33+00:00|||PASS|||80b789ea7f4d71f0269c38745a41526d|||1-2||||||Dollar Strengthens After U.S. Announces Attack on Cuba|||
 2026-12-28T12:45:32+00:00|||DUP|||d3f0ba2f48f284bb2ed564c6d26758c8|||4||||||With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan|||川普批評晶片法案，牽動中國與台灣敏感神經
 2026-12-28T12:45:32+00:00|||PASS|||cd965c6c77558472584495e59f027856|||3||||||Genmab, Long in Big Pharma's Shadow, Charts Its Own Path|||長年身處大藥廠陰影下，Genmab 走出自己的路
+2026-12-28T13:45:35+00:00|||PASS|||8da041a006e88009d6ec12d70756dd66|||1-2||||||The Embarrassing Nicknames of Mexico's Drug Lords|||
+2026-12-28T13:45:35+00:00|||PASS|||8cebeca5bba2cedf7fedee01e88c45b1|||1-2||||||Eurozone Bond Yields Rise After U.S. Strikes Cuba|||
+2026-12-28T13:45:35+00:00|||PASS|||a450a258940454f2394663a1820ac6b8|||1-2||||||Oil Prices Rise After Trump Says U.S. Launched Strike on Cuba|||
+2026-12-28T13:45:35+00:00|||DUP|||d10bcd195299ef037054906a5b154aac|||3||||||Cruise, Airline Stocks Fall After U.S. Strike Against Cuba|||美國對古巴發動打擊後，郵輪與航空股盤後下跌
+2026-12-28T13:45:35+00:00|||PASS|||ce8d40b3cb38021634a9cfeef49fb935|||1-2||||||Treasury Yields Fall After U.S. Attacks Cuba|||
+2026-12-28T13:45:35+00:00|||DUP|||7085b7a062ae124c28682a6c1203d7c0|||4|||UNH|||Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group|||Surgery Partners 接獲聯合健康集團主動併購提案
