@@ -1,13 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-14T08:30:53+00:00|||PASS|||1703b94f3101e76cd06a022d6805843c|||AMKR|||AI chip giants pick the testers, but it's TSMC and Amkor that pay, says US test equipment maker Teradyne
-2026-12-14T08:31:40+00:00|||PASS|||94a4a3553834d7d1cb6dae68ed12476f|||GLW|||Corning CEO: Data centers can win over communities by being good neighbors
-2026-12-14T08:32:01+00:00|||PASS|||18f8bc81ad320a0bff4543ae1abc23d9|||META|||WhatsApp, Instagram and Facebook recovering after outage that also hit Malaysia, Meta yet to explain
-2026-12-14T08:32:02+00:00|||PASS|||62a798c8d85c8b33fdb3d13ca4be6236|||META|||Meta’s Instagram, Facebook and WhatsApp hit by widespread outage
-2026-12-14T08:32:10+00:00|||PASS|||43f43eb3a23036802f97bca8df370b06|||NVDA|||Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
-2026-12-14T08:32:28+00:00|||PASS|||1f245e66f9415d79e1a816879e3fd829|||ASML|||China lifts export sanctions on Sindlhauser, the German coatings supplier to ASML
-2026-12-14T08:33:09+00:00|||PASS|||aff08c7009856f02940944a664a10fd8|||CRWV|||CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?
-2026-12-14T08:33:13+00:00|||PASS|||15cf7a27f263a7162115c44d62c5923e|||PLTR|||‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’
-2026-12-14T08:34:52+00:00|||PASS|||06ee1b6e0a854c59c772a6c5cb6f9b08|||V|||EU to slap visa ban on Russian athletes
 2026-12-14T09:31:43+00:00|||PASS|||d6fe0e65b2f104237ccc19372f5d0ac3|||MSFT|||IndiGo cancels 287 flights as Microsoft outage strands thousands
 2026-12-14T09:31:54+00:00|||PASS|||fa904c410bac036b1d32dc48b782e849|||META|||Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users
 2026-12-14T09:31:56+00:00|||PASS|||8c81a071467f949a54dd10a4feb5674e|||META|||Meta outage disrupts Instagram, Facebook and WhatsApp worldwide
@@ -1187,3 +1178,4 @@
 2026-12-28T06:32:03+00:00|||PASS|||856eec7d41e5a93a842a09264a0066b5|||NVDA|||Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.
 2026-12-28T06:35:05+00:00|||PASS|||c36773c294490a95c58eec2cdb01649a|||COIN|||Coinbase’s ‘small’ $80 million Christmas hack tops an entire quarter’s profits
 2026-12-28T07:31:51+00:00|||PASS|||27e548ddf73bd68db15cb896c15863bc|||AMZN|||Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.
+2026-12-28T08:32:26+00:00|||PASS|||27cc07ec478032d9e2d734f2727fab5a|||AMZN|||Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT)
