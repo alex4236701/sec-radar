@@ -1,11 +1,3 @@
-2026-12-21T10:45:35+00:00|||JUNK|||77ff1fd5cfa9a87d2998f2b380ce4ec7|||||||||Stock Market Today: Tech Stocks Look Poised to Extend Rally|||
-2026-12-21T10:45:35+00:00|||JUNK|||22af18297562c1c9101e34d35b686168|||||||||See How AI Is Making Chess Faster, Wilder and More Popular Than Ever|||
-2026-12-21T10:45:35+00:00|||PASS|||25f9c5b0974d3820649381740cb52b19|||1-2||||||'Dune' Crosses a 'Political Red Line' in China With Nod to Dalai Lama|||
-2026-12-21T10:45:35+00:00|||PASS|||2c3b6bde2e3a2954c96847d0fcec15cf|||3||||||America's Drugmakers Can't Quit China|||美國藥廠離不開中國，華府想加大限制
-2026-12-21T10:45:35+00:00|||PASS|||83c56e6316b2665695f57c9cbef9e024|||1-2||||||The Biggest Celebrity Divas Are Corporate Mascots|||
-2026-12-21T10:45:35+00:00|||PASS|||6dc97b765ac60db6ec492fbc57fc7b15|||1-2||||||Meet the 36-Year-Old Former Trump 'Body Man' Tapping Young Men's Anger|||
-2026-12-21T10:45:35+00:00|||SENT|||6ba6453885ea4e8b2572e2fe44270e67|||4||||||Warning Signs in AI Debt Are Making Stock Investors Nervous|||AI 債務出現警訊，讓股票投資人緊張
-2026-12-21T10:45:35+00:00|||SENT|||37e6b0c51de11d6962cc38b402ccf318|||4||||||OpenAI Will Have to Walk an IPO Tightrope in 2027|||OpenAI 2027 年上市需走鋼索，銀行預期第二季掛牌
 2026-12-21T11:45:43+00:00|||PASS|||dc06d3f251d7ea847a79e76394fd464c|||1-2||||||AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027|||
 2026-12-21T11:45:43+00:00|||PASS|||c34b6ea60da73230f003474a5b766761|||3||||||U.S. PCE Inflation Data Could Move Treasury Yields, Dollar|||美國 PCE 通膨數據公布在即，可能牽動公債殖利率與美元
 2026-12-21T11:45:43+00:00|||PASS|||2beee97b8dff36614175064a0b1dd9d2|||3||||||Goldman Says It Is Uncertain Whether Oil Market Is in Surplus|||高盛稱油市是否供過於求仍不確定
@@ -542,3 +534,11 @@
 2026-12-28T09:45:36+00:00|||JUNK|||1220f42fb2fd157746d31ef414d2a28a|||||||||U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba|||
 2026-12-28T09:45:36+00:00|||DUP|||8026778bbee22e63de8185b4eb3204f4|||3||||||U.S. Cruise Stocks Fall in Early Extended Hours After Cuba Strike|||美國打擊古巴後，美國郵輪股盤前盤後延長交易下跌
 2026-12-28T09:45:36+00:00|||PASS|||d9aa4a3e38424fe60db55b6881a29bb6|||1-2||||||Hotel Stocks Mostly Up After Cuba Strikes|||
+2026-12-28T10:45:36+00:00|||JUNK|||b9f78817502c1a7979c0469513cf37bd|||||||||Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba|||
+2026-12-28T10:45:36+00:00|||JUNK|||94e6df82542e1c3855d2fcc1cde22f2a|||||||||Dollar Rises After U.S. Says it Struck Cuba|||
+2026-12-28T10:45:36+00:00|||PASS|||3195a746f9d3edf3d2d71dff606b94d7|||1-2||||||The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead|||
+2026-12-28T10:45:36+00:00|||PASS|||a895714a596f817c9beb38e453d438ed|||1-2||||||These Chip Stocks Offer AI Rewards Without All the Risk|||
+2026-12-28T10:45:36+00:00|||PASS|||49bc3ab05cdcee1bfe81940339e875d3|||1-2||||||Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk|||
+2026-12-28T10:45:36+00:00|||PASS|||cd2aaa092dffce2fa6d9de705a48ed06|||1-2||||||Mexico's Drug Lords Can't Shake Their Cute Nicknames|||
+2026-12-28T10:45:36+00:00|||PASS|||421f63133b2fa5f1afc2adb2a1a93819|||1-2||||||Americans Are Commuting Longer for Far-Flung Houses They Can Afford|||
+2026-12-28T10:45:36+00:00|||SENT|||e1aa1570519b115ce6d06e7571b978ec|||4||||||Anglo American Extends Los Bronces Operations Halt Indefinitely|||英美資源無限期延長 Los Bronces 礦場停工
