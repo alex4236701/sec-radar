@@ -2,6 +2,21 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1326801/000192109426001371/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "META",
+   "tier": "digest",
+   "time": "2026-12-28 05:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Olivan Javier（高階主管），1,466 股（佔總股數 0.000%），約 $1.06M，依 11/17/2025 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-29T05:05:37+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001371/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1640147/000195917326008985/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -6227,5 +6242,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-28T22:06:01+08:00"
+ "updated_at": "2026-12-29T05:05:37+08:00"
 }

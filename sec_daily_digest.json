@@ -14,5 +14,13 @@
   "text": "Form 144 內部人預告賣股：Raghunathan Vivek（高階主管），5,600 股（佔總股數 0.002%），約 $1.65M",
   "ticker": "SNOW",
   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000195917326008985/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-28",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Olivan Javier（高階主管），1,466 股（佔總股數 0.000%），約 $1.06M，依 11/17/2025 採用的 10b5-1 售股計畫",
+  "ticker": "META",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/000192109426001371/xsl144X01/primary_doc.xml"
  }
 ]
