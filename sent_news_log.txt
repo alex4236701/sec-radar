@@ -1,22 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-14T15:30:51+00:00|||SENT|||c3db2bb13c7d01e4c3b1acc98b01fe5f|||WULF|||TeraWulf Eyes $5.25 Billion Debt Raise to Power Construction of Anthropic-Leased Data Center Campus|||TeraWulf 擬籌 $5.25 Billion 債務，為 Anthropic 承租的資料中心園區提供建設資金
-2026-12-14T15:30:58+00:00|||PASS|||77dd1cb1a1eacfc451deb1a78c97e566|||GOOGL|||Alphabet After 33% Sell-Off: Why I'm Upgrading To Buy Again (GOOGL)
-2026-12-14T15:32:27+00:00|||PASS|||0d5536d7eecbbfb24f08ca57bd309df7|||MSFT|||Outages hit Meta and Microsoft Azure. Neither was a cyberattack.
-2026-12-14T15:32:29+00:00|||PASS|||3db0c8f0d7c65f31a9d217f94ea1d9ed|||AMZN|||Goldman Sees AWS Earning About $126 Billion by 2028, $41 Billion From AI. That’s Great News for Amazon
-2026-12-14T15:32:38+00:00|||SENT|||823255809750774093d543e9f83e5a07|||AAPL|||US Supreme Court turns down Apple Watch import ban case By Reuters|||美國最高法院拒絕受理 Apple Watch 進口禁令案 (Reuters)
-2026-12-14T15:32:41+00:00|||PASS|||0a804418d2456fcf55cd405966a7fa21|||TSLA|||Tesla's merger premium is gone. SpaceX has nearly erased its losses.
-2026-12-14T15:32:44+00:00|||PASS|||f057184a0e1db285ffaf1845130aa883|||NVDA|||Nvidia: A Closer Look At 10-Q Disclosures, Export Controls, And Valuation (NASDAQ:NVDA)
-2026-12-14T15:32:45+00:00|||PASS|||328d12ac7b3ed1cc430d533ef78930c2|||NVDA|||NVIDIA Short Interest Climbs After Q3 Earnings
-2026-12-14T15:32:47+00:00|||PASS|||098adc9ca6ef5e5e906526474e5d1bdb|||NVDA|||Nvidia in talks with Nscale on financing its West Virginia data center - NYT (NVDA)
-2026-12-14T15:32:48+00:00|||PASS|||a53545a63d01d5413c6b654356ebbc58|||NVDA|||Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday
-2026-12-14T15:32:48+00:00|||PASS|||db9be7fb5092786427d529e26aff2bd3|||NVDA|||ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20
-2026-12-14T15:32:49+00:00|||PASS|||344a8cdc1a76dd597f18fda05418d1f3|||NVDA|||Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst
-2026-12-14T15:32:57+00:00|||SENT|||6c06bac0b341400df5ada90d6709800e|||INTC|||U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes — rules hit Intel's overseas fabs and TSMC A16 customers|||美國對背面供電 EDA 工具與製程節點配方實施全球出口管制 — 規則衝擊 Intel 海外晶圓廠與 TSMC A16 客戶
-2026-12-14T15:33:15+00:00|||SENT|||445bf9b718adf7fee3bb4fa3da6e2ce6|||ASML|||ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20|||對 Nvidia AI 晶片至關重要的 ASML，捲入出口管制爭議，議題將帶到川普的 G20
-2026-12-14T15:33:19+00:00|||PASS|||503a1c8f60e8f9f818acbb1effc80906|||AMAT|||Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say
-2026-12-14T15:34:35+00:00|||PASS|||3d4e429bd17b11a76d66fe25b0472bbc|||SPCX|||Tesla's merger premium is gone. SpaceX has nearly erased its losses.
-2026-12-14T15:34:44+00:00|||PASS|||3435b1123e1fd6bc9d2fc00d8f16c03e|||VSAT|||Rocket Lab Selected by Viasat to Build 160 Satellite Buses
-2026-12-14T15:35:20+00:00|||PASS|||4c99b9f22c4df999b2ad45f746e4d960|||CRCL|||Crypto exchange Kraken launches onchain USDC loans backed by bitcoin
 2026-12-14T16:06:15+00:00|||PASS|||ad6785970525e6c8ab022ca3f3fee9d0|||GOOGL|||Broadcom Is the Real Winner of Anthropic’s $121 Billion Google Cloud Pledge
 2026-12-14T16:06:17+00:00|||PASS|||b2b8c8c3a4b702abb0de02c10b659710|||MU|||Micron: The Buyback Party Has Started Ahead Of Q1 FY27 Earnings (NASDAQ:MU)
 2026-12-14T16:06:47+00:00|||PASS|||d8627ce44b5a221a3a56e0817c314609|||META|||Facebook, Instagram and WhatsApp down: Meta confirms reason for huge outage that took its apps offline
@@ -1155,3 +1137,8 @@
 2026-12-28T14:34:26+00:00|||PASS|||678856737be0dd4cd672e353b677fbc8|||IRDM|||Rocket Lab: I Think The Iridium Acquisition Is A Bad Deal (NASDAQ:RKLB)
 2026-12-28T14:34:32+00:00|||SENT|||f1fa0ac2cda2e78a6db8c1fc187b9e56|||MP|||MP Materials Stock Climbs as China Weighs Rare Earth Export Ban|||China 考慮稀土出口禁令，MP Materials 股價走高
 2026-12-28T14:35:31+00:00|||PASS|||1008298e569ea51d701bc51f9508391c|||V|||Dow Jones Futures Fall As Trump Launches 'Precision Strike' Vs. Cuba; Amazon, SpaceX, Visa Near Buy Points
+2026-12-28T15:32:12+00:00|||PASS|||ceeef4effc9ccc30ea1dd3d224afdb23|||MSFT|||Microsoft to disable Exchange Online basic auth by default in January
+2026-12-28T15:32:13+00:00|||PASS|||f28ec257eb436eb284f1474cbc9f8c56|||MSFT|||Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI
+2026-12-28T15:32:16+00:00|||PASS|||cef4a8c9adf6a993f81749e8f73efec8|||AMZN|||Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI
+2026-12-28T15:32:43+00:00|||PASS|||81520089c883b167a29cdd8035c39775|||SKHY|||SKHY Investors Have Opportunity to Join SK hynix Inc. Fraud Investigation with SBS Law
+2026-12-28T15:32:44+00:00|||PASS|||c9c897593c5ab5f788ce5ac955502221|||SKHY|||SK Hynix’s $10 Billion AI Fund Equals About 15 Days of Its Operating Profit. Holders Shouldn’t Sweat the Spend

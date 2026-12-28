@@ -288,6 +288,16 @@
     "official_name": "MOLINA HEALTHCARE",
     "strict": true
   },
+  "MSI": {
+    "created": "2026-12-28",
+    "cs_names": [],
+    "names": [
+      "Motorola Solutions",
+      "Motorola"
+    ],
+    "official_name": "Motorola Solutions",
+    "strict": true
+  },
   "NEE": {
     "created": "2026-11-09",
     "cs_names": [],
@@ -469,6 +479,16 @@
       "Visa Inc"
     ],
     "official_name": "VISA INC.",
+    "strict": false
+  },
+  "VRSN": {
+    "created": "2026-12-28",
+    "cs_names": [],
+    "names": [
+      "VeriSign",
+      "Verisign Inc"
+    ],
+    "official_name": "VERISIGN",
     "strict": false
   },
   "VST": {
