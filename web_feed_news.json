@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-28T02:31:32+08:00",
+ "updated_at": "2026-12-28T16:38:06+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-d54039e419671eb5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-28 16:08",
+   "ts": "2026-12-28T16:38:05+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Singapore 在 Nvidia 晶片走私調查中起訴 Megaspeed",
+   "title_en": "Singapore charges Megaspeed in Nvidia chip smuggling probe (NVDA)",
+   "summary": "• **【核心要點】**：Singapore 在一起 Nvidia 晶片走私調查中對 Megaspeed 提起控告，標題未說明具體罪名，也未提到 Nvidia 本身被起訴。\n• **【財務影響】**：標題未提及金額或涉案晶片數量；由於案件涉及晶片走私，可能讓外界加強檢視 Nvidia 的出口管制與銷售流向風險。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0dIdHpneVRFTzFicmNCNHNhQ09uZDJSR3RHeXBuOFJQcTJTaVlUY1NPN3dZeGtLM0c4Um9CY2lDb1ZrSW9qSkJoaGhuVDhSeHowQlMzd1ZLNWlONXlrN3JwZEZBWHNXT1pZYXNnYVBwZWNKdUxOc0hmaFJHZlBGby1pcDB0T0RHRktPMVpvZmc3Y1FNR0VNWV9CWEw?oc=5"
+  },
   {
    "id": "news-64b0b9607638d95f",
    "kind": "news",

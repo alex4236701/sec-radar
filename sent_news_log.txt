@@ -1179,3 +1179,4 @@
 2026-12-28T06:35:05+00:00|||PASS|||c36773c294490a95c58eec2cdb01649a|||COIN|||Coinbase’s ‘small’ $80 million Christmas hack tops an entire quarter’s profits
 2026-12-28T07:31:51+00:00|||PASS|||27e548ddf73bd68db15cb896c15863bc|||AMZN|||Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.
 2026-12-28T08:32:26+00:00|||PASS|||27cc07ec478032d9e2d734f2727fab5a|||AMZN|||Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT)
+2026-12-28T08:38:05+00:00|||SENT|||b0da394932ad694483d34169bf9cfc19|||NVDA|||Singapore charges Megaspeed in Nvidia chip smuggling probe (NVDA)|||Singapore 在 Nvidia 晶片走私調查中起訴 Megaspeed
