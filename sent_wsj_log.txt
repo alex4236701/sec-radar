@@ -1,6 +1,3 @@
-2026-12-21T16:45:37+00:00|||PASS|||303a92e66ea3e84d9ce7a52f60d92a66|||1-2||||||My Son Is Applying to College. Time to Abandon My Dignity.|||
-2026-12-21T16:45:37+00:00|||PASS|||56b8d1b6f94b471541c2484bcd8a7911|||3||||||Euro Could Struggle Against Dollar Due to Strong U.S. Economy|||美國經濟強勁，歐元兌美元恐面臨壓力
-2026-12-21T16:45:37+00:00|||SENT|||973c552272a2e274396213064b45cd72|||4||||||Imperial Brands Turns Down Altria, Japan Tobacco's Sweetened $37 Billion Bid|||帝國品牌拒絕奧馳亞與日本菸草加碼後約370億美元的收購報價
 2026-12-21T17:45:37+00:00|||JUNK|||8b8a5fed603432fb9d62f1fb0daf8db8|||||||||Stocks Extend Winning Streak, but AI Jitters Persist|||
 2026-12-21T17:45:37+00:00|||PASS|||548817bfd42bc3a08faab3f59bc90ae6|||1-2||||||U.K. Man Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her|||
 2026-12-21T18:45:34+00:00|||JUNK|||fce3c67b8b190c93ba07f9957f0dc102|||||||||European Stock Indexes Higher as Industrials, Banks Gain|||
@@ -529,3 +526,6 @@
 2026-12-28T15:45:36+00:00|||PASS|||6c5c66d70103a4e5412abc0aeb2da680|||1-2||||||Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba|||
 2026-12-28T15:45:36+00:00|||PASS|||6b764227a5b27329b755e4a3318f13e0|||1-2||||||What We Know About the U.S. Strike on Cuba|||
 2026-12-28T15:45:36+00:00|||SENT|||5a886b7e567b465d4491820b6e5fe11d|||4||||||Iran Rejects U.S. Move for Direct Negotiations Over War|||伊朗拒絕美方提出的戰爭直接談判
+2026-12-28T16:45:37+00:00|||JUNK|||a953772f2eacae435357325a295d72bb|||||||||Opinion | America Strikes Cuba. What's Next?|||
+2026-12-28T16:45:37+00:00|||PASS|||a8100b847262378f8fbe986b38d947c3|||1-2||||||Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba|||
+2026-12-28T16:45:37+00:00|||PASS|||d310adaadd046f62d2bbef7f797e221a|||1-2||||||U.S. Stocks Fall After U.S. Strike on Cuba|||
