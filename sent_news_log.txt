@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-14T05:30:50+00:00|||PASS|||f7f7c7836773e2bf9dcee548b7162b93|||MU|||[News] Rapidus Advances 600mm Panel-Level Packaging, Unveils Prototype with Eight HBM Stacks Reportedly from Micron
-2026-12-14T05:31:27+00:00|||PASS|||9e70906e1a0b40e44e6d7137ce82a687|||MSFT|||India’s IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage By Reuters
-2026-12-14T05:31:29+00:00|||PASS|||7378b3f3b2a64a7c94dc217cf395f8d7|||MSFT|||India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage
-2026-12-14T05:31:33+00:00|||PASS|||fd31e8fd165fea2ceb93362a8dbb7b2b|||META|||WhatsApp users report service outage, Facebook, Instagram, Muse reportedly affected too
-2026-12-14T05:33:30+00:00|||PASS|||038c4c14881840b2021376a714d95f93|||SPCX|||SpaceX's Falcon 9 launches from California carrying 'national security payload' for US Space Force
 2026-12-14T06:31:59+00:00|||PASS|||d4a723e57a3fe3a2e660f6a02ebccae7|||MSFT|||Microsoft Azure outage: What caused the disruption and how businesses are being affected
 2026-12-14T06:32:03+00:00|||PASS|||0cff8a49e687916518226c74b9b9e3f6|||META|||Meta outage disrupts Instagram, Facebook and WhatsApp
 2026-12-14T06:32:04+00:00|||PASS|||028aa9815d4df2607ac483327c8d7d00|||META|||Meta's WhatsApp Business API and Ads Manager hit by Monday outage
