@@ -75,6 +75,7 @@ CIEN
 GLW
 CSCO
 NOK
+MSI
 
 # ---------- 類比、射頻與功率半導體 ----------
 CRUS
@@ -235,6 +236,7 @@ RSKD
 APP
 WMT
 COST
+VRSN
 
 #-------尚未分類--------------------
 TDY
