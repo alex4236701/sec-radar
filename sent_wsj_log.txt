@@ -550,3 +550,7 @@
 2026-12-27T21:45:32+00:00|||JUNK|||626a0a8ef7457e86c0da72da94eeea68|||||||||Opinion | A Judicial Power Grab Threatens Companies Everywhere|||
 2026-12-27T22:45:30+00:00|||PASS|||98286a378b15f53cf2f9b6385f34b906|||1-2||||||Trump Plans to Ban Sending Money to Somalia|||
 2026-12-27T22:45:30+00:00|||SENT|||89c61747aa366cec36690876d2f7a7d6|||5||||||Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill|||國會通過晶片出口管制法案，川普警告中國犯台「不可避免」但將讓法案生效
+2026-12-28T00:45:46+00:00|||JUNK|||6aa1e5a27025bf42a8385e46c7ad1ceb|||||||||Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions|||
+2026-12-28T00:45:46+00:00|||PASS|||3c7e90e8a94b3020cb30d9f75d309848|||1-2||||||How Ukraine's Invisible Infantry Is Forging a New Way of War as 'Living Sensors'|||
+2026-12-28T00:45:46+00:00|||DUP|||22594c9ae80af2e7fe2b7963e0c3b3ef|||5||||||Trump Warns Chinese Invasion of Taiwan 'Inevitable' Due to Chip Bill|||川普警告晶片法案將使中國犯台「不可避免」，但仍將讓法案生效
+2026-12-28T00:45:46+00:00|||PASS|||eefca3bdc64b20c2bf79239936869f46|||1-2||||||Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation|||
