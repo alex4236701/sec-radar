@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-14T09:31:43+00:00|||PASS|||d6fe0e65b2f104237ccc19372f5d0ac3|||MSFT|||IndiGo cancels 287 flights as Microsoft outage strands thousands
-2026-12-14T09:31:54+00:00|||PASS|||fa904c410bac036b1d32dc48b782e849|||META|||Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users
-2026-12-14T09:31:56+00:00|||PASS|||8c81a071467f949a54dd10a4feb5674e|||META|||Meta outage disrupts Instagram, Facebook and WhatsApp worldwide
-2026-12-14T09:32:01+00:00|||PASS|||d772245137d82073e20eaf396520fab9|||NVDA|||Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates
-2026-12-14T09:32:02+00:00|||PASS|||a895f2506ae38c497429631b3410c1a0|||NVDA|||Nvidia needs to lower 2027 guidance to reset expectations: Klay Group
 2026-12-14T10:32:25+00:00|||PASS|||5e9774879049cf2a5c501d7ae390a1e6|||MSFT|||Microsoft Azure outage disrupts IndiGo operations, tech leaders ‘warn’ of shared cloud dependencies
 2026-12-14T10:32:27+00:00|||PASS|||1725762372724f2ff63338aba4347e29|||MSFT|||India's IndiGo cancels 230 flights, delays 870 due to Microsoft outage
 2026-12-14T10:32:29+00:00|||PASS|||8218919464f3c5bd7f62a77ff48d1a06|||MSFT|||Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India
@@ -1180,3 +1175,5 @@
 2026-12-28T07:31:51+00:00|||PASS|||27e548ddf73bd68db15cb896c15863bc|||AMZN|||Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.
 2026-12-28T08:32:26+00:00|||PASS|||27cc07ec478032d9e2d734f2727fab5a|||AMZN|||Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT)
 2026-12-28T08:38:05+00:00|||SENT|||b0da394932ad694483d34169bf9cfc19|||NVDA|||Singapore charges Megaspeed in Nvidia chip smuggling probe (NVDA)|||Singapore 在 Nvidia 晶片走私調查中起訴 Megaspeed
+2026-12-28T09:32:05+00:00|||PASS|||c1ab346a86b09bc4f41ad28f8599aced|||META|||Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns
+2026-12-28T09:33:57+00:00|||PASS|||c05c8b39b668028b9829796212bcceac|||SPCX|||Ericsson CEO urges Europe's telecoms to merge to counter Starlink
