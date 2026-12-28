@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-28T16:38:06+08:00",
+ "updated_at": "2026-12-28T19:33:57+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-735384eb6066a4d5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-28 19:11",
+   "ts": "2026-12-28T19:33:57+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "「我們正在放空 SpaceX」：傳奇放空者 Jim Chanos 稱 Elon Musk 的 $1.75 Trillion 火箭巨頭是……",
+   "title_en": "'We Are Short SpaceX': Legendary Short Seller Jim Chanos Says Elon Musk's $1.75 Trillion Rocket Giant Is",
+   "summary": "• **【核心要點】**：知名放空投資人 Jim Chanos 表態正在放空 SpaceX，不過標題話只說到一半，看不出他放空的具體理由。\n• **【財務影響】**：標題未提及營收、獲利或負債方面的指控；知名空頭公開表態，可能讓市場重新檢視它 $1.75 Trillion 的估值。",
+   "source_name": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOMWwteFdEZktOTVd5czhrWF8zZ3B4RktQMXA0MEljYmpJel9uTi1oY3RpQnFQYXNRTUNmQ2FKQ0dURHltV25seGxWbVR5RENZVXJ2TElYNjNzeTVTd0tXcUhuMDd4anhSRHdfNFM2a2xLWlNrUFJ3c29KeklNSnMwTjNoQ2w1N05Fc2Jadm9OZXZzVWtwaVZ0WWlwN20tMS10LXZwYm5udi1faWk4NUVEVmFNdG9LY3FFckVxb29PREl0emRqRFRQY0tLZjVaeHF2WDN5LVh2cXpYM3NZZHdLTVE1Z255YjdVeUFzVlhVZk5ZMGtVcmhVd1p1NTc1WkYwbk1UR0d1d01ZYnc0TDdZcUdHTFMySGZLcHlaSklR?oc=5"
+  },
   {
    "id": "news-d54039e419671eb5",
    "kind": "news",
