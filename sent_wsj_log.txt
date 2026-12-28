@@ -551,3 +551,5 @@
 2026-12-28T02:45:32+00:00|||PASS|||69d9e9ec0aedd05c6d48b6746449d5dc|||1-2||||||Japanese Stocks First, Bonds Later in 2027|||
 2026-12-28T02:45:32+00:00|||PASS|||a9b03fea14fec634da252ab738c6ac89|||1-2||||||Singapore Dollar Weakens Slightly Amid Risk-Off Sentiment|||
 2026-12-28T02:45:32+00:00|||SENT|||b13d640fd0133bec6ed44a2d9896b5d0|||5||||||Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs|||川普稱將讓先進晶片出口限制生效成法，亞股下跌
+2026-12-28T03:17:18+00:00|||JUNK|||343b19354bd10e76e55625249e325783|||||||||Gold Falls Amid Expectations for More Rate Hikes|||
+2026-12-28T03:17:18+00:00|||PASS|||eff69e15c266644d0c16e824c4f2d068|||1-2||||||China Has Edge Over U.S. as It Races to Bring Robots to Battlefield|||
