@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-28T21:35:36+08:00",
+ "updated_at": "2026-12-28T22:34:32+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-43feed9217134549",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MP",
+   "time": "2026-12-28 22:19",
+   "ts": "2026-12-28T22:34:32+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "China 考慮稀土出口禁令，MP Materials 股價走高",
+   "title_en": "MP Materials Stock Climbs as China Weighs Rare Earth Export Ban",
+   "summary": "• **【核心要點】**：消息指出 China 正在考慮稀土出口禁令，MP Materials 股價隨之上漲；標題顯示禁令仍在考慮階段。\n• **【財務影響】**：MP 屬稀土供應商，若禁令落實，非中國來源需求可能增加而有利營收；標題未提及範圍、對象或時程。",
+   "source_name": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSk1nTE1UZTVhdFFhZ3FYdHMyZ194RWQ4MjVQU29tTHZHU1FUZ2s5cDdoNVJqZnAzdzRlT0lqd2ZHaUZCNHNVa0xxczhiMnhvempaODlXc3N4d19CRmNJdVhLdjVadlFFZldabGlzNWQ0S3FQMkZDZHhiQVZOZlJCZG9yYklZRnlZU3FtUFJibmdibXJsbkF1QWl6dHktNVlkcExCWFZkZ3N5MFh5Zm9oak9qazBjMU0tdUxUV3VoeG5jUQ?oc=5"
+  },
+  {
+   "id": "news-a4e5112b8fbcfa02",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "VRNS",
+   "time": "2026-12-28 22:16",
+   "ts": "2026-12-28T22:33:56+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Proofpoint 完成收購 Varonis",
+   "title_en": "Proofpoint Completes Acquisition of Varonis",
+   "summary": "• **【核心要點】**：Proofpoint 宣布已完成對 Varonis 的收購，這樁併購案從進行中走到正式完成，Varonis 是被買下的一方。\n• **【財務影響】**：標題未提及金額或條款；依一般併購流程，Varonis 股票可能下市、不再獨立交易，持股需確認交割處理。",
+   "source_name": "GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUlDUFhiaDJuMGZiVzhYeUlBNEVHSENuYVZvR0FmaldKbEwya3NCdjVJTlAwWUdxTjFOQUxtdlFsSGZHZ0JJYkloU0xTYlVxMUxZRnVQSks4VS04ME0zSlgzNHJfZk5DRW9rLWdRdDRVZUhIa2lqRFJ6dnJzX2R1YUlmZnpYMXkwbUZ1WHNqTlRkWE9kZlVldGJ0aU9RRmEwMFBnemJVbTV4c0s3RmlSMHc0d1UzaHd0REpB?oc=5"
+  },
   {
    "id": "news-563dff23811de387",
    "kind": "news",
