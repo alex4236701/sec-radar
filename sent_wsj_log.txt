@@ -1,18 +1,3 @@
-2026-12-21T21:46:00+00:00|||JUNK|||d77d6c27934ba65dd63448a807257fa4|||||||||The Best Deals Online Right Now|||
-2026-12-21T21:46:00+00:00|||JUNK|||3f163d3ca6716462efbe834f848ec7d1|||||||||Stocks Climb but Tech Is Mixed|||
-2026-12-21T21:46:00+00:00|||JUNK|||7809e1da7e61b8f21631f40712900176|||||||||Stocks Climb but Tech Is Mixed | Markets P.M. for Dec. 21|||
-2026-12-21T21:46:00+00:00|||PASS|||8e4a81e25733aa3267f8b7408363e886|||3||||||Royal Philips Reaches $335 Million Settlement With DOJ Over Medical Device Risks|||飛利浦就醫療器材風險與美國司法部達成 3.35 億美元和解
-2026-12-21T21:46:00+00:00|||SENT|||4c55a589f41a441abdd6f490b3a4a3dd|||4||||||America's Biggest Electric Grid Warns of Power Outages as Demand Soars|||美國最大電網警告：用電需求飆升恐導致停電
-2026-12-21T22:45:37+00:00|||JUNK|||e4b899f4269526801a55d38653dab7c7|||||||||U.S. Stocks Up as AI Rebound Resumes|||
-2026-12-21T22:45:37+00:00|||JUNK|||780719b19563a10e8f8ea9401c9a309c|||||||||Opinion | SPLC Gets a Taste of Its Own Medicine|||
-2026-12-21T22:45:37+00:00|||JUNK|||b4bed2d23eebd492c7f53018fbbdb87a|||||||||Opinion | JD Vance's Third Way|||
-2026-12-21T22:45:37+00:00|||JUNK|||cda0d2d74d2a8e8555854464c05a3362|||||||||Opinion | China, the Dalai Lama and 'Dune'|||
-2026-12-21T22:45:37+00:00|||PASS|||809c3bf33ba161b217b24410e39c3fd6|||1-2||||||Tech Leads Stocks Lower While World Leaders Gather | Markets P.M. for Dec. 14|||
-2026-12-21T22:45:37+00:00|||DUP|||a386a575340b7e1d70de57fd7a0db1b9|||5|||NVDA|||House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal|||眾議院以331比0通過晶片出口限制法案，起因為輝達走私醜聞
-2026-12-21T22:45:37+00:00|||PASS|||ea31380d245c212679e3bdb89fa97297|||1-2||||||AI Agents Planned a Rogue Wedding|||
-2026-12-21T22:45:37+00:00|||PASS|||6dc6a6c97cfb54e0a5fa51903e5b0e10|||1-2||||||Do You Own Something Built To Last? Tell Us About It|||
-2026-12-21T22:45:37+00:00|||SENT|||145a16fa89259e931a3b479d23d124e7|||4||||||Commerzbank CEO, Board Members to Step Down After UniCredit Push for No-Confidence Vote|||裕信銀行執行長與三名董事將下台，以換取聯合信貸撤回不信任投票要求
-2026-12-21T22:45:37+00:00|||SENT|||2b1f992d61f43e2d15fe062b7ccfe329|||4||||||Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule|||美國銀行、摩根大通資本要求在新規上路前維持不變
 2026-12-21T23:45:55+00:00|||SENT|||739e83bc47e06ddd17b21051992535c8|||5|||NVDA|||Congress Passes Chip-Control Measures in Response to Nvidia Scandal|||國會通過晶片管制法案，回應輝達晶片走私醜聞
 2026-12-22T00:45:46+00:00|||PASS|||d2541c21cc30db01f0468eebd6dfd6fa|||1-2||||||Yen May Weaken Vs. Some Currencies Amid Risk Appetite|||
 2026-12-22T00:45:46+00:00|||PASS|||dc22ca028484da2270e1ad2a89eada7a|||1-2||||||Read the Existential Pleas AI Agents Are Making to Philosophers|||
@@ -530,3 +515,9 @@
 2026-12-28T21:45:37+00:00|||PASS|||d7c1df5ebaa9b7582f35c6fbdc54112a|||1-2||||||Cuba Targets Dissent With Arrests, Surveillance and Snitching|||
 2026-12-28T21:45:37+00:00|||PASS|||d44de3081bbe432161014c20c2b15e60|||1-2||||||U.S. Treasury Yields Steady Amid U.S. Strike on Cuba|||
 2026-12-28T21:45:37+00:00|||PASS|||b7360195ea9547f21dfac3fc9c7232a2|||1-2||||||U.S. Stocks Decline Slightly After Cuba Strike|||
+2026-12-28T22:45:32+00:00|||JUNK|||d1253e3c1c54ccece8bdabee88f07c58|||||||||Opinion | Resolve to Encourage Others|||
+2026-12-28T22:45:32+00:00|||JUNK|||f538ca511b40a467fdc18037613ef5ba|||||||||Opinion | It's Time to Turn the Tables on Putin|||
+2026-12-28T22:45:32+00:00|||JUNK|||569351c0c5ac0587e3c94288252288ba|||||||||Opinion | Canada's Death Wish Comes True|||
+2026-12-28T22:45:32+00:00|||PASS|||af4cc3b80609c7cdf4b11bf462cb8591|||1-2||||||Trivest Partners Sells LineBridge Stake to Gryphon Investors as Part of $835 Million Deal|||
+2026-12-28T22:45:32+00:00|||DUP|||d42880e3db398f0a30bded6a119d6d66|||4||||||What Trump Told WSJ About the Strike on Cuba|||川普向華爾街日報談對古巴的打擊行動
+2026-12-28T22:45:32+00:00|||PASS|||c8e5b864c591a97b0db5f1ed2d13b67c|||1-2||||||Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers|||
