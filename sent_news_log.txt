@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-14T18:30:47+00:00|||PASS|||4d183e36b99c40e3f3157ab2ff7f43b2|||WULF|||TeraWulf Inc. Announces Proposed Offering of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus
-2026-12-14T18:31:46+00:00|||PASS|||e2a0d7e777380d4cd21b166134ea148c|||MSFT|||Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams
-2026-12-14T18:31:50+00:00|||PASS|||8195cab68bdc18c4022248929c427be1|||META|||Meta Stocks Move Lower After Global Instagram, Facebook and WhatsApp Outage
-2026-12-14T18:32:03+00:00|||PASS|||833153a5b64f302a007d84297af6c3ca|||TSLA|||Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?
-2026-12-14T18:34:15+00:00|||PASS|||73ea68e99a13352a7b0fd3353d7d69ea|||SPCX|||EU states agree new sanctions against Russia, target Moscow's answer to Starlink
-2026-12-14T18:34:28+00:00|||SENT|||7fce583f36ffcd208bb2905733430d4e|||USAR|||USA Rare Earth shares sink after a $300 million stock sale priced 15% under Friday's close|||USA Rare Earth 股價下挫，$300 million 增發新股定價較週五收盤價低 15%
-2026-12-14T18:34:40+00:00|||PASS|||cf2c83a96eac694427a3891d3470638f|||TE|||T1 Energy Wants Tariff Relief to Fuel Its Texas Solar Ambitions
-2026-12-14T18:34:47+00:00|||SENT|||b9b7e7230841c4c5493c35494f3fe4bd|||ETN|||Dana Stockholders Approve Eaton Mobility Merger|||Dana 股東通過 Eaton Mobility 合併案
 2026-12-14T19:32:11+00:00|||PASS|||ac9cb65d6b3487d06c06212f7135987c|||AAPL|||Is Now a Good Time to Buy Apple (AAPL) Stock?
 2026-12-14T19:33:13+00:00|||PASS|||1d8530022c95a1df0f93b134cbe43290|||ORCL|||Oracle Q2 2027 earnings report capex
 2026-12-14T19:33:25+00:00|||PASS|||2ca4070e4e25499ed5c94cdcf76aa768|||IBM|||IBM Says Quantum Could Be a $30 Billion Business, and the NSA Just Gave It a Reason to Hurry
@@ -1130,3 +1122,10 @@
 2026-12-28T17:33:41+00:00|||PASS|||4914b8caa584557be1555577ff1b421d|||CRWV|||CoreWeave: The $1.6 Billion Estimate That Is Not Called Critical (NASDAQ:CRWV)
 2026-12-28T17:35:17+00:00|||SENT|||bea82fce5812ba91affcd45f48cbb6fb|||COIN|||Coinbase confirms security incident after $84 million stolen on Christmas Day|||耶誕節當天 $84 million 遭竊後，Coinbase 確認發生資安事件
 2026-12-28T17:35:30+00:00|||PASS|||395a13421cef4f18553571493dd56fb4|||UNH|||UnitedHealth Tries To Crash Buyout Of This Surgical Firm
+2026-12-28T18:31:47+00:00|||SENT|||e52dd2969304ee1ffb72ac2af3ad02e8|||NVDA|||U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo|||遭美國制裁的愛爾蘭 Kinahan 販毒集團據稱賄賂 Nvidia 資深員工，以取得 AI 晶片供應中東供應鏈；報導指涉及 $100,000 現金、好處與一張中間人照片
+2026-12-28T18:31:55+00:00|||PASS|||57e57f00c1a6eb39449a1191bfeaea82|||INTC|||Is It Better to Buy Intel Stock Before or After Its Next Earnings Report?
+2026-12-28T18:33:41+00:00|||PASS|||bba83dfeb7d63ac74c4b88b699a77257|||SPCX|||Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On December 29 With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot
+2026-12-28T18:33:50+00:00|||PASS|||50fd7dedc7492da8c742c404ed98b155|||USAR|||USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12%
+2026-12-28T18:33:54+00:00|||PASS|||9766a8357f4ca1bb194779002c78a939|||UAMY|||Lower Antimony Prices and Delayed Deliveries Weighed on United States Antimony (UAMY)
+2026-12-28T18:34:29+00:00|||PASS|||75983c5488894d2fd0d58d1fecb3f71f|||COIN|||Coinbase Loses Estimated $86 Million in Christmas Day Hack
+2026-12-28T18:34:31+00:00|||PASS|||87fd4906e7c6220cc9aa162fdef9d958|||COIN|||Coinbase Hacker Tested Kraken and KuCoin Before $87.5 Million Theft

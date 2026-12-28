@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-29T01:35:17+08:00",
+ "updated_at": "2026-12-29T02:31:47+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-616da05d677e389b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NVDA",
+   "time": "2026-12-29 01:35",
+   "ts": "2026-12-29T02:31:47+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "遭美國制裁的愛爾蘭 Kinahan 販毒集團據稱賄賂 Nvidia 資深員工，以取得 AI 晶片供應中東供應鏈；報導指涉及 $100,000 現金、好處與一張中間人照片",
+   "title_en": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
+   "summary": "• **【核心要點】**：Tom's Hardware 引述報告指出，遭美國制裁的 Kinahan 集團涉嫌賄賂 Nvidia 資深員工以取得 AI 晶片，目前屬指控。\n• **【財務影響】**：標題未提及對營收的影響；所稱 $100,000 金額很小，但若屬實，可能引發出口管制與制裁合規方面的調查風險。",
+   "source_name": "Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxONl9qdmcwVkRTV05fQnVJS3BCQ1pJdzVoX2swN0VLTUk5cHJkWVRtQ3BpZVlvYkpkTmFnOGlIdXNZRmtyZ3RGM18wUldSVFBvanRsX3dVYTJXUnVNeDZDMHoyWEgtZWNqcmdFMllFeVAyX25PaEhQVVdueHhGVExsNDlFTEp6VWhXR3N2QzUxdGxNY1cwTURLU25pUUdyU2pMbm1xMFdfN29nb3Z0bzhPMzBHV1BlNmt6SDc2RTFfR2NZZnJhVGJWUTFkQnVCVkdqeDd2NWs2WEJ0bHZzQ2RnMUh5M244Qkp6S3drSWprRm1xMVplcXNLTFFKZWpKUDJ5VzdNQ281M0J5X3Y3OXU5U19PUFJ5c0dmU1hubGoyLU9jUzlhek1WYUJFcE9IYU1RbkpEaUQwa3ZrQ0hFY3BsMGFEeGZGTW80UXdtRWg2eHo?oc=5"
+  },
   {
    "id": "news-cffd58d255ad7b98",
    "kind": "news",
