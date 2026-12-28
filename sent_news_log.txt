@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-14T07:31:07+00:00|||SENT|||72dea0899cd6e20f1cca870f4c6038bd|||CIEN|||Ciena Raises Outlook as AI-Networking Demand Outpaces Supply|||Ciena 上調展望，AI 網路需求超過供給
-2026-12-14T07:31:28+00:00|||PASS|||40f5d0f6154c2d0200bba26010744e7f|||MSFT|||IndiGo cancels 10% of flights amid Microsoft outage fallout
-2026-12-14T07:31:40+00:00|||PASS|||9b3ef0b65162f0087d3d975566b50ccd|||META|||Instagram outage hits thousands as Facebook, WhatsApp also go down
-2026-12-14T07:31:42+00:00|||PASS|||5d0fbeac497472d54e61c3dde83e7b72|||META|||Meta outage: Facebook, Instagram, WhatsApp and other services down for users worldwide
-2026-12-14T07:34:52+00:00|||PASS|||6fa47cfda4610b5e8c6841ebcf6038fa|||RSG|||Republic of the Congo: TotalEnergies Divests its Interest in the Yanga-Sendji Mature Fields
 2026-12-14T08:30:53+00:00|||PASS|||1703b94f3101e76cd06a022d6805843c|||AMKR|||AI chip giants pick the testers, but it's TSMC and Amkor that pay, says US test equipment maker Teradyne
 2026-12-14T08:31:40+00:00|||PASS|||94a4a3553834d7d1cb6dae68ed12476f|||GLW|||Corning CEO: Data centers can win over communities by being good neighbors
 2026-12-14T08:32:01+00:00|||PASS|||18f8bc81ad320a0bff4543ae1abc23d9|||META|||WhatsApp, Instagram and Facebook recovering after outage that also hit Malaysia, Meta yet to explain
@@ -1191,3 +1186,4 @@
 2026-12-28T04:32:24+00:00|||PASS|||3a2581de05cf63f09af4e3214e3c94af|||NVDA|||Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here’s Why That Prediction Could Be Too Low.
 2026-12-28T06:32:03+00:00|||PASS|||856eec7d41e5a93a842a09264a0066b5|||NVDA|||Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.
 2026-12-28T06:35:05+00:00|||PASS|||c36773c294490a95c58eec2cdb01649a|||COIN|||Coinbase’s ‘small’ $80 million Christmas hack tops an entire quarter’s profits
+2026-12-28T07:31:51+00:00|||PASS|||27e548ddf73bd68db15cb896c15863bc|||AMZN|||Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.
