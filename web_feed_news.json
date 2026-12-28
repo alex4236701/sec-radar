@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-28T22:34:32+08:00",
+ "updated_at": "2026-12-29T01:35:17+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-cffd58d255ad7b98",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COIN",
+   "time": "2026-12-29 01:01",
+   "ts": "2026-12-29T01:35:17+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "耶誕節當天 $84 million 遭竊後，Coinbase 確認發生資安事件",
+   "title_en": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+   "summary": "• **【核心要點】**：Coinbase 確認發生資安事件，最新標題揭露耶誕節當天遭竊金額為 $84 million，補上先前推播沒有的數字。\n• **【財務影響】**：若損失由公司承擔，可能認列一次性損失；以 Coinbase 規模看金額應可承受，但資安信譽與監管風險需留意。",
+   "source_name": "The Record from Recorded Future News",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VWGQ1VWpoOEg1THgxRE5DVHNXbHJaa0lmclhia0pROGw3UHJMdXUzNVBGWUEyUml1bjVxUFZ5aGJaSWFraWdHS0JkaVczTnVLRWNDbGpOWjQ1SGVUNS1UeEVGRG5tNXUz?oc=5"
+  },
   {
    "id": "news-43feed9217134549",
    "kind": "news",

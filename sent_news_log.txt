@@ -1,17 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-14T17:30:49+00:00|||PASS|||60a380dc2ef56bae8bb25178fbf5f91e|||MU|||Why Are Micron Technology Analysts Slashing Price Targets Ahead of Q1 Earnings?
-2026-12-14T17:31:13+00:00|||SENT|||66b4a24acc7a71a14550b9a8af4a91f5|||AVGO|||Broadcom Stocks Rise 4.11% After Lifting 2027 AI Revenue Target to $125 Billion|||Broadcom 股價上漲 4.11%，因將 2027 年 AI 營收目標上調至 $125 Billion
-2026-12-14T17:31:27+00:00|||PASS|||9efc663077a475546673d5f11a8f8ba2|||MSFT|||IREN Expands Microsoft Capacity: Will Deliveries Stay on Track?
-2026-12-14T17:31:31+00:00|||PASS|||7166b4f2ce8f0f070b887aa2eb811503|||META|||Outages hit Meta and Microsoft Azure. Neither was a cyberattack.
-2026-12-14T17:32:01+00:00|||PASS|||d50c7858a1a1b512b071c9a4d731f210|||TSLA|||'Design over safety': Tesla doors would not open after fiery crash into pecan tree, trapping and killing father and son, lawsuit says
-2026-12-14T17:32:03+00:00|||PASS|||fcc494359a3e38c807bed94f45be89a4|||NVDA|||Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update
-2026-12-14T17:32:10+00:00|||PASS|||db2b6a9dd7ccb3d081014b15bf0433d7|||INTC|||Memory, PSU & Cooler Manufacturers Gear Up For Intel Nova Lake CPUs: Bring Faster 10,000 MT/s DDR5 Memory & Triple 8-Pin CPU Connectors In Next-Gen Designs
-2026-12-14T17:33:04+00:00|||PASS|||15fa7527f4264292c955e8c11e5a4e95|||NOK|||Nokia cuts 205 jobs in Finland
-2026-12-14T17:33:21+00:00|||SENT|||f1a179b780f55e0eff693197c4b43d61|||CRWV|||CoreWeave Secures $4.3 Billion Funding to Fuel AI Cloud Expansion|||CoreWeave 取得 $4.3 Billion 資金，用於擴張 AI 雲端
-2026-12-14T17:33:24+00:00|||PASS|||de0b72274f1e023653dbb79727235b14|||NBIS|||NBIS Investors Have Opportunity to Join Nebius Group N.V. Fraud Investigation with SBS Law
-2026-12-14T17:34:07+00:00|||SENT|||4fc25ba55a93909e95781fb85e18eee8|||SPCX|||SpaceX’s $50 billion Arizona AI campus clears key vote despite local opposition|||SpaceX 價值 $50 billion 的亞利桑那 AI 園區在當地反對聲中通過關鍵投票
-2026-12-14T17:34:09+00:00|||PASS|||5236493b59665c94b7073c143915f688|||SPCX|||‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After SpaceX Merger Talks Collapsed
-2026-12-14T17:35:13+00:00|||PASS|||f0c7b9ba8b8fe2de0280989f8e266c76|||V|||EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package
 2026-12-14T18:30:47+00:00|||PASS|||4d183e36b99c40e3f3157ab2ff7f43b2|||WULF|||TeraWulf Inc. Announces Proposed Offering of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus
 2026-12-14T18:31:46+00:00|||PASS|||e2a0d7e777380d4cd21b166134ea148c|||MSFT|||Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams
 2026-12-14T18:31:50+00:00|||PASS|||8195cab68bdc18c4022248929c427be1|||META|||Meta Stocks Move Lower After Global Instagram, Facebook and WhatsApp Outage
@@ -1134,3 +1121,12 @@
 2026-12-28T16:34:06+00:00|||PASS|||da2e3bdaedc719fcde3e9521c2c16cf7|||RKLB|||MISSION SUCCESS: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch
 2026-12-28T16:34:29+00:00|||PASS|||0873ac7ce07f0fee55925f5bcb962852|||BE|||Bloom Energy Stock Could Benefit From U.S. Chip Export Restrictions
 2026-12-28T16:35:06+00:00|||PASS|||9b9ac777fea6f0b270be06ae07dd11e0|||COIN|||Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss
+2026-12-28T17:31:10+00:00|||PASS|||208737d1a59ec95df7a64c24f04306cb|||UUUU|||Energy Fuels Stock Gains as Investors Weigh Risks of Chinese Export Restrictions
+2026-12-28T17:32:29+00:00|||PASS|||0d7ca228faf808e179aa9ca26adc12de|||MSFT|||Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off
+2026-12-28T17:32:34+00:00|||PASS|||670623d1a24444cba52d011cf575448e|||AAPL|||Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run
+2026-12-28T17:32:39+00:00|||PASS|||abd6b42e61e5d79fbecf936efa8306c9|||NVDA|||Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run
+2026-12-28T17:32:46+00:00|||PASS|||ec8ca85a5a8751aeca85c45740831bbc|||INTC|||ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027 —next-gen boards, a 520Hz triple-mode gaming monitor, a 3,000W supply, and more teased before the show opens
+2026-12-28T17:32:48+00:00|||PASS|||5917345df9d7ddb7fd350014abbf9f5d|||INTC|||Prominent Leaker Says Intel’s Xe4 “Druid” Consumer Gaming Cards Planned For 2027 Won’t Likely See A Launch
+2026-12-28T17:33:41+00:00|||PASS|||4914b8caa584557be1555577ff1b421d|||CRWV|||CoreWeave: The $1.6 Billion Estimate That Is Not Called Critical (NASDAQ:CRWV)
+2026-12-28T17:35:17+00:00|||SENT|||bea82fce5812ba91affcd45f48cbb6fb|||COIN|||Coinbase confirms security incident after $84 million stolen on Christmas Day|||耶誕節當天 $84 million 遭竊後，Coinbase 確認發生資安事件
+2026-12-28T17:35:30+00:00|||PASS|||395a13421cef4f18553571493dd56fb4|||UNH|||UnitedHealth Tries To Crash Buyout Of This Surgical Firm
