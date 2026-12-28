@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-28|||2026-10-21T13:41:10+00:00
-2026-12-14T02:30:43+00:00|||PASS|||063359da63cfad70ec4dad8e71636b66|||UUUU|||UUUU Investors Have Opportunity to Join Energy Fuels Inc. Fraud Investigation with SBS Law
-2026-12-14T02:31:14+00:00|||PASS|||be17b06007b8327e8873589fec88275e|||MSFT|||Microsoft Says Azure Services Are Recovering After Storage Bug, Rules Out Cyberattack
-2026-12-14T02:31:17+00:00|||PASS|||62c59485bc453d484296a3837e0934c4|||MSFT|||India's IndiGo says systems back up after Microsoft outage disrupts flights
 2026-12-14T03:31:54+00:00|||SENT|||b4694063bb83762ba1b1ceeffdb309e6|||MSFT|||India's largest airline cancels hundreds of flights amid global Microsoft outage|||全球 Microsoft 當機，印度最大航空公司取消數百班航班
 2026-12-14T03:31:57+00:00|||PASS|||308531bd4b064f4f3f0ad3662917b438|||MSFT|||Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations
 2026-12-14T03:34:58+00:00|||SENT|||92e28779dc9ffbb4ec441970f1a8b416|||NEE|||Final arguments due in $67B Dominion-NextEra merger battle|||價值 $67B 的 Dominion-NextEra 合併爭奪戰，最終辯論即將登場
@@ -1205,3 +1202,5 @@
 2026-12-28T01:32:25+00:00|||PASS|||f79394d8741330580b779e69bb30cb1f|||NVDA|||Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?
 2026-12-28T01:34:01+00:00|||PASS|||0eda8301250844612aec26beb689a9fe|||SPCX|||Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%
 2026-12-28T01:34:56+00:00|||PASS|||f27133ba8d276251fa6746f37257b8ea|||LLY|||What Does Eli Lilly (LLY) See In Its $18 Billion Genetic Medicine Bet?
+2026-12-28T02:35:22+00:00|||PASS|||7cf4a4d0b62946aef3db5aa94e8df1a1|||COST|||Costco and Nordstrom supplier files for Chapter 11 bankruptcy
+2026-12-28T02:35:29+00:00|||PASS|||8dc3d8fb53059a29bdd31d9660e94ede|||BRK.B|||Greg Abel Bought About $14 Billion of Berkshire Near $500 a Share. Under $500 Is “a Completely Different Conversation”
