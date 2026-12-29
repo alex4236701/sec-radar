@@ -1,5 +1,3 @@
-2026-12-22T08:45:37+00:00|||JUNK|||6b9513b14273875740e8a4ea3e77cb02|||||||||European Stock Indexes Rise at Open|||
-2026-12-22T08:45:37+00:00|||PASS|||1ea8c5a9bad96c10927c5653956c46ce|||3||||||Reckitt Benckiser Trims Revenue Guidance Again|||利潔時再度下修營收成長財測，中國市場經營艱困
 2026-12-22T09:32:21+00:00|||PASS|||c2355731d0487be1bd49dbc0d16e952b|||3||||||Reckitt Benckiser Shares Fall After China Ad Crackdown Prompts Fresh Guidance Cut|||中國整頓社群行銷廣告，利潔時今年二度下修營收成長財測，股價重挫
 2026-12-22T09:32:21+00:00|||PASS|||9f4d5be5d24d30f99a3b093bb1d3e8bd|||1-2||||||Gold Futures at Lowest in Nearly Three Weeks|||
 2026-12-22T09:45:33+00:00|||JUNK|||f1b475817c113aba49fbe1978aa6c3ce|||||||||Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports|||
@@ -525,3 +523,4 @@
 2026-12-29T06:45:38+00:00|||JUNK|||c2f4b8a053655acd87e8303bee550e28|||||||||Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations|||
 2026-12-29T06:45:38+00:00|||PASS|||6c0dede6268331b61488f872aafe08a5|||1-2||||||Comex Gold Futures Retain Bullish Bias on Daily Chart|||
 2026-12-29T07:45:35+00:00|||PASS|||1c52c0a68700ce3a66e5a1ca418bd2da|||1-2||||||Dollar Steady in Wake of U.S. Attack on Cuba|||
+2026-12-29T08:45:48+00:00|||JUNK|||5dbd7971834545e6a00bf355ed37f018|||||||||European Stock Markets Open Higher on Energy Sector Boost|||
