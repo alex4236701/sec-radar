@@ -1,10 +1,3 @@
-2026-12-22T12:45:34+00:00|||JUNK|||1f65d456190c8747ff3cebb89374f130|||||||||Dollar Trades Steady Ahead of U.S. Data|||
-2026-12-22T12:45:34+00:00|||PASS|||a0b251df9fb3f248388c89a4b9d85ada|||1-2||||||You Asked About Xi Jinping's China. Here Are Some Answers.|||
-2026-12-22T12:45:34+00:00|||PASS|||d7ed830dfe63a58606be724086a1e232|||1-2||||||The Case For Moving Your Best Finance Employee Into a New Role|||
-2026-12-22T12:45:34+00:00|||PASS|||802651cc48d1eac0932881580374e520|||1-2||||||A Fed-Up Trump Is Looking for Credit|||
-2026-12-22T12:45:34+00:00|||PASS|||6866ddc13c6b41385e81dbf3196daaa5|||3|||NVDA|||Jensen Huang Says He's '100% Back,' Commits to Prevent Chip Smuggling|||黃仁勳稱已「100% 回歸」，承諾防堵晶片走私
-2026-12-22T12:45:34+00:00|||PASS|||f37c15d9acf6ee57795bc259dd584f17|||1-2||||||P&G Links Retailers Closer to Factories to Keep Shelves Stocked, Cut Costs|||
-2026-12-22T12:45:34+00:00|||DUP|||485fd48ba62a8d5a8abfd9b9b21575b4|||4||||||The Morning Risk Report: Congress Passes Chip Export Controls|||晨間風險報告：美國國會通過晶片出口管制措施
 2026-12-22T13:45:59+00:00|||PASS|||801dc8dedf65ca4e0225c066d1215112|||3||||||Bombardier Trims 2026 Delivery, Revenue Forecasts After Labor Delays|||龐巴迪因勞資干擾延誤，下修 2026 年交機量與營收預測
 2026-12-22T13:45:59+00:00|||PASS|||528618c3f67c500a15c9b80f3bf1ba1b|||1-2||||||Dollar Overbought, But Limited Appetite for Profit-Taking|||
 2026-12-22T13:45:59+00:00|||SENT|||83a0ffdb3675c78f4922cf7a9d350334|||4||||||Shell to Sell Stake in Silicon Ranch to Apollo for $1.46 Billion|||殼牌將以 14.6 億美元向 Apollo 出售 Silicon Ranch 持股
@@ -516,3 +509,8 @@
 2026-12-29T11:45:38+00:00|||PASS|||300e6f4397a6c8be62fb6e23bf0d8282|||1-2||||||Why Scientists See Promise for Alzheimer's Breakthroughs After Years of Failures|||
 2026-12-29T11:45:38+00:00|||PASS|||ff2d20d54b92521b2aa01beb32322cdd|||1-2||||||It Took These Londoners 18 Years to Build the Welsh Farmhouse of Their Dreams|||
 2026-12-29T11:45:38+00:00|||PASS|||5339bfd9b3873a85aad7b583dac18aef|||1-2||||||How Trump Landed on a Warning Shot for Cuba|||
+2026-12-29T12:45:34+00:00|||JUNK|||6bd27eb423ed337e2b132dab5495dd57|||||||||Stock Market Today: Treasury Yields Jump, Stock Futures Slip|||
+2026-12-29T12:45:34+00:00|||JUNK|||a4cd89a8171f58fde7fc5483a3ba4ddf|||||||||U.S. Futures Fall as Treasury Yields Hit Four-Week High|||
+2026-12-29T12:45:34+00:00|||PASS|||8dfd8d913253881c9f2528d5ea853faf|||1-2||||||Wall Street Puts Megacap Tech Stocks Back on Top|||
+2026-12-29T12:45:34+00:00|||PASS|||f980d09767c79b020dc6d040c837103b|||1-2||||||Holiday-Thinned Trade Could Exaggerate Dollar Moves|||
+2026-12-29T12:45:34+00:00|||DUP|||48b2a5752233446cd854659dd217290c|||3|||TSLA|||NHTSA Expands Tesla Door-Handle Probe|||美國公路安全管理局擴大調查特斯拉車門把手
