@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-15T07:31:02+00:00|||SENT|||ab6060e853a46a923efb6ec6c8ab5ec1|||NVTS|||Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.S. Domestic SiC Manufacturing for the Next-Gen AI Infrastructure Market|||Navitas 與 X-FAB 宣布長期策略合作，強化美國本土 SiC 製造，鎖定下一代 AI 基礎設施市場
-2026-12-15T07:34:43+00:00|||SENT|||95705a67a4d38d3d8d033afa638d3ca0|||LLY|||Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though.|||Eli Lilly 剛宣布 $30 Billion 庫藏股與調升股利，但文章提醒先別急著買 LLY 股票
 2026-12-15T08:31:50+00:00|||PASS|||69541cf1b7506b162f8b628694665221|||CAT|||Caterpillar introduces first Cat® Down-the-Hole Hammer and Bits for blasthole drilling
 2026-12-15T08:32:08+00:00|||SENT|||972b2781fae66bd723feea11a3a1649d|||NVDA|||Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers|||據報 Nvidia 為主要客戶延長 AI 晶片付款期限，並停止向中國客戶出售已獲核准的晶片
 2026-12-15T08:32:20+00:00|||SENT|||d5f77fda1ac845c9014474bd1820045a|||TSM|||[News] U.S. Backside Power Delivery Export Curbs Take Effect Dec. 15, Raising EDA Access Concerns for TSMC A16|||[News] 美國背面供電出口管制 12 月 15 日生效，TSMC A16 的 EDA 取得引發疑慮
@@ -1103,3 +1101,4 @@
 2026-12-29T04:31:55+00:00|||PASS|||54dce16873733c392633d20b0919c30c|||AMZN|||AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027
 2026-12-29T06:30:54+00:00|||PASS|||7f60370f5957aa885e70357d7382e3c1|||GOOGL|||Waymo’s Last Valuation Now Matches All of Uber. Time to Buy Uber Stock?
 2026-12-29T06:32:33+00:00|||PASS|||45ad8bdcac0cc30726749e0eaa61218d|||AAPL|||[News] CXMT’s Surprise Pentagon Delisting: Implications for Apple, Global Memory Sourcing, and Its Growth Prospects
+2026-12-29T07:31:55+00:00|||PASS|||e5278f4196b3c9bbbc55706f74f4fd2a|||TSLA|||What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?
