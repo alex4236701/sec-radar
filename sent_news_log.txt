@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-15T03:35:07+00:00|||SENT|||155ba1d088ce8dffb2dad737bc19a80b|||APP|||AppLovin Wins Dismissal of Investor Lawsuit Over AI Advertising|||AppLovin 贏得駁回有關 AI 廣告的投資人訴訟
-2026-12-15T04:33:16+00:00|||PASS|||b1f8a5d9dcf30f60628de6b6e19d7a53|||FTNT|||Fortinet Unveils Three AI and Cloud Security Features
-2026-12-15T04:34:34+00:00|||SENT|||a38426c14d973e4b240e9f62b1947270|||UNH|||UnitedHealth Defeats DOJ’s $2.1 Billion Medicare Fraud Case|||UnitedHealth 擊敗 DOJ 提出的 $2.1 Billion Medicare 詐欺案
 2026-12-15T05:32:45+00:00|||PASS|||8becffe24b9822f3cedcc92a9c020e99|||CRWV|||CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand
 2026-12-15T06:34:23+00:00|||PASS|||a2be43e21484c424aaf86e09037bda03|||ISRG|||Havoc Appoints Former Intuitive Machines and Blue Origin Executive Erik Sallee as Chief Financial Officer
 2026-12-15T07:31:02+00:00|||SENT|||ab6060e853a46a923efb6ec6c8ab5ec1|||NVTS|||Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.S. Domestic SiC Manufacturing for the Next-Gen AI Infrastructure Market|||Navitas 與 X-FAB 宣布長期策略合作，強化美國本土 SiC 製造，鎖定下一代 AI 基礎設施市場
@@ -1105,3 +1102,4 @@
 2026-12-29T01:35:35+00:00|||PASS|||d33ef13d13f6b44dba5bd183534cb1c6|||BRK.B|||Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him
 2026-12-29T01:35:36+00:00|||PASS|||5d8f7961db2126efa28a5061d3a0daf5|||BRK.B|||Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012
 2026-12-29T02:31:37+00:00|||PASS|||42c42023e743a204670c3c31e8890b4f|||AMZN|||Corn ethanol makers bought Amazon wood from suppliers fined for falsifying timber records
+2026-12-29T04:31:55+00:00|||PASS|||54dce16873733c392633d20b0919c30c|||AMZN|||AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027
