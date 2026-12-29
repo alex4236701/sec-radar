@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-15T14:30:51+00:00|||PASS|||435a33f305fd3ee28c4dcaa4d45310ec|||MU|||Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum?
-2026-12-15T14:31:54+00:00|||PASS|||092895741e1e45729f9cbd094e8ebbd2|||META|||Meta Fined Nearly $300 Million in France Over Online Ad Practices
-2026-12-15T14:32:06+00:00|||PASS|||9dd2ae10ae80b1fb3910465528882d0d|||TSLA|||Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software
-2026-12-15T14:32:23+00:00|||PASS|||c728ea8c745318b72ec4414a05b8b7ca|||INTC|||Leaked Table Reveals Intel Reportedly Prepares H910 Entry-Level Chipset For Nova Lake Alongside Two More Chipsets Dedicated To Mobile Platforms
-2026-12-15T14:32:24+00:00|||PASS|||5064d182228d1f96cf6381d1fc3ee681|||INTC|||Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit
-2026-12-15T14:33:18+00:00|||PASS|||093aac82c59c6b4a3c4aa7ab5e1242b5|||CRWV|||CoreWeave secures further $4.3 billion credit facility for GPU purchases
-2026-12-15T14:33:22+00:00|||PASS|||cea196b68eeb77f277bcdd4c9cd45382|||CRWV|||lenders bid $8 billion for CoreWeave debt
-2026-12-15T14:35:19+00:00|||PASS|||8bb586f3cc00b793a9d0a70122573c0b|||APP|||AppLovin To Rally Over 27%? Here Are 10 Top Analyst Forecasts For Tuesday
 2026-12-15T15:30:48+00:00|||PASS|||df8ddc6c2db8e26f55f5f466350061b0|||GOOGL|||Alphabet Has a Google Search Problem—and a $278 Billion Cloud Answer
 2026-12-15T15:31:04+00:00|||PASS|||d29a67078acd6bde8f218808a2c8a5f3|||AVGO|||Will Broadcom Stock Rejoin the $2 Trillion Club in 2027?
 2026-12-15T15:31:47+00:00|||PASS|||a5b52b1ddc137dabb7466804248dca2d|||TSLA|||Tesla Rises 4% on Long-Awaited EU Assisted Driving Approval: “The Software Is Ready to Go”
@@ -1084,3 +1076,11 @@
 2026-12-29T13:34:38+00:00|||PASS|||010d3f45881f644db23f07dba3e25ee2|||IRDM|||Can RKLB's Iridium Acquisition Transform Its Satellite Services?
 2026-12-29T13:34:50+00:00|||PASS|||29bb3d5456048deddb6ba335858db3ae|||USAR|||USA Rare Earth Is Up 33% in a Week. Would a Chinese Export Ban Really Be That Good for It?
 2026-12-29T13:35:09+00:00|||PASS|||40b4acf4b9eea3c3b201a56af39f59e2|||CEG|||How To Earn $500 A Month From Constellation Brands Stock Ahead Of Q3 Earnings
+2026-12-29T14:30:52+00:00|||SENT|||441edc52f62c6c3b6807e794a2d42e06|||GOOGL|||Google says attacker stole code of two Gemini AI models in testing environment breach|||Google 表示攻擊者在測試環境入侵事件中竊取兩個 Gemini AI 模型的程式碼
+2026-12-29T14:32:36+00:00|||PASS|||f52ae7b33b51ad3144f2eada8182b3a4|||AMZN|||Jeff Bezos is worth $382 billion, but his Amazon salary was just $80,000 a year. He says taking any more would have felt 'icky'
+2026-12-29T14:32:39+00:00|||PASS|||92e91caf020df3fbc105a4714ff3cb6a|||META|||Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk
+2026-12-29T14:32:42+00:00|||PASS|||1d8580fad22e40122548f5863a0fc3de|||AAPL|||Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others
+2026-12-29T14:32:45+00:00|||PASS|||36998614e4ba681ed220f3301749dcb0|||TSLA|||Tesla faces possible US recall as door probe reaches five models
+2026-12-29T14:34:37+00:00|||SENT|||0a7ff506ab55e82bbf0bb95345b6151f|||VELO|||Velo3D Appoints Shai Shahar as Chief Financial Officer|||Velo3D 任命 Shai Shahar 為財務長
+2026-12-29T14:34:45+00:00|||PASS|||6c226545ff28ea21ceaa3db5bd4b191e|||PL|||Planet Labs' Q4 Revenue Outlook: Can Sales Growth Stay Above 30%?
+2026-12-29T14:35:26+00:00|||PASS|||2e15b432591a6fdd6ebe85090f7fd4ad|||IONQ|||Watch IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers

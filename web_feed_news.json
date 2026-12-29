@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-29T21:30:58+08:00",
+ "updated_at": "2026-12-29T22:34:37+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-0ae120f1cd5a7f91",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "VELO",
+   "time": "2026-12-29 22:00",
+   "ts": "2026-12-29T22:34:37+08:00",
+   "direction": "留意",
+   "tag": "高層異動",
+   "title_zh": "Velo3D 任命 Shai Shahar 為財務長",
+   "title_en": "Velo3D Appoints Shai Shahar as Chief Financial Officer",
+   "summary": "• **【核心要點】**：Velo3D 宣布任命 Shai Shahar 擔任財務長，公司最高財務主管的人事有了新安排，標題未說明接任原因。\n• **【財務影響】**：屬高層人事異動，標題未提及金額或條款，也未說明生效日期與前任去向，目前無法判斷對營收、獲利或籌資的影響。",
+   "source_name": "PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFRMbkQ3ajBBTGQzUWlfSkhxSzhQQ0NCRFlpSnUxTmlWYlFCWVYtRWxBYjdtVHhJWGhVRFItQ2FmWngwOTNCTnVkZ0psVXlQeHBlVTBfQ0VERkhkX2xvQ3U0U21ibFhVMURYQzVsa3o0aklicjR6YnF4NUk4aHJWQzhqQWgwN2JsOHRKeUVPc2hlTG42WHh0RFhxYTF0cThUTEw4X1M3VGVCS3VOcGVv?oc=5"
+  },
+  {
+   "id": "news-ed4affdcd79440d7",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-29 22:21",
+   "ts": "2026-12-29T22:30:52+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Google 表示攻擊者在測試環境入侵事件中竊取兩個 Gemini AI 模型的程式碼",
+   "title_en": "Google says attacker stole code of two Gemini AI models in testing environment breach",
+   "summary": "• **【核心要點】**：Google 表示旗下測試環境遭到入侵，攻擊者偷走了兩個 Gemini AI 模型的程式碼，屬於重大資安事件。\n• **【財務影響】**：標題未提及金額或損失範圍；Gemini 程式碼外流可能削弱技術保密優勢，並帶來資安疑慮與後續處理成本。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+  },
   {
    "id": "news-71dd25694aba0048",
    "kind": "news",
