@@ -38,5 +38,37 @@
   "text": "Form 144 內部人預告賣股：Puccio Richard C Jr（高階主管），1,500 股（佔總股數 0.000%），約 $535,215，依 05/21/2026 採用的 10b5-1 售股計畫",
   "ticker": "ADI",
   "url": "https://www.sec.gov/Archives/edgar/data/6281/000195917326009002/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-29",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JONATHAN CHADWICK（董事），20,000 股（佔總股數 0.005%），約 $865,600，依 09/29/2026 採用的 10b5-1 售股計畫",
+  "ticker": "IOT",
+  "url": "https://www.sec.gov/Archives/edgar/data/1642896/000195004726012707/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-29",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JOHN J GIAMATTEO（高階主管、董事），100,000 股（佔總股數 0.017%），約 $1.31M",
+  "ticker": "BB",
+  "url": "https://www.sec.gov/Archives/edgar/data/1070235/000195004726012703/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-29",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：AVI SHAULI（高階主管），15,000 股（佔總股數 0.013%），約 $160,950，依 08/28/2026 採用的 10b5-1 售股計畫",
+  "ticker": "RSKD",
+  "url": "https://www.sec.gov/Archives/edgar/data/1851112/000195004726012706/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-29",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：DALLAIRE 2018 TRUST U/A DTD 06/13/2018（高階主管），4,600 股（佔總股數 0.000%），約 $571,918，依 09/29/2026 採用的 10b5-1 售股計畫",
+  "ticker": "WMT",
+  "url": "https://www.sec.gov/Archives/edgar/data/104169/000195004726012705/xsl144X01/primary_doc.xml"
  }
 ]

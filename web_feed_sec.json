@@ -2,6 +2,81 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-0001628280-26-081411",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：Axon 於 12/22 砸約 9.15 億美元現金買進 Skydio 約 8,970 萬股 G 輪特別股，全案完成後持股約 37%。\n\n• **【財務影響】**：累計付出約 12 億美元，其中現金約 11 億，資金消耗大；股票對價僅 323,975 股，稀釋有限；未揭露獲利貢獻。",
+   "tag": "8-K (核心項目: 2.01,9.01)",
+   "ticker": "AXON",
+   "tier": "alert",
+   "time": "2026-12-29 06:06",
+   "title_en": "",
+   "title_zh": "【8-K 重大申報】",
+   "ts": "2026-12-30T06:06:07+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/axon-20261222.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/104169/000195004726012705/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "WMT",
+   "tier": "digest",
+   "time": "2026-12-29 06:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：DALLAIRE 2018 TRUST U/A DTD 06/13/2018（高階主管），4,600 股（佔總股數 0.000%），約 $571,918，依 09/29/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-30T06:06:01+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000195004726012705/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1851112/000195004726012706/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "RSKD",
+   "tier": "digest",
+   "time": "2026-12-29 06:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：AVI SHAULI（高階主管），15,000 股（佔總股數 0.013%），約 $160,950，依 08/28/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-30T06:06:01+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1851112/000195004726012706/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1070235/000195004726012703/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "BB",
+   "tier": "digest",
+   "time": "2026-12-29 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：JOHN J GIAMATTEO（高階主管、董事），100,000 股（佔總股數 0.017%），約 $1.31M",
+   "ts": "2026-12-30T06:05:48+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070235/000195004726012703/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1642896/000195004726012707/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "IOT",
+   "tier": "digest",
+   "time": "2026-12-29 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：JONATHAN CHADWICK（董事），20,000 股（佔總股數 0.005%），約 $865,600，依 09/29/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-30T06:05:48+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642896/000195004726012707/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-0001959173-26-009007",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -6482,5 +6557,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-30T05:05:29+08:00"
+ "updated_at": "2026-12-30T06:06:07+08:00"
 }
