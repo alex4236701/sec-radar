@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-29T23:33:50+08:00",
+ "updated_at": "2026-12-30T01:31:08+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-3e0cae9eeea521b1",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-30 00:41",
+   "ts": "2026-12-30T01:31:07+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "SpaceX 為 Lunarlink 月球網路尋求美國批准",
+   "title_en": "SpaceX seeks US approval for Lunarlink moon network",
+   "summary": "• **【核心要點】**：SpaceX 正向美國方面申請批准名為 Lunarlink 的月球網路，代表公司有意把網路布局延伸到月球。\n• **【財務影響】**：標題未提及金額或條款。若獲批並建置，可能增加資本支出，也可能開拓新營收來源，目前仍待批准。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5"
+  },
   {
    "id": "news-fefa2259a8b57807",
    "kind": "news",
