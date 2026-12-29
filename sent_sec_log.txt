@@ -1499,3 +1499,4 @@
 0001959173-26-009002|||2026-12-29|||DIGEST|||ADI|||144 Form 144 內部人預告賣股：Puccio Richard C Jr（高階主管），1,500 股（佔總股數 0.000%），約 $535,215，依 05/21/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/6281/000195917326009002/xsl144X01/primary_doc.xml
 0001193125-26-511491|||2026-12-29|||SENT|||VELO|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1825079/000119312526511491/velo-20261224.htm
 0001213900-26-133368|||2026-12-29|||SENT|||LAES|||留意｜【外國公司重大公告 6-K】|||https://www.sec.gov/Archives/edgar/data/1951222/000121390026133368/ea0316737-6k_sealsq.htm
+0001437749-26-040810|||2026-12-29|||SKIP|||COHU|||4
