@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-15T15:30:48+00:00|||PASS|||df8ddc6c2db8e26f55f5f466350061b0|||GOOGL|||Alphabet Has a Google Search Problem—and a $278 Billion Cloud Answer
-2026-12-15T15:31:04+00:00|||PASS|||d29a67078acd6bde8f218808a2c8a5f3|||AVGO|||Will Broadcom Stock Rejoin the $2 Trillion Club in 2027?
-2026-12-15T15:31:47+00:00|||PASS|||a5b52b1ddc137dabb7466804248dca2d|||TSLA|||Tesla Rises 4% on Long-Awaited EU Assisted Driving Approval: “The Software Is Ready to Go”
-2026-12-15T15:31:48+00:00|||PASS|||b0ec9906d4e0410055138144b2c6bee4|||TSLA|||Tesla gets the green light for FSD rollout in Europe
-2026-12-15T15:31:48+00:00|||PASS|||816f072be6823773fdb4df0e96ce7d1f|||TSLA|||Tesla's self-driving system approved for whole of EU
-2026-12-15T15:31:49+00:00|||PASS|||5d38a8f6d86696b3f6d7e6164edcb857|||TSLA|||Tesla stock jumps after EU votes to approve Assisted Driving
-2026-12-15T15:31:53+00:00|||PASS|||39895db1d50bb2f64900ab964c15cbe7|||NVDA|||Nvidia Stock's New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022
-2026-12-15T15:32:55+00:00|||PASS|||69f3d02b1cbe6b422e61a3eec9d7b27c|||CSCO|||Cisco names Turing Award winner Richard Sutton to lead new $9M Agentic AI research consortium with the University of Alberta – Company Announcement - FT.com
-2026-12-15T15:33:08+00:00|||PASS|||5812eb0384a5ce932770a8f342141938|||DELL|||Data Center Component Revenue Surged 202 Percent in 3Q 2026 as Memory and CPU Growth Outpaced Accelerators, According to Dell'Oro Group
-2026-12-15T15:33:29+00:00|||SENT|||bb74c5a0c4337396533fb9c2281745e8|||IBM|||IBM targeting $30bn in annual quantum revenue within a decade, with $5bn in orders expected by 2030|||IBM 目標十年內量子運算年營收達 $30bn，預期 2030 年前累積訂單 $5bn
 2026-12-15T16:31:03+00:00|||PASS|||a09e2f86ff33d638c44bdb681cb0cbee|||VSH|||Vishay launches thin film chip resistor for industrial use
 2026-12-15T16:31:04+00:00|||PASS|||ed631673b821487f8e9d809665b4ddbf|||VSH|||Vishay Intertechnology Thin Film Chip Resistor Combines
 2026-12-15T16:31:08+00:00|||PASS|||cd3a1ed58a6aa0a9ceb14ba8b23e5d4a|||AVGO|||Broadcom: The $50 Billion Footnote And The 47.4% Cash Flow Hurdle (AVGO)
@@ -1084,3 +1074,8 @@
 2026-12-29T14:34:37+00:00|||SENT|||0a7ff506ab55e82bbf0bb95345b6151f|||VELO|||Velo3D Appoints Shai Shahar as Chief Financial Officer|||Velo3D 任命 Shai Shahar 為財務長
 2026-12-29T14:34:45+00:00|||PASS|||6c226545ff28ea21ceaa3db5bd4b191e|||PL|||Planet Labs' Q4 Revenue Outlook: Can Sales Growth Stay Above 30%?
 2026-12-29T14:35:26+00:00|||PASS|||2e15b432591a6fdd6ebe85090f7fd4ad|||IONQ|||Watch IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers
+2026-12-29T15:32:33+00:00|||PASS|||8a7c3743bc16a5a4cfce67dc74f9fab9|||AMZN|||Amazon's Anthropic Stake Could Lose $110 Billion
+2026-12-29T15:32:34+00:00|||PASS|||c575c46dcf34a59c43a55ef69f262548|||AMZN|||Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others
+2026-12-29T15:32:39+00:00|||PASS|||074af710350d40841c9ae94de090ca7b|||TSLA|||Tesla bans Cybercab resale without its OK, but can buy it back anytime
+2026-12-29T15:32:49+00:00|||PASS|||53782b219334449e81bb374306a0c848|||TSM|||Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027
+2026-12-29T15:33:50+00:00|||SENT|||cde05c7234cdd2f6e506e4ccf1528825|||CRM|||Salesforce (CRM) Closes $3.6 Billion Fin Deal As Software Pricing Gets Rewritten|||Salesforce (CRM) 完成 $3.6 Billion 的 Fin 交易，軟體定價正被改寫

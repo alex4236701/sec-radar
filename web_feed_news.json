@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-29T22:34:37+08:00",
+ "updated_at": "2026-12-29T23:33:50+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-fefa2259a8b57807",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "CRM",
+   "time": "2026-12-29 22:06",
+   "ts": "2026-12-29T23:33:50+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "Salesforce (CRM) 完成 $3.6 Billion 的 Fin 交易，軟體定價正被改寫",
+   "title_en": "Salesforce (CRM) Closes $3.6 Billion Fin Deal As Software Pricing Gets Rewritten",
+   "summary": "• **【核心要點】**：Salesforce 完成一筆 $3.6 Billion 的 Fin 交易，標題同時提到軟體業的定價方式正在被改寫。\n• **【財務影響】**：若為收購 Fin，Salesforce 是付錢方，$3.6 Billion 規模值得留意；標題未提及付款方式、Fin 營收或獲利貢獻。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3ZHTXlxWHBpZnBuQ3A5SE5Db0FWTU5zNmNWaDlQWFJER01zZ1Q3dkU3WTJHUkpiMkhOUjJPdkt6LVB5Wkc1SHFPWnhCUTJvT29SbWhjNExYeGppWXdyNm1oV2t2bXdaaERKVEZaVmE4MkFVSDVicm0zV3AyTThJdzUteHJoQ28yODVmV0pxLUEzNlE?oc=5"
+  },
   {
    "id": "news-0ae120f1cd5a7f91",
    "kind": "news",
