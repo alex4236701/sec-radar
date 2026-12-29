@@ -513,3 +513,10 @@
 2026-12-29T15:45:32+00:00|||JUNK|||f158b6739ccdab3c7f5a670d6b297c61|||||||||U.S. Natural Gas Futures Steady After Big Drop|||
 2026-12-29T15:45:32+00:00|||PASS|||10691ca75c6a258654335acc49b8767e|||1-2||||||This Year's Biggest News Stories, From Artificial Intelligence to the Iran War to America's 250th, as Told by WSJ|||
 2026-12-29T15:45:32+00:00|||SENT|||13c051e570f6e87ca1f15c2068571c9e|||4||||||Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes|||伊朗加強攻擊，海員迎來3月以來死亡最多的一個月
+2026-12-29T16:45:34+00:00|||JUNK|||df09c8a7b95f5da60897f246171bd65e|||||||||Gold Futures Move Lower as Yields, Dollar Edge Up|||
+2026-12-29T16:45:34+00:00|||JUNK|||81c086ab3de1766f1b26c4f3b49b5b65|||||||||Opinion | StubHub's New Refund Rules Miss the Mark|||
+2026-12-29T16:45:34+00:00|||JUNK|||174f45816d6b1be45e085496673ef2f2|||||||||Opinion | The Messages My Father Left Before He Died Are Treasures|||
+2026-12-29T16:45:34+00:00|||JUNK|||da75fe7e803dfeb16cb5c65052fa72b3|||||||||Opinion | Trying to Liberate Cuba Is Risky for the U.S.|||
+2026-12-29T16:45:34+00:00|||JUNK|||6c5b18ca3aeeae4c84d706369d03cc53|||||||||Opinion | Should Credit-Card Interest Rates Be Capped?|||
+2026-12-29T16:45:34+00:00|||PASS|||246aa85d1d9db2ea74f1829f9d40db10|||1-2||||||House Democrats' Longest-Serving Member Has Some Advice for His Colleagues|||
+2026-12-29T16:45:34+00:00|||PASS|||b10525e3694c9ed0fab5fb41d52220e8|||1-2||||||Barbara Hulanicki on the Error That Led to Swinging London's Micro Miniskirt|||
