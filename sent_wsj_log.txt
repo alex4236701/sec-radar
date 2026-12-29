@@ -1,11 +1,3 @@
-2026-12-22T14:45:35+00:00|||PASS|||5196d99a5452cdc004e955e0f3f49d7c|||1-2||||||Nathan Fielder and the Rise of a New Kind of Sex Symbol|||
-2026-12-22T14:45:35+00:00|||PASS|||b85ac161858331f00d3ecb71508e5261|||1-2||||||A Market Downturn Could Change the Math for New Retirees|||
-2026-12-22T14:45:35+00:00|||PASS|||33ff71175ba091b660d3b72213e6e210|||1-2||||||Canada Factory Sales Seen Up in November|||
-2026-12-22T14:45:35+00:00|||PASS|||0ec5de02816875d05deb7003da9b0825|||1-2||||||Scout Motors CEO Says Marketers Must Ditch Stereotypes to Reach the Top|||
-2026-12-22T14:45:35+00:00|||PASS|||321d9ba4012c7ef7a06e0fac179add3b|||3||||||Access Industries to Buy Brian Roberts's Stake in Versant Media|||Access Industries 將收購 Brian Roberts 持有的 Versant Media 股份
-2026-12-22T14:45:35+00:00|||PASS|||92ee05cf0390e44e047dafc3a241c46c|||3||||||Dollar on Track for Best Year Since 2015|||美元指數今年漲約 8%，可望創 2015 年以來最佳年度表現
-2026-12-22T14:45:35+00:00|||PASS|||a24352faa79d15d0ebabece865f10c22|||1-2||||||U.S. Natural Gas Futures Recover Some Ground|||
-2026-12-22T14:45:35+00:00|||SENT|||32ee215c7faef82f6a8793f4d139dedb|||5||||||Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit|||波斯灣攻擊擴大，伊拉克與科威特境內目標遇襲
 2026-12-22T15:45:33+00:00|||PASS|||80b6fc9a8fac55a99708f17ca8a4bb9a|||1-2||||||Company Leaders Face Pivotal Year for AI|||
 2026-12-22T15:45:33+00:00|||DUP|||4a2dd88394a981bd79c24da829ee3abd|||4||||||Chip Restrictions Send Tech Stocks Lower|||晶片出口限制通過，科技股下跌、終止四連漲
 2026-12-22T15:45:33+00:00|||PASS|||285f61fdc9ead30b224a01c7ecfb4fb1|||1-2||||||What Americans need to know about today's brutal housing market|||
@@ -515,3 +507,8 @@
 2026-12-29T13:45:34+00:00|||JUNK|||22d4a40bd28b3f9f7d71f8172e8a692d|||||||||Crude Futures Rebound on Middle East Risks, U.S. Inventory Draw|||
 2026-12-29T13:45:34+00:00|||JUNK|||61444b49541ba91b99efecb7e8811056|||||||||Treasury and European Bond Yields Climb Due to Geopolitical Concerns|||
 2026-12-29T13:57:14+00:00|||JUNK|||9d2a63ff5378343e8f9b7a5bab587c66|||||||||Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up|||
+2026-12-29T14:45:37+00:00|||JUNK|||f6f85c3ed0ad369b41cde0c7a79d8e9f|||||||||Stock Market Today: Treasury Yields Rise, Dow Opens Flat|||
+2026-12-29T14:45:37+00:00|||PASS|||25d17efb341590058a9703c77e9a0e3d|||3||||||Starbucks Is Trying to Fix Its Afternoon Problem|||星巴克擬增售點心，補強下午時段生意
+2026-12-29T14:45:37+00:00|||PASS|||9704517fb14d098ca24321fcaac700db|||1-2||||||Oil Futures Little Changed As Market Weighs Iran, Cuba Events|||
+2026-12-29T14:45:37+00:00|||PASS|||98e47a7daeac7a14e284fe301b6c3654|||3||||||U.S. Home Price Growth Moderated Slightly in October|||美國10月房價年增1.9%，漲幅略為放緩
+2026-12-29T14:45:37+00:00|||PASS|||813b850c9e6a96d4a1217c18980e0d33|||1-2||||||How Ukrainian Commanders Adapted to the 'Uncontrolled Chaos' of Robot Warfare|||
