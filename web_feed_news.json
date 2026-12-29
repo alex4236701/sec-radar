@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T01:31:08+08:00",
+ "updated_at": "2026-12-30T02:34:22+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-46fcbfb4183dcb26",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-30 02:07",
+   "ts": "2026-12-30T02:34:22+08:00",
+   "direction": "留意",
+   "tag": "產品/技術發表",
+   "title_zh": "SpaceX 向 FCC 提交 605 顆衛星的 Lunarlink 網路申請後，股價攀升",
+   "title_en": "SpaceX shares climb after filing FCC bid for 605-satellite Lunarlink network",
+   "summary": "• **【核心要點】**：SpaceX 向美國 FCC 提出申請，打算建置一個由 605 顆衛星組成、名為 Lunarlink 的網路，消息後股價走高。\n• **【財務影響】**：標題未提及金額、時程或條款；若獲准並部署，可能增加衛星建置與發射支出，營收貢獻仍待後續資訊。",
+   "source_name": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGVyMV9UMTRFVEplak1GemZWOGs3dFpnRTFsX01ZYzhISGVtRjdITGVTMVhhZldNQ0gwMldCaTFDaHBGMHd5aTFxNXBvVWFILWdzbnlQZmY1MUxZVlMzQmlHZmtTbWlLSXhIN1pEMV91bzg3NHhuQWU2czd4VFY2SGFnRk1YZmstYjFHOXlNYzR6N1NqYUFza1Z0blhoUUpKTDIxRmFUejBNbjB4R3JYVklNS2x3YWxaV01EU3htT3REc3hCUGc0ZmQyZlQ?oc=5"
+  },
   {
    "id": "news-3e0cae9eeea521b1",
    "kind": "news",
