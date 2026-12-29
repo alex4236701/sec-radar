@@ -1500,3 +1500,4 @@
 0001193125-26-511491|||2026-12-29|||SENT|||VELO|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1825079/000119312526511491/velo-20261224.htm
 0001213900-26-133368|||2026-12-29|||SENT|||LAES|||留意｜【外國公司重大公告 6-K】|||https://www.sec.gov/Archives/edgar/data/1951222/000121390026133368/ea0316737-6k_sealsq.htm
 0001437749-26-040810|||2026-12-29|||SKIP|||COHU|||4
+0001959173-26-009007|||2026-12-29|||SENT|||MU|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/723125/000195917326009007/xsl144X01/primary_doc.xml
