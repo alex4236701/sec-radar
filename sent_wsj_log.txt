@@ -1,12 +1,3 @@
-2026-12-22T20:45:32+00:00|||JUNK|||9657dfb11030ddd681d2c4d248037114|||||||||Oil Prices Rise as Middle East Shipping Risks Escalate|||
-2026-12-22T20:45:32+00:00|||JUNK|||fdcc3d9d3d2ce26c47fbc2ab21bd255b|||||||||Opinion | Putin Is No American Friend|||
-2026-12-22T20:45:32+00:00|||JUNK|||c72c72dd2b4df9593ac977548f5caa4e|||||||||Opinion | Generation Overgeneralized|||
-2026-12-22T20:45:32+00:00|||JUNK|||5640250705172694be93f9534162012e|||||||||Opinion | Event Contracts and the Authority to Regulate|||
-2026-12-22T20:45:32+00:00|||JUNK|||a9ed8285ecb11eb0144bb2333742aaa7|||||||||Opinion | Mamdani's Amazon Tax Only Hurts the Poor|||
-2026-12-22T20:45:32+00:00|||JUNK|||9933e7aec78a4f4fb928cc00ceb4c621|||||||||U.S. Natural Gas Futures Gain As Some Colder Weather Seen|||
-2026-12-22T20:45:32+00:00|||PASS|||1777a91603add358eef8d442a51a9727|||1-2|||NVDA|||Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks|||
-2026-12-22T20:45:32+00:00|||PASS|||fb7e22d30013b721ff74fcc17d71bc89|||1-2||||||Trump Says Red Cross Headquarters Will Become Part of the White House|||
-2026-12-22T20:45:32+00:00|||PASS|||34a1d2d47ed64d6e57909b56669aa33a|||1-2||||||Traveling Within the U.S.? Your Baby May Need an Early Measles Shot|||
 2026-12-22T21:45:36+00:00|||JUNK|||7abff7e5e5d5b132b2d77ae9e4917a6c|||||||||Opinion | A Belated Gift From My Late Father|||
 2026-12-22T21:45:36+00:00|||JUNK|||dda904eed8a473b734b9e874dd834059|||||||||Opinion | Musk Sets an Example for the Buffetts|||
 2026-12-22T21:45:36+00:00|||JUNK|||b4c9bef2aed549c9112c7c7ba73f49aa|||||||||Opinion | A Secular Christmas, for the Rest of Us|||
@@ -515,3 +506,5 @@
 2026-12-29T19:45:36+00:00|||PASS|||cd2ae3228689a38ea02a864dec11c912|||3||||||Democrats Turn Up Heat on AI's Top Executives|||民主黨向 AI 巨頭高層施壓，要求說明 AI 風險
 2026-12-29T19:45:36+00:00|||PASS|||1a172fd2b0facff99552f7320d108a2d|||1-2||||||Democrats Rewrite Plans for New Congress After Cuba Attack|||
 2026-12-29T19:45:36+00:00|||SENT|||c80a428ba427bdc2b3d01b83dcae4e7c|||4||||||J&J Moves Forward With $5.5 Billion Settlement Over Talc Lawsuits|||嬌生推進 55 億美元滑石粉訴訟和解案
+2026-12-29T20:45:52+00:00|||JUNK|||6c9a5bc01be9c8b21cc3c126c1a3a76b|||||||||Opinion | Cuba and the Imperial Presidency|||
+2026-12-29T20:45:52+00:00|||PASS|||a35e66db5da066301cddaa727cdf0d27|||3||||||Florida Firm Poised to Make $2 Billion Bet on the Comeback of the American Mall|||佛州公司擬砸20億美元收購15座中型購物中心，押注美國商場回春
