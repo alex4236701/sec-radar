@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T02:34:22+08:00",
+ "updated_at": "2026-12-30T03:34:43+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-fa7704f95873cb55",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COIN",
+   "time": "2026-12-30 03:11",
+   "ts": "2026-12-30T03:34:43+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "法官阻擋美國對 Kalshi、Coinbase 和 Bitnomial 單一股票押注的批准",
+   "title_en": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+   "summary": "• **【核心要點】**：法院出手了：一名法官擋下美國當局對單一股票押注產品的批准，Coinbase、Kalshi 和 Bitnomial 都受影響。\n• **【財務影響】**：標題未提及金額或條款；由於批准遭擋，Coinbase 這類產品的推出或營運可能受限，相關交易收入可能延後或減少。",
+   "source_name": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdlBoZXltSUdsRVJ0dmdaZHE4SmJzcU9TdHRFeFdOTTUxLWVFVU5hcHh4RTNBMzh0X1RCTWE0MWtxUkhuczZ6Ulh5c0E2TnNmak5IenVCcjBIVEdwZEJmRW9Ia0VuRVVnNmtuc1p0RnFhbXM2UkhUU2oxY1BzWjVtVklKZkZWRWszaHNocFR5MjcwS3N5bGVCZG1RbHN2UFpkUEl2WDN5MVo2VHBwS2dTSTdyeWZaOHdxUEdsS1dmWQ?oc=5"
+  },
   {
    "id": "news-46fcbfb4183dcb26",
    "kind": "news",
