@@ -1,4 +1,30 @@
 {
  "heartbeat": "2026-12-30",
- "pending": []
+ "pending": [
+  {
+   "fp": "b92f457b191768f25a2017cfbba4ff16",
+   "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
+   "url": "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_Technology",
+   "time": "2026-12-29T22:49:00+00:00",
+   "summary": "Plus, Google says its Gemini AI model was hacked last week, and Ukraine is turning to robots to keep its soldiers alive.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "GOOGL"
+   ],
+   "ai": {
+    "id": 2,
+    "score": 3,
+    "dup": false,
+    "category": "公司",
+    "direction": "利空",
+    "zh": "Google稱Gemini AI模型上週遭駭；民主黨在古巴遇襲後調整國會議程",
+    "why": "摘要附帶提到Gemini遭駭，涉及AI資安風險，細節與影響程度仍待確認",
+    "impact": "承壓：GOOGL；留意AI與資安類股",
+    "tickers": [
+     "GOOGL"
+    ]
+   }
+  }
+ ]
 }
