@@ -1,13 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-15T10:11:48+00:00|||PASS|||27b10afe509edb863016727fc8cbc635|||MSFT|||Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.
-2026-12-15T10:11:53+00:00|||PASS|||27222cd6419702c59eab83ed39cb81dc|||AAPL|||Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.
-2026-12-15T10:12:04+00:00|||PASS|||64351b29726e449cb905aed702473711|||TSM|||TSMC record sales failed to stop selloff
-2026-12-15T10:13:25+00:00|||PASS|||e86e8c3cba03a988123b64ff11e1ccba|||ZS|||why CrowdStrike stock rose after Zscaler acquisition
-2026-12-15T10:13:58+00:00|||SENT|||fb750f19e4ce5d72ab9577f62b6d04f4|||PL|||Planet Labs full-year outlook $430 million|||Planet Labs 全年展望 $430 million
-2026-12-15T10:32:13+00:00|||PASS|||ce013d581bf661580c6091a9865df7d4|||NVDA|||Nvidia Won’t Be Hurt Much by This Year’s Chip-Export Restrictions. Next Year Congress Could Get Tougher.
-2026-12-15T10:33:09+00:00|||PASS|||cbb764f2459834bc0cb3b74ebd0793e6|||ORCL|||Oracle's AI Business Is Booming, but Its $24.4 Billion Cash Burn Is Hard to Ignore
-2026-12-15T10:33:10+00:00|||PASS|||e3f4a4e526ed80baa11c19df0aa0557c|||ORCL|||Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption
-2026-12-15T10:34:28+00:00|||PASS|||32a093eceffb889a95f39f012f137e26|||QNT|||Exclusive: Quantinuum makes a $40m strategic investment into Monarch Quantum
 2026-12-15T11:30:53+00:00|||SENT|||562140bf06875dcda5b0da05bfa90903|||CRUS|||Cirrus Logic, xMEMS pair audio chips for AI glasses By Investing.com|||Cirrus Logic 與 xMEMS 將音訊晶片搭配用於 AI 眼鏡
 2026-12-15T11:32:20+00:00|||SENT|||47f24f856cbeb72caad907dc76c3d67e|||TSLA|||Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system|||Tesla 股價上漲，Musk 的電動車公司獲歐盟批准輔助駕駛系統
 2026-12-15T11:32:22+00:00|||PASS|||6d0dfddc8708b87bafee92478a9a4dcd|||TSLA|||EU countries vote to approve Tesla assisted driving across the continent (TSLA)
@@ -1100,3 +1091,6 @@
 2026-12-29T07:31:55+00:00|||PASS|||e5278f4196b3c9bbbc55706f74f4fd2a|||TSLA|||What Is Tesla (TSLA) Signaling With UK Energy Tariffs And Semi Deliveries?
 2026-12-29T08:31:23+00:00|||PASS|||f55442670272d61da229e16f7ae0bb1d|||FCEL|||FuelCell Energy Inc. stock rises Monday, outperforms market
 2026-12-29T09:31:28+00:00|||PASS|||108267c18d331985cc47b4b27c94ad3a|||META|||Urgent recall issued for Meta smart glasses
+2026-12-29T10:32:28+00:00|||SENT|||6004f7275cb607878186b2fbd29a0c65|||TSLA|||US expands Tesla door handle probe to 3.7 million vehicles By Reuters|||美國將 Tesla 車門把手調查擴大至 3.7 million 輛車
+2026-12-29T10:32:34+00:00|||PASS|||9d0d025e7f02d3b3ce9d9e70d26b2be7|||NVDA|||Nvidia Will Reportedly Spend Its Full $227 Billion Buyback in 5 Quarters, About 1.6x Apple’s Record Pace. Time to Buy?
+2026-12-29T10:35:43+00:00|||PASS|||7d5ef0716b895744c1aacfdbb264a106|||BRK.B|||Greg Abel Plowed $14.4 Billion Into Warren Buffett's Favorite Stock During the First 9 Months of 2026, and He Might be Even More Aggressive in 2027

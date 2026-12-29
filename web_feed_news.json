@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-29T07:31:57+08:00",
+ "updated_at": "2026-12-29T18:32:29+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-f14c732260820a47",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "TSLA",
+   "time": "2026-12-29 17:46",
+   "ts": "2026-12-29T18:32:28+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "美國將 Tesla 車門把手調查擴大至 3.7 million 輛車",
+   "title_en": "US expands Tesla door handle probe to 3.7 million vehicles By Reuters",
+   "summary": "• **【核心要點】**：美國方面擴大調查 Tesla 的車門把手，涵蓋範圍增至 3.7 million 輛車，監管風險進一步升高。\n• **【財務影響】**：標題未提及金額或條款；調查範圍擴大，若後續演變成召回或要求改設計，可能增加 Tesla 的維修與改款成本。",
+   "source_name": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWXpQNjJkM3dqTGFKSFNEbDhScC03R3E3ZGU2VXFpbjgzTWtsM3Uxb0MyUkRiTTZ6bGlPNFAtV2tpdkFsMUVfRnFPWjhvbjJ4QW95N1cyaWk3X19xRkxzblpzTkVCQW1jemhDd2dtZTZKTmY2Y1pNaEZXSURQMjJFMTdPcHduVE5GM1VSUmdjV1JGOENyVE93bEhmUm10S2FjMWVrTDQwRm9aZFpKZE1OR2tTQm4?oc=5"
+  },
   {
    "id": "news-013b5bca3e141014",
    "kind": "news",
