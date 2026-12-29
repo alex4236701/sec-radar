@@ -1,15 +1,3 @@
-2026-12-22T21:45:36+00:00|||JUNK|||7abff7e5e5d5b132b2d77ae9e4917a6c|||||||||Opinion | A Belated Gift From My Late Father|||
-2026-12-22T21:45:36+00:00|||JUNK|||dda904eed8a473b734b9e874dd834059|||||||||Opinion | Musk Sets an Example for the Buffetts|||
-2026-12-22T21:45:36+00:00|||JUNK|||b4c9bef2aed549c9112c7c7ba73f49aa|||||||||Opinion | A Secular Christmas, for the Rest of Us|||
-2026-12-22T21:45:36+00:00|||JUNK|||46d3c54d60167dbcf5e162e52fd718e1|||||||||Opinion | It's the Rare Earths, Stupid|||
-2026-12-22T21:45:36+00:00|||JUNK|||287d7964e6dac2c86eaccfefe58e5816|||||||||Opinion | China's Advantage in the AI Race|||
-2026-12-22T21:45:36+00:00|||PASS|||fed85389c0bb8a00a3863234fd23013a|||3|||META,MSFT|||Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada|||資料中心在美國受阻，開發商轉向加拿大
-2026-12-22T21:45:36+00:00|||PASS|||0b4cbbf06c8dd053dff15a5beda5f6f6|||1-2||||||The Home Sellers Who Decked the Halls a Little Too Hard|||
-2026-12-22T21:45:36+00:00|||PASS|||9a84eafdedcf2e0ae7550c5aacdbd556|||1-2||||||Oil Futures Extend Gains As Middle East Attacks Multiply|||
-2026-12-22T21:45:36+00:00|||PASS|||c739b483c82bda8fdd221e041e8eca08|||3||||||SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns|||SharkNinja LED 面罩因安全疑慮面臨 FDA 評估
-2026-12-22T21:45:36+00:00|||PASS|||e87084af322adf6bfbd759e49560eefd|||1-2||||||U.S. Stocks Fall as AI, War Worries Return|||
-2026-12-22T21:45:36+00:00|||PASS|||80b420722fd3aec3c951833de888d50a|||3||||||KB Home Sales Fall as Housing Market Worsens|||房市惡化，KB Home 第四季營收下滑 9%
-2026-12-22T21:45:36+00:00|||SENT|||eeb3fac722b80ca84aac25fa03bff958|||4||||||OpenAI Is Stumbling at Exactly the Wrong Time|||OpenAI 在最不該出錯的時刻陷入踉蹌
 2026-12-22T22:26:10+00:00|||JUNK|||b5be70764a00f868ec31523d59991a3b|||||||||Energy & Utilities Roundup: Market Talk|||
 2026-12-22T22:26:10+00:00|||JUNK|||d7538b9adb75063b859623be2d6b899b|||||||||Opinion | How Spotify Wrapped Ties Fans Together|||
 2026-12-22T22:26:10+00:00|||DUP|||c02f9a8608fd415444b794cb09c7153b|||4||||||Allies and Rivals Unite Against U.S. Chip Crackdown|||美國盟友與對手聯合反對美國晶片管制
@@ -513,3 +501,6 @@
 2026-12-29T21:32:43+00:00|||JUNK|||a3b10aa07a9d45cf9cc18e3e97a48d07|||||||||U.S. Natural Gas Futures Mixed as January Contract Expires|||
 2026-12-29T21:32:43+00:00|||JUNK|||f4ef13c31a64281e594d3c935d8d4557|||||||||Oil Futures Extend Decline With Market Focus on Middle East|||
 2026-12-29T21:32:43+00:00|||JUNK|||bfe55e0695ecdcf87d2f14977134b87f|||||||||Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains|||
+2026-12-29T21:45:33+00:00|||JUNK|||6edc3a186d00c1d059f6858bdfc42f9a|||||||||U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading|||
+2026-12-29T21:45:33+00:00|||JUNK|||220acfa6126a6da367d9e7652bff51a2|||||||||Opinion | The Apprentice Plays Havana|||
+2026-12-29T21:45:33+00:00|||PASS|||3c952b1e3121cbe870b9cdaf54e1631e|||3||||||Ant Group's Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech|||螞蟻集團旗下 Robbyant 募資約 9 億美元，研發人形機器人技術
