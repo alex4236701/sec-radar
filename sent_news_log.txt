@@ -1,16 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-15T20:34:45+00:00|||PASS|||48c7e7f3661cc4d917afd0bb49f45aa9|||COIN|||Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading
-2026-12-15T20:44:14+00:00|||PASS|||381f41262a650e8e7a6f30c0202b6620|||TSLA|||Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight
-2026-12-15T21:32:20+00:00|||PASS|||f75e10e42c51810f19fea1cc0fd5cb14|||MSFT|||'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365
-2026-12-15T21:32:25+00:00|||SENT|||90502d76bf037f8c4c5642bdf8d56abb|||META|||Michigan sues Meta over allegedly profiting from scam advertisements|||密西根州起訴 Meta，指控其從詐騙廣告中獲利
-2026-12-15T21:32:34+00:00|||SENT|||60a3577994067ba700205496e39cfd74|||META|||Meta’s $16 Billion Tax Bill Gets Pored Over in Federal Court|||Meta 的 $16 Billion 稅單在聯邦法院受審查
-2026-12-15T21:32:37+00:00|||PASS|||f060f1cb16e04a75e5a7dc543bb55fb0|||AAPL|||Apple Has $137 Billion It Doesn’t Need
-2026-12-15T21:33:39+00:00|||PASS|||e51958441425ff837dd4f07d68659e17|||CRWV|||Opinion: Neoclouds “Are Going to Default Next Year,” per Ed Elson. CoreWeave’s Shareholders Stand Behind Its Bondholders
-2026-12-15T21:33:41+00:00|||PASS|||3e279c62f5e06f33019bf5177317fcf0|||NBIS|||Nebius Lost 60% in Three Months. Its $45 Billion 2027 Plan Has to Get Funded First
-2026-12-15T21:34:20+00:00|||PASS|||8f473975252db1ea33826db33cab13b4|||SPCX|||SpaceX targets Dec. 20 Starship launch in bid for full rocket recovery (SPCX)
-2026-12-15T21:34:22+00:00|||PASS|||7806797a46a6437a1362d4605b9462d6|||RKLB|||FCC Approves Rocket Lab’s Acquisition of Iridium Communications
-2026-12-15T21:34:29+00:00|||PASS|||ab08115c8efb3a3f899cfc90d2efba7e|||IRDM|||FCC Approves Rocket Lab’s Acquisition of Iridium Communications
-2026-12-15T21:35:19+00:00|||SENT|||234d009055a10c8a259e66d311d80b02|||UNH|||UnitedHealth forecasts 2027 profit above estimates, revenue outlook falls short|||UnitedHealth 預測 2027 年獲利高於預期，營收展望低於預期
 2026-12-15T22:31:05+00:00|||SENT|||9246b91bb4a40c355e5ac23c25524763|||UUUU|||Energy Fuels Signs Memorandum of Understanding with German and Dutch Governments and European Industrial Companies to Pursue Expansion of Rare Earth Magnet Production in Germany|||Energy Fuels 與德國、荷蘭政府及歐洲工業企業簽署備忘錄，擬擴大德國稀土磁鐵生產
 2026-12-15T22:32:30+00:00|||PASS|||4fe49f5c79a8533a72dc26c196024d56|||MSFT|||Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.
 2026-12-15T22:32:39+00:00|||SENT|||cbb87cf704569638216a60d39463a440|||NVDA|||Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports|||Semafor 報導：Nvidia 提供 Oracle 157 億美元設備融資
@@ -1060,3 +1048,6 @@
 2026-12-29T20:14:36+00:00|||PASS|||9da2b3635eb240cbe6d21431b4e88c3b|||TSLA|||Opinion: A Tesla-SpaceX Combination Would Be “the Best Positioned AI Company, Period,” per Gene Munster. Time to Buy Tesla?
 2026-12-29T20:15:26+00:00|||SENT|||5637ad975d52ce0ee53e9127049f37ba|||ALAB|||Astera Labs Stock Slides Ahead of New U.S. Chip Export Curbs: What's Going On?|||美國新晶片出口限制上路前，Astera Labs 股價下滑：發生了什麼事？
 2026-12-29T20:17:13+00:00|||PASS|||6713ed1b8efc41ae4ca7b64f48d996d3|||SPCX|||Opinion: A Tesla-SpaceX Combination Would Be “the Best Positioned AI Company, Period,” per Gene Munster. Time to Buy Tesla?
+2026-12-29T21:32:42+00:00|||PASS|||9c0a13dbfa28642d07f3d48d51eaf0aa|||SKHY|||SKHY Investigation Alert: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP
+2026-12-29T21:33:55+00:00|||PASS|||0da86fa6db3a30f8f2cdc2e08e06df27|||VRNS|||Sterlington Advises Varonis CEO on $6.3 Billion Acquisition by Proofpoint
+2026-12-29T21:34:25+00:00|||PASS|||38ae3cefe540276a658d3a443b48bae4|||SPCX|||SpaceX seeks US approval for Lunarlink satellite network around moon
