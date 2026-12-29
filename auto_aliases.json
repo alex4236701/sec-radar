@@ -39,6 +39,17 @@
     "official_name": "AppLovin",
     "strict": true
   },
+  "AXON": {
+    "created": "2026-12-29",
+    "cs_names": [],
+    "names": [
+      "Axon",
+      "Axon Enterprise",
+      "Taser maker"
+    ],
+    "official_name": "AXON ENTERPRI",
+    "strict": false
+  },
   "BRK.B": {
     "created": "2026-12-25",
     "cs_names": [],

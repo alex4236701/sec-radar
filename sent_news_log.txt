@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-15T13:32:48+00:00|||PASS|||67eb3ce5111e09db472e7184a8b60b23|||TSLA|||Tesla Stock Gains After EU Approves Self-Driving Software
-2026-12-15T13:32:49+00:00|||PASS|||e7257f6b6502688efbe2284b37dbdefb|||TSLA|||Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’
-2026-12-15T13:32:50+00:00|||PASS|||490b8e318cd631c218e5ba0b86dd05ea|||TSLA|||Tesla's assisted driving gets green light from EU member states
-2026-12-15T13:32:50+00:00|||PASS|||b6c62960dafb439eb9249373f75f0b63|||TSLA|||Tesla Wins EU Approval for Assisted Driving Rollout
-2026-12-15T13:32:51+00:00|||PASS|||358c7b5e9bde35dc2a3e9326a2b5761e|||TSLA|||Tesla gets EU approval for ‘hands-off’ driving technology
-2026-12-15T13:35:22+00:00|||PASS|||62ff342791ea2bc39f398c412a475928|||QNT|||Quantinuum invests $40M in Monarch Quantum for photonics By Investing.com
 2026-12-15T14:30:51+00:00|||PASS|||435a33f305fd3ee28c4dcaa4d45310ec|||MU|||Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum?
 2026-12-15T14:31:54+00:00|||PASS|||092895741e1e45729f9cbd094e8ebbd2|||META|||Meta Fined Nearly $300 Million in France Over Online Ad Practices
 2026-12-15T14:32:06+00:00|||PASS|||9dd2ae10ae80b1fb3910465528882d0d|||TSLA|||Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software
@@ -1079,3 +1073,14 @@
 2026-12-29T11:32:40+00:00|||PASS|||9868fda8242d35d00d2bd84912b401db|||INTC|||Intel’s Xe5 GPU Architecture Will Reportedly Power “Explorer Island” Chips On 18A-P Around 2028, Leapfrogging Crescent Island’s Xe3P By Two Generations
 2026-12-29T12:32:14+00:00|||PASS|||122902402fbc29ca00b2350842676779|||TSLA|||Tesla’s Robotaxis Meet A $1.5 Trillion Price Tag
 2026-12-29T12:35:12+00:00|||PASS|||601a8906c7dac408538dcf87e074ef37|||HOOD|||Robinhood Stock Is Riskier Than Its Record Quarter Looks
+2026-12-29T13:30:58+00:00|||SENT|||b242bfe78448b207e87456637a043a24|||GOOGL|||Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox|||Alphabet 旗下 Waymo 無人計程車在 Pennsylvania 獲得放行，領先 Tesla 和 Zoox
+2026-12-29T13:32:12+00:00|||PASS|||51bc74c1b389e487444bcd540759724e|||META|||Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others
+2026-12-29T13:32:17+00:00|||PASS|||8b55e46065de9c08e45c64c40103f390|||NVDA|||Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift
+2026-12-29T13:32:18+00:00|||PASS|||e273e14fe8fef54d492cefd346ce5ffb|||NVDA|||Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch
+2026-12-29T13:32:22+00:00|||PASS|||bff5200c52a052c5a25b2dbcd0be9f72|||QCOM|||Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others
+2026-12-29T13:32:26+00:00|||PASS|||b00bddb3f531194053d74efd42eacc2a|||INTC|||Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others
+2026-12-29T13:34:02+00:00|||PASS|||c5656a936cdd549b1713f4cc253a4e93|||SAIL|||Could see catastrophic cyberattack impact on large organization: SailPoint CEO
+2026-12-29T13:34:32+00:00|||PASS|||0bd4a1ce2420855650a3bc4c687db60b|||RKLB|||Can RKLB's Iridium Acquisition Transform Its Satellite Services?
+2026-12-29T13:34:38+00:00|||PASS|||010d3f45881f644db23f07dba3e25ee2|||IRDM|||Can RKLB's Iridium Acquisition Transform Its Satellite Services?
+2026-12-29T13:34:50+00:00|||PASS|||29bb3d5456048deddb6ba335858db3ae|||USAR|||USA Rare Earth Is Up 33% in a Week. Would a Chinese Export Ban Really Be That Good for It?
+2026-12-29T13:35:09+00:00|||PASS|||40b4acf4b9eea3c3b201a56af39f59e2|||CEG|||How To Earn $500 A Month From Constellation Brands Stock Ahead Of Q3 Earnings

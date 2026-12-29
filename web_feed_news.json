@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-29T18:32:29+08:00",
+ "updated_at": "2026-12-29T21:30:58+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-71dd25694aba0048",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-29 08:47",
+   "ts": "2026-12-29T21:30:58+08:00",
+   "direction": "利多",
+   "tag": "產品/技術發表",
+   "title_zh": "Alphabet 旗下 Waymo 無人計程車在 Pennsylvania 獲得放行，領先 Tesla 和 Zoox",
+   "title_en": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
+   "summary": "• **【核心要點】**：Alphabet 旗下的 Waymo 無人計程車在 Pennsylvania 拿到放行，標題指它比 Tesla 和 Zoox 更早一步。\n• **【財務影響】**：可能為 Waymo 增加新的營運市場與車資收入來源；標題未提及上路時程或金額，對 Alphabet 整體營收影響尚無法判斷。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUk2SGtLNVM0aWtTVXR0Q1FFNUFXTFR1RHpJSndnNzZxSHRUdll5Nk5GNkRRYVlkc0NuWDFzT3RybWhKSXU5Y2N2dlpCYzE3LWdpX0xWTFYyVE1iTzBlS2VRY0VRMWhtaHF6emE3SUdWYmJmOFQxUHN1cm9XSXZqUmpzTElETjB5RmVKNVVQU2FQZWs0bHZ3M1dDN2pOYk1RZUE?oc=5"
+  },
   {
    "id": "news-f14c732260820a47",
    "kind": "news",
