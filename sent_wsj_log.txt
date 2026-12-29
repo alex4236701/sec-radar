@@ -1,13 +1,3 @@
-2026-12-22T11:45:44+00:00|||JUNK|||6543b33cd37f841462b54d43dba5d1e3|||||||||Stock Market Today: Chip Restrictions Send Tech Stocks Lower|||
-2026-12-22T11:45:44+00:00|||JUNK|||89c2462f7733b8beaa12817ced46a42b|||||||||Health Care Roundup: Market Talk|||
-2026-12-22T11:45:44+00:00|||DUP|||f14975759ca68993230e41fe22bf861a|||4||||||Congress Cracks Down on U.S. AI Chips to China: What You Need to Know|||美國國會加強管制 AI 晶片輸中：重點整理
-2026-12-22T11:45:44+00:00|||PASS|||abe92e4f4478b3be5d2e6c604f2783d6|||1-2||||||America's Adversaries Are Building an Economy Beyond U.S. Reach|||
-2026-12-22T11:45:44+00:00|||PASS|||a82d87758943e63e9bed8330ed2dd8ef|||1-2||||||An End to Housing as an Economic Engine|||
-2026-12-22T11:45:44+00:00|||PASS|||abe791e65cd2ef3034bd70981a14c9a9|||1-2||||||The Near-Term Threat That's Moved From Plausible to Probable|||
-2026-12-22T11:45:44+00:00|||PASS|||3ca2df3bfccddd0fcde5924ddfc3fc06|||1-2||||||Dollar Looks Overvalued Against Euro and Sterling|||
-2026-12-22T11:45:44+00:00|||PASS|||2b438a218cf819f7828e956f04f0e1f7|||3||||||Credit Markets Lack of Enthusiasm Worries Stock Investors|||信用市場反應冷淡，令股市投資人憂心
-2026-12-22T11:45:44+00:00|||PASS|||168e56d9fab9fdb3ef6a1bd453bde927|||3||||||Analysts Expect a 2027 Oil Glut. Not So Fast.|||分析師預期 2027 年石油供過於求，但恐言之過早
-2026-12-22T11:45:44+00:00|||SENT|||e625dc357638197620982b7436be78b1|||4|||ORCL|||Oracle Says It's Fully Funded. It Needs OpenAI to Do the Same.|||甲骨文稱資料中心資金已到位，但回收仍得靠 OpenAI 籌到錢
 2026-12-22T12:45:34+00:00|||JUNK|||1f65d456190c8747ff3cebb89374f130|||||||||Dollar Trades Steady Ahead of U.S. Data|||
 2026-12-22T12:45:34+00:00|||PASS|||a0b251df9fb3f248388c89a4b9d85ada|||1-2||||||You Asked About Xi Jinping's China. Here Are Some Answers.|||
 2026-12-22T12:45:34+00:00|||PASS|||d7ed830dfe63a58606be724086a1e232|||1-2||||||The Case For Moving Your Best Finance Employee Into a New Role|||
@@ -522,3 +512,7 @@
 2026-12-29T10:45:37+00:00|||DUP|||efb61118ec92b2fd1adf88668a75e142|||4||||||Pentagon to Remove CXMT From Military-Linked Companies List|||五角大廈將把長鑫存儲（CXMT）移出涉軍企業清單
 2026-12-29T10:45:37+00:00|||PASS|||4d947e1ef64bf39d90f165cf7036556a|||3||||||The Wall Street Capital Bonanza Is About to Get More Intense|||華爾街籌資熱潮將再升溫，股債新發行考驗市場胃納
 2026-12-29T10:45:37+00:00|||PASS|||6d3500b81a65a5089d3e5a2137ace795|||1-2||||||The Misguided Government Rule Creating AI Blind Spots|||
+2026-12-29T11:45:38+00:00|||JUNK|||12789a9dc8c631bfe92667ab5f6b1f21|||||||||Stock Market Today: Treasury Yields Rise as Investors Shrug Off Cuba Strikes|||
+2026-12-29T11:45:38+00:00|||PASS|||300e6f4397a6c8be62fb6e23bf0d8282|||1-2||||||Why Scientists See Promise for Alzheimer's Breakthroughs After Years of Failures|||
+2026-12-29T11:45:38+00:00|||PASS|||ff2d20d54b92521b2aa01beb32322cdd|||1-2||||||It Took These Londoners 18 Years to Build the Welsh Farmhouse of Their Dreams|||
+2026-12-29T11:45:38+00:00|||PASS|||5339bfd9b3873a85aad7b583dac18aef|||1-2||||||How Trump Landed on a Warning Shot for Cuba|||
