@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-29|||2026-10-21T13:41:10+00:00
-2026-12-15T02:31:59+00:00|||SENT|||23c1cd04cc0098dacc43276a66e64eec|||MSFT|||Microsoft Azure Storage Outage Hits Most Regions Worldwide|||Microsoft Azure Storage 中斷，影響全球大多數區域
-2026-12-15T02:32:16+00:00|||PASS|||8b947068a34626fcb248c2769dbf6c98|||NVDA|||Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation
 2026-12-15T03:32:23+00:00|||PASS|||db365d82b1b2379790cf87516fbc37b4|||TSM|||G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs
 2026-12-15T03:33:31+00:00|||PASS|||a436960d47316446f164c01b5b4dbd61|||NET|||Cloudflare signs seven-year AI infrastructure deal worth more than US$8.6 billion
 2026-12-15T03:34:13+00:00|||SENT|||05f98a73155f897281903b3739683f64|||CMI|||Cummins board approves $3B share repurchase program|||Cummins 董事會批准 $3B 庫藏股計畫
@@ -1109,3 +1107,4 @@
 2026-12-29T01:34:55+00:00|||PASS|||e8ef1ef317e3bb905d238186a89e05ce|||IONQ|||Flex Spinoff to Join S&P 500 as IonQ Enters Midcap Index
 2026-12-29T01:35:35+00:00|||PASS|||d33ef13d13f6b44dba5bd183534cb1c6|||BRK.B|||Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him
 2026-12-29T01:35:36+00:00|||PASS|||5d8f7961db2126efa28a5061d3a0daf5|||BRK.B|||Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012
+2026-12-29T02:31:37+00:00|||PASS|||42c42023e743a204670c3c31e8890b4f|||AMZN|||Corn ethanol makers bought Amazon wood from suppliers fined for falsifying timber records
