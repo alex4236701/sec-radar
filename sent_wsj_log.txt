@@ -514,3 +514,6 @@
 2026-12-29T12:45:34+00:00|||PASS|||8dfd8d913253881c9f2528d5ea853faf|||1-2||||||Wall Street Puts Megacap Tech Stocks Back on Top|||
 2026-12-29T12:45:34+00:00|||PASS|||f980d09767c79b020dc6d040c837103b|||1-2||||||Holiday-Thinned Trade Could Exaggerate Dollar Moves|||
 2026-12-29T12:45:34+00:00|||DUP|||48b2a5752233446cd854659dd217290c|||3|||TSLA|||NHTSA Expands Tesla Door-Handle Probe|||美國公路安全管理局擴大調查特斯拉車門把手
+2026-12-29T13:45:34+00:00|||JUNK|||e778a9bffdd5092960be7b0b9791505b|||||||||Stock Market Today: Treasury Yields Rise, Stock Futures Slip|||
+2026-12-29T13:45:34+00:00|||JUNK|||22d4a40bd28b3f9f7d71f8172e8a692d|||||||||Crude Futures Rebound on Middle East Risks, U.S. Inventory Draw|||
+2026-12-29T13:45:34+00:00|||JUNK|||61444b49541ba91b99efecb7e8811056|||||||||Treasury and European Bond Yields Climb Due to Geopolitical Concerns|||
