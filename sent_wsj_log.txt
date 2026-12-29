@@ -1,7 +1,3 @@
-2026-12-22T07:45:32+00:00|||PASS|||4d529a87496ca13a17e2a7d30e511592|||3||||||Chinese Cars Keep Surging in Europe as Import Cap Starts|||進口上限上路之際，中國車在歐洲銷量持續飆升
-2026-12-22T07:45:32+00:00|||PASS|||def3b19359b9955400f69a880c2ec0e9|||3||||||China's Moonshot AI Launches Cheaper, Faster AI Model|||中國月之暗面推出更便宜、更快的 AI 模型
-2026-12-22T07:45:32+00:00|||PASS|||69ba951e98604474c8a44f11e573a4b0|||3||||||France's Safran Signs $570 Million Deal for American Engine-Parts Maker TGS|||法國賽峰以 5.7 億美元收購美國引擎零件商 TGS
-2026-12-22T07:45:32+00:00|||PASS|||b584a103fc30bc04719f26874860d482|||1-2||||||U.K. Government Cut Borrowing in November|||
 2026-12-22T08:45:37+00:00|||JUNK|||6b9513b14273875740e8a4ea3e77cb02|||||||||European Stock Indexes Rise at Open|||
 2026-12-22T08:45:37+00:00|||PASS|||1ea8c5a9bad96c10927c5653956c46ce|||3||||||Reckitt Benckiser Trims Revenue Guidance Again|||利潔時再度下修營收成長財測，中國市場經營艱困
 2026-12-22T09:32:21+00:00|||PASS|||c2355731d0487be1bd49dbc0d16e952b|||3||||||Reckitt Benckiser Shares Fall After China Ad Crackdown Prompts Fresh Guidance Cut|||中國整頓社群行銷廣告，利潔時今年二度下修營收成長財測，股價重挫
@@ -528,3 +524,4 @@
 2026-12-29T05:45:35+00:00|||PASS|||06487a99e041343bdba742e091f93e92|||1-2||||||Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won't Escalate|||
 2026-12-29T06:45:38+00:00|||JUNK|||c2f4b8a053655acd87e8303bee550e28|||||||||Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations|||
 2026-12-29T06:45:38+00:00|||PASS|||6c0dede6268331b61488f872aafe08a5|||1-2||||||Comex Gold Futures Retain Bullish Bias on Daily Chart|||
+2026-12-29T07:45:35+00:00|||PASS|||1c52c0a68700ce3a66e5a1ca418bd2da|||1-2||||||Dollar Steady in Wake of U.S. Attack on Cuba|||
