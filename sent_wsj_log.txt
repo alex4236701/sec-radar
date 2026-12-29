@@ -508,3 +508,8 @@
 2026-12-29T19:45:36+00:00|||SENT|||c80a428ba427bdc2b3d01b83dcae4e7c|||4||||||J&J Moves Forward With $5.5 Billion Settlement Over Talc Lawsuits|||嬌生推進 55 億美元滑石粉訴訟和解案
 2026-12-29T20:45:52+00:00|||JUNK|||6c9a5bc01be9c8b21cc3c126c1a3a76b|||||||||Opinion | Cuba and the Imperial Presidency|||
 2026-12-29T20:45:52+00:00|||PASS|||a35e66db5da066301cddaa727cdf0d27|||3||||||Florida Firm Poised to Make $2 Billion Bet on the Comeback of the American Mall|||佛州公司擬砸20億美元收購15座中型購物中心，押注美國商場回春
+2026-12-29T21:32:43+00:00|||JUNK|||654b89a7635137ad9501517aaebd9588|||||||||Opinion | Readers and the Marketplace of Ideas|||
+2026-12-29T21:32:43+00:00|||JUNK|||9c5d574f0b56e755b208e532631cc8c6|||||||||Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions|||
+2026-12-29T21:32:43+00:00|||JUNK|||a3b10aa07a9d45cf9cc18e3e97a48d07|||||||||U.S. Natural Gas Futures Mixed as January Contract Expires|||
+2026-12-29T21:32:43+00:00|||JUNK|||f4ef13c31a64281e594d3c935d8d4557|||||||||Oil Futures Extend Decline With Market Focus on Middle East|||
+2026-12-29T21:32:43+00:00|||JUNK|||bfe55e0695ecdcf87d2f14977134b87f|||||||||Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains|||
