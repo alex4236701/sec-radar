@@ -1,5 +1,3 @@
-2026-12-22T03:45:37+00:00|||PASS|||ec9ffd6cc57100057e0305358bd4eaf7|||1-2||||||Germany's Firewall Against the Far Right Is Beginning to Crumble|||
-2026-12-22T03:45:37+00:00|||PASS|||cc0e73f0c9a998787e8d105ef933ca04|||1-2||||||See How Mexico's Cartels Broke Into Pieces—and Came Back Deadlier|||
 2026-12-22T04:45:33+00:00|||PASS|||c881649aca0abb2c6e65dee5332fcebe|||3||||||China's Lock on Critical Minerals Is an Achilles' Heel for U.S. Policymakers|||中國掌控關鍵礦產，成為美國政策制定者的致命弱點
 2026-12-22T04:45:33+00:00|||PASS|||f302be651d1a59d8ebb099f2bf3bb7b7|||1-2||||||Gold Faces Near-Term Headwinds, But Long-Term Support Intact|||
 2026-12-22T07:45:32+00:00|||PASS|||4d529a87496ca13a17e2a7d30e511592|||3||||||Chinese Cars Keep Surging in Europe as Import Cap Starts|||進口上限上路之際，中國車在歐洲銷量持續飆升
@@ -522,3 +520,6 @@
 2026-12-29T02:45:43+00:00|||PASS|||dc77dc9b31c09a20aa72b05ab5c133de|||1-2||||||AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades|||
 2026-12-29T02:45:43+00:00|||PASS|||8509ad0acf546159c0e2e2efeb7ecfd8|||1-2||||||Asian Equities Rise Amid Hopes U.S. Attack on Cuba Will Not Escalate|||
 2026-12-29T02:45:43+00:00|||PASS|||4db15a585f9167bf766ba0f508331582|||1-2||||||The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba|||
+2026-12-29T03:45:38+00:00|||DUP|||999e28a61f0cfd726ec904b33838873a|||3||||||How Trump Landed on Cuba Warning Shot After 12-Month Pressure Campaign|||川普如何在施壓古巴12個月後決定鳴槍示警
+2026-12-29T03:45:38+00:00|||PASS|||7bfa5c7d15cdd8ccea25c7438a4335ef|||3||||||A New Breed of Firms Is Encroaching on Private Equity's Turf|||新型態公司搶進私募股權地盤，以併購推動傳統企業導入AI
+2026-12-29T03:45:38+00:00|||PASS|||e80e87b632681a7238e323fa4d2b24e9|||1-2||||||Singapore Dollar Consolidates Amid Holiday-Thinned Trading|||
