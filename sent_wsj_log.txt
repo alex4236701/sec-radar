@@ -1,10 +1,3 @@
-2026-12-22T22:26:10+00:00|||JUNK|||b5be70764a00f868ec31523d59991a3b|||||||||Energy & Utilities Roundup: Market Talk|||
-2026-12-22T22:26:10+00:00|||JUNK|||d7538b9adb75063b859623be2d6b899b|||||||||Opinion | How Spotify Wrapped Ties Fans Together|||
-2026-12-22T22:26:10+00:00|||DUP|||c02f9a8608fd415444b794cb09c7153b|||4||||||Allies and Rivals Unite Against U.S. Chip Crackdown|||美國盟友與對手聯合反對美國晶片管制
-2026-12-22T22:26:10+00:00|||PASS|||7b79f1651a51d79080d89d9fcd9754d0|||1-2||||||Dow Drifts Into Red Amid Inflation Fears While Oracle Stock Jumps | Markets P.M. for Dec. 15|||
-2026-12-22T22:26:10+00:00|||PASS|||2a02395a71d17e6e307629d9832b6949|||1-2||||||Exclusive | Trump Says He Plans to Use Red Cross Headquarters for White House Office Space|||
-2026-12-22T22:26:10+00:00|||PASS|||8497de32f97f8ae8ccc984046e2bf8b7|||3||||||Wall Street's Greatest Fear for 2027? AI-Powered Cyberattacks|||華爾街對2027年最大的恐懼：AI驅動的網路攻擊
-2026-12-22T22:45:31+00:00|||SENT|||705d4c926e2a0dc56cc3e881229877e7|||4||||||Exclusive | Trump Expresses Reservations About Bill Restricting Chip Exports|||獨家：川普對限制晶片出口的法案表達保留態度
 2026-12-22T23:45:37+00:00|||JUNK|||3e34e531bc5bef75ca31adf0176d5901|||||||||Opinion | Jimmy Lai Is in Failing Health|||
 2026-12-22T23:45:37+00:00|||JUNK|||06ca1706f66e296f3e943a99c5716820|||||||||Opinion | The Ghost of Lina Khan Returns at the FTC|||
 2026-12-22T23:45:37+00:00|||PASS|||d5d9280b54ea124e8887c78c2b7f3dc2|||1-2||||||The WSJ Dollar Index Falls 0.02% to 100.39|||
@@ -504,3 +497,6 @@
 2026-12-29T21:45:33+00:00|||JUNK|||6edc3a186d00c1d059f6858bdfc42f9a|||||||||U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading|||
 2026-12-29T21:45:33+00:00|||JUNK|||220acfa6126a6da367d9e7652bff51a2|||||||||Opinion | The Apprentice Plays Havana|||
 2026-12-29T21:45:33+00:00|||PASS|||3c952b1e3121cbe870b9cdaf54e1631e|||3||||||Ant Group's Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech|||螞蟻集團旗下 Robbyant 募資約 9 億美元，研發人形機器人技術
+2026-12-29T22:45:30+00:00|||JUNK|||bb6b58771d7f4da2e361919f5ca9a951|||||||||Opinion | Sen. Tim Kaine: The New Congress Will Check Trump's Warmongering|||
+2026-12-29T22:45:30+00:00|||JUNK|||f068be15de673258284c25d0efc70d01|||||||||Opinion | Break Up the Car-Dealer Cartel|||
+2026-12-29T22:45:30+00:00|||JUNK|||1abb2acba2c03effc3fa691ffca923cd|||||||||Opinion | Look Who's Behind Trump on Cuba|||
