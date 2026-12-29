@@ -1491,3 +1491,7 @@
 0001213900-26-133283|||2026-12-29|||SENT|||ONDS|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/1646188/000121390026133283/xsl144X01/primary_doc.xml
 0001213900-26-133285|||2026-12-29|||SKIP|||ELMT|||4
 0001213900-26-133286|||2026-12-29|||SKIP|||ONDS|||4
+0001973379-26-000414|||2026-12-29|||DIGEST|||NBIS|||144 Form 144 內部人預告賣股：Nave Ophir（高階主管、董事），680 股（佔總股數 0.000%），約 $63,825|||https://www.sec.gov/Archives/edgar/data/1513845/000197337926000414/xsl144X01/primary_doc.xml
+0001973379-26-000413|||2026-12-29|||DIGEST|||NBIS|||144 Form 144 內部人預告賣股：Radinsky Kira（高階主管），200 股（佔總股數 0.000%），約 $18,772|||https://www.sec.gov/Archives/edgar/data/1513845/000197337926000413/xsl144X01/primary_doc.xml
+0001973379-26-000412|||2026-12-29|||DIGEST|||NBIS|||144 Form 144 內部人預告賣股：Bunina Elena（董事、NON EXECUTIVE DIRECTOR），650 股（佔總股數 0.000%），約 $61,009|||https://www.sec.gov/Archives/edgar/data/1513845/000197337926000412/xsl144X01/primary_doc.xml
+0001973379-26-000411|||2026-12-29|||DIGEST|||NBIS|||144 Form 144 內部人預告賣股：Volozh Arkadiy（高階主管、董事、10% SHAREHOLDER），38,000 股（佔總股數 0.015%），約 $3.57M|||https://www.sec.gov/Archives/edgar/data/1513845/000197337926000411/xsl144X01/primary_doc.xml

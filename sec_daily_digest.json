@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "date": "2026-12-29",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Nave Ophir（高階主管、董事），680 股（佔總股數 0.000%），約 $63,825",
+  "ticker": "NBIS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000197337926000414/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-29",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Radinsky Kira（高階主管），200 股（佔總股數 0.000%），約 $18,772",
+  "ticker": "NBIS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000197337926000413/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-29",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Bunina Elena（董事、NON EXECUTIVE DIRECTOR），650 股（佔總股數 0.000%），約 $61,009",
+  "ticker": "NBIS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000197337926000412/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-29",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Volozh Arkadiy（高階主管、董事、10% SHAREHOLDER），38,000 股（佔總股數 0.015%），約 $3.57M",
+  "ticker": "NBIS",
+  "url": "https://www.sec.gov/Archives/edgar/data/1513845/000197337926000411/xsl144X01/primary_doc.xml"
+ }
+]
