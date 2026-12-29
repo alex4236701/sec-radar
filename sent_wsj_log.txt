@@ -1,9 +1,3 @@
-2026-12-22T15:45:33+00:00|||PASS|||80b6fc9a8fac55a99708f17ca8a4bb9a|||1-2||||||Company Leaders Face Pivotal Year for AI|||
-2026-12-22T15:45:33+00:00|||DUP|||4a2dd88394a981bd79c24da829ee3abd|||4||||||Chip Restrictions Send Tech Stocks Lower|||晶片出口限制通過，科技股下跌、終止四連漲
-2026-12-22T15:45:33+00:00|||PASS|||285f61fdc9ead30b224a01c7ecfb4fb1|||1-2||||||What Americans need to know about today's brutal housing market|||
-2026-12-22T15:45:33+00:00|||PASS|||08a5d9606a6b140fada86f5af7822b90|||1-2||||||What to Know About a Brutal Housing Market|||
-2026-12-22T15:45:33+00:00|||PASS|||874b2a57f5f102229add0b509c0c804c|||3||||||U.S. Consumer Confidence Reverses from November Recovery|||美國消費者信心回落，指數降至92.2，扭轉11月回升
-2026-12-22T15:45:33+00:00|||SENT|||f3bf3b6cea6766cce4cd2017a8955c9d|||4|||TSLA|||Tesla Wins EU Approval for Assisted Driving Rollout|||特斯拉輔助駕駛功能獲歐盟批准推出
 2026-12-22T16:45:52+00:00|||JUNK|||13918a64121902b804fff9e88e477eab|||||||||Treasury Yields Little Changed, European Yields Mostly Rise|||
 2026-12-22T16:45:52+00:00|||PASS|||fe1881061820ebedf7292f2089a735d0|||1-2||||||Canada Services PMI Weakens in November, Sixth Month Running in Contraction|||
 2026-12-22T16:45:52+00:00|||PASS|||633c483b9d2841d5355abb3174350ec2|||3||||||Market Volatility Crashes U.S. Consumer Confidence Recovery|||市場震盪重挫美國消費者信心復甦，指數降至92.2
@@ -512,3 +506,10 @@
 2026-12-29T14:45:37+00:00|||PASS|||9704517fb14d098ca24321fcaac700db|||1-2||||||Oil Futures Little Changed As Market Weighs Iran, Cuba Events|||
 2026-12-29T14:45:37+00:00|||PASS|||98e47a7daeac7a14e284fe301b6c3654|||3||||||U.S. Home Price Growth Moderated Slightly in October|||美國10月房價年增1.9%，漲幅略為放緩
 2026-12-29T14:45:37+00:00|||PASS|||813b850c9e6a96d4a1217c18980e0d33|||1-2||||||How Ukrainian Commanders Adapted to the 'Uncontrolled Chaos' of Robot Warfare|||
+2026-12-29T15:45:32+00:00|||JUNK|||44dc0729950e613ef606887c677448d0|||||||||Stock Market Today: Treasury Yields Rise, Stocks Slip|||
+2026-12-29T15:45:32+00:00|||JUNK|||888465991c36dd27e7fa5659371012a8|||||||||Dow Opens Flat as Treasury Yields Rise|||
+2026-12-29T15:45:32+00:00|||JUNK|||28fa33d3884a31c2e5da02a69e09578b|||||||||Crude Futures Steady in Light Holiday Trading|||
+2026-12-29T15:45:32+00:00|||JUNK|||eb59531b3c19b853095831163dcb1281|||||||||Opinion | Tyrants Still Hate Hamilton|||
+2026-12-29T15:45:32+00:00|||JUNK|||f158b6739ccdab3c7f5a670d6b297c61|||||||||U.S. Natural Gas Futures Steady After Big Drop|||
+2026-12-29T15:45:32+00:00|||PASS|||10691ca75c6a258654335acc49b8767e|||1-2||||||This Year's Biggest News Stories, From Artificial Intelligence to the Iran War to America's 250th, as Told by WSJ|||
+2026-12-29T15:45:32+00:00|||SENT|||13c051e570f6e87ca1f15c2068571c9e|||4||||||Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes|||伊朗加強攻擊，海員迎來3月以來死亡最多的一個月
