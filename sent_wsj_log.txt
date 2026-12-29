@@ -1,6 +1,3 @@
-2026-12-22T00:45:46+00:00|||PASS|||d2541c21cc30db01f0468eebd6dfd6fa|||1-2||||||Yen May Weaken Vs. Some Currencies Amid Risk Appetite|||
-2026-12-22T00:45:46+00:00|||PASS|||dc22ca028484da2270e1ad2a89eada7a|||1-2||||||Read the Existential Pleas AI Agents Are Making to Philosophers|||
-2026-12-22T00:45:46+00:00|||PASS|||4276feb920264b6b443734f8f9101e4f|||1-2||||||JGBs Fall, Tracking Declines in U.S. Treasurys|||
 2026-12-22T01:45:50+00:00|||JUNK|||d92f96217032e389ebf00cc192700af0|||||||||Gold Drops; Fed Rate Hike Expectations Continue to Weigh|||
 2026-12-22T01:45:50+00:00|||PASS|||8b10050c17b608a102403672957016c0|||1-2||||||Yen Consolidates, But May Weaken Amid Risk-on Sentiment|||
 2026-12-22T01:45:50+00:00|||PASS|||46afa602eafb458a9cbe2ec9dd2b2a89|||1-2||||||Nikkei Falls 0.3%, Dragged by Chip-Related Stocks|||
@@ -525,3 +522,4 @@
 2026-12-28T23:45:35+00:00|||JUNK|||75dfee2adc9bf6e470a44ca6bb18b288|||||||||Opinion | Trump Commits to a 'Free' Cuba|||
 2026-12-28T23:45:35+00:00|||PASS|||b68a2663d16c292ff29c85fdda9adba3|||1-2||||||Live Q&A: Ask Us Your Biggest Questions About U.S. Strikes on Cuba|||
 2026-12-28T23:45:35+00:00|||SENT|||4fa5192afbd5cf8e7555b80303f74152|||4||||||Trump Calls Cuba Strike "Phase One" as Officials Question the Drone Rationale|||川普稱打擊古巴僅是「第一階段」，官員質疑無人機理由
+2026-12-29T00:45:35+00:00|||PASS|||16d563fcb49631124a8fc876ff74cd17|||1-2||||||The Online Gig Economy Is Supercharging Organized Crime|||
