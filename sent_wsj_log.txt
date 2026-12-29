@@ -1,14 +1,3 @@
-2026-12-22T16:45:52+00:00|||JUNK|||13918a64121902b804fff9e88e477eab|||||||||Treasury Yields Little Changed, European Yields Mostly Rise|||
-2026-12-22T16:45:52+00:00|||PASS|||fe1881061820ebedf7292f2089a735d0|||1-2||||||Canada Services PMI Weakens in November, Sixth Month Running in Contraction|||
-2026-12-22T16:45:52+00:00|||PASS|||633c483b9d2841d5355abb3174350ec2|||3||||||Market Volatility Crashes U.S. Consumer Confidence Recovery|||市場震盪重挫美國消費者信心復甦，指數降至92.2
-2026-12-22T17:13:58+00:00|||PASS|||65c9450206db6a17c6433b2e7d92b12b|||1-2|||MSFT|||Microsoft Says Xbox Outage Taking Longer Than Expected to Resolve|||
-2026-12-22T17:13:58+00:00|||PASS|||5836d314c9002d3e0110f121020ed336|||1-2||||||AI's Year of Uncertain Funding|||
-2026-12-22T17:45:36+00:00|||JUNK|||04179a3f60496e2958137a05899dfeae|||||||||Stock Market Today: Nvidia Downgrade, Chip Restrictions Send Tech Stocks Lower|||
-2026-12-22T17:45:36+00:00|||JUNK|||cdbc1efbd631b9225f2604d5292f0979|||||||||Opinion | Time for Trump to Oust Cuba's Miguel Díaz-Canel|||
-2026-12-22T17:45:36+00:00|||JUNK|||d330cf1438dbaf4379321d6e2f7de574|||||||||Opinion | How Trump Fed the Nvidia Scandal|||
-2026-12-22T17:45:36+00:00|||PASS|||7fa7181c69efe1d85028b0a782ff8d5d|||1-2||||||Stephanie Courtney's Mom Inspired Her Zany 'Flo' Character for Progressive|||
-2026-12-22T17:45:36+00:00|||PASS|||0dc0e88addbe9776e5196fd350b46886|||1-2||||||Trump Says His Library Foundation Will Buy Red Cross Headquarters|||
-2026-12-22T17:45:36+00:00|||PASS|||589589364c92309aa7d80927f4d488e5|||1-2||||||How JetBlue's $3.6 Billion Bet on Spirit Airlines Backfired|||
 2026-12-22T18:45:34+00:00|||PASS|||23d8d8d60a6638516c40fe6f455e614a|||1-2||||||How JetBlue's $3.8 Billion Bet on Spirit Airlines Backfired|||
 2026-12-22T18:45:34+00:00|||PASS|||be8cc46c71951ca4083656657db667e4|||1-2|||NVDA|||Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower|||
 2026-12-22T18:45:34+00:00|||SENT|||5cc2b9a631d3b4dac12583ee133892cb|||5|||NVDA|||Nvidia CEO Jensen Huang Says He's '100% Back,' Commits to Prevent Chip Smuggling|||輝達執行長黃仁勳稱自己「百分百回歸」，承諾防堵晶片走私
@@ -520,3 +509,8 @@
 2026-12-29T16:45:34+00:00|||JUNK|||6c5b18ca3aeeae4c84d706369d03cc53|||||||||Opinion | Should Credit-Card Interest Rates Be Capped?|||
 2026-12-29T16:45:34+00:00|||PASS|||246aa85d1d9db2ea74f1829f9d40db10|||1-2||||||House Democrats' Longest-Serving Member Has Some Advice for His Colleagues|||
 2026-12-29T16:45:34+00:00|||PASS|||b10525e3694c9ed0fab5fb41d52220e8|||1-2||||||Barbara Hulanicki on the Error That Led to Swinging London's Micro Miniskirt|||
+2026-12-29T17:45:32+00:00|||JUNK|||86ebd31a41c68a2af371735e3254a664|||||||||U.S. Stocks Slip as Treasury Yields Rise|||
+2026-12-29T17:45:32+00:00|||JUNK|||b7ce80283c4659d4902711cecb816f53|||||||||How 'Seinfeld' Deepfakes Capture the Zeitgeist|||
+2026-12-29T17:45:32+00:00|||PASS|||ac490d489b2d0c622700ee901128a6f1|||1-2||||||Cheap Swiss Watches Are Having a Moment. Don't Bet It Will Last.|||
+2026-12-29T17:45:32+00:00|||PASS|||cf46ebae1c9be590fad6f509460a6acb|||1-2||||||Boomer Wealth Powers Real Estate's Vast 'Senior Industry'|||
+2026-12-29T17:45:32+00:00|||PASS|||02d016b6aafee4bca00daab0e6825d1e|||1-2||||||Years of U.S. Sanctions Didn't Stop This Man From Helping Iran|||
