@@ -2,6 +2,66 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-0001213900-26-133368",
+   "kind": "sec",
+   "source_name": "SEC 6-K",
+   "summary": "• **【核心要點】**：SEALSQ宣布2027年擬動用1.5億美元，其中1億擴張美國半導體業務，5,000萬投資併購量子技術。\n\n• **【財務影響】**：公司稱扣除該配置仍有約4.3億美元流動性，但未提營收或獲利貢獻；成長主要靠股權融資，須留意稀釋風險。",
+   "tag": "6-K (外國發行人重大備案)",
+   "ticker": "LAES",
+   "tier": "alert",
+   "time": "2026-12-29 23:06",
+   "title_en": "",
+   "title_zh": "【外國公司重大公告 6-K】",
+   "ts": "2026-12-29T23:06:08+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026133368/ea0316737-6k_sealsq.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-0001193125-26-511491",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：Velo3D 找來前 FormFactor 財務長 Shai Shahar 接任 CFO，2027 年 1 月 18 日上任，結束代理狀態。\n\n• **【財務影響】**：底薪 42.5 萬美元、目標獎金為底薪 70%，費用面影響有限；節錄未含股權獎酬內容，稀釋幅度尚無法評估。",
+   "tag": "8-K (核心項目: 5.02,8.01,9.01)",
+   "ticker": "VELO",
+   "tier": "alert",
+   "time": "2026-12-29 23:05",
+   "title_en": "",
+   "title_zh": "【8-K 重大申報】",
+   "ts": "2026-12-29T23:05:58+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526511491/velo-20261224.htm"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/6281/000195917326009002/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "ADI",
+   "tier": "digest",
+   "time": "2026-12-29 23:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Puccio Richard C Jr（高階主管），1,500 股（佔總股數 0.000%），約 $535,215，依 05/21/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-29T23:05:47+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/6281/000195917326009002/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "利空",
+   "id": "sec-0001652044-26-000091",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：駭客利用員工憑證漏洞，入侵 Google 獨立雲端測試環境，複製走 Gemini 4 Hydrogen 與 Carbon 部分版本的程式碼。\n\n• **【財務影響】**：未揭露損失金額，營運照常，也未見客戶或訓練資料遭存取；主要風險是模型程式碼外流削弱技術優勢、墊高資安成本。",
+   "tag": "8-K (核心項目: 1.05)",
+   "ticker": "GOOGL",
+   "tier": "alert",
+   "time": "2026-12-29 23:05",
+   "title_en": "",
+   "title_zh": "【8-K 重大申報】",
+   "ts": "2026-12-29T23:05:33+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1513845/000197337926000411/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -6407,5 +6467,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-29T22:05:46+08:00"
+ "updated_at": "2026-12-29T23:06:09+08:00"
 }

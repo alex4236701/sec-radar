@@ -30,5 +30,13 @@
   "text": "Form 144 內部人預告賣股：Volozh Arkadiy（高階主管、董事、10% SHAREHOLDER），38,000 股（佔總股數 0.015%），約 $3.57M",
   "ticker": "NBIS",
   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000197337926000411/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-29",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Puccio Richard C Jr（高階主管），1,500 股（佔總股數 0.000%），約 $535,215，依 05/21/2026 採用的 10b5-1 售股計畫",
+  "ticker": "ADI",
+  "url": "https://www.sec.gov/Archives/edgar/data/6281/000195917326009002/xsl144X01/primary_doc.xml"
  }
 ]
