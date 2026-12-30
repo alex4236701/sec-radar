@@ -1,8 +1,3 @@
-2026-12-23T04:45:53+00:00|||JUNK|||3c905c260d73d1b746713d6a9fa69de5|||||||||Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96|||
-2026-12-23T04:45:53+00:00|||PASS|||2f867174cc23d3dbfa9393cfd7bc636d|||3||||||The AI Spending Spree Is Biting Back|||AI 支出狂潮開始出現反噬
-2026-12-23T04:45:53+00:00|||PASS|||18c8762201123fd44800de37884a63ad|||1-2||||||This year underscored a challenging reality for China: Industrial strength isn't enough to fix its wider economic troubles|||
-2026-12-23T04:45:53+00:00|||PASS|||5c82ae60905c2d69032ce04e604b1e86|||1-2||||||The Year Record Exports Couldn't Fix China's Broader Economic Troubles|||
-2026-12-23T05:45:35+00:00|||PASS|||f137ae1cec71998abc9fdf781102abfd|||3||||||Japan's Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth|||日本首相高市早苗擬推創紀錄預算，因應生活成本並提振成長
 2026-12-23T07:45:34+00:00|||PASS|||c92adff5b3dfd8f6c149b3e746dc3363|||1-2||||||Bank of Thailand Keeps Policy Rate Unchanged|||
 2026-12-23T08:45:35+00:00|||JUNK|||fea0cfc58c7ada2f9d611ad434c906ae|||||||||Markets & Finance|||
 2026-12-23T08:45:35+00:00|||JUNK|||faf49957cc4bd72f4d718799e40f0e6a|||||||||Dollar Rises Ahead of Key PCE Inflation Data|||
@@ -499,3 +494,4 @@
 2026-12-30T03:45:35+00:00|||PASS|||c42a2c4eb4628b38cafe387e7d266746|||3||||||This Analyst Nailed the Iran War's Impact on Oil. Here's What She Thinks Is Next.|||曾精準預判伊朗戰爭油市衝擊的分析師，談油價下一步
 2026-12-30T03:45:35+00:00|||PASS|||6a683ef3b656b2a68907a426c8e772d3|||1-2||||||The Military Empire Behind Cuba's Economy Is Unraveling Under U.S. Pressure|||
 2026-12-30T04:45:35+00:00|||PASS|||a1754c16090fdae26f8abdcea72dd0ca|||1-2||||||Oil Markets Shift Focus to Supply Disruptions|||
+2026-12-30T05:45:34+00:00|||SENT|||7b03403b1302d3c0e2545f272e2147a5|||4||||||China Unveils Fresh Subsidies for Electric Vehicle Buyers|||中國推出明年電動車購車新補貼，提振放緩的需求
