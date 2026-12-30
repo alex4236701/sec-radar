@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T10:32:07+00:00|||PASS|||36f6a4b3e0c651b6d90fd621ff4f6a2d|||NVDA|||Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books
-2026-12-16T10:32:07+00:00|||PASS|||4eefe42c478a1d0a3d91f1bf2ff92c49|||NVDA|||Nvidia, EU Both Get to Claim Court Wins Over Deal-Probe Blunder
 2026-12-16T11:30:53+00:00|||PASS|||59eafa5624cd543f2b9848907265aa02|||MU|||Here’s Some Incredible News for Micron Stock Investors. Is This the Time to Buy the Stock Hand Over Fist Before 2027?
 2026-12-16T11:31:23+00:00|||PASS|||da4b8fb8b3db104d4a2c66f518fccb65|||UMAC|||Needham reiterates Unusual Machines stock Buy rating on strong 2027 outlook
 2026-12-16T11:32:24+00:00|||PASS|||3a8f6d5b23e11cd395759c55fe985684|||TSLA|||EU approves Tesla’s self-driving system
@@ -1058,3 +1056,5 @@
 2026-12-30T09:32:38+00:00|||PASS|||0032137b57fbcb00b84cb1eda1f424aa|||ASML|||SK Hynix Orders $7 Billion of ASML Chip Machines for Delivery Into 2028
 2026-12-30T09:32:39+00:00|||PASS|||97bce20411f25c6ee60d33d8cb4ce7f6|||ASML|||SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear
 2026-12-30T09:34:11+00:00|||PASS|||11cca5f6d735b608670b56f52a8ada51|||SPCX|||ARK’s Brett Winton Calls Tesla’s FSD 15 ‘Alien Technology,’ Predicts Merger Talks With SpaceX to Resume W
+2026-12-30T10:31:55+00:00|||PASS|||fe2f0560be9b716c377fba1a0825a82e|||NVDA|||One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect
+2026-12-30T10:34:49+00:00|||SENT|||fdb44f8016743f37d9165589f8bafc78|||COIN|||Coinbase says Christmas Day hack didn't affect customer funds|||Coinbase 表示聖誕節當天的駭客攻擊未影響客戶資金
