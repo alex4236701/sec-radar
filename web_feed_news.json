@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T06:35:37+08:00",
+ "updated_at": "2026-12-30T08:31:50+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-52e1d6c2c8d0e5a5",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-29 22:07",
+   "ts": "2026-12-30T08:31:50+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Meta 的 2026 年法律帳單可能達到 $45.8 Billion",
+   "title_en": "Meta’s 2026 Legal Bill Could Reach $45.8 Billion",
+   "summary": "• **【核心要點】**：媒體報導指出，Meta 2026 年的法律相關帳單可能高達 $45.8 Billion，標題未說明涉及哪些案件。\n• **【財務影響】**：若成真，金額約達 Meta 2025 年營收兩成多，可能壓低獲利與現金流；標題未說明估算依據及認列方式。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnNEbmVtalFCTzlQOUczVUpyTE5mYk8tTDFYWHl4Q0hhbm9rWUczUjhhSm1tM19XTUIzNWFSNktqN1VITVpvejB6STVvNjVUMkNZQWFFS0ZFeHh3azFoTlNfUkVTdlFYbFRUQmRvajFSRkJhekZ4RXY5UmN5QVJ3OGNaX2dDX3JPMkU4ZE1QbklPb1lKNGc?oc=5"
+  },
   {
    "id": "news-6356cb98515cbdce",
    "kind": "news",

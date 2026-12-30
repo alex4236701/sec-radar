@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T00:31:14+00:00|||SENT|||b379bc64e8829b33a397f76b73e306e6|||GEV|||GE Vernova Doubles Dividend and Appoints CEO Scott Strazik Chair of the Board|||GE Vernova 將股息加倍，並任命執行長 Scott Strazik 兼任董事會主席
-2026-12-16T00:31:31+00:00|||PASS|||a4f821b6ad1330c2c1df8e0d9b487d18|||HON|||Honeywell Technologies and Borouge International to deploy AI technologies across global sites
-2026-12-16T00:31:34+00:00|||PASS|||0a6855908a63cabca3a2d6c296009b10|||MSFT|||Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top
-2026-12-16T00:32:03+00:00|||SENT|||a7f4a0ccb0a733dc30e1ed0523a7d70e|||TSM|||Abbott Says TSMC to Build $22.6 Billion Chipmaking Site in Texas|||Abbott 表示 TSMC 將在德州興建 $22.6 Billion 晶片製造廠
-2026-12-16T00:33:11+00:00|||PASS|||2d227e140527b2e78de3e655ca1d15c5|||PLTR|||Palantir CEO says only trade workers or those with neurodivergence will succeed in the AI era
 2026-12-16T01:32:28+00:00|||PASS|||a20d1a2c4d1d12529d8129ea3c7f85f9|||INTC|||Intel to Develop Korean-Made Servers Using Next-Generation AI GPU
 2026-12-16T02:33:32+00:00|||PASS|||c8a7a444863095aeed5a4f536d715d92|||CRWV|||CoreWeave Just Borrowed $4.3 Billion at Half Its Junk-Bond Rate
 2026-12-16T03:31:22+00:00|||PASS|||2d728c7ed3e57114c3efdd26fb4db47a|||MSFT|||Gaming analyst: "Microsoft will kick off plans to spin off Xbox" in 2027
@@ -1043,3 +1038,6 @@
 2026-12-29T23:33:00+00:00|||PASS|||ac102732e95108102f25765d44ee68a0|||SMTC|||All You Need to Know About Semtech (SMTC) Rating Upgrade to Buy
 2026-12-29T23:33:21+00:00|||PASS|||924f91dddebbafe37415da2f1076afdb|||ORCL|||Oracle Commodity Closes Non-Brokered Private Placement for Gross Proceeds of $150,000
 2026-12-29T23:34:50+00:00|||PASS|||f6711ab041b7e1acb7ed3fb63c95e745|||COIN|||Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen
+2026-12-30T00:31:50+00:00|||SENT|||79df96e01e4feabb2c1b96e267567ae7|||META|||Meta’s 2026 Legal Bill Could Reach $45.8 Billion|||Meta 的 2026 年法律帳單可能達到 $45.8 Billion
+2026-12-30T00:33:49+00:00|||PASS|||86b1c86cbc8e00f375dae0305738d07c|||IBM|||IBM to Collaborate with State of California to Advance Its Quantum Ecosystem
+2026-12-30T00:35:35+00:00|||PASS|||35fdf8bda244370d90414d148e31c6f8|||IONQ|||Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That.
