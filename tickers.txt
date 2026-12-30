@@ -123,7 +123,6 @@ OKTA
 NET
 AKAM
 RBRK
-VRNS
 FFIV
 SAIL
 
@@ -159,7 +158,6 @@ RDW
 PL
 BKSY
 VSAT
-IRDM
 
 # ---------- 關鍵礦物與特殊材料 ----------
 MP
