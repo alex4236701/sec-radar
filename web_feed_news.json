@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T21:34:38+08:00",
+ "updated_at": "2026-12-30T23:34:42+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-40bdf055e12650f1",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "COIN",
+   "time": "2026-12-30 23:11",
+   "ts": "2026-12-30T23:34:42+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Coinbase表示，Solana存款漏洞是公司資金遭駭$87.5 million的原因",
+   "title_en": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+   "summary": "• **【核心要點】**：Coinbase說明，公司資金遭駭$87.5 million，起因是Solana存款漏洞，揭露了先前資安事件的成因。\n• **【財務影響】**：遭駭的是公司自有資金，可能認列損失、壓低獲利；金額高於先前報導的$84 million，但相對公司規模應可承受。",
+   "source_name": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZWUlctbTdpT2lkSkVfTllLV01XbXRib09md1J4czlxd3RXaWhQLXhCaGh6QU5DTUdXVjY0WkNBMV9naDBYYllyY2tWNDJVTUtTaEhlc24yeHlqbXkyNnFCSVBYeEFsdXhReUtCNnBpQUM5b0wxR1BfSjdMUE52WF81ODlyTFNNWEwzSVJ5cGVIT05RSXRITWFjYkNySTJEcnFudEtzZ3hzOFBFbUIxY0d4VVNfZE5zU1B5Sk90T1IyUQ?oc=5"
+  },
   {
    "id": "news-1fdf5a5ddbe80217",
    "kind": "news",

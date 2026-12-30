@@ -1,18 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T15:30:54+00:00|||PASS|||bf0b940ebfb69af4ba7af7e28f627c6f|||GOOGL|||Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble
-2026-12-16T15:30:54+00:00|||PASS|||80c6c0cfb0ffd198253bbf3f8f3b6fd1|||GOOGL|||Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?
-2026-12-16T15:31:02+00:00|||SENT|||324253d6fa7f9722d49c7151e1682b14|||MU|||Micron to Invest More Than $1 Billion in Virginia Expansion Under Apple Deal|||Micron 將在 Apple 協議下，於維吉尼亞州擴產投資超過 $1 Billion
-2026-12-16T15:32:01+00:00|||PASS|||0cb5f9168ff9f28b80b837b680ecd56c|||ECL|||Erste Group upgrades Ecolab stock rating on positive medium-term outlook
-2026-12-16T15:32:07+00:00|||PASS|||775b61af4470ba5d787ee166d2d543f2|||AMZN|||How Amazon makes speedy deliveries at the busiest time of year
-2026-12-16T15:32:11+00:00|||PASS|||0988ffc545f462b7fa94af400848b4e0|||AAPL|||Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble
-2026-12-16T15:32:12+00:00|||PASS|||33c9082c6787662c1b6d1102efe83c41|||AAPL|||Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?
-2026-12-16T15:32:13+00:00|||PASS|||be8b701e98a8d104e4978da129f7d48e|||AAPL|||Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure
-2026-12-16T15:32:34+00:00|||PASS|||c501548fa055ea6876b8e148d9e5fe29|||STX|||Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
-2026-12-16T15:33:00+00:00|||PASS|||89abb140d4ee60c9c1b41a2f06e806a4|||LITE|||11 Big Funds Bought Lumentum Last Quarter. It’s Down 41% Since. Time to Buy?
-2026-12-16T15:34:05+00:00|||PASS|||7fbd93f984c9757475575737fa3b2d9e|||RKLB|||Rocket Lab’s $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle
-2026-12-16T15:34:13+00:00|||PASS|||ebf4d75bea3732dc40a424a80c32d756|||IRDM|||Rocket Lab’s $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle
-2026-12-16T15:35:02+00:00|||SENT|||bf7274c0008cdd434a6bb7cb01d88370|||LLY|||Lilly Retracts Errant Release Announcing Foundayo’s EU Approval|||Lilly 撤回誤發的 Foundayo 獲歐盟核准新聞稿
-2026-12-16T15:35:26+00:00|||PASS|||943880d2be1f3bbcc3974c189e563164|||APP|||CRTO Stock Hits Over 16-Month High After AppLovin Makes $1.5B Takeover Offer
 2026-12-16T16:31:01+00:00|||SENT|||f53c920e56fa77022fab7b601c179b0a|||GOOGL|||Google launches its most powerful cyber AI model as rival labs weigh hacking risks|||Google 推出其最強大的資安 AI 模型，同業實驗室正權衡駭客風險
 2026-12-16T16:31:09+00:00|||SENT|||fcec8047e75578708d95b38ed2f0ce20|||GOOGL|||Google weighs equity stake in Nscale if the cloud firm buys its TPU chips|||Google 評估若 Nscale 購買其 TPU 晶片，將入股這家雲端業者
 2026-12-16T16:32:08+00:00|||PASS|||f6116116a8fe9e2a0fb37ff0b8faa750|||AMZN|||Amazon Loses Courthouse Challenge to NLRB’s Captive Audience Ban
@@ -1046,3 +1032,12 @@
 2026-12-30T14:34:35+00:00|||PASS|||259ae38d8730ba8f3fde86f07f6941fc|||COIN|||Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say
 2026-12-30T14:34:48+00:00|||PASS|||29c40714fdceba387d320c1d9be00e86|||OSCR|||Oscar Health CEO Mark Bertolini on Why the CVS-Aetna Merger Failed
 2026-12-30T14:34:54+00:00|||PASS|||a5c5f840be568daaa64b4cac0df4d228|||CVS|||Oscar Health CEO Mark Bertolini on Why the CVS-Aetna Merger Failed
+2026-12-30T15:30:55+00:00|||PASS|||8bb7a4dc793ba3985740a681b321d3a7|||CIEN|||The top optical networking stories of 2026 – Lumentum, Ciena, Nokia, Cisco and Corning
+2026-12-30T15:31:03+00:00|||PASS|||e3c57be12b8db618f38d6a9b2ad4f977|||GOOGL|||Explainer: What we know about the hack that hit Google's AI models
+2026-12-30T15:31:04+00:00|||PASS|||6a00caa18d5f28166fcb3defd82c1609|||GOOGL|||The Google Model Hack Should Spur Better Security, Experts Say
+2026-12-30T15:31:05+00:00|||PASS|||f215710d9e4b20b83a57eb569f71da49|||GOOGL|||Google’s Gemini AI code breach is being investigated by the FBI
+2026-12-30T15:31:31+00:00|||PASS|||ef0b563ea21c639bd9183de78e2c2cd3|||NVDA|||Nvidia Default Insurance Triples: What Bondholders Fear - NVIDIA (NASDAQ:NVDA)
+2026-12-30T15:31:56+00:00|||PASS|||fa4c8b850541c8eaa20e1e013f4edc85|||SNDK|||“Memory Is on Sale”: Sandisk Is Up 183% in a Year, Yet Far Below Its June High. Time to Buy?
+2026-12-30T15:33:40+00:00|||PASS|||36118a7d2a2af016b35e9f46ba2aed0f|||SPCX|||SpaceX unveils plans to sling satellites at the the Moon
+2026-12-30T15:34:42+00:00|||SENT|||8848490e90538a434c2c887a9ed4f64d|||COIN|||Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds|||Coinbase表示，Solana存款漏洞是公司資金遭駭$87.5 million的原因
+2026-12-30T15:34:45+00:00|||PASS|||53d1ab2e807703f9d1a8c0cae4f73e0e|||COIN|||Satoshi's estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says
