@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T08:31:50+08:00",
+ "updated_at": "2026-12-30T09:24:54+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-905311fabab1e5ac",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "MU",
+   "time": "2026-12-29 02:15",
+   "ts": "2026-12-30T09:24:54+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "美國出口管制逼近，Nvidia、AMD 與 Micron 股票領跌晶片股",
+   "title_en": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
+   "summary": "• **【核心要點】**：報導指美國出口管制可能即將上路，Micron 與 Nvidia、AMD 股票領跌晶片股；標題未說明管制內容與生效時間。\n• **【財務影響】**：若管制限制到 Micron 產品出貨，可能影響相關市場營收；標題未提及受限品項、地區或金額，影響幅度仍無法判斷。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdndXVTR5SERMTXB0YWhiZUZwVG5xYXBxTTBTQWY2Yk1xZ2VkeURFeEZNUUw4Z3loanhxUE1WT1p0RHJRUnZreEhvUllxVHdicmY0MVZhRTFTc1FGXzQtRFc3a2ZWOS1BMHdjelJiRjJnMGJsdVdlUl9ncEx0YURQdzdHbXFlTFZQVDJEaFBhWWJVeEdoTVE?oc=5"
+  },
   {
    "id": "news-52e1d6c2c8d0e5a5",
    "kind": "news",

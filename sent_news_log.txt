@@ -1041,3 +1041,10 @@
 2026-12-30T00:31:50+00:00|||SENT|||79df96e01e4feabb2c1b96e267567ae7|||META|||Meta’s 2026 Legal Bill Could Reach $45.8 Billion|||Meta 的 2026 年法律帳單可能達到 $45.8 Billion
 2026-12-30T00:33:49+00:00|||PASS|||86b1c86cbc8e00f375dae0305738d07c|||IBM|||IBM to Collaborate with State of California to Advance Its Quantum Ecosystem
 2026-12-30T00:35:35+00:00|||PASS|||35fdf8bda244370d90414d148e31c6f8|||IONQ|||Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That.
+2026-12-30T01:24:41+00:00|||PASS|||75aa1482904041a2fa2ce1b660acf6d6|||WULF|||TeraWulf Is Worth $5.4 Billion and Just Borrowed $5.25 Billion to Build for Anthropic
+2026-12-30T01:24:54+00:00|||SENT|||7a1bf3937e8a9b7a326e7cf1b104af2a|||MU|||Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom|||美國出口管制逼近，Nvidia、AMD 與 Micron 股票領跌晶片股
+2026-12-30T01:25:34+00:00|||PASS|||dcdb018ed79c5a1793995830fa110272|||TSLA|||Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip
+2026-12-30T01:25:38+00:00|||PASS|||791b6e5e052974fc2f9d679d8926581a|||NVDA|||Michael Burry Warns on Nvidia as Its Guarantees Reach $118 Billion
+2026-12-30T01:26:45+00:00|||PASS|||b2e7573fab6f3bdc8700d08644185b18|||ORCL|||Oracle Commodity Holding Corp. (TSXV: ORCL) Closes Private Placement for $150,000
+2026-12-30T01:26:57+00:00|||PASS|||66ea87d956572be12c94431ba78172fd|||IBM|||IBM to Collaborate with State of California to Advance Its Quantum Ecosystem – Company Announcement
+2026-12-30T01:28:35+00:00|||PASS|||6ad540c89e920712307bc35f7aca724c|||V|||Plato Gold Corp. (TSX-V: PGC) Closes Critical-Mineral Flow-Through Private Placement Raising C$645,000
