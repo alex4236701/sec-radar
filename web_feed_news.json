@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T23:34:42+08:00",
+ "updated_at": "2026-12-31T01:31:01+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-a14b0a9f6aa9c892",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-31 01:20",
+   "ts": "2026-12-31T01:31:01+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Google 表示 Gemini 駭客事件屬重大事件，但未說明原因",
+   "title_en": "Google says the Gemini hack was material. It hasn’t said why",
+   "summary": "• **【核心要點】**：Google 表示這次 Gemini 遭駭屬於重大事件，但沒有說明為何這樣認定，是先前程式碼遭竊事件的新進展。\n• **【財務影響】**：標題未提及損失金額；公司認定屬重大，代表影響可能不小，需留意模型程式碼遭竊對 AI 業務及資安成本的衝擊。",
+   "source_name": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnZtSzNpYjdRMEpVd0VTSjlKaGlxR2xzYjFJX1dQYXFnN1Nwcy04Q1BFaW9aZ2VDWkNkREJwSFNDZ3U1NG5aT3F3Z1VWMWRjLTd3TmFtdHJkeWVLMl9XM0JTblF4NEpaMm5zQlpTQUNSQVNwWVNjU0l5VWppR2FPc29qY2xmbEFmdFpLcHlUdzNlWGRWU0JYWnFQb9IBoAFBVV95cUxPMVktdUdyS2RUbG9USjlUMDd5SW9hd1o0My0zZ2NscUN2bVBGLWdic2VTekJFbnp6aE9zVnBaSHozM1U0YjBPdXc2Z1JJbFJpeExGNTRMa2xZRUdqSFhCNGdjajJCMUlkNWdyYnE1ZGFoV0phX0trd2lqaHhMaUlCNDNITi12VUFqanYwZWdWZEhia1drMm1tdm5MQTh2c3gw?oc=5"
+  },
   {
    "id": "news-40bdf055e12650f1",
    "kind": "news",

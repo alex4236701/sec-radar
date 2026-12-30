@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T17:30:52+00:00|||PASS|||6af6ba789dd8e2b2684364c644b67d15|||GOOGL|||Nscale in talks with Google for possible equity investment - report
-2026-12-16T17:32:27+00:00|||PASS|||a2405b7597bd3eeb4a59f7c9fa8daccd|||MSFT|||Government networks hit after hackers exploit newly exposed Microsoft weakness
-2026-12-16T17:32:30+00:00|||PASS|||447e57d1c962d925fdfe599714107520|||META|||Meta outage hits thousands of U.S. users as Instagram and WhatsApp face disruptions
-2026-12-16T17:32:34+00:00|||PASS|||d271d7b28884f7c49ecc4df101ce133b|||TSLA|||Can Tesla's EU-Wide FSD Approval Fuel Its Growth Ambitions?
-2026-12-16T17:32:37+00:00|||SENT|||cdec70a3daed847dbd079df76d1e833a|||NVDA|||Anthropic in talks to buy $17 billion in Nvidia chips|||Anthropic 洽談購買 $17 billion 的 Nvidia 晶片
-2026-12-16T17:32:39+00:00|||PASS|||dbb7c9ec9dabca82f347b948f70ed7de|||NVDA|||Nvidia, EU Both Get to Claim Court Wins Over Probe Blunder
-2026-12-16T17:33:17+00:00|||PASS|||959c5a24f159b6c50c9855a49aed4477|||CRDO|||Credo Soars 8% as Jabil Sees AI Revenue of $27.6 Billion, “Up an Impressive 92%”
-2026-12-16T17:34:29+00:00|||PASS|||9d304fed65c39a144f81047818bf30f4|||RKLB|||FCC approves Rocket Lab's $8bn deal to buy Iridium
-2026-12-16T17:34:31+00:00|||PASS|||425f8fd51b8129df250c2c755641de49|||PL|||Planet Labs PBC (PL) Upgraded to Buy: Here's Why
-2026-12-16T17:34:36+00:00|||PASS|||d16a33abcff4a6c9f93aec51302584fa|||IRDM|||FCC approves Rocket Lab's $8bn deal to buy Iridium
 2026-12-16T18:32:02+00:00|||PASS|||91dc6231031b777dac088957b69dc6c8|||MSFT|||Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE)
 2026-12-16T18:34:05+00:00|||PASS|||27c2abe2c8a4cd77da2650d0f037b98d|||BE|||All You Need to Know About Bloom Energy (BE) Rating Upgrade to Buy
 2026-12-16T18:34:51+00:00|||PASS|||9e97decbeabc7a70c72f861b206d9323|||ELV|||Elevance Health launches new, deductible-free employer plan offering
@@ -1044,3 +1034,7 @@
 2026-12-30T17:14:15+00:00|||PASS|||962528aff79b5736b54b215fd70fa3ee|||MKSI|||Fund Adds to MKS (MKSI) on Sector Pullback Following Strong Earnings Beat and Guidance Raise
 2026-12-30T17:14:51+00:00|||PASS|||8636a60035b574312b4508eaaa129144|||CRWV|||CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch
 2026-12-30T17:17:23+00:00|||PASS|||0df67a0448f13f883dbe69dc2c6608b3|||BRK.B|||46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026
+2026-12-30T17:31:01+00:00|||SENT|||5c44c80f0d9ce1f62b395561bcd13e30|||GOOGL|||Google says the Gemini hack was material. It hasn’t said why|||Google 表示 Gemini 駭客事件屬重大事件，但未說明原因
+2026-12-30T17:31:04+00:00|||PASS|||f6df6003d51620e895b2e1d1362c52e4|||MSFT|||CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch
+2026-12-30T17:31:34+00:00|||PASS|||78727c91da8996fc3577fdf0cdd61fce|||AAPL|||Apple Handed Shareholders $102.1 Billion in Fiscal 2026
+2026-12-30T17:32:53+00:00|||PASS|||6f61e9b2d40b24f8ae7bdaf279d63313|||WULF|||TeraWulf Shares Drop After CEO Stock Sale
