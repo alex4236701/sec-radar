@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T16:31:01+00:00|||SENT|||f53c920e56fa77022fab7b601c179b0a|||GOOGL|||Google launches its most powerful cyber AI model as rival labs weigh hacking risks|||Google 推出其最強大的資安 AI 模型，同業實驗室正權衡駭客風險
-2026-12-16T16:31:09+00:00|||SENT|||fcec8047e75578708d95b38ed2f0ce20|||GOOGL|||Google weighs equity stake in Nscale if the cloud firm buys its TPU chips|||Google 評估若 Nscale 購買其 TPU 晶片，將入股這家雲端業者
-2026-12-16T16:32:08+00:00|||PASS|||f6116116a8fe9e2a0fb37ff0b8faa750|||AMZN|||Amazon Loses Courthouse Challenge to NLRB’s Captive Audience Ban
-2026-12-16T16:33:00+00:00|||PASS|||bf0cb39abd3a2e1b9785ee2fca6fc2d4|||AAOI|||Applied Optoelectronics Is the Real Loser in Amazon’s Multibillion-Dollar Laser Deal With STMicro
-2026-12-16T16:33:24+00:00|||PASS|||1c322e57a50d624f64e0209aa6c91599|||PLTR|||Palantir CEO Alex Karp says hires ‘unusually jagged’ talent that oftentimes get fired elsewhere
-2026-12-16T16:34:02+00:00|||PASS|||7235db075449d0608b63adc3ccb00364|||RKLB|||Rocket Lab drops 10% alongside FCC approval of Iridium acquisition (RKLB)
-2026-12-16T16:34:08+00:00|||PASS|||422a103b5101b3bfea78a9f7ffb5bad0|||IRDM|||Rocket Lab drops 10% alongside FCC approval of Iridium acquisition (RKLB)
-2026-12-16T16:34:48+00:00|||PASS|||cf62af30710d6093ff1ef62b08a1aa7d|||COIN|||Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering
 2026-12-16T17:30:52+00:00|||PASS|||6af6ba789dd8e2b2684364c644b67d15|||GOOGL|||Nscale in talks with Google for possible equity investment - report
 2026-12-16T17:32:27+00:00|||PASS|||a2405b7597bd3eeb4a59f7c9fa8daccd|||MSFT|||Government networks hit after hackers exploit newly exposed Microsoft weakness
 2026-12-16T17:32:30+00:00|||PASS|||447e57d1c962d925fdfe599714107520|||META|||Meta outage hits thousands of U.S. users as Instagram and WhatsApp face disruptions
@@ -1041,3 +1033,9 @@
 2026-12-30T15:33:40+00:00|||PASS|||36118a7d2a2af016b35e9f46ba2aed0f|||SPCX|||SpaceX unveils plans to sling satellites at the the Moon
 2026-12-30T15:34:42+00:00|||SENT|||8848490e90538a434c2c887a9ed4f64d|||COIN|||Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds|||Coinbase表示，Solana存款漏洞是公司資金遭駭$87.5 million的原因
 2026-12-30T15:34:45+00:00|||PASS|||53d1ab2e807703f9d1a8c0cae4f73e0e|||COIN|||Satoshi's estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says
+2026-12-30T16:30:58+00:00|||PASS|||54732cf1b795e928aa5d3fb9efae1f84|||GOOGL|||Hackers access Google AI models
+2026-12-30T16:30:59+00:00|||PASS|||e5f6964aaa154ae394c36d63ffc47cdc|||GOOGL|||What we know about the hack that hit Google's AI models
+2026-12-30T16:31:50+00:00|||PASS|||6720e4c210575b519f8975257a9d7134|||TSM|||TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway
+2026-12-30T16:33:08+00:00|||PASS|||2c635c871293adbf10b6200337c54920|||ZETA|||Why Zeta Global’s $400 Million Buyback May Not Be Enough to Sustain Its Rally
+2026-12-30T16:34:01+00:00|||PASS|||448fa73d99bc3b0a3bb60703fa6fec98|||BE|||Bloom Energy’s $4.6 Billion Revenue Target Could Change Its Stock Outlook
+2026-12-30T16:35:01+00:00|||PASS|||bd6c7635256c54defd69b12586ae4de5|||WMT|||Walmart Recalls: Return These 7 Products ASAP
