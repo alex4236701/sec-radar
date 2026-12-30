@@ -1874,9 +1874,6 @@
 2026-12-23T19:45:47+00:00|||DUP|||b4b0c5c35e0be4776a53f8d2da7680fd|||4||||||Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question|||美股主要指數走高；川普使晶片出口管制法案前景生變
 2026-12-23T20:45:45+00:00|||PASS|||20f5e26d29313e4a727344672c0b9f39|||1-2||||||Bodyguard Sues American Express CEO, Claims He Made Racist Remarks|||
 2026-12-23T20:45:45+00:00|||SENT|||a05b73af9bac0bbb8d8840f264c58d1a|||4|||SPCX|||SpaceX Acknowledges Throttling Ukraine Drone Forces|||SpaceX 承認限制烏克蘭無人機部隊的網路服務
-2026-12-23T21:45:42+00:00|||JUNK|||957db611111e8b58c6069c988754dff1|||||||||Opinion | Africa's Mistakes Hold Lessons for Americans|||
-2026-12-23T21:45:42+00:00|||JUNK|||4e7e381869000c6195d4db439570f28d|||||||||U.S. Stocks Rise as AI Optimism Returns|||
-2026-12-23T21:45:42+00:00|||JUNK|||ef11a0884496a96e6dd0397b3539c7b8|||||||||'Grand Theft Auto VI' Review: A World of Choices Worth the Wait|||
 2026-12-23T21:45:42+00:00|||PASS|||265b3f946cd396f90a3818060a5656be|||1-2||||||Chip Stocks Swing On Trump Question|||
 2026-12-23T22:45:34+00:00|||JUNK|||f61639af7b39c8b086d18eded8eeeabb|||||||||Opinion | Taxi, the 9/11 Christmas Puppy|||
 2026-12-23T22:45:34+00:00|||JUNK|||48c8b9ab2ea84b23907715f476a5b518|||||||||Opinion | Our Ignorable AI Mandarins|||
@@ -2355,3 +2352,8 @@
 2026-12-30T19:45:38+00:00|||SENT|||a9a4b0b4d880157df8678ac3d968a290|||4||||||The Fed wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, the minutes say|||聯準會會議紀要：官員緊盯頑固通膨，決心進一步升息以控制物價
 2026-12-30T20:45:31+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
 2026-12-30T20:45:31+00:00|||JUNK|||a8308c46888108e9be3b09047b160cd2|||||||||Gold Futures Settle Lower as Dollar Gains|||
+2026-12-30T21:45:33+00:00|||JUNK|||b4236ae23a3ab0045f077c719479c50a|||||||||Oil Futures Fall Further On Large Build in U.S. Inventories|||
+2026-12-30T21:45:33+00:00|||JUNK|||aa86c9e683e905b5f479e7d776721768|||||||||U.S. Dollar Getting Santa Rally Instead of Stocks|||
+2026-12-30T21:45:33+00:00|||JUNK|||8a2a303eb502e2164b581bcf595eccc1|||||||||Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East|||
+2026-12-30T21:45:33+00:00|||JUNK|||f64e1c9920cd79ca4355fe32c3b0ef0a|||||||||U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade|||
+2026-12-30T21:45:33+00:00|||JUNK|||a37a5b88f8b2a30af50b1dd6f1499149|||||||||U.S. Natural Gas Futures Slip Ahead of Storage Data|||
