@@ -1,16 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T13:35:36+00:00|||PASS|||9063f6944d4e3119258d1c82ffa70929|||COIN|||Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base
-2026-12-16T13:35:55+00:00|||PASS|||3aa8935cfd5983d66d2612b69771b0c4|||ELV|||Elevance Health Unveils New Health Plan Without Traditional Deductibles or Copays
-2026-12-16T13:36:08+00:00|||SENT|||d249886d14e8bbb8f8af20daf4ee2063|||APP|||AppLovin to acquire Criteo for $1.5 billion, shares rally|||AppLovin 將以 $1.5 billion 收購 Criteo，股價上漲
-2026-12-16T13:36:13+00:00|||PASS|||45e9483358648b40fdb8d7a764fd3443|||APP|||AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business
-2026-12-16T13:54:03+00:00|||SENT|||0069b73cf738ad631e3642643cbb79f0|||META|||Meta launches changes for teens in US following $18bn settlement|||Meta 在 $18bn 和解後針對美國青少年推出調整措施
-2026-12-16T13:54:14+00:00|||PASS|||aa5d53bf25d779a7571804db213141b4|||ARM|||Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?
-2026-12-16T14:30:54+00:00|||SENT|||82633ca9dff7842450ae74190c99eeca|||MU|||Micron, Apple sign $8.5 billion deal for US-made memory chips|||Micron、Apple 簽署 $8.5 billion 美國製記憶體晶片協議
-2026-12-16T14:30:57+00:00|||PASS|||5b395754ef1e0efb9f7909eb753ddf11|||MU|||Micron and Apple Expand Partnership with American-made Memory
-2026-12-16T14:32:07+00:00|||PASS|||05d37ec0cfdd16126379e3e655f8d912|||GEV|||No AI Slowdown Here. GE Vernova Just Doubled Its Dividend.
-2026-12-16T14:32:15+00:00|||PASS|||5dc8646cf011221da4cfb88af2462bc4|||MSFT|||Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?
-2026-12-16T14:33:25+00:00|||PASS|||7aadff4cd3a636a46fb39106e4abe641|||ORCL|||Oracle’s $42 billion AI boost: Here’s what our AI models see in beaten-down tech
-2026-12-16T14:35:27+00:00|||PASS|||5f014f732034d37d58d3afcce7b19e22|||APP|||AppLovin offers about $1.5 billion for French adtech firm Criteo
 2026-12-16T15:30:54+00:00|||PASS|||bf0b940ebfb69af4ba7af7e28f627c6f|||GOOGL|||Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble
 2026-12-16T15:30:54+00:00|||PASS|||80c6c0cfb0ffd198253bbf3f8f3b6fd1|||GOOGL|||Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?
 2026-12-16T15:31:02+00:00|||SENT|||324253d6fa7f9722d49c7151e1682b14|||MU|||Micron to Invest More Than $1 Billion in Virginia Expansion Under Apple Deal|||Micron 將在 Apple 協議下，於維吉尼亞州擴產投資超過 $1 Billion
@@ -1053,3 +1041,8 @@
 2026-12-30T13:34:38+00:00|||SENT|||e3a458f38829cf442170ae3412110f93|||NRG|||NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal|||NRG Energy 將依 15 年期 AI hyperscaler 協議，在德州興建 $3.2 billion 電廠
 2026-12-30T13:34:42+00:00|||PASS|||aa2ab8e71bdb7c10ceec90553c9a57fe|||NRG|||NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas
 2026-12-30T13:35:25+00:00|||PASS|||647044c56ffe5f7e23ffc73036782ec9|||AXON|||Taser Maker Axon Bets $1.1 Billion on Drone Maker Skydio
+2026-12-30T14:31:12+00:00|||PASS|||b6a8a6d39f5f9f4f47066d09f8c28666|||TSLA|||Tesla 2026 Deliveries Could Snap a 2-Year Decline. What It Means for Tesla Stock
+2026-12-30T14:31:43+00:00|||PASS|||83fe001414ca49d7e9e53f7a545aaf00|||INTC|||Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump
+2026-12-30T14:34:35+00:00|||PASS|||259ae38d8730ba8f3fde86f07f6941fc|||COIN|||Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say
+2026-12-30T14:34:48+00:00|||PASS|||29c40714fdceba387d320c1d9be00e86|||OSCR|||Oscar Health CEO Mark Bertolini on Why the CVS-Aetna Merger Failed
+2026-12-30T14:34:54+00:00|||PASS|||a5c5f840be568daaa64b4cac0df4d228|||CVS|||Oscar Health CEO Mark Bertolini on Why the CVS-Aetna Merger Failed
