@@ -1,12 +1,3 @@
-2026-12-23T15:45:53+00:00|||JUNK|||f181e3e251847b5398f4e1020756dbce|||||||||Stock Market Today: Stocks Advance After Trump Casts Uncertainty Over Chip Bill|||
-2026-12-23T15:45:53+00:00|||JUNK|||2ea1bae8803e4d342edf6a6e841af9c6|||||||||U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment | The 10-Point for Dec. 23|||
-2026-12-23T15:45:53+00:00|||JUNK|||e44e852ac6c5cb27b45dbad8fa311e29|||||||||Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill|||
-2026-12-23T15:45:53+00:00|||JUNK|||8ae3c889b9710423208dd335ec9baf3b|||||||||Treasury, European Bond Yields Climb After U.S. PCE Data|||
-2026-12-23T15:45:53+00:00|||DUP|||1347aea702e2c6a6ca89e2e580176daa|||4||||||Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down|||獨家：川普稱限制對中晶片出口法案恐引發貿易戰、拖累股價
-2026-12-23T15:45:53+00:00|||PASS|||15c9316cfa1e59553b995902c3ab0047|||3||||||Third-Quarter U.S. GDP Grew in Third Estimate|||美國第三季GDP終值年增率4.3%，與前次估值持平
-2026-12-23T15:45:53+00:00|||PASS|||c8c63d6c068a5994f2b1273c39587c46|||1-2||||||Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents|||
-2026-12-23T15:45:53+00:00|||PASS|||c49372698e40fa5ac2f6d312d4b42f68|||3||||||The Era of Cheap Tech Is Over. AI Is Only Part of the Story.|||廉價科技時代結束，AI只是原因之一
-2026-12-23T15:45:53+00:00|||PASS|||e1788094c7ea0e784a10286fb26b5cc6|||1-2||||||'A Road to Foreclosure': How the Immigration Crackdown Is Sinking Landlords|||
 2026-12-23T16:45:56+00:00|||JUNK|||a7cb84b3a8d059937fd130f6a83e259b|||||||||Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill|||
 2026-12-23T16:45:56+00:00|||DUP|||9f1211653ca0b838d1b84397a30e5867|||5||||||Key inflation measure hits three-year high|||關鍵通膨指標升至三年新高
 2026-12-23T16:45:56+00:00|||PASS|||c93f323bd661ea5f16be057d2c1e119b|||1-2||||||European Indexes Follow U.S., Asia Lower|||
@@ -478,3 +469,10 @@
 2026-12-30T14:45:35+00:00|||PASS|||fdb79046064fdc881ab2c74d40076756|||1-2||||||Oil Prices Fall as Ample Supply Outweighs Shipping Risks, Houthi Strikes|||
 2026-12-30T14:45:35+00:00|||DUP|||3359cb1784b0f0b9e7bed945c165f611|||4|||NRG|||NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center|||NRG能源斥資32億美元建天然氣電廠，供應大型雲端業者資料中心
 2026-12-30T14:45:35+00:00|||PASS|||99e93f293f2694fc5c49e84146353354|||1-2||||||Energy Prices a Key Driver of 2027 Foreign Exchange Outlook|||
+2026-12-30T15:45:32+00:00|||JUNK|||4cc815f7d0ffd5e18b45acb0033e56fb|||||||||Stock Market Today: Stocks Edge Lower Ahead of Fed Minutes|||
+2026-12-30T15:45:32+00:00|||JUNK|||62ae8542951ce9b1535eb6cc1642e99a|||||||||Oil Futures Fall on Reported Build in U.S. Inventories|||
+2026-12-30T15:45:32+00:00|||PASS|||da763c629f75bd1aaecc2d59d6b32f54|||3||||||Bitcoin Is in Crisis Mode After Losing Half Its Value This Year|||比特幣今年價值腰斬，陷入危機模式
+2026-12-30T15:45:32+00:00|||PASS|||6b3b607fdee71a803d4537ee8fe86160|||3||||||The Cheap Smartphone Is Dead|||AI 熱潮推高記憶體價格，平價智慧手機走入歷史
+2026-12-30T15:45:32+00:00|||PASS|||33f6911e8920db48fcff78960aea4049|||3||||||Chicago Business Activity Rose at Slower Pace in December|||芝加哥 12 月商業活動擴張放緩，指數降至 53.9
+2026-12-30T15:45:32+00:00|||PASS|||f7a2ff850e15e9c29e7b3783f3a509c2|||3||||||Fed Hike Expectations Hold U.S. Dollar Near 22-Month High|||聯準會升息預期支撐美元，徘徊於 22 個月高點附近
+2026-12-30T15:45:32+00:00|||SENT|||881f733ef210ad915c86258c1bbc7cde|||4||||||Snap to Pay Up to $500 Million to Settle Teen Addiction Suits|||Snap 同意支付最高 5 億美元和解青少年成癮訴訟，並調整平台
