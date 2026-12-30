@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T06:04:23+00:00|||PASS|||29a8872f90a2560fed84474e59e34731|||ORCL|||Oracle Stock Climbs as Cloud Infrastructure Tops $10 Billion
-2026-12-16T06:04:43+00:00|||PASS|||fb1d7f83923f0fca41355dfb80034181|||NET|||Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal
-2026-12-16T06:32:32+00:00|||PASS|||3343c49a24e4e47080aa53430a41ba1d|||TSM|||TSMC to build $22 billion AI chip factory in Texas
 2026-12-16T07:32:19+00:00|||PASS|||64723613343c301672ddf2927bdbcb25|||STX|||Form 4 Seagate Technology Holdings plc: Ban Seng Teh (EVP & Chief Commercial Officer) For: 11 December
 2026-12-16T09:30:58+00:00|||SENT|||4cdfac410d55e69ba77d7cc1c831d19d|||AMKR|||Amkor Technology Expects $12 Billion Arizona Project Spending to Peak in 2028–2029|||Amkor Technology 預期 $12 Billion 亞利桑那專案支出將在 2028–2029 年達到高峰
 2026-12-16T09:32:27+00:00|||SENT|||c9fd980cae35d1cef4c2f6e8edffe0c8|||NVDA|||EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup|||EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup（歐盟法院在 Nvidia 對抗歐盟反壟斷審查 AI 新創一案中支持 Nvidia）
@@ -1048,3 +1045,8 @@
 2026-12-30T04:31:48+00:00|||PASS|||921b6c47063b5bcdc6d37dfd293627d3|||META|||Mark Zuckerberg Set Up a Meta Share Sale to Pay a $10.9 Billion California Wealth Tax, But Billionaires Spent $378 Million to Defeat the Bill
 2026-12-30T04:34:52+00:00|||PASS|||5721915271717c930d27379c07f1be4a|||OSCR|||27 Years Ago Today, Denzel Washington's Oscar-Nominated Drama Sparked a Real-Life Lawsuit
 2026-12-30T05:33:32+00:00|||PASS|||d30c690073f5c2b4a5ba82702ae2ea90|||PANW|||Palo Alto Networks Shares Rise Overnight After CFO Stock Sale - Palo Alto Networks (NASDAQ:PANW)
+2026-12-30T06:31:10+00:00|||SENT|||57c7d452c92b6275d4fff2d3e6ef9655|||AVGO|||Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report (ORCL)|||報導：Oracle 將自 Broadcom 取得最高 $15.7B，用於 OpenAI 的 Jalapeño 晶片
+2026-12-30T06:31:13+00:00|||PASS|||4817b3ebb149211c3205055dc85b252d|||AVGO|||Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips
+2026-12-30T06:31:50+00:00|||PASS|||e3dff7747468b8cb212648e071eada9a|||NVDA|||Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China
+2026-12-30T06:33:24+00:00|||PASS|||094d79c263c63c107bf6c696feca6166|||ORCL|||Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips
+2026-12-30T06:35:29+00:00|||PASS|||5cd316bf172704dea8d472be836aa725|||WMT|||Get the MacKenzie-Childs Look Without the Price With This Walmart DIY Hack

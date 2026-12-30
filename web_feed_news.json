@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T11:33:11+08:00",
+ "updated_at": "2026-12-30T14:31:10+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-14b9f0848c166629",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AVGO",
+   "time": "2026-12-30 14:27",
+   "ts": "2026-12-30T14:31:10+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "報導：Oracle 將自 Broadcom 取得最高 $15.7B，用於 OpenAI 的 Jalapeño 晶片",
+   "title_en": "Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report (ORCL)",
+   "summary": "• **【核心要點】**：媒體報導 Oracle 將從 Broadcom 取得最高 $15.7B，用在 OpenAI 的 Jalapeño 晶片，屬報導消息。\n• **【財務影響】**：Broadcom 看來是出資方，可能有助晶片銷售，但也可能占用資金、增加對客戶的信用風險；標題未提條款。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMk9VSmZBRld1SEdoam9ya1ZvWG82Z3paQlpvc0RVY1p1azRzdlU4UUFCZkxmNTlDOGxyMUIwSURvTlZibE5IUXRJTXlpaFpxX1VpSnJxaVh1NkpWMnhHNzN0bDljbnc2OS1UV2tkMFNZUWRiR2tGcXVGUEJQaXBDenpWcDlCeER3amJZLUtzZ1liX29EbzBCQlBGcjFGQ295Vkk1SUlzc0hRbmJlRENUcGlHR0Nydw?oc=5"
+  },
   {
    "id": "news-dd1bd28a668730d7",
    "kind": "news",
