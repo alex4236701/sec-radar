@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T09:30:58+00:00|||SENT|||4cdfac410d55e69ba77d7cc1c831d19d|||AMKR|||Amkor Technology Expects $12 Billion Arizona Project Spending to Peak in 2028–2029|||Amkor Technology 預期 $12 Billion 亞利桑那專案支出將在 2028–2029 年達到高峰
-2026-12-16T09:32:27+00:00|||SENT|||c9fd980cae35d1cef4c2f6e8edffe0c8|||NVDA|||EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup|||EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup（歐盟法院在 Nvidia 對抗歐盟反壟斷審查 AI 新創一案中支持 Nvidia）
-2026-12-16T09:32:43+00:00|||PASS|||4d0bdf8d809143d352f4a1485ab66864|||SKHY|||Samsung, SK Hynix await US decisions on tariffs and export licenses after G20 summit
-2026-12-16T09:33:34+00:00|||PASS|||7ca41f96b035e764ae0c9660bd7ba07b|||NOW|||ServiceNow’s AI ACV Started “at a Billion” This Year and Is Headed for $1.7 Billion. Time to Buy?
 2026-12-16T10:32:07+00:00|||PASS|||36f6a4b3e0c651b6d90fd621ff4f6a2d|||NVDA|||Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books
 2026-12-16T10:32:07+00:00|||PASS|||4eefe42c478a1d0a3d91f1bf2ff92c49|||NVDA|||Nvidia, EU Both Get to Claim Court Wins Over Deal-Probe Blunder
 2026-12-16T11:30:53+00:00|||PASS|||59eafa5624cd543f2b9848907265aa02|||MU|||Here’s Some Incredible News for Micron Stock Investors. Is This the Time to Buy the Stock Hand Over Fist Before 2027?
@@ -1056,3 +1052,9 @@
 2026-12-30T08:20:01+00:00|||PASS|||59aa20705e4aa2db0a4a056b139af6dd|||PANW|||Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Google Gemini AI Hack — CRWD, PANW, OKTA Inch Higher
 2026-12-30T08:20:06+00:00|||PASS|||6a40f6990fb51845838cfa6c6bd8214d|||OKTA|||Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Google Gemini AI Hack — CRWD, PANW, OKTA Inch Higher
 2026-12-30T08:32:15+00:00|||SENT|||ac97942a781e302ddfb4293f54d012af|||SKHY|||South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion|||南韓 SK Hynix 將以 $6.9 billion 向 ASML 購買 DUV 曝光機
+2026-12-30T09:32:07+00:00|||PASS|||098c2d1775f27c74545781f73aa4138a|||TSLA|||ARK’s Brett Winton Calls Tesla’s FSD 15 ‘Alien Technology,’ Predicts Merger Talks With SpaceX to Resume W
+2026-12-30T09:32:29+00:00|||PASS|||c808e3672dcd0ad9895686c4de26a03c|||SKHY|||SK Hynix Orders $7 Billion of ASML Chip Machines for Delivery Into 2028
+2026-12-30T09:32:31+00:00|||PASS|||e9a947b5d03c9ec8f9ca177371cc70a8|||SKHY|||SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear
+2026-12-30T09:32:38+00:00|||PASS|||0032137b57fbcb00b84cb1eda1f424aa|||ASML|||SK Hynix Orders $7 Billion of ASML Chip Machines for Delivery Into 2028
+2026-12-30T09:32:39+00:00|||PASS|||97bce20411f25c6ee60d33d8cb4ce7f6|||ASML|||SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear
+2026-12-30T09:34:11+00:00|||PASS|||11cca5f6d735b608670b56f52a8ada51|||SPCX|||ARK’s Brett Winton Calls Tesla’s FSD 15 ‘Alien Technology,’ Predicts Merger Talks With SpaceX to Resume W
