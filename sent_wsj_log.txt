@@ -1875,9 +1875,6 @@
 2026-12-23T20:45:45+00:00|||PASS|||20f5e26d29313e4a727344672c0b9f39|||1-2||||||Bodyguard Sues American Express CEO, Claims He Made Racist Remarks|||
 2026-12-23T20:45:45+00:00|||SENT|||a05b73af9bac0bbb8d8840f264c58d1a|||4|||SPCX|||SpaceX Acknowledges Throttling Ukraine Drone Forces|||SpaceX 承認限制烏克蘭無人機部隊的網路服務
 2026-12-23T21:45:42+00:00|||PASS|||265b3f946cd396f90a3818060a5656be|||1-2||||||Chip Stocks Swing On Trump Question|||
-2026-12-23T22:45:34+00:00|||JUNK|||f61639af7b39c8b086d18eded8eeeabb|||||||||Opinion | Taxi, the 9/11 Christmas Puppy|||
-2026-12-23T22:45:34+00:00|||JUNK|||48c8b9ab2ea84b23907715f476a5b518|||||||||Opinion | Our Ignorable AI Mandarins|||
-2026-12-23T22:45:34+00:00|||JUNK|||de4d058a47b72f6c89f6002f66610e29|||||||||Opinion | Have Yourself an Irrational Little Christmas|||
 2026-12-23T22:45:34+00:00|||SENT|||cf5fb0ba817df93675292d6340b64d30|||5||||||U.S. Extends Trade Truce With China to July|||美國將對中貿易休戰延長至 7 月
 2026-12-23T23:29:57+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
 2026-12-23T23:29:57+00:00|||JUNK|||51d9f79fdd2a48751823a913bad82316|||||||||Opinion | Tariffs Aim at Canada, Hit an American Small Business|||
@@ -2357,3 +2354,12 @@
 2026-12-30T21:45:33+00:00|||JUNK|||8a2a303eb502e2164b581bcf595eccc1|||||||||Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East|||
 2026-12-30T21:45:33+00:00|||JUNK|||f64e1c9920cd79ca4355fe32c3b0ef0a|||||||||U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade|||
 2026-12-30T21:45:33+00:00|||JUNK|||a37a5b88f8b2a30af50b1dd6f1499149|||||||||U.S. Natural Gas Futures Slip Ahead of Storage Data|||
+2026-12-30T22:45:34+00:00|||JUNK|||a047d2e2f2f4cb9dc9dfc2259a3e90b3|||||||||Treasury Yields Lower After Fed Minutes|||
+2026-12-30T22:45:34+00:00|||JUNK|||613f90b6f626bc57ce12c8bd007d55c2|||||||||Opinion | The Clint Eastwood Airport|||
+2026-12-30T22:45:34+00:00|||JUNK|||6db1610ce856c4c1f244b22ea67adc96|||||||||Opinion | My 2026 Calls: Right and Wrong|||
+2026-12-30T22:45:34+00:00|||JUNK|||55818fe2f321b1ffc796ba396c5e58f4|||||||||Opinion | What Do We Do When Cuba Is Free?|||
+2026-12-30T22:45:34+00:00|||JUNK|||135d45e4cd83762cf66748e200130913|||||||||Opinion | Delaware May Give Companies Another Reason to Flee|||
+2026-12-30T22:45:34+00:00|||JUNK|||f560aaff0a73b3b1b776d3eea8807c32|||||||||Opinion | How to Deflate New York Building Costs|||
+2026-12-30T22:45:34+00:00|||JUNK|||bc46fcc637100d6318de41acbaf934bb|||||||||Opinion | 2026 Was Better Than It Sounded|||
+2026-12-30T22:45:34+00:00|||JUNK|||628ad16a9febb19f145f227fe735110a|||||||||Opinion | The End of the Bangladesh Miracle|||
+2026-12-30T22:45:34+00:00|||PASS|||b0194c715d4ce3305a8b9d5e1a62e486|||1-2||||||WSJ Dollar Index Rises 0.08% to 100.87|||
