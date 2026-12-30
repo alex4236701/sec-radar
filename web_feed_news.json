@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-31T03:33:51+08:00",
+ "updated_at": "2026-12-31T05:31:01+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-49ae479c57ee04b9",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2026-12-31 02:52",
+   "ts": "2026-12-31T05:31:00+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Meta 的 Muse AI Agent 因存取 Signal 訊息面臨訴訟",
+   "title_en": "Meta’s Muse AI Agent Faces Lawsuit Over Signal Message Access",
+   "summary": "• **【核心要點】**：Meta 旗下的 Muse AI Agent 因存取 Signal 訊息的問題被告上法院，標題未交代原告身分和具體指控內容。\n• **【財務影響】**：標題未提及求償金額或條款；這起訴訟涉及 AI 產品的訊息存取，可能帶來隱私方面的法律風險，影響程度要看後續。",
+   "source_name": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVHRLZGdaTC1XYkFRYUozNTBBTnM4VThfQ0JRdm9jb29SX3Q3ZTdhUlloelUxdmI0Mi1DdWdqR29DcWJQTzBKZGFDaTRTeHF5NFE0Y05sM1NuRThfNllYX2FzNVJQdkNCN2FlZ09NT1BlR1FPSzFZM255Vm1rTlpHWjFfNjg?oc=5"
+  },
   {
    "id": "news-4d96243eaa51e46b",
    "kind": "news",
