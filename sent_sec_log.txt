@@ -1533,3 +1533,4 @@
 0001104659-26-141493|||2026-12-30|||SENT|||UAMY|||利多｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/101538/000110465926141493/tm2632927d1_8k.htm
 0001104659-26-141492|||2026-12-30|||SENT|||NRG|||利多｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_8k.htm
 0001959173-26-009018|||2026-12-30|||DIGEST|||SNOW|||144 Form 144 內部人預告賣股：Raghunathan Vivek（高階主管），4,700 股（佔總股數 0.001%），約 $1.49M|||https://www.sec.gov/Archives/edgar/data/1640147/000195917326009018/xsl144X01/primary_doc.xml
+0001972481-26-000332|||2026-12-30|||DIGEST|||NET|||144 Form 144 內部人預告賣股：Ledbetter Carl（董事），30,000 股（佔總股數 0.008%），約 $12.23M，依 02/25/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1477333/000197248126000332/xsl144X01/primary_doc.xml
