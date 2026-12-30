@@ -459,7 +459,7 @@ WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一
 6. category 只能是：總經、政策、地緣政治、產業、公司、併購、市場。
 
 【輸出格式】
-{"items": [{"id": 編號, "src": "照抄該則英文標題的前 6 個字", "score": 分數, "dup": false, "category": "產業", "direction": "利空",
+{"items": [{"id": 編號, "src": "照抄該則英文標題開頭 6 個英文單字", "score": 分數, "dup": false, "category": "產業", "direction": "利空",
             "zh": "中文標題", "why": "為什麼重要", "impact": "受影響產業或代號", "tickers": ["NVDA"]}]}
 src 用來核對編號，一定要和 id 是同一則。沒有 3 分以上的標題時輸出 {"items": []}"""
 
@@ -611,7 +611,7 @@ def match_source(src, idx, batch):
     """
     norm = lambda t: " ".join(re.findall(r"[a-z0-9]+", re.sub(r"^exclusive\s*\|\s*", "", (t or "").lower())))
     key = norm(clean_title(str(src or "").lstrip("★ ")))
-    if not key:
+    if not key or "exclusive".startswith(key):          # 只抄到「Exclusive」這個開頭，等於沒附標題
         return idx if 1 <= idx <= len(batch) else 0     # AI 沒附標題時照舊相信編號
     if 1 <= idx <= len(batch) and norm(batch[idx - 1]["title"]).startswith(key):
         return idx
@@ -630,7 +630,8 @@ def ai_judge(batch, recent_pushed):
     """整批送 AI。回傳 {id: 結果}；AI 失敗回傳 None（這批不寫紀錄，下一輪重試）"""
     lines = []
     for i, it in enumerate(batch, start=1):
-        line = f"{i}. {'★ ' if it.get('holding') else ''}{it['title']}"
+        # 「Exclusive |」不加分，也會讓 AI 抄標題時只抄到這個字，送出前拿掉
+        line = f"{i}. {'★ ' if it.get('holding') else ''}{re.sub(r'^Exclusive *[|] *', '', it['title'], flags=re.I)}"
         if it["summary"]:
             line += f"\n   摘要：{it['summary'][:200]}"
         lines.append(line)
