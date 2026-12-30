@@ -1039,3 +1039,8 @@
 2026-12-30T16:33:08+00:00|||PASS|||2c635c871293adbf10b6200337c54920|||ZETA|||Why Zeta Global’s $400 Million Buyback May Not Be Enough to Sustain Its Rally
 2026-12-30T16:34:01+00:00|||PASS|||448fa73d99bc3b0a3bb60703fa6fec98|||BE|||Bloom Energy’s $4.6 Billion Revenue Target Could Change Its Stock Outlook
 2026-12-30T16:35:01+00:00|||PASS|||bd6c7635256c54defd69b12586ae4de5|||WMT|||Walmart Recalls: Return These 7 Products ASAP
+2026-12-30T17:13:30+00:00|||PASS|||a00709dcb19bdf00c2fdfdf229888a00|||GOOGL|||Watch Cybersecurity Stocks Lift Tech After Google Gemini Hack
+2026-12-30T17:13:56+00:00|||PASS|||d637723f6eaed21a2a6143529594fb07|||SKHY|||SK hynix Will Pour $10 Billion into U.S. AI. These Heavy Investments Will Protect Market Share for SKHY Stock.
+2026-12-30T17:14:15+00:00|||PASS|||962528aff79b5736b54b215fd70fa3ee|||MKSI|||Fund Adds to MKS (MKSI) on Sector Pullback Following Strong Earnings Beat and Guidance Raise
+2026-12-30T17:14:51+00:00|||PASS|||8636a60035b574312b4508eaaa129144|||CRWV|||CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch
+2026-12-30T17:17:23+00:00|||PASS|||0df67a0448f13f883dbe69dc2c6608b3|||BRK.B|||46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026
