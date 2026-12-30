@@ -1872,8 +1872,6 @@
 2026-12-23T19:45:47+00:00|||PASS|||3881a04049752f3b3f8182b72e06d8ba|||3||||||Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say|||會議紀要：加拿大央行官員本月選擇升息而非按兵不動
 2026-12-23T19:45:47+00:00|||PASS|||c45acfa8b600a4c603dd3db060350847|||1-2||||||Arnault Family Proposes Tender Offer for Outstanding Christian Dior Shares|||
 2026-12-23T19:45:47+00:00|||DUP|||b4b0c5c35e0be4776a53f8d2da7680fd|||4||||||Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question|||美股主要指數走高；川普使晶片出口管制法案前景生變
-2026-12-23T20:45:45+00:00|||JUNK|||32dd9d95b94661873039e5ad3a6035a8|||||||||U.S. Natural Gas Futures Settle Lower|||
-2026-12-23T20:45:45+00:00|||JUNK|||ec72a798418506df4d5f0f9ef8769f1b|||||||||Oil Futures Retreat on Trump Comments, U.S. Stock Build|||
 2026-12-23T20:45:45+00:00|||PASS|||20f5e26d29313e4a727344672c0b9f39|||1-2||||||Bodyguard Sues American Express CEO, Claims He Made Racist Remarks|||
 2026-12-23T20:45:45+00:00|||SENT|||a05b73af9bac0bbb8d8840f264c58d1a|||4|||SPCX|||SpaceX Acknowledges Throttling Ukraine Drone Forces|||SpaceX 承認限制烏克蘭無人機部隊的網路服務
 2026-12-23T21:45:42+00:00|||JUNK|||957db611111e8b58c6069c988754dff1|||||||||Opinion | Africa's Mistakes Hold Lessons for Americans|||
@@ -2355,3 +2353,5 @@
 2026-12-30T19:45:38+00:00|||DUP|||8e2d9c921ead725b301897dda9a9e775|||4||||||Fed Officials Worried This Month That Inflation Progress Has Stalled|||聯準會官員本月憂心通膨降溫進展停滯
 2026-12-30T19:45:38+00:00|||PASS|||da5d15f8af864bbf4fe17594ec544a2a|||1-2||||||How Big Is Texas' Data-Center Plan? We'll Show You|||
 2026-12-30T19:45:38+00:00|||SENT|||a9a4b0b4d880157df8678ac3d968a290|||4||||||The Fed wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, the minutes say|||聯準會會議紀要：官員緊盯頑固通膨，決心進一步升息以控制物價
+2026-12-30T20:45:31+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
+2026-12-30T20:45:31+00:00|||JUNK|||a8308c46888108e9be3b09047b160cd2|||||||||Gold Futures Settle Lower as Dollar Gains|||
