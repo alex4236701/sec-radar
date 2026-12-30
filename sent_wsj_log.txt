@@ -1,4 +1,3 @@
-2026-12-23T07:45:34+00:00|||PASS|||c92adff5b3dfd8f6c149b3e746dc3363|||1-2||||||Bank of Thailand Keeps Policy Rate Unchanged|||
 2026-12-23T08:45:35+00:00|||JUNK|||fea0cfc58c7ada2f9d611ad434c906ae|||||||||Markets & Finance|||
 2026-12-23T08:45:35+00:00|||JUNK|||faf49957cc4bd72f4d718799e40f0e6a|||||||||Dollar Rises Ahead of Key PCE Inflation Data|||
 2026-12-23T08:45:35+00:00|||JUNK|||4d62cbcb38b253edb21d803dcd69b67f|||||||||European Stock Indexes Open Higher as Banks Rally|||
@@ -495,3 +494,6 @@
 2026-12-30T03:45:35+00:00|||PASS|||6a683ef3b656b2a68907a426c8e772d3|||1-2||||||The Military Empire Behind Cuba's Economy Is Unraveling Under U.S. Pressure|||
 2026-12-30T04:45:35+00:00|||PASS|||a1754c16090fdae26f8abdcea72dd0ca|||1-2||||||Oil Markets Shift Focus to Supply Disruptions|||
 2026-12-30T05:45:34+00:00|||SENT|||7b03403b1302d3c0e2545f272e2147a5|||4||||||China Unveils Fresh Subsidies for Electric Vehicle Buyers|||中國推出明年電動車購車新補貼，提振放緩的需求
+2026-12-30T07:45:49+00:00|||PASS|||c73e94fe766981221e89ab96d9e09f72|||3|||AMZN|||Amazon Picks Startup Zipline for Drone Delivery|||亞馬遜選定新創公司 Zipline 負責無人機配送
+2026-12-30T07:45:49+00:00|||PASS|||330348fcdcab54a92ab3f58c80b5ba11|||1-2||||||Nikkei Rises 0.5%, Led by Tech Stocks|||
+2026-12-30T07:45:49+00:00|||PASS|||814673e82f2d8d5c7c4f082313d160a4|||1-2||||||South Korea's Kospi Ends Year Lower but Posts 23% in Annual Gain|||
