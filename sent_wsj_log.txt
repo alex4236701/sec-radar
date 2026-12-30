@@ -1,14 +1,3 @@
-2026-12-23T10:45:33+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
-2026-12-23T10:45:33+00:00|||JUNK|||6add3f875d7a355fa1d8576924ea8dac|||||||||Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Fate of Chip Bill|||
-2026-12-23T10:45:33+00:00|||JUNK|||06839a4854f617da136ee783c16a8d46|||||||||Dollar's Scope to Rise Further Could Prove Limited|||
-2026-12-23T10:45:33+00:00|||PASS|||db51b703e64a7256dc99981cba62cf1b|||1-2||||||House Democrats Target Trump Allies, Including Susie Wiles's Daughters|||
-2026-12-23T10:45:33+00:00|||PASS|||70ff1bf0195f354e19559921be0b5aa2|||1-2||||||Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes|||
-2026-12-23T10:45:33+00:00|||PASS|||fcdd02e649b951e9a3398bad744789a6|||1-2||||||Europe's Booze Makers Can Keep the Good Times Going|||
-2026-12-23T10:45:33+00:00|||PASS|||a42c206efe0b3d37e6227a77ed18ec53|||3||||||European Defense Stocks Regain Momentum as Russia Threats Escalate|||俄羅斯威脅升高，歐洲國防股重拾動能
-2026-12-23T10:45:33+00:00|||PASS|||1bfd299f49cc9fac6b27c49904872329|||1-2||||||Expanding Medicare to everyone wouldn't solve the underlying factors that drive American healthcare costs so high, writes @greg.ip|||
-2026-12-23T10:45:33+00:00|||PASS|||e55fd253197c895f438e590809822caa|||1-2||||||Dad Drives a Porsche. So Does His 4-Year-Old.|||
-2026-12-23T10:45:33+00:00|||PASS|||e48ed190e240172287755f5d1ad5ebb5|||1-2||||||The Uncomfortable Economic Truth Behind Medicare-for-All|||
-2026-12-23T10:45:33+00:00|||SENT|||0b6753c4b9ad8d7225e75ce3b30245b2|||4||||||Bristol Myers/J&J Blood Thinner Fails in Late-Stage Stroke Study|||必治妥施貴寶與嬌生的抗凝血藥在中風後期試驗失敗
 2026-12-23T10:53:57+00:00|||PASS|||4cff98279fcb869da428f3fb9c731211|||1-2||||||U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment|||
 2026-12-23T11:45:37+00:00|||JUNK|||9f7c47222771f79a00879d7ad11c4722|||||||||Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Chip Bill|||
 2026-12-23T11:45:37+00:00|||PASS|||77a6f5ff607c396b4c0716456c33a65e|||1-2||||||A Fire Brought GoFundMe's CEO Closer to His Customers|||
@@ -497,3 +486,8 @@
 2026-12-30T09:45:34+00:00|||PASS|||635f94a9578fc4eab35b6adc627d264a|||1-2||||||New Bank Lending to Eurozone Businesses Jumped in November|||
 2026-12-30T09:45:34+00:00|||DUP|||cc2d5e6cb2bd1151a65e06ac634c4142|||4|||ASML,SKHY|||SK Hynix to Buy About $7 Billion of Equipment From ASML|||SK 海力士將向 ASML 採購約 70 億美元設備
 2026-12-30T09:45:34+00:00|||PASS|||4aec809db936b68201630d49d3575119|||3||||||U.S. Dollar Strengthens to Nearly 22-Month High|||地緣不確定性推升避險需求，美元升至近 22 個月高點
+2026-12-30T10:45:32+00:00|||JUNK|||0cc52270c0a7205bf82295d94ce7d593|||||||||Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes|||
+2026-12-30T10:45:32+00:00|||PASS|||80aa36e0d68a43bf172cd7560ae604f4|||1-2||||||How Bitcoin Lost Its Mojo|||
+2026-12-30T10:45:32+00:00|||PASS|||b4314942d5312a1ab4a887f3a3d0c26f|||1-2||||||America's Car Dealers Have Finally Run Into a Negotiator They Can't Wear Down|||
+2026-12-30T10:45:32+00:00|||PASS|||df4452dc4ccfacd0cabf138989ad7cfa|||1-2||||||Is Gentle Parenting on Its Way Out? WSJ Readers Respond|||
+2026-12-30T10:45:32+00:00|||PASS|||2b2adb1871d8a2a4b33b5993a6333bed|||1-2||||||Essay | Is Gentle Parenting on Its Way Out? WSJ Readers Respond|||
