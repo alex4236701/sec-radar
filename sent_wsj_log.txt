@@ -1,9 +1,3 @@
-2026-12-23T01:45:32+00:00|||JUNK|||22107469ebf028c28667d7e951f6029e|||||||||Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027|||
-2026-12-23T01:45:32+00:00|||PASS|||1f6d623e7a54a9b28ae5e196e3dc1384|||1-2||||||Traveling Within the U. S.? Your Baby May Need an Early Measles Shot|||
-2026-12-23T01:45:32+00:00|||PASS|||db584ca5124a2fcf31c4233878a76398|||3||||||BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims|||BP 靠戰事推升的獲利，出資了結深水地平線漏油案剩餘賠償
-2026-12-23T01:45:32+00:00|||PASS|||ce1281f90a984c73a55dc3908541f74f|||1-2|||GOOGL|||They Ordered Google's Pricey Smartphones. They Got Empty Packages Instead.|||
-2026-12-23T01:45:32+00:00|||PASS|||7e83be006245fbabf6c9724b892c56a2|||1-2||||||Stock Volatility Forces a Rethink on Retirement Portfolios|||
-2026-12-23T01:45:32+00:00|||SENT|||c3349f599bc5cb7d9b4031ad3f731ebf|||4|||NVDA|||The Accidental Detective Who Discovered Banned Nvidia Chips Inside China|||意外的偵探：他如何發現遭禁的輝達晶片流入中國
 2026-12-23T02:45:44+00:00|||JUNK|||f8df76edf087169e2ec66752d6af88dd|||||||||Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions|||
 2026-12-23T02:45:44+00:00|||PASS|||11986cf2dcf6cad95672ce4ace4de366|||1-2||||||They're Inexperienced and Overwhelmed—and Administering Therapy to Autistic Kids|||
 2026-12-23T02:45:44+00:00|||PASS|||92f4d41ed4e1be0df9355ceacd6ea610|||1-2||||||Klaus Schwab Left a Year Ago, but Is Still Trying to Steer the World Economic Forum|||
@@ -496,3 +490,8 @@
 2026-12-29T23:45:46+00:00|||PASS|||46650df51196fa5a1f78147ccac3b1e2|||1-2||||||WSJ Dollar Index Rises 0.19% to 100.78|||
 2026-12-30T00:45:32+00:00|||PASS|||4af6a027f2bab65370dfffcbe760fa95|||3||||||U.S. 7-Year Treasury Auction Draws Weaker-Than-Expected Demand|||美國 7 年期公債標售需求弱於預期
 2026-12-30T00:45:32+00:00|||SENT|||b92f457b191768f25a2017cfbba4ff16|||3|||GOOGL|||Democrats Rework Their Congressional Agenda After Attack on Cuba|||Google稱Gemini AI模型上週遭駭；民主黨在古巴遇襲後調整國會議程
+2026-12-30T01:45:30+00:00|||PASS|||24f9a283c4577a6af9a20f93a87f928d|||3|||META|||Inside Meta's Billion-Dollar Push to Gobble Up the World's Books|||揭密：Meta砸十億美元級資金搜羅全球書籍訓練AI
+2026-12-30T01:45:30+00:00|||PASS|||cf5f4cf7aa0a909a901dc1842f8078fb|||1-2||||||Nikkei Falls 0.2%, Dragged by Chip Stocks|||
+2026-12-30T01:45:30+00:00|||PASS|||ad5d666a1a308ee2681ceeba87ce1a18|||1-2||||||Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba|||
+2026-12-30T01:45:30+00:00|||PASS|||9fd93d12bea4d9754be547f72c6e93bf|||1-2||||||Bearish Bets Add to Pressure on Euro|||
+2026-12-30T01:45:30+00:00|||PASS|||b3050efa895ba3db6efe6da5d5b078dd|||1-2||||||JGB Yields Fall as Chip Stocks Drop|||
