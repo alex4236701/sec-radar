@@ -1,12 +1,4 @@
 @@HEARTBEAT|||2026-12-31|||2026-10-21T13:41:10+00:00
-2026-12-16T23:30:56+00:00|||PASS|||8d9ecaf90f48e440572225c03e15570d|||OUST|||Ex-Proskauer Partner Sues Firm to Avoid Arbitration Over Ouster
-2026-12-16T23:31:36+00:00|||PASS|||91e67945a57b7f7924371254c573f6f9|||AAPL|||This might be your last chance to buy a Vision Pro — one of Apple's biggest flops
-2026-12-16T23:31:43+00:00|||SENT|||ebf702db24057cfb7d982c64ba0ce3bc|||TSLA|||Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service|||Tesla 在德州 Round Rock 的 Robotaxi 上線僅 2 週，發生車禍後暫停服務
-2026-12-16T23:31:53+00:00|||SENT|||786c21e2524c744f018264ced469d1a8|||NVDA|||Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work|||Apollo、Goldman 設計新穎結構，讓 $500 Billion 的 Nvidia 晶片計畫得以運作
-2026-12-16T23:32:01+00:00|||PASS|||cf0062f404f589ce5f5ee69b4a96b16e|||INTC|||Intel Nova Lake Die Shot Reveals Next-Gen 28-Core Chip With BFC Cache, Mixing Up Intel & TSMC Nodes For Peak Desktop Performance
-2026-12-16T23:32:02+00:00|||PASS|||114d7f35461b9be66e41a39bc7f86389|||TSM|||Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand”
-2026-12-16T23:33:00+00:00|||PASS|||85f7904743c523934ca887fabfa16e5f|||PLTR|||Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere
-2026-12-16T23:34:17+00:00|||SENT|||57aca70720e56d6f78e189ad10479983|||IONQ|||Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”|||Trump 計劃對量子技術實施出口管制，IonQ 執行長已稱其研發為「國家資產」
 2026-12-17T00:30:49+00:00|||PASS|||ed9049623bb90dcb1c3f4b68b443ed1f|||MU|||Apple commits US$8.5 billion to Micron's Virginia fab for first US-made LPDDR5X
 2026-12-17T00:30:50+00:00|||PASS|||fef81f1a5cb4e7def53ab5deea3db16e|||MU|||Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?
 2026-12-17T00:30:59+00:00|||PASS|||179695fcfa3e1bc650e94e8511bc564d|||OUST|||Ex-Proskauer Partner Sues to Avoid Arbitration Over Ouster (1)
@@ -1042,3 +1034,4 @@
 2026-12-30T22:32:47+00:00|||PASS|||233de2b0a0748bf1eb3333e325ddb924|||PLTR|||Learn Why The Bull Case For Palantir Stock Could Change Following Guidance Raise
 2026-12-30T22:34:17+00:00|||PASS|||59f4e24f4aced373ddce812e3312dcba|||COIN|||Coinbase stock perpetuals CFTC approval halted
 2026-12-30T22:34:45+00:00|||PASS|||644635653206df2a211926f23e6c5e5e|||COST|||Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts
+2026-12-30T23:30:59+00:00|||PASS|||eef19ae70a4b05600c6be0709a8f0e79|||META|||Ex-Meta Workers Fail to Win Jobs Back in AI Layoff Bias Case
