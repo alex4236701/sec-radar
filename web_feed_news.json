@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-30T09:24:54+08:00",
+ "updated_at": "2026-12-30T11:33:11+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-dd1bd28a668730d7",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ORCL",
+   "time": "2026-12-30 11:14",
+   "ts": "2026-12-30T11:33:11+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "The Information：Oracle 尋求借款最高 $16 bln 以購買 OpenAI 的晶片",
+   "title_en": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
+   "summary": "• **【核心要點】**：The Information 報導，Oracle 打算借款最高 $16 bln，用來購買 OpenAI 的晶片，目前仍屬尋求階段。\n• **【財務影響】**：Oracle 是付錢方，若借款成行，可能增加負債、利息與資本支出；標題未提及借款條款及可帶來的營收。",
+   "source_name": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdzd6VDN0YVFHRlc4M2tYdzBHNXBPd09aVEdpTW0xTmZ0eW5rREFpSVlKQi1WQklIQlRnTEdDUElJcXRnMzFmZDRrYzJBdktaZ3k1dzhKYUZLNmFzUFFWOEJkcjJVMmFtRTlZdE5LOFVUc1c3bVBtQkJZaE0yTUI3ZkdhbU5IVTZKOXI1OERFZmtzeFBpempPWEtuR00wN0dFLTI4UzhidlkyeEZKcnBMNE9UOVo2bzhfQWV5SkdmcVZtOGp6N1ZGRlh3?oc=5"
+  },
+  {
+   "id": "news-9decab3341173286",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "IFNNY",
+   "time": "2026-12-30 08:59",
+   "ts": "2026-12-30T11:32:56+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Infineon 與 Resonac 簽署 200mm SiC 磊晶材料多年期供應協議",
+   "title_en": "[News] Infineon Signs Multi-Year Supply Agreement with Resonac for 200mm SiC Epitaxial Materials",
+   "summary": "• **【核心要點】**：Infineon 和 Resonac 簽了一份多年期供應協議，內容是 200mm SiC 磊晶材料的供貨。\n• **【財務影響】**：Infineon 在這裡是採購方，屬付錢的一方；可能有助穩定 SiC 材料供應，但標題未提及金額或條款。",
+   "source_name": "TrendForce",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUpRc3Jrb3k5VGNWcnM0YmlJMVctT1dhVkFWYndQWmRpTFRYNURhVWstY3pxVUtiUmV2akJQUFFobWVhNDN5ZUx6UDk1ZFp3c0lUZi1LYkZWdnVxYW5zbW1KblhOaFhmMlZ6dTM3ODZyMEtwVlJwZjlhWWxiNUlYNVpwYm5nRjN2MzRtRHFLX2NyRzFqNlBkOWxfendvMHlKY0dwV2xGNE16WjljeUFTcW8yTnc1N3I4d0dna19HVEtwWF8tYS00Mm9qUV85dXAtU3hUeQ?oc=5"
+  },
   {
    "id": "news-905311fabab1e5ac",
    "kind": "news",
