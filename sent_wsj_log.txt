@@ -1869,7 +1869,6 @@
 2026-12-23T18:12:15+00:00|||SENT|||bad09f659f768e75d74af7000ff4c009|||4||||||Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion|||三星將美國半導體投資計畫提高至1,330億美元
 2026-12-23T18:45:36+00:00|||PASS|||97c86c44a6339dc41d51beb013d5508a|||1-2||||||U.S. Natural Gas Inventories Post 101 Bcf Weekly Draw|||
 2026-12-23T18:45:36+00:00|||PASS|||8ec3c7b6b18ae5c8c357754b3f52dedb|||1-2||||||Comex Gold Settles 0.38% Higher at $3602.60|||
-2026-12-23T19:45:47+00:00|||JUNK|||a667ab5e85cc90c4d4a80c9476baff82|||||||||Gold Futures Edge Up After PCE-Induced Dip|||
 2026-12-23T19:45:47+00:00|||PASS|||3881a04049752f3b3f8182b72e06d8ba|||3||||||Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say|||會議紀要：加拿大央行官員本月選擇升息而非按兵不動
 2026-12-23T19:45:47+00:00|||PASS|||c45acfa8b600a4c603dd3db060350847|||1-2||||||Arnault Family Proposes Tender Offer for Outstanding Christian Dior Shares|||
 2026-12-23T19:45:47+00:00|||DUP|||b4b0c5c35e0be4776a53f8d2da7680fd|||4||||||Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question|||美股主要指數走高；川普使晶片出口管制法案前景生變
@@ -2351,3 +2350,8 @@
 2026-12-30T18:45:36+00:00|||PASS|||886d1ea018e7a6bba11494a8633dee68|||1-2||||||10-Year Treasury Yield Rises to 5.031% This Week|||
 2026-12-30T18:45:36+00:00|||PASS|||754f3b939abaf01046f3d7e7434eb1a9|||3||||||Oura Removes Pricing, Size from IPO Filing|||智慧戒指商 Oura 自 IPO 申請文件中移除定價與募股規模
 2026-12-30T18:45:36+00:00|||DUP|||25b5957b7101525ce8c687b110a24f12|||3||||||Oura Removes IPO Size and Price Range From Filing|||Oura 自申請文件中移除 IPO 規模與價格區間
+2026-12-30T19:45:38+00:00|||JUNK|||332b00f2c53467c61fa4157026317d5b|||||||||Opinion | Why We Need to Crack Cryptography|||
+2026-12-30T19:45:38+00:00|||PASS|||aea16749335888eb01e2c8ce0fd9428a|||1-2||||||High in the Himalayas, Engineers Tackle a Plumbing Puzzle to Avert Deadly Floods|||
+2026-12-30T19:45:38+00:00|||DUP|||8e2d9c921ead725b301897dda9a9e775|||4||||||Fed Officials Worried This Month That Inflation Progress Has Stalled|||聯準會官員本月憂心通膨降溫進展停滯
+2026-12-30T19:45:38+00:00|||PASS|||da5d15f8af864bbf4fe17594ec544a2a|||1-2||||||How Big Is Texas' Data-Center Plan? We'll Show You|||
+2026-12-30T19:45:38+00:00|||SENT|||a9a4b0b4d880157df8678ac3d968a290|||4||||||The Fed wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, the minutes say|||聯準會會議紀要：官員緊盯頑固通膨，決心進一步升息以控制物價
