@@ -1,8 +1,3 @@
-2026-12-23T09:45:38+00:00|||JUNK|||508dc8b3fecb08421dd7b0f37be206ed|||||||||Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran|||
-2026-12-23T09:45:38+00:00|||JUNK|||2324250d5d1b74bded5c6ee769b59c23|||||||||Stock Futures Largely Steady Ahead of U.S. Inflation Data|||
-2026-12-23T09:45:38+00:00|||DUP|||4eb6d018cf648d647ca3799e4503918a|||4||||||Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War|||獨家：川普稱限制晶片輸中法案恐引發貿易戰
-2026-12-23T09:45:38+00:00|||PASS|||5934b247091c66363b73a6348c77a276|||1-2||||||Euro Faces Challenging Outlook Amid Strong Dollar, Fed Rate Expectations|||
-2026-12-23T09:45:38+00:00|||PASS|||864119837b42666195d30000af7de985|||1-2||||||Dollar Could Move on Any Surprises in U.S. PCE Data|||
 2026-12-23T10:45:33+00:00|||JUNK|||8159968231aeb22bc3db8789c3b01a0a|||||||||- WSJ|||
 2026-12-23T10:45:33+00:00|||JUNK|||6add3f875d7a355fa1d8576924ea8dac|||||||||Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Fate of Chip Bill|||
 2026-12-23T10:45:33+00:00|||JUNK|||06839a4854f617da136ee783c16a8d46|||||||||Dollar's Scope to Rise Further Could Prove Limited|||
@@ -495,3 +490,10 @@
 2026-12-30T08:45:32+00:00|||PASS|||3a13aaddb3bc9778aa9daf7f36b34671|||3||||||Reckitt Benckiser to Pay Up to $425 Million to Settle Baby-Formula Lawsuits|||利潔時同意支付最高 4.25 億美元，和解嬰兒配方奶訴訟
 2026-12-30T08:45:32+00:00|||PASS|||0cf81429fab8c02d1147fb46a7cffe0d|||1-2||||||Oil Prices Fall Despite Fresh Houthi Strikes|||
 2026-12-30T08:45:32+00:00|||PASS|||27f26a1fb34ac559bc898dcb1da299dd|||1-2||||||Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices|||
+2026-12-30T09:45:34+00:00|||JUNK|||65146a780bf890c5dbcaaf5f35c6098b|||||||||U.S. Treasury Yields Edge Higher Due to Geopolitical Uncertainty|||
+2026-12-30T09:45:34+00:00|||JUNK|||347beb48cd086a21c1ab48ea10365b2c|||||||||Stock Futures Steady as Investors Look to Fed Minutes|||
+2026-12-30T09:45:34+00:00|||PASS|||7a4cac112e7aee3fea194bf71ab78abb|||1-2||||||Kim Rebukes U.S. for Strike on Cuba but Praises Trump|||
+2026-12-30T09:45:34+00:00|||PASS|||7eecb7e06a9be273f3936ca505c5aa36|||1-2||||||Bitcoin, Gold Face Liquidity Pinch After Strikes on Cuba|||
+2026-12-30T09:45:34+00:00|||PASS|||635f94a9578fc4eab35b6adc627d264a|||1-2||||||New Bank Lending to Eurozone Businesses Jumped in November|||
+2026-12-30T09:45:34+00:00|||DUP|||cc2d5e6cb2bd1151a65e06ac634c4142|||4|||ASML,SKHY|||SK Hynix to Buy About $7 Billion of Equipment From ASML|||SK 海力士將向 ASML 採購約 70 億美元設備
+2026-12-30T09:45:34+00:00|||PASS|||4aec809db936b68201630d49d3575119|||3||||||U.S. Dollar Strengthens to Nearly 22-Month High|||地緣不確定性推升避險需求，美元升至近 22 個月高點
