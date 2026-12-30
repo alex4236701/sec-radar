@@ -1,16 +1,3 @@
-2026-12-23T14:45:37+00:00|||JUNK|||b0be020761ffff4290ac2966894bbeab|||||||||Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill|||
-2026-12-23T14:45:37+00:00|||JUNK|||d80bd55535f938916ff3959820b29a36|||||||||U.S. Natural Gas Futures Lower Ahead of Storage Data|||
-2026-12-23T14:45:37+00:00|||JUNK|||a6e7beb1e9b79a953b65a1ae31c85746|||||||||Gold Slips as PCE Inflation Lands Above Expectations|||
-2026-12-23T14:45:37+00:00|||JUNK|||01361935e887f5f23983ccfd25f40eae|||||||||Dollar Rises After U.S. Inflation Data|||
-2026-12-23T14:45:37+00:00|||PASS|||a4cb66c3d98d19ff0627d2174d7dd502|||1-2||||||Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets|||
-2026-12-23T14:45:37+00:00|||PASS|||a1002bb6d7b518751817fc5756d7d611|||1-2||||||Canada GDP Tracking Weaker After Return to Growth in October|||
-2026-12-23T14:45:37+00:00|||PASS|||e5f15f0a1655457dc2a0641f9addf8fb|||1-2||||||Five Trends That Will Change Enterprise Tech in 2027|||
-2026-12-23T14:45:37+00:00|||PASS|||b9dfa26e55bb4b1841712cb6b216dc63|||3||||||Third-Quarter U.S. GDP Grew at 4.3% in Third Estimate|||美國第三季GDP第三次估值維持年增率4.3%
-2026-12-23T14:45:37+00:00|||PASS|||ae784ce400f58f8c9b4fa4cd5364172e|||3||||||U.S. Durable Goods Orders Fall More Than Expected in November|||美國11月耐久財訂單降幅超出預期
-2026-12-23T14:45:37+00:00|||PASS|||5319117bdd070f94ba57351a222c95eb|||3||||||U.S. Jobless Claims Were Unchanged Last Week|||美國上週初領失業金人數持平於18.1萬人
-2026-12-23T14:45:37+00:00|||PASS|||275d5e3d1845e3ee65cd0d32c7c02eea|||3||||||Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran|||川普稱近期無攻打伊朗計畫，油價回吐漲幅
-2026-12-23T14:45:37+00:00|||SENT|||a8663c71f955ffcf03f04942c8ebc41c|||5||||||Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands|||奧馳亞與日本菸草提出最終方案，擬以385.8億美元收購英國帝國品牌
-2026-12-23T14:45:37+00:00|||SENT|||52d9d62a3b3041397d37bcc5c7798b35|||4||||||Key inflation measure hits 3-year high|||關鍵通膨指標升至三年高點，聯準會料續走升息路線
 2026-12-23T15:45:53+00:00|||JUNK|||f181e3e251847b5398f4e1020756dbce|||||||||Stock Market Today: Stocks Advance After Trump Casts Uncertainty Over Chip Bill|||
 2026-12-23T15:45:53+00:00|||JUNK|||2ea1bae8803e4d342edf6a6e841af9c6|||||||||U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment | The 10-Point for Dec. 23|||
 2026-12-23T15:45:53+00:00|||JUNK|||e44e852ac6c5cb27b45dbad8fa311e29|||||||||Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill|||
@@ -486,3 +473,8 @@
 2026-12-30T12:45:38+00:00|||PASS|||fe5b1c4903caeac32a6e49a64369abef|||1-2||||||U.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda|||
 2026-12-30T13:45:32+00:00|||JUNK|||f484fe00a1f55868b5ca88f50d8d6e57|||||||||Stock Market Today: Nasdaq Futures Rise Ahead of Fed Minutes|||
 2026-12-30T13:45:32+00:00|||PASS|||08bad686dfbb5e397babf576ec274101|||3||||||The Man Trying to Fix Gucci Says Its Biggest Customers Are 'Crazy'|||Gucci 改革者直言最大客群「瘋狂」，開雲股價下跌
+2026-12-30T14:45:35+00:00|||JUNK|||259e6eb4603886538fccf9d5af996388|||||||||Stock Market Today: Nasdaq Flat Ahead of Fed Minutes|||
+2026-12-30T14:45:35+00:00|||JUNK|||9c640375da143f98c92647b4f1dbe00d|||||||||U.S. Natural Gas Futures Steady With February As Front Month|||
+2026-12-30T14:45:35+00:00|||PASS|||fdb79046064fdc881ab2c74d40076756|||1-2||||||Oil Prices Fall as Ample Supply Outweighs Shipping Risks, Houthi Strikes|||
+2026-12-30T14:45:35+00:00|||DUP|||3359cb1784b0f0b9e7bed945c165f611|||4|||NRG|||NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center|||NRG能源斥資32億美元建天然氣電廠，供應大型雲端業者資料中心
+2026-12-30T14:45:35+00:00|||PASS|||99e93f293f2694fc5c49e84146353354|||1-2||||||Energy Prices a Key Driver of 2027 Foreign Exchange Outlook|||
