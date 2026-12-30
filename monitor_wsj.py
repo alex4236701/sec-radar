@@ -67,13 +67,19 @@ def thinking_settings(model):
 # ==================== 可調整參數 ====================
 WINDOW_HOURS = 8                # 只看最近幾小時內發布的標題（每小時跑一次，留緩衝給 GitHub 排程延遲）
 FIRST_RUN_HOURS = 2             # 第一次執行（還沒有紀錄檔）只看最近幾小時，避免一開始洗版
-LOG_KEEP_DAYS = 7               # 紀錄保留天數
+LOG_KEEP_DAYS = 45              # 看過的標題記幾天。2026-12-31 從 7 天改 45 天：WSJ 和 Google 會把一兩週前的舊文章標成「剛發布」，
+                                # 只記 7 天的話，第 8 天就認不出是舊聞、會再推一次（12 月查到 25 張這種卡）
+JUNK_KEEP_DAYS = 7              # 程式直接略過的標題只記 7 天就好（再出現一樣會被略過），避免紀錄檔太大
+SEED_FILE = "wsj_seen_seed.txt" # 2026-12 被舊設定刪掉的舊紀錄，補回來用；45 天後自動失效，檔案可以刪
+SIMILAR_DAYS = 14               # 和最近幾天推過的標題幾乎一樣（只改一兩個字）就不再推
+SIMILAR_RATIO = 0.7             # 「幾乎一樣」的標準：兩個標題的重點字有七成以上相同
+RECENT_PUSHED_HOURS = 72        # 給 AI 對照的已推標題，往回看幾小時（原本 24）
 MIN_SCORE = 4                   # AI 重要性 1 到 5 分，幾分以上才推（一般新聞）
-MIN_SCORE_HOLDING = 3           # 標題提到「持股」時，幾分以上就推
+MIN_SCORE_HOLDING = 3           # 標題「直接寫出持股公司名稱」時，幾分以上就推（只是 AI 聯想到持股不算）
 MAX_CARDS_PER_RUN = 6           # 單輪最多推幾張卡；超過的併成一張「其他重要標題」清單
 STAR_WAIT_MINUTES = 75          # 提到清單公司的新聞，先等新聞雷達跑過一輪，再決定要不要推（避免兩邊重複）
 AI_BATCH_SIZE = 25              # 一次送幾則標題給 AI（整批判讀比一則一則便宜很多）
-RECENT_PUSHED_FOR_AI = 30       # 給 AI 對照的「最近 24 小時已推過」標題數，用來判斷是不是同一件事
+RECENT_PUSHED_FOR_AI = 40       # 給 AI 對照的「最近已推過」標題數，用來判斷是不是同一件事
 HEARTBEAT_HOUR_TW = 6           # 每天台灣時間幾點後的第一次執行，推一則灰色健康回報
 ALERT_GAP_HOURS = 6             # 異常警報最快每幾小時發一次
 SHOW_DIRECTION_DOT = mn.SHOW_DIRECTION_DOT
@@ -111,7 +117,8 @@ JUNK_TITLE_PATTERNS = [
     r"^opinion\s*\|",
     r"\|\s*opinion\b",
     r"\broundup:\s*market talk\b",
-    r"\|\s*(?:markets\s+[ap]\.m\.|the 10-point|what'?s news|tech news briefing|minute briefing|wsj podcasts?)\b",
+    r"\|\s*(?:markets\s+[ap]\.m\.|(?:the 10-point|what'?s news|tech news briefing|minute briefing|wsj podcasts?|careers & leadership)\b)",
+    r"^(?:the morning risk report|daily briefing)\s*:",
     r"\blatest news and analysis\b",
     r"^(?:photos?|video|quiz|crossword|puzzle|podcast)\b",
     r"\b(?:crossword|sudoku|word game)\b",
@@ -144,8 +151,15 @@ JUNK_URL_PARTS = ["/opinion/", "/arts-culture/", "/style/", "/sports/",
                   "/personal-finance/", "/buyside/", "/puzzles/", "/livecoverage/"]
 
 
-def is_junk(title, url):
+def is_newsletter(summary):
+    """電子報：摘要用「Plus, …」開頭，把好幾件不相干的事湊在一起。裡面每件事都另有正式報導，所以整則略過"""
+    return re.match(r"^plus\s*[,:]", (summary or "").strip().lower()) is not None
+
+
+def is_junk(title, url, summary=""):
     t = title.lower()
+    if is_newsletter(summary):
+        return True
     if any(re.search(p, t) for p in JUNK_TITLE_PATTERNS):
         return True
     if any(part in (url or "").lower() for part in JUNK_URL_PARTS):
@@ -170,6 +184,33 @@ def fingerprint(title):
     t = re.sub(r"^exclusive\s*\|\s*", "", title.lower())
     t = re.sub(r"[^\w\s]", "", t)
     return hashlib.md5(" ".join(t.split()).encode("utf-8")).hexdigest()
+
+
+SIMILAR_STOPWORDS = set("a an the and or but of in on at to for from by with as after before over into amid its it is are be was were "
+                        "will has have that this than their his her says say said new more us".split())
+
+
+def key_words(title):
+    """標題的重點字（去掉 the、of、says 這類虛字和複數 s），用來比兩個標題像不像"""
+    t = re.sub(r"^exclusive\s*\|\s*", "", title.lower()).replace("u.s.", "us").replace("'s", "")
+    words = {w[:-1] if len(w) > 4 and w.endswith("s") and not w.endswith("ss") else w
+             for w in re.findall(r"[a-z0-9]+(?:\.[0-9]+)?", t)}
+    return words - SIMILAR_STOPWORDS
+
+
+def similar_pushed(title, log_rows, now):
+    """最近 SIMILAR_DAYS 天推過幾乎一樣的標題就回傳那個標題。數字不同（例如出價提高、漲跌幅不同）視為新進展，不擋"""
+    a = key_words(title)
+    if len(a) < 4:
+        return ""
+    numbers = {w for w in a if w[0].isdigit()}
+    for r in reversed(log_rows):
+        if r["status"] not in ("SENT", "LIST") or now - r["time"] > timedelta(days=SIMILAR_DAYS):
+            continue
+        b = key_words(r["title"])
+        if len(a & b) / len(a | b) >= SIMILAR_RATIO and numbers == {w for w in b if w[0].isdigit()}:
+            return r["title"]
+    return ""
 
 
 def parse_time(raw):
@@ -263,10 +304,19 @@ def collect_items():
 # 一行一筆：時間|||狀態|||指紋|||分數|||代號|||英文標題|||中文標題
 # 狀態：SENT 已推、LIST 併在清單卡推出、PASS 不夠重要、JUNK 程式直接略過、DUP 和已推過的重複、NEWSDUP 新聞雷達已推過
 def load_log():
+    rows = read_log_file(LOG_FILE)
+    if rows:    # 第一次執行（沒有紀錄檔）時不補，維持「只看最近 2 小時」的判斷
+        known = {r["fp"] for r in rows}
+        cutoff = datetime.now(UTC_TZ) - timedelta(days=LOG_KEEP_DAYS)
+        rows = [r for r in read_log_file(SEED_FILE) if r["fp"] not in known and r["time"] >= cutoff] + rows
+    return rows
+
+
+def read_log_file(path):
     rows = []
-    if not os.path.exists(LOG_FILE):
+    if not os.path.exists(path):
         return rows
-    with open(LOG_FILE, "r", encoding="utf-8") as f:
+    with open(path, "r", encoding="utf-8") as f:
         for line in f:
             p = line.rstrip("\n").split("|||")
             if len(p) < 6:
@@ -281,11 +331,11 @@ def load_log():
 
 
 def write_log(rows):
-    cutoff = datetime.now(UTC_TZ) - timedelta(days=LOG_KEEP_DAYS)
+    now = datetime.now(UTC_TZ)
     tmp = LOG_FILE + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         for r in rows:
-            if r["time"] < cutoff:
+            if now - r["time"] > timedelta(days=JUNK_KEEP_DAYS if r["status"] == "JUNK" else LOG_KEEP_DAYS):
                 continue
             f.write("|||".join([r["time"].isoformat(timespec="seconds"), r["status"], r["fp"],
                                 str(r.get("score", "")), safe_field(r.get("tickers", "")),
@@ -365,6 +415,8 @@ WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一
 
 【其他規則】
 1. 同一件事如果和「最近已推過」的標題相同（包含標示「新聞雷達已推」的），又沒有重大新進展，dup 填 true。重大新進展（例如從傳聞變成正式宣布、金額或條件改變）填 false。
+   只是換個說法（例如 Invasion 改成 Attack）、或只是在講「市場對這件事的一般反應」（例如同一消息後股市小漲小跌），都算同一件事，填 true；
+   但大跌、熔斷這種本身就是大事的市場反應填 false。
 2. 標題在講的上市公司，填進 tickers（美股代號，例如 NVDA、TSLA）；只填標題主角，不要填「可能受影響」的公司。不確定代號就不要填。
 3. 只輸出 3 分以上的標題，2 分以下不用輸出（程式會當作不重要）。
 4. direction 只能是利多、利空、留意，先決定「對誰」再判斷方向：
@@ -376,6 +428,7 @@ WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一
 5. zh 是自然的繁體中文標題；why 用一句白話繁體中文說明為什麼重要（40 字內）；
    impact 寫可能受影響的產業或美股代號（40 字內）；有人受惠、有人受害時要兩邊都寫，
    格式像「受惠：能源股；承壓：航空、大盤」。
+   zh、why、impact 不要加上標題和摘要沒寫的程度或比較，例如只寫「新補貼」時，不能說成「加碼」或「擴大」。
 6. category 只能是：總經、政策、地緣政治、產業、公司、併購、市場。
 
 【輸出格式】
@@ -488,7 +541,7 @@ def ai_judge(batch, recent_pushed):
             line += f"\n   摘要：{it['summary'][:200]}"
         lines.append(line)
     recent = "\n".join(f"- {t}" for t in recent_pushed) or "（無）"
-    user = (f"【最近 24 小時已推過的標題】\n{recent}\n\n"
+    user = (f"【最近已推過的標題】\n{recent}\n\n"
             f"【這次要判讀的華爾街日報標題，共 {len(batch)} 則】\n" + "\n".join(lines))
     content = wsj_ai_json(WSJ_SYSTEM_PROMPT, user)
     if content is None:
@@ -683,7 +736,7 @@ def main():
     # 1. 程式先丟掉明顯不相關的
     to_ai = []
     for it in fresh:
-        if is_junk(it["title"], it["url"]):
+        if is_junk(it["title"], it["url"], it["summary"]):
             it["tracked"] = []
             record(it, "JUNK")
         else:
@@ -692,7 +745,10 @@ def main():
 
     # 2. AI 整批評分
     recent_pushed = [r["title"] for r in sorted(log_rows, key=lambda r: r["time"], reverse=True)
-                     if r["status"] in ("SENT", "LIST") and r["time"] >= now - timedelta(hours=24)]
+                     if r["status"] in ("SENT", "LIST") and r["time"] >= now - timedelta(hours=RECENT_PUSHED_HOURS)]
+    # 正在等新聞雷達的星號新聞也算「準備要推」，一起對照
+    recent_pushed = [p["title"] for p in pending] + recent_pushed
+    queued = [{"status": "SENT", "time": now, "title": p["title"]} for p in pending]
     candidates, ai_failed = [], False
     for start in range(0, len(to_ai), AI_BATCH_SIZE):
         batch = to_ai[start:start + AI_BATCH_SIZE]
@@ -717,14 +773,19 @@ def main():
                 continue
             it["ai"] = r
             score = r["score"]
-            need = MIN_SCORE_HOLDING if any(t in mn.HOLDINGS for t in it["tracked"]) else MIN_SCORE
+            # 持股放寬到 3 分，只限標題真的寫出持股公司；AI 從內容聯想到的照一般標準
+            need = MIN_SCORE_HOLDING if any(t in mn.HOLDINGS for t in names_in_title(it["title"], tickers)) else MIN_SCORE
             zh = r.get("zh", "")
-            if r.get("dup"):
+            twin = "" if r.get("dup") else similar_pushed(it["title"], log_rows + queued, now)
+            if twin:
+                print(f"   ↩️ 和推過的標題幾乎一樣：{it['title'][:80]}", flush=True)
+            if r.get("dup") or twin:
                 record(it, "DUP", score, zh)
             elif score < need:
                 record(it, "PASS", score, zh)
             else:
                 candidates.append(it)
+                queued.append({"status": "SENT", "time": now, "title": it["title"]})
                 recent_pushed.insert(0, it["title"])   # 同一輪後面的批次也能對照
 
     # 3. 提到清單公司的：先等新聞雷達跑過，再看它有沒有推過
