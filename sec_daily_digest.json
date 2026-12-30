@@ -14,5 +14,53 @@
   "text": "Form 144 內部人預告賣股：Ledbetter Carl（董事），30,000 股（佔總股數 0.008%），約 $12.23M，依 02/25/2026 採用的 10b5-1 售股計畫",
   "ticker": "NET",
   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000197248126000332/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-30",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：ELIZABETH K VONNE（高階主管），30 股（佔總股數 0.000%），約 $6,538，依 09/11/2026 採用的 10b5-1 售股計畫",
+  "ticker": "AEIS",
+  "url": "https://www.sec.gov/Archives/edgar/data/927003/000195004726012732/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-30",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：John Scultz（高階主管），528,488 股（佔總股數 0.040%），約 $33.47M，依 09/30/2026 採用的 10b5-1 售股計畫",
+  "ticker": "HPE",
+  "url": "https://www.sec.gov/Archives/edgar/data/1645590/000162828026081503/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-30",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：LAUREN STAT（董事），4,652 股（佔總股數 0.000%），約 $970,082，依 02/11/2026 採用的 10b5-1 售股計畫",
+  "ticker": "PLTR",
+  "url": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726012740/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-30",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Margrit Christiane Ohlgart（高階主管），182 股（佔總股數 0.000%），約 $37,858，依 06/10/2026 採用的 10b5-1 售股計畫",
+  "ticker": "FTNT",
+  "url": "https://www.sec.gov/Archives/edgar/data/1262039/000195004726012742/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-30",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：JAMES HAGAN（董事），12,615 股（佔總股數 0.002%），約 $355,995，依 01/15/2026 採用的 10b5-1 售股計畫",
+  "ticker": "SAIL",
+  "url": "https://www.sec.gov/Archives/edgar/data/2030781/000195004726012736/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-30",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：TIMOTHY DAVID JAMES FOOTE（高階主管），20,000 股（佔總股數 0.003%），約 $292,392",
+  "ticker": "BB",
+  "url": "https://www.sec.gov/Archives/edgar/data/1070235/000195004726012750/xsl144X01/primary_doc.xml"
  }
 ]

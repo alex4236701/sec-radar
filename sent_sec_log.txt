@@ -1,6 +1,6 @@
 @@VERSION|||2
 @@HEARTBEAT|||2026-12-30
-@@AI|||2026-12-30|||3
+@@AI|||2026-12-30|||4
 0001193125-26-482098|||2026-11-30|||SENT|||TTMI|||留意｜【8-K 重大申報】|||https://www.sec.gov/Archives/edgar/data/1116942/000119312526482098/d136658d8k.htm
 0001193125-26-481512|||2026-11-30|||SKIP|||TTMI|||4
 0001950047-26-011623|||2026-11-30|||SENT|||COHR|||留意｜【內部人預告賣股 Form 144】|||https://www.sec.gov/Archives/edgar/data/820318/000195004726011623/xsl144X01/primary_doc.xml
@@ -1534,3 +1534,15 @@
 0001104659-26-141492|||2026-12-30|||SENT|||NRG|||利多｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_8k.htm
 0001959173-26-009018|||2026-12-30|||DIGEST|||SNOW|||144 Form 144 內部人預告賣股：Raghunathan Vivek（高階主管），4,700 股（佔總股數 0.001%），約 $1.49M|||https://www.sec.gov/Archives/edgar/data/1640147/000195917326009018/xsl144X01/primary_doc.xml
 0001972481-26-000332|||2026-12-30|||DIGEST|||NET|||144 Form 144 內部人預告賣股：Ledbetter Carl（董事），30,000 股（佔總股數 0.008%），約 $12.23M，依 02/25/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1477333/000197248126000332/xsl144X01/primary_doc.xml
+0001950047-26-012732|||2026-12-30|||DIGEST|||AEIS|||144 Form 144 內部人預告賣股：ELIZABETH K VONNE（高階主管），30 股（佔總股數 0.000%），約 $6,538，依 09/11/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/927003/000195004726012732/xsl144X01/primary_doc.xml
+0001628280-26-081503|||2026-12-30|||DIGEST|||HPE|||144 Form 144 內部人預告賣股：John Scultz（高階主管），528,488 股（佔總股數 0.040%），約 $33.47M，依 09/30/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1645590/000162828026081503/xsl144X01/primary_doc.xml
+0001950047-26-012740|||2026-12-30|||DIGEST|||PLTR|||144 Form 144 內部人預告賣股：LAUREN STAT（董事），4,652 股（佔總股數 0.000%），約 $970,082，依 02/11/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1321655/000195004726012740/xsl144X01/primary_doc.xml
+0001950047-26-012742|||2026-12-30|||DIGEST|||FTNT|||144 Form 144 內部人預告賣股：Margrit Christiane Ohlgart（高階主管），182 股（佔總股數 0.000%），約 $37,858，依 06/10/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/1262039/000195004726012742/xsl144X01/primary_doc.xml
+0001950047-26-012736|||2026-12-30|||DIGEST|||SAIL|||144 Form 144 內部人預告賣股：JAMES HAGAN（董事），12,615 股（佔總股數 0.002%），約 $355,995，依 01/15/2026 採用的 10b5-1 售股計畫|||https://www.sec.gov/Archives/edgar/data/2030781/000195004726012736/xsl144X01/primary_doc.xml
+0001950047-26-012750|||2026-12-30|||DIGEST|||BB|||144 Form 144 內部人預告賣股：TIMOTHY DAVID JAMES FOOTE（高階主管），20,000 股（佔總股數 0.003%），約 $292,392|||https://www.sec.gov/Archives/edgar/data/1070235/000195004726012750/xsl144X01/primary_doc.xml
+0001104659-26-141724|||2026-12-30|||SKIP|||FCEL|||8-K
+0002110281-26-000033|||2026-12-30|||SKIP|||LAES|||4/A
+0001193125-26-515353|||2026-12-30|||SKIP|||DHR|||4
+0000909832-26-000199|||2026-12-30|||SKIP|||COST|||4
+0001204816-26-000078|||2026-12-30|||SKIP|||VRSN|||4
+0001869319-26-000014|||2026-12-30|||SKIP|||VRSN|||4

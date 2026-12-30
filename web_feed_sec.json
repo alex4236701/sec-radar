@@ -2,6 +2,96 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1070235/000195004726012750/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "BB",
+   "tier": "digest",
+   "time": "2026-12-30 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：TIMOTHY DAVID JAMES FOOTE（高階主管），20,000 股（佔總股數 0.003%），約 $292,392",
+   "ts": "2026-12-31T06:05:50+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070235/000195004726012750/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/2030781/000195004726012736/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "SAIL",
+   "tier": "digest",
+   "time": "2026-12-30 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：JAMES HAGAN（董事），12,615 股（佔總股數 0.002%），約 $355,995，依 01/15/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-31T06:05:49+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000195004726012736/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1262039/000195004726012742/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "FTNT",
+   "tier": "digest",
+   "time": "2026-12-30 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：Margrit Christiane Ohlgart（高階主管），182 股（佔總股數 0.000%），約 $37,858，依 06/10/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-31T06:05:47+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1262039/000195004726012742/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1321655/000195004726012740/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "PLTR",
+   "tier": "digest",
+   "time": "2026-12-30 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：LAUREN STAT（董事），4,652 股（佔總股數 0.000%），約 $970,082，依 02/11/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-31T06:05:46+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726012740/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1645590/000162828026081503/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "HPE",
+   "tier": "digest",
+   "time": "2026-12-30 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：John Scultz（高階主管），528,488 股（佔總股數 0.040%），約 $33.47M，依 09/30/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-31T06:05:44+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000162828026081503/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/927003/000195004726012732/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "AEIS",
+   "tier": "digest",
+   "time": "2026-12-30 06:05",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：ELIZABETH K VONNE（高階主管），30 股（佔總股數 0.000%），約 $6,538，依 09/11/2026 採用的 10b5-1 售股計畫",
+   "ts": "2026-12-31T06:05:39+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/927003/000195004726012732/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1477333/000197248126000332/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -6647,5 +6737,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-31T05:05:58+08:00"
+ "updated_at": "2026-12-31T06:05:50+08:00"
 }
