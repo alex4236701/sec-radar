@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T18:34:49+08:00",
+ "updated_at": "2026-12-30T20:31:49+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-cf40fa89f0dab917",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "GOOGL",
+   "time": "2026-12-30 19:45",
+   "ts": "2026-12-30T20:31:48+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "FBI 調查 Gemini 4 程式碼遭竊，Alphabet 股價下滑",
+   "title_en": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code",
+   "summary": "• **【核心要點】**：先前的 Gemini 程式碼遭竊事件有新進展：標題指出 FBI 正在調查 Gemini 4 程式碼失竊，Alphabet 股價下滑。\n• **【財務影響】**：標題未提及損失金額；若核心模型程式碼外流，可能削弱 Gemini 的技術優勢並增加資安支出，實際影響仍待調查。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTA1bVlYNjV2NHlvMzdkY3htR1c3djdCRXhCU2VEZDVnTXFpTVNqZVNDWmxyT0E5emx6Mnl3TWpMNi14eUVRZTNCSDdZZHdKd3FvbTIxRmtiSzRqQU0tby1nZ1hZdUNQMV9odHdfLUxvdkZ3RWtRbkV4RVE4TC1KX3RxZ0dsSDJ4dDg4TWJtV2JMX0Z0NEVhNklQWQ?oc=5"
+  },
   {
    "id": "news-74027e2b0902f1d4",
    "kind": "news",
