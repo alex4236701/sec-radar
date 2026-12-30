@@ -1,8 +1,3 @@
-2026-12-23T10:53:57+00:00|||PASS|||4cff98279fcb869da428f3fb9c731211|||1-2||||||U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment|||
-2026-12-23T11:45:37+00:00|||JUNK|||9f7c47222771f79a00879d7ad11c4722|||||||||Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Chip Bill|||
-2026-12-23T11:45:37+00:00|||PASS|||77a6f5ff607c396b4c0716456c33a65e|||1-2||||||A Fire Brought GoFundMe's CEO Closer to His Customers|||
-2026-12-23T11:45:37+00:00|||PASS|||65a5ad3b08ec4eb0a4add12be7ab7a0d|||1-2||||||Great Investing Expectations Are Boosting America's Economy|||
-2026-12-23T11:45:37+00:00|||PASS|||045935b46bd5da77802f79b58207c847|||1-2||||||U.S. Economic Sanctions Haven't Fazed Its Global Adversaries|||
 2026-12-23T12:45:33+00:00|||PASS|||dd7f4c881aa8e6b50b86546e822de921|||1-2||||||How Democrats Plan to Turn Trump's Presidency Upside Down|||
 2026-12-23T12:45:33+00:00|||PASS|||3d9ee5bc4db63e772f07ce342a72082d|||1-2||||||How AI Is Changing KPMG's Auditing Process|||
 2026-12-23T12:45:33+00:00|||PASS|||6c00dcec26e3d3951e90cef82d1929b3|||1-2||||||Scrapping Specialists Chase Windfall as Retired Nuclear Subs Clog Docks|||
@@ -491,3 +486,8 @@
 2026-12-30T10:45:32+00:00|||PASS|||b4314942d5312a1ab4a887f3a3d0c26f|||1-2||||||America's Car Dealers Have Finally Run Into a Negotiator They Can't Wear Down|||
 2026-12-30T10:45:32+00:00|||PASS|||df4452dc4ccfacd0cabf138989ad7cfa|||1-2||||||Is Gentle Parenting on Its Way Out? WSJ Readers Respond|||
 2026-12-30T10:45:32+00:00|||PASS|||2b2adb1871d8a2a4b33b5993a6333bed|||1-2||||||Essay | Is Gentle Parenting on Its Way Out? WSJ Readers Respond|||
+2026-12-30T11:45:32+00:00|||PASS|||98f1ae3f74a42c4038895b81d5b49f34|||3||||||Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s|||土耳其運出俄製飛彈系統，此系統曾阻礙其採購 F-35
+2026-12-30T11:45:32+00:00|||PASS|||16c24e459289a41e6b22722a8295952f|||1-2||||||Why Putin, Trump and Zelensky Are All Trying to Win Elon Musk's Favor|||
+2026-12-30T11:45:32+00:00|||PASS|||7501feef049f4d7dfe34e9baa31dc05b|||3||||||Sumitomo Mitsui to Take Control of India's Yes Bank|||三井住友銀行擬取得印度 Yes Bank 控制權，最多注資 57 億美元
+2026-12-30T11:45:32+00:00|||PASS|||9462b1faa4b4302e2b5204e9c46f325f|||1-2||||||The Wall Street Again Faces Trillions of Dollars in New Issues|||
+2026-12-30T11:45:32+00:00|||PASS|||af3411ab5a54db19ea3b8e02e56be9b6|||1-2||||||Dollar Looks Overbought, Consolidation Possible|||
