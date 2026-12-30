@@ -1,5 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T02:33:32+00:00|||PASS|||c8a7a444863095aeed5a4f536d715d92|||CRWV|||CoreWeave Just Borrowed $4.3 Billion at Half Its Junk-Bond Rate
 2026-12-16T03:31:22+00:00|||PASS|||2d728c7ed3e57114c3efdd26fb4db47a|||MSFT|||Gaming analyst: "Microsoft will kick off plans to spin off Xbox" in 2027
 2026-12-16T04:32:06+00:00|||PASS|||a9dd81da95bba8b63de5afff116e6ade|||TSLA|||Elon Musk Reacts As Tesla Secures Major EU Driving Tech Boost With FSD Approval: 'Years Of Intense Effort
 2026-12-16T04:32:10+00:00|||SENT|||8c423d3a5a9d66a7dda90bf5cb20b03f|||NVDA|||Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings|||獨家｜紐約州檢察長就黃仁勳的私人事務及與 Megaspeed 的往來調查 Nvidia
@@ -1047,3 +1046,7 @@
 2026-12-30T01:26:45+00:00|||PASS|||b2e7573fab6f3bdc8700d08644185b18|||ORCL|||Oracle Commodity Holding Corp. (TSXV: ORCL) Closes Private Placement for $150,000
 2026-12-30T01:26:57+00:00|||PASS|||66ea87d956572be12c94431ba78172fd|||IBM|||IBM to Collaborate with State of California to Advance Its Quantum Ecosystem – Company Announcement
 2026-12-30T01:28:35+00:00|||PASS|||6ad540c89e920712307bc35f7aca724c|||V|||Plato Gold Corp. (TSX-V: PGC) Closes Critical-Mineral Flow-Through Private Placement Raising C$645,000
+2026-12-30T02:31:51+00:00|||PASS|||90280d5c58a07fa0581fd7aa8468a8d2|||AMZN|||Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’
+2026-12-30T02:31:59+00:00|||PASS|||704067cd189c28d474fd579c96beadfc|||AMD|||OpenAI Could Own $77 Billion of AMD for Almost Nothing
+2026-12-30T02:33:41+00:00|||PASS|||b8a32e21e9a0a177b68599cffd065b45|||SPCX|||SpaceX seeks regulatory approval for new lunar satellite constellation
+2026-12-30T02:35:04+00:00|||PASS|||ede9b1b4e8d75ca001e1dd4604b69e2e|||UNH|||UnitedHealth's $28 Bid for Surgery Partners: What's at Stake?
