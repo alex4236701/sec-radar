@@ -432,9 +432,9 @@ WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一
 6. category 只能是：總經、政策、地緣政治、產業、公司、併購、市場。
 
 【輸出格式】
-{"items": [{"id": 編號, "score": 分數, "dup": false, "category": "產業", "direction": "利空",
+{"items": [{"id": 編號, "src": "照抄該則英文標題的前 6 個字", "score": 分數, "dup": false, "category": "產業", "direction": "利空",
             "zh": "中文標題", "why": "為什麼重要", "impact": "受影響產業或代號", "tickers": ["NVDA"]}]}
-沒有 3 分以上的標題時輸出 {"items": []}"""
+src 用來核對編號，一定要和 id 是同一則。沒有 3 分以上的標題時輸出 {"items": []}"""
 
 
 WSJ_CLAUDE_MAX_TOKENS = 4096    # 一批 25 則標題的回覆上限（只輸出 3 分以上的，通常一兩千就夠）
@@ -532,6 +532,28 @@ def wsj_ai_json(system_text, user_text):
     return content
 
 
+def match_source(src, idx, batch):
+    """
+    核對 AI 回覆的編號和標題是不是同一則，回傳正確的編號；對不上任何一則回傳 0（丟掉，不推錯的內容）。
+    2026-12-21 發生過：AI 把 OpenAI 新聞的說明填到紐約亞馬遜法案的編號上，推出中英文不同事件的卡片。
+    """
+    norm = lambda t: " ".join(re.findall(r"[a-z0-9]+", re.sub(r"^exclusive\s*\|\s*", "", (t or "").lower())))
+    key = norm(clean_title(str(src or "")))
+    if not key:
+        return idx if 1 <= idx <= len(batch) else 0     # AI 沒附標題時照舊相信編號
+    if 1 <= idx <= len(batch) and norm(batch[idx - 1]["title"]).startswith(key):
+        return idx
+    hits = [i for i, it in enumerate(batch, start=1) if norm(it["title"]).startswith(key)]
+    if len(hits) == 1:
+        return hits[0]
+    # 標題抄得不完全一樣（少字、改字）：和原編號有一半以上的字相同就接受
+    if 1 <= idx <= len(batch):
+        a, b = set(key.split()), set(norm(batch[idx - 1]["title"]).split())
+        if len(a & b) / len(a) >= 0.5:
+            return idx
+    return 0
+
+
 def ai_judge(batch, recent_pushed):
     """整批送 AI。回傳 {id: 結果}；AI 失敗回傳 None（這批不寫紀錄，下一輪重試）"""
     lines = []
@@ -564,9 +586,13 @@ def ai_judge(batch, recent_pushed):
             score = int(r.get("score"))
         except Exception:
             continue
-        if 1 <= idx <= len(batch):
+        right = match_source(r.get("src"), idx, batch)
+        if right != idx:
+            print(f"   ⚠️ AI 編號和標題對不上（編號 {idx}、標題「{str(r.get('src'))[:60]}」），"
+                  + (f"改對到第 {right} 則" if right else "這筆丟掉"), flush=True)
+        if right and not (right != idx and right in out):
             r["score"] = max(1, min(5, score))
-            out[idx] = r
+            out[right] = r
     return out
 
 
