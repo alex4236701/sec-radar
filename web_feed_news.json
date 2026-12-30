@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T14:31:10+08:00",
+ "updated_at": "2026-12-30T16:32:15+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-205169e8ccc5ea8b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SKHY",
+   "time": "2026-12-30 16:19",
+   "ts": "2026-12-30T16:32:15+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "南韓 SK Hynix 將以 $6.9 billion 向 ASML 購買 DUV 曝光機",
+   "title_en": "South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion",
+   "summary": "• **【核心要點】**：SK Hynix 要花 $6.9 billion 向 ASML 買 DUV 曝光機，是一筆金額很大的晶片製造設備採購。\n• **【財務影響】**：這是公司付錢的資本支出，可能墊高現金支出與日後折舊，也可能擴充產能；標題未提及付款與交貨時程。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5"
+  },
   {
    "id": "news-14b9f0848c166629",
    "kind": "news",
