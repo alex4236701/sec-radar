@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T20:30:53+00:00|||PASS|||0f249cec61fc954c4f70bffd72864942|||GOOGL|||Piper Sandler Sees Google’s Hardware Business Growing “From $8 Billion” to $100 Billion-Plus. Watch Out, Nvidia
-2026-12-16T20:32:06+00:00|||SENT|||8dca141908e7cff458ba446319f474f4|||TSLA|||Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst|||Tesla 向加州申請測試完全無人駕駛 Robotaxi：分析師稱願意接受與 Waymo 相同的「公眾審查」
-2026-12-16T20:32:10+00:00|||PASS|||24aaf366a2aae67fee8c8bf3eb31f392|||NVDA|||Will Nvidia Be a $5 Trillion Stock Again in 2027?
-2026-12-16T20:32:16+00:00|||PASS|||2120da97f55eae4bff536925d4cabea8|||ARM|||BTG, J&F Among Bidders Looking at Raizen’s $8 Billion Fuel Arm
 2026-12-16T21:17:22+00:00|||PASS|||a45aa3e6677192c31e8877a0a631e81a|||TSM|||Samsung, TSMC Plan $155B Texas Chip Investment - Taiwan Semiconductor (NYSE:TSM)
 2026-12-16T21:18:17+00:00|||PASS|||8ef801971a7f395532b6a376f55c2cb2|||ORCL|||Oracle’s Multi-Billion Dollar V.A. Health Contract Attracts Scrutiny
 2026-12-16T21:30:50+00:00|||PASS|||59833800712ad01e671255607aa6c299|||GOOGL|||'Buy' Google, Its TPU And Search Business May Beat Expectations
@@ -1047,3 +1043,11 @@
 2026-12-30T19:33:05+00:00|||PASS|||5d94faea31587c025e241847e5d7ac9a|||CRM|||Salesforce Posted Record Revenue and Is Down 38.5% in 2026. Time to Sell, or Load Up?
 2026-12-30T19:33:51+00:00|||SENT|||d92024dcb65553cdaf28767c127209e3|||SPCX|||Pentagon’s AI Office Handed SpaceX a No-Bid Deal Worth Up to $2.84 Billion|||Pentagon 的 AI 辦公室以免競標方式授予 SpaceX 一筆價值最高 $2.84 Billion 的合約
 2026-12-30T19:33:54+00:00|||PASS|||6cee27193ca64b47312cf20067161aee|||RKLB|||Rocket Lab Is Up Nearly 10-Fold Since 2023. Too Late to Buy?
+2026-12-30T20:31:35+00:00|||PASS|||877ea06fa1d038c7a32890089d19aaf4|||GOOGL|||EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says
+2026-12-30T20:31:50+00:00|||PASS|||7e2f31e4e5166bf9c0434ca437b95e25|||MRVL|||Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer
+2026-12-30T20:31:57+00:00|||PASS|||60d653199837c3e8e6962e5938e7dd88|||TSM|||What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?
+2026-12-30T20:32:13+00:00|||PASS|||0a9ce4823d068ac8853bd2ec4afa6954|||SNDK|||Prediction: Sandisk Stock Has Bottomed Out, and Now Is the Time to Buy
+2026-12-30T20:32:19+00:00|||PASS|||9bc160dec2eeb96317ca15cd537cbc39|||ASML|||Thermo Fisher (TMO) and ASML Each Had 125 Hedge Fund Holders. ASML Led by $8 Billion in Holdings
+2026-12-30T20:32:41+00:00|||PASS|||8413d588a9cf9d016a8d73fd89c648dd|||LITE|||Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer
+2026-12-30T20:33:12+00:00|||PASS|||0ca9f729f07bd942d7c8bb53e259bc5e|||PLTR|||Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says
+2026-12-30T20:34:46+00:00|||PASS|||f830e81b542fe7ccd2c42d29aac5f3cb|||TMO|||Thermo Fisher (TMO) and ASML Each Had 125 Hedge Fund Holders. ASML Led by $8 Billion in Holdings
