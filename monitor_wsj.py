@@ -400,32 +400,56 @@ def news_radar_already_sent(ticker, title, news_history):
 
 
 # ==================== AI 判讀 ====================
+# 2026-12-31 改版：參考使用者找 ChatGPT、Gemini 審稿的意見，加上「先問有沒有新事實」這一關，拿掉只看金額給分、
+# 獨家加分；清單外的大公司不另外設限（使用者決定），一樣看有沒有達到分數
 WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一位台灣散戶從華爾街日報標題中挑出真正重要的新聞。
-只根據提供的標題與摘要判斷，絕不編造細節，只輸出 JSON。
+只根據提供的標題與摘要判斷，絕不編造細節，只輸出 JSON。目標是一天大約 4 則：寧可少而重要，但真正的大事不能漏。
 
-【評分標準：對美股投資人的重要性，1 到 5 分】
-5 分：會明顯撼動大盤或整個產業。例如聯準會或主要央行的重大決策或意外訊號、重大關稅／出口管制／制裁、
-      戰爭或地緣衝突重大升級並影響能源或供應鏈、200 億美元以上的超大型併購、大型科技公司的重大事件（執行長去留、
-      重大調查或訴訟、拆分、巨額投資）、華爾街日報獨家揭露的重大事件。
-4 分：對某個產業或大公司有實質影響。例如 10 億美元以上併購、大公司財報或財測大幅超出或低於預期、
-      重要監管或政策動向、重要供應鏈變化（晶片、能源、稀土、AI 基礎建設）、關於上市公司重大動作的獨家消息。
-3 分：有參考價值但影響有限。例如一般公司新聞、例行經濟數據、中小型併購。
-1 到 2 分：不影響股市，或只是整理回顧。例如生活、文化、評論、人物故事、個人理財、房地產八卦、
-      與市場無關的政治社會新聞，以及「美股收高／殖利率上升／油價收平／金價下跌」這類每日行情描述。
+【使用者關注】
+美股大盤、總經與央行、重大政策、地緣政治；產業以半導體、AI 基礎建設、光通訊、電力能源、關鍵礦物、太空國防、資安、雲端軟體、醫療為主。
+
+【第一步：有沒有新事實】
+先問自己「這則新增了什麼具體事實」：正式決定、官方數據、公司正式宣布、實際發生的攻擊／停工／違約／判決，
+或調查報導首度揭露的具體內幕（例如官員曾擱置某項管制、公司透過哪些企業出貨），才算新事實。
+沒有新事實的一律 1 到 2 分，主題是 AI、晶片、聯準會或關注的公司也一樣：
+(a) 分析、評論、展望、年度回顧、統計整理、人物故事、投資人情緒、「面臨挑戰／值得檢視／出現警訊」這類文章。
+(b) 各國股市、債市、匯率、油價、金價的每日漲跌，以及會議或數據公布前的觀望。但標題或摘要同時寫出新的決策、
+    軍事行動或供應中斷時，改用那件事來評分。
+「獨家」只是報導形式，不加分。
+
+【第二步：有新事實的，依影響力評 3 到 5 分】
+5 分：已經發生，而且會撼動大盤或整個產業。例如聯準會或主要央行的重大決策或意外訊號、重大關稅／出口管制／制裁通過或生效、
+      美國直接出兵、北約與俄羅斯直接交火、能源設施或主要航道中斷、重大戰爭停火或簽署和平協議、
+      大型科技公司的重大事件（執行長去留、重大調查、拆分）、主要股價指數單日漲跌 3% 以上或熔斷、油價單日漲跌 5% 以上。
+4 分：對某個產業或某家大公司有實質影響：
+      政策有具體動作（正式提案、審議、啟動調查、列入或移出黑名單），或總統對審議中、待簽署的重大法案改變態度；
+      通膨、就業等重要數據明顯偏離預期或創多年新高新低；
+      供應鏈實際變化（晶片、能源、礦物、電力、AI 資料中心的停工、缺口、重大投資）、大規模資安攻擊；
+      戰事擴及新的國家，或航道、空域開始受限；
+      大公司的重大新事實，不限產業：財報或財測大幅偏離預期、執行長異動、足以影響獲利的和解／罰款／判決、
+      重要新藥核准或關鍵試驗結果、信用評等調降、涉及刑事起訴；
+      會改變產業競爭、或對美國上市公司影響重大的併購。金額只是參考，不能只因為金額大就給 4 分以上；
+      和美股關聯低的海外併購（例如歐洲當地電信、銀行整併）最高 3 分。
+3 分：有新事實但影響有限。例如一般公司新聞、例行經濟數據、中小型併購、還在洽談的交易、戰事零星傷亡、
+      官員或議員的喊話、重申立場、反對或擔憂（沒有具體動作）。
 
 【其他規則】
-1. 同一件事如果和「最近已推過」的標題相同（包含標示「新聞雷達已推」的），又沒有重大新進展，dup 填 true。重大新進展（例如從傳聞變成正式宣布、金額或條件改變）填 false。
-   只是換個說法（例如 Invasion 改成 Attack）、或只是在講「市場對這件事的一般反應」（例如同一消息後股市小漲小跌），都算同一件事，填 true；
-   但大跌、熔斷這種本身就是大事的市場反應填 false。
+1. dup：和「最近已推過」的標題（包含標示「新聞雷達已推」的）是同一件事就填 true。以下都算同一件事：換個說法或角度、
+   官員重複表態、各方反應、事件後股匯油價的一般反應、併購途中的加價／拒絕／磋商／表態支持。
+   只有結果落地、逆轉或明顯擴大才填 false：法案通過或簽署、正式開戰或停火、交易首次宣布／定案／破局、供應實際中斷、
+   停工改為無限期、開始起訴。即使是新進展，也要重新評分，不能沿用上一則的分數。
+   這次送來的標題彼此是同一件事時，只留資訊最完整的一則，其他 dup 填 true。
 2. 標題在講的上市公司，填進 tickers（美股代號，例如 NVDA、TSLA）；只填標題主角，不要填「可能受影響」的公司。不確定代號就不要填。
 3. 只輸出 3 分以上的標題，2 分以下不用輸出（程式會當作不重要）。
+   3 分的只要填 id、src、score、dup、zh、tickers，其他欄位省略；但標題前面有 ★ 的（使用者持股）3 分也要填完整。
 4. direction 只能是利多、利空、留意，先決定「對誰」再判斷方向：
    (a) tickers 有填公司時，direction 是對「這家公司股價」的方向（例如輝達被調查 → 利空）。
    (b) tickers 沒填的總經、政策、地緣政治、市場新聞，direction 是對「整個美股大盤」的方向
        （例如升息預期升溫 → 利空；通膨降溫 → 利多）。
    (c) 對某些產業是好消息、對大盤或其他產業是壞消息（例如油價大漲：能源股受惠，但大盤、航空、通膨承壓），
-       或好壞還不確定，一律填「留意」。不要因為某個產業受惠就填利多。
-5. zh 是自然的繁體中文標題；why 用一句白話繁體中文說明為什麼重要（40 字內）；
+       標題裡的公司一家受惠一家受害，或好壞還不確定，一律填「留意」。不要因為某個產業受惠就填利多。
+5. zh 是自然的繁體中文標題，必須和該則英文標題講同一件事；標題已寫的主角、動作、對象不能換掉，「考慮、可能、預計」不能寫成已經完成。
+   why 用一句白話繁體中文說明為什麼重要（40 字內）；
    impact 寫可能受影響的產業或美股代號（40 字內）；有人受惠、有人受害時要兩邊都寫，
    格式像「受惠：能源股；承壓：航空、大盤」。
    zh、why、impact 不要加上標題和摘要沒寫的程度或比較，例如只寫「新補貼」時，不能說成「加碼」或「擴大」。
@@ -441,6 +465,50 @@ WSJ_CLAUDE_MAX_TOKENS = 4096    # 一批 25 則標題的回覆上限（只輸出
 WSJ_THINKING_MAX_TOKENS = 16000 # 模型會思考時的回覆上限（思考也算在裡面；只是上限，用多少算多少）
 WSJ_CLAUDE_TIMEOUT = 90         # 等 Claude 回覆最多幾秒
 WSJ_THINKING_TIMEOUT = 180      # 模型會思考時多等一點
+
+
+# 每百萬 token 的美元單價（輸入, 輸出），用來算健康回報裡的花費；官方調價時改這裡
+MODEL_PRICES = {"claude-sonnet-5": (2.0, 10.0), "claude-haiku-5-5": (0.1, 0.5), "claude-opus-5-": (4.0, 20.0)}
+RUN_USAGE = {"calls": 0, "in": 0, "out": 0}     # 這一輪實際用了多少 Claude
+
+
+def add_usage(usage):
+    RUN_USAGE["calls"] += 1
+    RUN_USAGE["in"] += int(usage.get("input_tokens") or 0)
+    RUN_USAGE["out"] += int(usage.get("output_tokens") or 0)     # 「思考」也算在輸出裡
+
+
+def usage_cost(u):
+    """換算成美元；不認得的模型回傳 None"""
+    for name, (pin, pout) in MODEL_PRICES.items():
+        if mn.CLAUDE_MODEL.startswith(name):
+            return (u["in"] * pin + u["out"] * pout) / 1_000_000
+    return None
+
+
+def save_usage(state, now):
+    """把這一輪的用量累加到當天（台灣時間），保留 31 天"""
+    if not RUN_USAGE["calls"]:
+        return
+    days = state.setdefault("usage", {})
+    d = days.setdefault(now.astimezone(TW_TZ).strftime("%Y-%m-%d"), {"calls": 0, "in": 0, "out": 0, "usd": 0.0})
+    for k in ("calls", "in", "out"):
+        d[k] += RUN_USAGE[k]
+    d["usd"] = round(d.get("usd", 0.0) + (usage_cost(RUN_USAGE) or 0.0), 5)
+    for k in sorted(days)[:-31]:
+        del days[k]
+
+
+def usage_line(state, now):
+    """健康回報用：昨天實際花費，和照最近幾個完整日換算的每月花費"""
+    today = now.astimezone(TW_TZ).strftime("%Y-%m-%d")
+    full = {k: v for k, v in state.get("usage", {}).items() if k < today}
+    if not full:
+        return "Claude 花費：剛開始記錄，明天起顯示"
+    last = max(full)
+    recent = [full[k]["usd"] for k in sorted(full)[-7:]]
+    return (f"Claude 花費：{last[5:]} 判讀 {full[last]['calls']} 次、約 {full[last]['usd']:.2f} 美元；"
+            f"照最近 {len(recent)} 天平均，一個月約 {sum(recent) / len(recent) * 30:.1f} 美元")
 
 
 def wsj_claude_json(system_text, user_text):
@@ -465,7 +533,7 @@ def wsj_claude_json(system_text, user_text):
         "model": mn.CLAUDE_MODEL,
         "max_tokens": WSJ_CLAUDE_MAX_TOKENS if can_turn_off else WSJ_THINKING_MAX_TOKENS,
         **settings,
-        "system": [{"type": "text", "text": system_text, "cache_control": {"type": "ephemeral"}}],
+        "system": system_text,   # 一小時才跑一次，暫存（cache）早就過期，用了反而多付 25% 的寫入費
         "messages": [{"role": "user", "content": user_text + "\n\n（請只輸出一個 JSON 物件，不要加任何說明文字或程式碼框。）"}],
     }
     headers = {"x-api-key": mn.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01",
@@ -500,6 +568,7 @@ def wsj_claude_json(system_text, user_text):
                 print(f"      ⚠️ [Claude] {reason}，稍後重試", flush=True)
                 time.sleep(3 * tries)
                 continue
+            add_usage(data.get("usage") or {})
             text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text").strip()
             m = re.search(r"\{[\s\S]*\}", text)
             if m:
@@ -538,7 +607,7 @@ def match_source(src, idx, batch):
     2026-12-21 發生過：AI 把 OpenAI 新聞的說明填到紐約亞馬遜法案的編號上，推出中英文不同事件的卡片。
     """
     norm = lambda t: " ".join(re.findall(r"[a-z0-9]+", re.sub(r"^exclusive\s*\|\s*", "", (t or "").lower())))
-    key = norm(clean_title(str(src or "")))
+    key = norm(clean_title(str(src or "").lstrip("★ ")))
     if not key:
         return idx if 1 <= idx <= len(batch) else 0     # AI 沒附標題時照舊相信編號
     if 1 <= idx <= len(batch) and norm(batch[idx - 1]["title"]).startswith(key):
@@ -558,7 +627,7 @@ def ai_judge(batch, recent_pushed):
     """整批送 AI。回傳 {id: 結果}；AI 失敗回傳 None（這批不寫紀錄，下一輪重試）"""
     lines = []
     for i, it in enumerate(batch, start=1):
-        line = f"{i}. {it['title']}"
+        line = f"{i}. {'★ ' if it.get('holding') else ''}{it['title']}"
         if it["summary"]:
             line += f"\n   摘要：{it['summary'][:200]}"
         lines.append(line)
@@ -714,6 +783,7 @@ def send_health(state, log_rows, failed, total_sources, alert_reason=""):
         f"本輪來源：{total_sources - len(failed)}/{total_sources} 個正常" + (f"（失敗：{'、'.join(failed)}）" if failed else ""),
         f"AI 判讀由誰完成（本輪）：Claude（{mn.CLAUDE_MODEL}）{mn.AI_USAGE['claude']} 次，"
         f"備援 OpenAI（{mn.OPENAI_MODEL}）{mn.AI_USAGE['openai']} 次",
+        usage_line(state, datetime.now(UTC_TZ)),
     ]
     if alert_reason:
         title, color = "🚨 華爾街日報雷達異常", 0xC0392B
@@ -778,6 +848,8 @@ def main():
     candidates, ai_failed = [], False
     for start in range(0, len(to_ai), AI_BATCH_SIZE):
         batch = to_ai[start:start + AI_BATCH_SIZE]
+        for it in batch:
+            it["holding"] = any(t in mn.HOLDINGS for t in names_in_title(it["title"], tickers))
         # 標題提到清單公司時，把新聞雷達最近推過的同公司標題也給 AI 對照，同一件事就不重推
         radar_titles = []
         for t in sorted({t for it in batch for t in names_in_title(it["title"], tickers)}):
@@ -800,7 +872,7 @@ def main():
             it["ai"] = r
             score = r["score"]
             # 持股放寬到 3 分，只限標題真的寫出持股公司；AI 從內容聯想到的照一般標準
-            need = MIN_SCORE_HOLDING if any(t in mn.HOLDINGS for t in names_in_title(it["title"], tickers)) else MIN_SCORE
+            need = MIN_SCORE_HOLDING if it["holding"] else MIN_SCORE
             zh = r.get("zh", "")
             twin = "" if r.get("dup") else similar_pushed(it["title"], log_rows + queued, now)
             if twin:
@@ -856,6 +928,7 @@ def main():
         print(f"   📋 另 {len(rest)} 則併成清單卡", flush=True)
 
     # 5. 健康回報與警報
+    save_usage(state, now)
     alert = ""
     if len(failed) == total_sources:
         alert = "所有來源都抓不到（華爾街日報 RSS 和 Google News 都失敗）"
@@ -883,5 +956,49 @@ def main():
     print("==========================================", flush=True)
 
 
+# ==================== 試跑（不推播、不寫紀錄） ====================
+def replay(days):
+    """
+    改完評分標準後用來試跑：拿紀錄檔裡最近幾天「當時 3 分以上」的標題，照時間順序重新給 AI 判讀，
+    只把結果印在執行紀錄裡，不推 Discord、不改任何檔案。紀錄檔沒有存摘要，所以只看標題，會比實際上線少一點資訊。
+    """
+    tickers = tracked_tickers()
+    since = datetime.now(UTC_TZ) - timedelta(days=days)
+    rows = sorted((r for r in load_log() if r["time"] >= since and r["score"] in ("3", "4", "5")), key=lambda r: r["time"])
+    print(f"🧪 試跑最近 {days} 天、當時 3 分以上的標題 {len(rows)} 則（不推播、不寫紀錄）", flush=True)
+    pushed, total = [], 0
+    for start in range(0, len(rows), AI_BATCH_SIZE):
+        batch = [{"title": r["title"], "summary": "", "row": r,
+                  "holding": any(t in mn.HOLDINGS for t in names_in_title(r["title"], tickers))} for r in rows[start:start + AI_BATCH_SIZE]]
+        first = batch[0]["row"]["time"]
+        recent = [t for when, t in reversed(pushed) if when >= first - timedelta(hours=RECENT_PUSHED_HOURS)]
+        result = ai_judge(batch, recent[:RECENT_PUSHED_FOR_AI])
+        if result is None:
+            print("🛑 AI 判讀失敗，試跑中止", flush=True)
+            return
+        for i, it in enumerate(batch, start=1):
+            r = result.get(i) or {}
+            score = r.get("score", 0)
+            log = [{"status": "SENT", "time": when, "title": t} for when, t in pushed]
+            ok = score >= (MIN_SCORE_HOLDING if it["holding"] else MIN_SCORE)
+            dup = bool(r.get("dup")) or (ok and bool(similar_pushed(it["title"], log, it["row"]["time"])))
+            push = ok and not dup
+            if push:
+                pushed.append((it["row"]["time"], it["title"]))
+                total += 1
+            print("REPLAY|" + "|".join([tw_time_str(it["row"]["time"])[5:], it["row"]["status"], it["row"]["score"],
+                                        "推" if push else ("重複" if dup else "不推"), str(score or "1-2"),
+                                        str(r.get("direction") or ""), safe_field(it["title"])[:140], safe_field(r.get("zh")),
+                                        safe_field(r.get("why")), safe_field(r.get("impact"))]), flush=True)
+    cost = usage_cost(RUN_USAGE)
+    print(f"🧪 試跑結果：{len(rows)} 則裡會推 {total} 則，平均一天 {total / max(days, 1):.1f} 則；"
+          f"Claude {RUN_USAGE['calls']} 次、輸入 {RUN_USAGE['in']}、輸出 {RUN_USAGE['out']}"
+          + (f"、約 {cost:.3f} 美元" if cost is not None else ""), flush=True)
+
+
 if __name__ == "__main__":
-    main()
+    replay_days = (os.environ.get("WSJ_REPLAY_DAYS") or "").strip()
+    if replay_days.isdigit() and int(replay_days) > 0:
+        replay(min(int(replay_days), LOG_KEEP_DAYS))
+    else:
+        main()

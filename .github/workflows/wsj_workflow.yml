@@ -7,16 +7,21 @@ on:
     # GitHub 排程常會晚 5 到 15 分鐘，屬正常現象
     - cron: '45 * * * *'
   workflow_dispatch:
+    inputs:
+      replay_days:
+        description: '試跑最近幾天的舊標題（只印結果、不推播）；正常執行請留空'
+        required: false
+        default: ''
 
 # 同一時間只跑一個，避免 GitHub 排程延遲時兩次執行重疊、互相覆蓋紀錄檔
 concurrency:
-  group: wsj-monitor
+  group: wsj-monitor${{ inputs.replay_days && '-replay' || '' }}   # 試跑另外排，不擋正常執行
   cancel-in-progress: false
 
 jobs:
   run-wsj-radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: write
 
@@ -47,12 +52,13 @@ jobs:
           OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
           # 可選：這支預設用 claude-sonnet-5-6；想省錢改回最便宜的模型時，新增 WSJ_CLAUDE_MODEL（例如 claude-haiku-5-5）
           WSJ_CLAUDE_MODEL: ${{ secrets.WSJ_CLAUDE_MODEL }}
+          WSJ_REPLAY_DAYS: ${{ inputs.replay_days }}
         run: |
           python monitor_wsj.py
 
       # 就算程式中途出錯，也要把已經寫入的紀錄存回 repo，避免下次重複推播
       - name: Commit and Push WSJ History
-        if: always() && steps.checkout.outcome == 'success'
+        if: always() && steps.checkout.outcome == 'success' && !inputs.replay_days
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
