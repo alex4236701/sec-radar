@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2026-12-30|||2026-10-21T13:41:10+00:00
-2026-12-16T12:35:51+00:00|||SENT|||ebd2b1398f99286bc25de17fc02820fc|||LLY|||European Commission approves Lilly's Foundayo (orforglipron), the first non-peptide, once-daily GLP-1 pill for weight management and type 2 diabetes in adults|||歐盟執委會核准 Lilly 的 Foundayo (orforglipron)，為首款用於成人體重管理與第二型糖尿病的非胜肽、每日一次 GLP-1 口服藥
-2026-12-16T12:36:02+00:00|||SENT|||d34da34a9807083f8bd8bc8ea6aaa249|||UNH|||UnitedHealth to restructure pharmacy benefit manager as standalone unit By Reuters|||UnitedHealth 將旗下藥品福利管理公司重組為獨立單位
-2026-12-16T12:44:46+00:00|||PASS|||1595fda2dd1f8672fcc541c1c8b222c7|||META|||The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices
-2026-12-16T12:44:51+00:00|||PASS|||46c69e7aa6e7ec34c95d4780770595ce|||NVDA|||EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover
-2026-12-16T13:30:50+00:00|||PASS|||bfa7864f9ff6e3732eb9b5f6997066d9|||GOOGL|||Discovery Loop, founded by ex-Google exec, targeting $22B valuation: report (GOOG)
-2026-12-16T13:32:26+00:00|||PASS|||1e2cbedee28d958dd72e148e265504eb|||NVDA|||Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day
-2026-12-16T13:32:33+00:00|||PASS|||3ce3a0db7721f312693cb2e04330f008|||QCOM|||Qualcomm wraps up acquisition of aiMotive from Stellantis
-2026-12-16T13:32:49+00:00|||SENT|||5a43e5bec30e3aa0430e76c68f3d9fc0|||SKHY|||SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub — memory giant passed on a full wafer fab over tech-transfer concerns|||SK Hynix 評估最多 $3.1 billion 興建日本首座晶片封裝廠與研發中心，因技術轉移疑慮放棄完整晶圓廠
-2026-12-16T13:33:47+00:00|||PASS|||ef27bbd6022eaba0fee297511f666784|||CRM|||Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software
-2026-12-16T13:34:31+00:00|||PASS|||cdc5322a10ad6baa65f70785b76c7ed2|||SPCX|||Public interest groups call on incoming Congress to overturn SpaceX orbital data center approval
 2026-12-16T13:35:36+00:00|||PASS|||9063f6944d4e3119258d1c82ffa70929|||COIN|||Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base
 2026-12-16T13:35:55+00:00|||PASS|||3aa8935cfd5983d66d2612b69771b0c4|||ELV|||Elevance Health Unveils New Health Plan Without Traditional Deductibles or Copays
 2026-12-16T13:36:08+00:00|||SENT|||d249886d14e8bbb8f8af20daf4ee2063|||APP|||AppLovin to acquire Criteo for $1.5 billion, shares rally|||AppLovin 將以 $1.5 billion 收購 Criteo，股價上漲
@@ -1057,3 +1047,9 @@
 2026-12-30T12:32:31+00:00|||PASS|||df9df4ea739ffd1aae2f33bfa2b3fc5e|||TSLA|||Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027
 2026-12-30T12:33:48+00:00|||PASS|||d1101634a0582b1a4c03dd5ed8725533|||OKTA|||Cybersecurity stocks rise after Google AI code breach (OKTA)
 2026-12-30T12:34:23+00:00|||PASS|||36e815a22be368429c0dafa8a9162db8|||SPCX|||Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027
+2026-12-30T13:30:55+00:00|||PASS|||545c4584db8ca7e99fc04895d026f7b8|||GOOGL|||Palo Alto and More Cybersecurity Stocks That Can Keep Winning After the Google Hack
+2026-12-30T13:32:10+00:00|||PASS|||1b7c75db4a10133b1268e753ae8244a6|||TSLA|||Tesla Stock Faces Rare Yearly Drop as AI, Merger Hopes Atrophy
+2026-12-30T13:32:21+00:00|||PASS|||55ec5c5c4a69d0618a9efa25969719ab|||TSM|||Taiwan Semiconductor capex could reach $80B in 2027, Wedbush says (TSM)
+2026-12-30T13:34:38+00:00|||SENT|||e3a458f38829cf442170ae3412110f93|||NRG|||NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal|||NRG Energy 將依 15 年期 AI hyperscaler 協議，在德州興建 $3.2 billion 電廠
+2026-12-30T13:34:42+00:00|||PASS|||aa2ab8e71bdb7c10ceec90553c9a57fe|||NRG|||NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas
+2026-12-30T13:35:25+00:00|||PASS|||647044c56ffe5f7e23ffc73036782ec9|||AXON|||Taser Maker Axon Bets $1.1 Billion on Drone Maker Skydio

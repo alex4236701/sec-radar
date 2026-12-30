@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-30T20:31:49+08:00",
+ "updated_at": "2026-12-30T21:34:38+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-1fdf5a5ddbe80217",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "NRG",
+   "time": "2026-12-30 21:15",
+   "ts": "2026-12-30T21:34:38+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "NRG Energy 將依 15 年期 AI hyperscaler 協議，在德州興建 $3.2 billion 電廠",
+   "title_en": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+   "summary": "• **【核心要點】**：NRG Energy 簽下 15 年期 AI 超大型雲端業者協議，將在德州興建一座造價 $3.2 billion 的電廠。\n• **【財務影響】**：$3.2 billion 是建廠投資，可能推升資本支出與資金需求；15 年協議可能帶來長期售電收入，標題未提合約金額。",
+   "source_name": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWREVU5zZjZ4SXdkakExMDR1RjA3S055dldPRUhoODIyOGl6VExVQVVKN2hpbzF0TEw4WFo1enNhcl9HRXhRdHRIOVJ0dUUyU21nMVo5R2NNcmRvNlJpcFdKbjhEdXNSbVg0OHhxcnVXdDhKYmNSekRqMWRLQzFDQ1p3RmhzTWF2V1otallvaDlLNEJPYU5WUTZ0azJuWFJmcW5GSUZQY2c5bkx1RHVZTUxxanNMZW1DUlHSAb8BQVVfeXFMTzlDRmhlOXdTMGZpMVpTLVFsWnZ2eHZ0dmhSajNaMlJfTlNLbHJoOVo4eFF3aFBrc05mb2wzWkNCTGR5NDROc1lxMV9ROERzSTBvMU0ySVQxTnZNdWpOdzVVTy1wTGpobmxEYWFYQ0ViYl9SajlyY1RmWFpwVHRFSUV5SlhsNGowV19hYkFGck9oakVYMGxCa2pHSFhWNUVyX3IwMkF4cWlHZ1hfMWgydUszUk1GSG55enAxRXBMOUU?oc=5"
+  },
   {
    "id": "news-cf40fa89f0dab917",
    "kind": "news",
