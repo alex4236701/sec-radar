@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-31T01:31:01+08:00",
+ "updated_at": "2026-12-31T03:33:51+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-4d96243eaa51e46b",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2026-12-31 03:19",
+   "ts": "2026-12-31T03:33:51+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Pentagon 的 AI 辦公室以免競標方式授予 SpaceX 一筆價值最高 $2.84 Billion 的合約",
+   "title_en": "Pentagon’s AI Office Handed SpaceX a No-Bid Deal Worth Up to $2.84 Billion",
+   "summary": "• **【核心要點】**：五角大廈的 AI 辦公室沒有經過競標，直接給了 SpaceX 一筆合約，金額上限是 $2.84 Billion。\n• **【財務影響】**：SpaceX 是收款方，可能增加營收，但 $2.84 Billion 只是上限；標題未提及年期與認列時間。",
+   "source_name": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnFTQ2dIOVdmYjRDRFEyNzRCMlNuZjg1eGx2RGVSTFVzU3lOMG1SS1NFNGVfV2xESkZuVGI0SjU2d0U5eDVad3VxWFNHT1k2WUtvc0tab2NOeTNEekFaUE1CUTRVQ3BMWTMwcEJVYWFKOGdtbG44ZEU5SHdGSDJyazNUUEg4UFF3OGJkV1pwWVRsc2k4TGNB?oc=5"
+  },
   {
    "id": "news-a14b0a9f6aa9c892",
    "kind": "news",
