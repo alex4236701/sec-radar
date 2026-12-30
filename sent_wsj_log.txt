@@ -495,3 +495,10 @@
 2026-12-30T01:45:30+00:00|||PASS|||ad5d666a1a308ee2681ceeba87ce1a18|||1-2||||||Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba|||
 2026-12-30T01:45:30+00:00|||PASS|||9fd93d12bea4d9754be547f72c6e93bf|||1-2||||||Bearish Bets Add to Pressure on Euro|||
 2026-12-30T01:45:30+00:00|||PASS|||b3050efa895ba3db6efe6da5d5b078dd|||1-2||||||JGB Yields Fall as Chip Stocks Drop|||
+2026-12-30T02:13:44+00:00|||JUNK|||3ae8f3ccc15e3bbbe9e2aa2b2cf7c387|||||||||Oil Declines as Supply Recovery Offsets Diplomacy Stall|||
+2026-12-30T02:13:44+00:00|||JUNK|||b744ea4438e0a797af21ec2c49bade6e|||||||||Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes|||
+2026-12-30T02:13:44+00:00|||PASS|||3c46eb5f3db56222ddcf4378d2dcbc96|||3||||||Yen Nears Previous Intervention Zone|||日圓走弱，逼近先前引發干預的區間
+2026-12-30T02:13:44+00:00|||PASS|||4a89c18c63cc7de1e09e41ed7f2aead3|||3||||||Inside the 'Truth Machine'— What Kalshi Doesn't Tell You|||華爾街日報調查：預測市場 Kalshi 未明說的做法
+2026-12-30T02:13:44+00:00|||PASS|||05b0779dc84016e159a429a40bfa4c3c|||1-2||||||How Elon Musk Became a One-Man Superpower in the Ukraine War|||
+2026-12-30T02:13:44+00:00|||PASS|||038e3903ba1529c3e69983ad423a41b6|||1-2||||||Trump's Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants|||
+2026-12-30T02:13:44+00:00|||PASS|||94b4dfacca4ef4bad695d3420dcd5b93|||1-2||||||When Loose, Painful Joints Are a Sign of a Bigger Health Issue|||
