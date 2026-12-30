@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       replay_days:
-        description: '試跑最近幾天的舊標題（只印結果、不推播）；正常執行請留空'
+        description: '試跑舊標題（只印結果、不推播），例如 14 或 14-12；正常執行請留空'
         required: false
         default: ''
 

@@ -24,6 +24,7 @@ import hashlib
 import json
 import os
 import re
+import sys
 import time
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -423,6 +424,8 @@ WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一
       大型科技公司的重大事件（執行長去留、重大調查、拆分）、主要股價指數單日漲跌 3% 以上或熔斷、油價單日漲跌 5% 以上。
 4 分：對某個產業或某家大公司有實質影響：
       政策有具體動作（正式提案、審議、啟動調查、列入或移出黑名單），或總統對審議中、待簽署的重大法案改變態度；
+      首度揭露的政府內幕，內容直接關係重大管制或監管的走向（例如國安單位已擬好打擊晶片走私的備忘錄、
+      官員不顧警告擱置對中晶片管制、主管機關遲遲不把某些公司列入黑名單）；主要央行或台灣央行升降息；
       通膨、就業等重要數據明顯偏離預期或創多年新高新低；
       供應鏈實際變化（晶片、能源、礦物、電力、AI 資料中心的停工、缺口、重大投資）、大規模資安攻擊；
       戰事擴及新的國家，或航道、空域開始受限；
@@ -430,7 +433,7 @@ WSJ_SYSTEM_PROMPT = """你是一位嚴謹的美股買方策略分析師，替一
       重要新藥核准或關鍵試驗結果、信用評等調降、涉及刑事起訴；
       會改變產業競爭、或對美國上市公司影響重大的併購。金額只是參考，不能只因為金額大就給 4 分以上；
       和美股關聯低的海外併購（例如歐洲當地電信、銀行整併）最高 3 分。
-3 分：有新事實但影響有限。例如一般公司新聞、例行經濟數據、中小型併購、還在洽談的交易、戰事零星傷亡、
+3 分：有新事實但影響有限。例如一般公司新聞、例行經濟數據、中小型併購、還在洽談的交易、併購途中的加價／拒絕／表態支持（距離首次宣布再久也一樣）、戰事零星傷亡、
       官員或議員的喊話、重申立場、反對或擔憂（沒有具體動作）。
 
 【其他規則】
@@ -957,15 +960,16 @@ def main():
 
 
 # ==================== 試跑（不推播、不寫紀錄） ====================
-def replay(days):
+def replay(windows):
     """
     改完評分標準後用來試跑：拿紀錄檔裡最近幾天「當時 3 分以上」的標題，照時間順序重新給 AI 判讀，
-    只把結果印在執行紀錄裡，不推 Discord、不改任何檔案。紀錄檔沒有存摘要，所以只看標題，會比實際上線少一點資訊。
+    windows 是 [(幾天前開始, 幾天前結束)]，例如 [(14, 0)] 是最近 14 天。只把結果印在執行紀錄裡，不推 Discord、不改任何檔案。紀錄檔沒有存摘要，所以只看標題，會比實際上線少一點資訊。
     """
     tickers = tracked_tickers()
-    since = datetime.now(UTC_TZ) - timedelta(days=days)
-    rows = sorted((r for r in load_log() if r["time"] >= since and r["score"] in ("3", "4", "5")), key=lambda r: r["time"])
-    print(f"🧪 試跑最近 {days} 天、當時 3 分以上的標題 {len(rows)} 則（不推播、不寫紀錄）", flush=True)
+    now, days = datetime.now(UTC_TZ), sum(a - b for a, b in windows)
+    rows = sorted((r for r in load_log() if r["score"] in ("3", "4", "5")
+                   and any(now - timedelta(days=a) <= r["time"] <= now - timedelta(days=b) for a, b in windows)), key=lambda r: r["time"])
+    print(f"🧪 試跑 {windows}（幾天前到幾天前）共 {days} 天、當時 3 分以上的標題 {len(rows)} 則（不推播、不寫紀錄）", flush=True)
     pushed, total = [], 0
     for start in range(0, len(rows), AI_BATCH_SIZE):
         batch = [{"title": r["title"], "summary": "", "row": r,
@@ -997,8 +1001,13 @@ def replay(days):
 
 
 if __name__ == "__main__":
-    replay_days = (os.environ.get("WSJ_REPLAY_DAYS") or "").strip()
-    if replay_days.isdigit() and int(replay_days) > 0:
-        replay(min(int(replay_days), LOG_KEEP_DAYS))
+    # 例如 14（最近 14 天）、14-12（14 天前到 12 天前）、14-12,8-6（兩段都跑）
+    replay_text = (os.environ.get("WSJ_REPLAY_DAYS") or "").replace(" ", "")
+    if replay_text:
+        parts = [re.fullmatch(r"(\d+)(?:-(\d+))?", p) for p in replay_text.split(",")]
+        wins = [(int(m[1]), int(m[2] or 0)) for m in parts if m]
+        if not all(parts) or any(a <= b or a > LOG_KEEP_DAYS for a, b in wins):
+            sys.exit(f"🛑 試跑天數看不懂：{replay_text}（例如 14、14-12、14-12,8-6）")     # 絕不能因為打錯就變成正常推播
+        replay(wins)
     else:
         main()
