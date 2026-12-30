@@ -1856,14 +1856,11 @@
 2026-12-23T15:45:53+00:00|||PASS|||c49372698e40fa5ac2f6d312d4b42f68|||3||||||The Era of Cheap Tech Is Over. AI Is Only Part of the Story.|||廉價科技時代結束，AI只是原因之一
 2026-12-23T15:45:53+00:00|||PASS|||c8c63d6c068a5994f2b1273c39587c46|||1-2||||||Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents|||
 2026-12-23T15:45:53+00:00|||PASS|||e1788094c7ea0e784a10286fb26b5cc6|||1-2||||||'A Road to Foreclosure': How the Immigration Crackdown Is Sinking Landlords|||
-2026-12-23T16:45:56+00:00|||JUNK|||a7cb84b3a8d059937fd130f6a83e259b|||||||||Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill|||
 2026-12-23T16:45:56+00:00|||DUP|||9f1211653ca0b838d1b84397a30e5867|||5||||||Key inflation measure hits three-year high|||關鍵通膨指標升至三年新高
 2026-12-23T16:45:56+00:00|||PASS|||c93f323bd661ea5f16be057d2c1e119b|||1-2||||||European Indexes Follow U.S., Asia Lower|||
 2026-12-23T16:45:56+00:00|||PASS|||3c9baf6c5db2ed6f1a6ad853521940e5|||1-2||||||AI Is Killing Jobs, Just Not in the Way We Expected|||
 2026-12-23T16:45:56+00:00|||PASS|||81abaa191658c93ee4ba18856da99aab|||1-2||||||His $3.5 Million Montauk House Was Assembled Like an IKEA Bookcase|||
 2026-12-23T16:45:56+00:00|||PASS|||f7fdb75de9834f78ac2968524f92d625|||3||||||U.S. Crude Oil Supplies Post Weekly Increase|||美國原油庫存單週增加
-2026-12-23T17:45:38+00:00|||JUNK|||d73b0f0eb600464fb4984737282b59c7|||||||||Oil Falls After Trump Rules Out Immediate Military Action Against Iran|||
-2026-12-23T17:45:38+00:00|||JUNK|||750c8513e8aaa5bdf0a2a8a972d6cb34|||||||||Opinion | Turkey's Neo-Ottoman Risk|||
 2026-12-23T17:45:38+00:00|||DUP|||e1e951f6c76f9c766f3ae06735269923|||4||||||Overall inflation eased last month, but underlying inflation hit a three-year high, underscoring how far the Federal Reserve remains from meeting its 2% goal|||整體通膨上月降溫，但核心通膨升至三年高點
 2026-12-23T17:45:38+00:00|||PASS|||9fc98ece716de3b7c708acb89a0b1884|||1-2||||||Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes|||
 2026-12-23T17:45:38+00:00|||PASS|||e7c2490c37d2e73c085e27621a77b6aa|||1-2||||||Exclusive | House Democrats Bulk Up Legal Office in Anticipation of Battles With White House|||
@@ -2342,3 +2339,9 @@
 2026-12-30T16:45:34+00:00|||PASS|||a3b2c2ef5e10e24b5bd0bc5fd5f64b16|||3||||||U.S. Crude Oil Stockpiles Post Large Weekly Increase|||美國原油庫存單週大增500萬桶，市場原預期減少
 2026-12-30T16:45:34+00:00|||DUP|||5ec3a94f9a08805fd023bc12cfd819b0|||4||||||Snap to Pay Up to $500 Million to Settle Teen-Addiction Suits|||Snap將支付最高5億美元和解青少年成癮訴訟
 2026-12-30T16:45:34+00:00|||PASS|||0b567a11f8fd80db9dcae61069ceca3b|||3||||||How the Democrats Plan to Level Their Sights on Wall Street|||民主黨掌控國會之際，準備針對信用卡、私募股權與住房採取行動
+2026-12-30T17:45:34+00:00|||JUNK|||417218ba6b3abb8ef0df37176788fcab|||||||||Stock Market Today: Stocks Drop to Session Lows|||
+2026-12-30T17:45:34+00:00|||JUNK|||a768fa9e44439f1e9ff097bc401db5c9|||||||||Gold Futures Lose Ground As U.S. Dollar Gains|||
+2026-12-30T17:45:34+00:00|||PASS|||9ea93433e68e3888456d4923392ad0aa|||1-2||||||Australian Startup Eudaemon Seeks $12 Million to Enter $15 Billion Condom Market|||
+2026-12-30T17:45:34+00:00|||PASS|||ca9822629906851d0b8b48e27115b9e0|||1-2||||||Meta's AI Chief Under Fire for Remarks Disparaging Humans|||
+2026-12-30T17:45:34+00:00|||PASS|||0e00ad757b4421b3b84578ce609e2e99|||1-2||||||Vote for The Wall Street Journal's House of the Year|||
+2026-12-30T17:45:34+00:00|||PASS|||0bfc3af343608d5844e79d04982e4bf5|||1-2||||||How Ukraine Became a Testing Ground for AI Therapists|||
