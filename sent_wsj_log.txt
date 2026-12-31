@@ -2376,3 +2376,6 @@
 2026-12-31T02:45:32+00:00|||PASS|||d66d17d1268de1149f39cdca5e6bfcf4|||1-2||||||Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba|||
 2026-12-31T03:45:33+00:00|||DUP|||bd091b2a2c26b1bc7bb491da74af7240|||3||||||Trump Is Considering New Strikes on Iran|||川普考慮對伊朗發動新一波打擊
 2026-12-31T03:45:33+00:00|||PASS|||c3ded9c5b1f6c918d0c680671b97cf58|||1-2||||||Hawkish Fed, Haven Demand Lift Dollar Into Year-End|||
+2026-12-31T04:45:31+00:00|||PASS|||41c7695f0fb36a9a1e04981f93623dcd|||1-2||||||Hong Kong's IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder|||
+2026-12-31T04:45:31+00:00|||PASS|||7483e418cdb062f9c212cab8882d314d|||1-2||||||Tech Stocks Could Still Have a Strong Year in 2027|||
+2026-12-31T04:45:31+00:00|||PASS|||803973a7fd9de7ad97444fc17edf540c|||1-2||||||Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes|||
