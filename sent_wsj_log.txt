@@ -1922,8 +1922,6 @@
 2026-12-24T13:45:34+00:00|||PASS|||39ed0205b4642ecd09f026fe862c6ec5|||1-2||||||This Coming Year in AI, Cash Will Be King|||
 2026-12-24T14:45:35+00:00|||PASS|||8a2d4ecb3cbb6cdc49a6339d527a8e8d|||1-2||||||A Bathroom Confession Sparks a Debate Over His-and-Hers Toilets|||
 2026-12-24T14:45:35+00:00|||PASS|||300061c1e5127328783fce2773dea59e|||1-2||||||Canada Wholesale Sales Estimated to Have Risen in November|||
-2026-12-24T15:45:31+00:00|||JUNK|||cbf344d8ffb943c6092c2c145873d3eb|||||||||Oil Futures Extend Decline in Light Pre-Holiday Trade|||
-2026-12-24T15:45:31+00:00|||JUNK|||23831650483fc77bac96d6cb099354be|||||||||Stocks Advance After U.S., China Extend Trade Truce|||
 2026-12-24T15:45:31+00:00|||PASS|||cabc4e8d8b7f50f3dcfa77a949aee605|||3|||META|||Meta to Appeal Dutch Ban on Smartglasses Sale|||荷蘭禁售 Meta 智慧眼鏡，Meta 將提出上訴
 2026-12-24T15:45:31+00:00|||PASS|||1625a64893605d79e4c94d003098db1c|||1-2||||||Inside the Burgeoning Business of Marketing Hope to Estranged Parents|||
 2026-12-24T16:45:32+00:00|||PASS|||50f268c0a080c37d6529a33f3c1fe42b|||3||||||Charter Communications Sues L.A. Lakers Over TV Rights|||Charter 控告洛杉磯湖人隊，爭議轉播權合約
