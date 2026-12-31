@@ -1,7 +1,22 @@
 {
- "updated_at": "2027-01-01T02:33:20+08:00",
+ "updated_at": "2027-01-01T03:33:08+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-d61f1c63ccb594a3",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "DDOG",
+   "time": "2027-01-01 02:56",
+   "ts": "2027-01-01T03:33:07+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "The Information 報導：駭客入侵 Datadog 系統並存取敏感資料（Reuters）",
+   "title_en": "Hackers breached Datadog system and accessed sensitive data, The Information reports By Reuters",
+   "summary": "• **【核心要點】**：The Information 報導駭客入侵 Datadog 系統並存取敏感資料，目前屬媒體報導，摘要未提及公司是否證實。\n• **【財務影響】**：標題未提及金額或受影響範圍；資料與雲端服務商遭入侵，可能影響客戶信任與續約，並增加調查及法律成本。",
+   "source_name": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTDZSdHJNVVFoaGVBTHBvUkd0ZnI1MGN1VEE0aUZvbjBMc2lZUWo2OG1IejFEV0szTk92Rk5tSDhrTUtJRVBMWDFRcE1GbUpHWDlCYmFTX2RVc280cjFCZXA3RTRXLVl0aFpWM3hiNWVaNXU5czU1NU9taTVaQTg1YW9hUmhpTnJqcGhncmJDTFpzRHpJd0pOUk9Ob2FLNHE4YkZYWXpxUEJJTjRITnlENHFLb2huZlpwdnRPWndBVVpjeU9GOXEtQXFCNlhVWXpIV0lnZA?oc=5"
+  },
   {
    "id": "news-2ca92ef8fdb62fd3",
    "kind": "news",

@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2026-12-31|||2026-10-21T13:41:10+00:00
-2026-12-17T19:32:06+00:00|||PASS|||ffc6aa6a9b4c0495f827a9701fca0f84|||AVGO|||Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
-2026-12-17T19:32:23+00:00|||PASS|||dec19bd33ee2d6cbcab6666322b4f440|||AMZN|||New York City due to pass safety bill regulating Amazon package deliveries By Reuters
-2026-12-17T19:32:36+00:00|||SENT|||8cb3a231dc6b5e1f185014096a003200|||NVDA|||Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny|||Nvidia 在 Huang 受審視之際宣傳與 Hugging Face 的 $13 Billion 交易
-2026-12-17T19:34:27+00:00|||PASS|||22e4f9cbc86d47888f10578dfe1b76d1|||SPCX|||SpaceX: A Potential $10 Billion Trump Account Giveaway Changes Little (NASDAQ:SPCX)
 2026-12-17T20:31:38+00:00|||PASS|||c318e39030db78837614ce147a35253e|||AVGO|||Broadcom faces $1.5 billion exposure under $72 billion AI rack guarantees: Baird
 2026-12-17T20:31:53+00:00|||PASS|||c8400b1f72166b180268ffc825d341c0|||GEV|||GE Vernova’s Dividend Hike Was Strategically Brilliant. Here’s Why.
 2026-12-17T20:32:13+00:00|||PASS|||6708c4aa3c794d015f75cad1c202014f|||AMZN|||New York City moves to regulate Amazon deliveries as company threatens new fees
@@ -995,3 +991,7 @@
 2026-12-31T18:31:39+00:00|||PASS|||554db0186fc3a1e7211394461c4c475a|||MU|||Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion (NASDAQ:MU)
 2026-12-31T18:33:06+00:00|||SENT|||8a1d68b553b8331a5556afda7293305c|||ORCL|||Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect|||Oracle 的 $43 billion 密西根資料中心 12 年稅收減免遭叫停——法官在原定生效前兩天下令凍結
 2026-12-31T18:33:20+00:00|||SENT|||eaa3626fb66474f56d19da7c6c44368f|||DDOG|||Datadog Stock Drops After Hackers Breach Partner Systems|||駭客入侵合作夥伴系統後，Datadog 股價下跌
+2026-12-31T19:31:04+00:00|||PASS|||8d586748cdc7f9f129c497ae601244c7|||NVDA|||Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers
+2026-12-31T19:31:06+00:00|||PASS|||1843ae3607896c3e5f9472b3d64931eb|||NVDA|||Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers
+2026-12-31T19:33:05+00:00|||PASS|||37670df01b04a5981b0059604cf865fa|||DDOG|||Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs
+2026-12-31T19:33:07+00:00|||SENT|||8f8f09533e144a1cc7abc53d3d609a36|||DDOG|||Hackers breached Datadog system and accessed sensitive data, The Information reports By Reuters|||The Information 報導：駭客入侵 Datadog 系統並存取敏感資料（Reuters）
