@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-31|||2026-10-21T13:41:10+00:00
-2026-12-17T17:35:46+00:00|||PASS|||33d2eb278831f97ddf7dc54c3c56d81a|||APP|||AppLovin's proposed Criteo acquisition to boost customer base: Needham
-2026-12-17T17:58:26+00:00|||SENT|||e0e0fe76a7281a1e97d01936743fd299|||WULF|||TeraWulf Inc. Announces Pricing of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus|||TeraWulf Inc. 宣布 $5.25 Billion 優先擔保票據定價，用於 Justified Data Campus 融資
-2026-12-17T17:59:08+00:00|||PASS|||34743b3d34779a8ee393de59c652c17f|||NVDA|||Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs
-2026-12-17T17:59:10+00:00|||PASS|||e560fc5f555267fab43a6e8ec3d17065|||NVDA|||Is Trump Negotiating US Stake in Nvidia? Expert Says ‘Jensen Gets Protection, Washington Gets a Piece’ as
-2026-12-17T18:00:17+00:00|||PASS|||abb0ec715723b349d1521de24123f1a2|||NOW|||Naitiv Acquires MavenNext For ServiceNow Delivery Scale, Nearshore Capacity: CEO
-2026-12-17T18:34:16+00:00|||SENT|||635f93d1fb44b5f21373bed74e6a21a8|||IRDM|||Iridium Communications (IRDM) Completes Acquisition That Creates A Fully Integrated Satellite Company|||Iridium Communications (IRDM) 完成收購，打造完整整合的衛星公司
 2026-12-17T19:32:06+00:00|||PASS|||ffc6aa6a9b4c0495f827a9701fca0f84|||AVGO|||Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
 2026-12-17T19:32:23+00:00|||PASS|||dec19bd33ee2d6cbcab6666322b4f440|||AMZN|||New York City due to pass safety bill regulating Amazon package deliveries By Reuters
 2026-12-17T19:32:36+00:00|||SENT|||8cb3a231dc6b5e1f185014096a003200|||NVDA|||Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny|||Nvidia 在 Huang 受審視之際宣傳與 Hugging Face 的 $13 Billion 交易
@@ -996,3 +990,8 @@
 2026-12-31T17:26:38+00:00|||SENT|||2b572d1ef11b46c74180aa4b619978f4|||AAPL|||Hackers race to develop Apple iPhone exploit that could affect millions of devices: report (AAPL)|||報導：黑客競相開發 Apple iPhone 漏洞利用工具，可能影響數百萬部裝置
 2026-12-31T17:30:01+00:00|||PASS|||bfe16d995bd741a7ee0ef239ae16fbe2|||COST|||Costco Recalled Popular Frozen Food in 12 States Due to Contamination Risk
 2026-12-31T17:30:02+00:00|||PASS|||39a2c6ff411b981114785a3e367c0dd8|||COST|||Costco Announces Recall on Popular Product for Potential Hard Plastic Contamination
+2026-12-31T18:31:06+00:00|||PASS|||fda49281b0f6b88b6af3d24624af7ee6|||MSFT|||Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum
+2026-12-31T18:31:15+00:00|||PASS|||32573340255cd43eb4db34049cde36be|||NVDA|||Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal
+2026-12-31T18:31:39+00:00|||PASS|||554db0186fc3a1e7211394461c4c475a|||MU|||Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion (NASDAQ:MU)
+2026-12-31T18:33:06+00:00|||SENT|||8a1d68b553b8331a5556afda7293305c|||ORCL|||Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect|||Oracle 的 $43 billion 密西根資料中心 12 年稅收減免遭叫停——法官在原定生效前兩天下令凍結
+2026-12-31T18:33:20+00:00|||SENT|||eaa3626fb66474f56d19da7c6c44368f|||DDOG|||Datadog Stock Drops After Hackers Breach Partner Systems|||駭客入侵合作夥伴系統後，Datadog 股價下跌
