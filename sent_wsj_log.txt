@@ -2364,3 +2364,8 @@
 2026-12-30T23:45:38+00:00|||DUP|||f7e5cfc8488b6b7b95067b21deb85d1c|||3||||||U.S. Attack Threatens the Fragile Lifeline From America to Cuba|||美國攻擊古巴後航班暫停、哈瓦那誓言斷絕關係，兩地民生往來命脈受威脅
 2026-12-30T23:45:38+00:00|||PASS|||748deb8b3b0b6aa4cf9e984ed2ea8179|||3||||||South Korea's Annual Inflation Accelerates in 2026|||南韓12月通膨升溫超出預期，仍高於央行2%目標
 2026-12-30T23:45:38+00:00|||PASS|||64ded25e82424fe82012184381e19193|||3||||||Trump Issues Surprise Vetoes in New Challenge to Congress|||川普出乎意料動用否決權，再度向國會下戰帖
+2026-12-31T00:45:38+00:00|||JUNK|||c1697f0e616ba2f173c39244d2dea32a|||||||||Basic Materials Roundup: Market Talk|||
+2026-12-31T00:45:38+00:00|||JUNK|||a19075030f1ab567ed2399f16d5b3a20|||||||||Gold Drops as Fed Minutes Boost Rate Hike Expectations|||
+2026-12-31T00:45:38+00:00|||PASS|||a2d4d11a0fe3c38d695b3dcd94e7a2be|||1-2||||||America's Fight With Canada Has a Surprise Winner: China|||
+2026-12-31T00:45:38+00:00|||PASS|||200d0864fbbddb38f4de52e2c2fb5753|||1-2||||||Tech That Will Change Your Life in 2027|||
+2026-12-31T00:45:38+00:00|||PASS|||332787a1351ee507e1dd95bff7914a73|||1-2||||||Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots|||
