@@ -1509,3 +1509,4 @@
 0000072903-26-000195|||2026-12-31|||SENT|||XEL|||利多｜【8-K 公告解讀】|||https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm
 0001213900-26-134216|||2026-12-31|||SKIP|||TE|||8-K
 0001959173-26-009027|||2026-12-31|||DIGEST|||FCEL|||144 Form 144 內部人預告賣股：Bishop Michael S.（Former Officer），5,642 股（佔總股數 0.007%），約 $30,693|||https://www.sec.gov/Archives/edgar/data/886128/000195917326009027/xsl144X01/primary_doc.xml
+0001959173-26-009029|||2026-12-31|||DIGEST|||KEYS|||144 Form 144 內部人預告賣股：Dhanasekaran Satish（高階主管、董事），6,000 股（佔總股數 0.004%），約 $1.78M|||https://www.sec.gov/Archives/edgar/data/1601046/000195917326009029/xsl144X01/primary_doc.xml
