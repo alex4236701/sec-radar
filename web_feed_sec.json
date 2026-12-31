@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "direction": "利多",
+   "id": "sec-0000072903-26-000195",
+   "kind": "sec",
+   "source_name": "SEC 8-K",
+   "summary": "• **【核心要點】**：Xcel 與一家超大規模雲端業者簽下 20 年資料中心供電協議，配套約 4,400MW 新電源，增量資本支出約 80 億美元。\n\n• **【財務影響】**：投資可望墊高費率基礎，新增服務成本由客戶承擔；但 2027 年才送件審批，獲利貢獻與籌資方式未揭露，須留意舉債及增發壓力。",
+   "tag": "8-K (項目: 7.01)",
+   "ticker": "XEL",
+   "tier": "alert",
+   "time": "2026-12-31 19:05",
+   "title_en": "",
+   "title_zh": "【8-K 公告解讀】",
+   "ts": "2026-12-31T19:05:55+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+  },
+  {
    "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1070235/000195004726012750/xsl144X01/primary_doc.xml",
    "kind": "sec",
@@ -6737,5 +6752,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2026-12-31T06:05:50+08:00"
+ "updated_at": "2026-12-31T19:05:55+08:00"
 }
