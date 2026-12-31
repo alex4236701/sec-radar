@@ -1926,8 +1926,6 @@
 2026-12-24T15:45:31+00:00|||PASS|||1625a64893605d79e4c94d003098db1c|||1-2||||||Inside the Burgeoning Business of Marketing Hope to Estranged Parents|||
 2026-12-24T16:45:32+00:00|||PASS|||50f268c0a080c37d6529a33f3c1fe42b|||3||||||Charter Communications Sues L.A. Lakers Over TV Rights|||Charter 控告洛杉磯湖人隊，爭議轉播權合約
 2026-12-24T16:45:32+00:00|||SENT|||71d0a79549eb4439a881bd18c8f9d724|||4||||||New York Fed's Williams: Further Tightening Will Likely Be Appropriate Next Year|||紐約聯準銀行總裁 Williams：明年進一步緊縮很可能是適當的
-2026-12-24T17:45:34+00:00|||JUNK|||673afec7d93eebafdff0adc158d79eb4|||||||||Opinion | A Blue Wave, French Riots, Yen and a Year to Remember|||
-2026-12-24T17:45:34+00:00|||JUNK|||86fa8e0609d8654bd28115f2d38c6bd1|||||||||Opinion | The Quiet Majesty of His Coming|||
 2026-12-24T17:45:34+00:00|||PASS|||6d164aed8854d0ad2d03b03d51677795|||1-2||||||A Year of Historic IPOs Masks a Shrinking Pool of Public Companies|||
 2026-12-24T17:45:34+00:00|||PASS|||9ba7f2ff888ec782544d42c52f9050d9|||1-2||||||Automatic Military Draft Registration Is Set to Start Friday. The Plan Is Unclear.|||
 2026-12-24T17:45:34+00:00|||PASS|||d3696eb461dca280463e70a3686899e5|||1-2||||||Europe Races to Guard Its Energy Grid From Attack|||

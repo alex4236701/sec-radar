@@ -1,6 +1,35 @@
 {
  "heartbeat": "2026-12-31",
- "pending": [],
+ "pending": [
+  {
+   "fp": "57bb34c8dcf5306d647a375e1ae585aa",
+   "title": "Meta, Google, TikTok Lose Bid to Block California's Child Social-Media Law",
+   "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd?mod=rss_Technology",
+   "time": "2026-12-31T17:37:00+00:00",
+   "summary": "A federal judge declined requests from the three companies to block portions of a California law that would block social-media platforms from showing “addictive features” to users under the age of 16.",
+   "section": "科技",
+   "exclusive": false,
+   "tracked": [
+    "GOOGL",
+    "META"
+   ],
+   "ai": {
+    "id": 1,
+    "src": "Meta, Google, TikTok Lose Bid to",
+    "score": 4,
+    "dup": false,
+    "category": "政策",
+    "direction": "利空",
+    "zh": "Meta、Google、TikTok敗訴，法官拒絕阻擋加州兒童社群媒體法部分條款",
+    "why": "加州限制向16歲以下用戶呈現成癮性功能，業者的阻擋聲請遭駁回",
+    "impact": "承壓：社群平台，META、GOOGL",
+    "tickers": [
+     "META",
+     "GOOGL"
+    ]
+   }
+  }
+ ],
  "usage": {
   "2026-12-31": {
    "calls": 21,
@@ -9,10 +38,10 @@
    "usd": 0.2214
   },
   "2027-01-01": {
-   "calls": 1,
-   "in": 3108,
-   "out": 38,
-   "usd": 0.0066
+   "calls": 2,
+   "in": 6430,
+   "out": 469,
+   "usd": 0.01755
   }
  }
 }
