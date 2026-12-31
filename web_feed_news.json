@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-31T08:33:53+08:00",
+ "updated_at": "2026-12-31T20:34:44+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-fcd63d4e2259b79e",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "XEL",
+   "time": "2026-12-31 19:58",
+   "ts": "2026-12-31T20:34:44+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Xcel Energy 與 hyperscaler 簽署 AI 資料中心供電協議，將投資 $8 billion",
+   "title_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "summary": "• **【核心要點】**：Xcel Energy 和一家未具名的大型雲端業者簽了 AI 資料中心供電協議，並將投資 $8 billion。\n• **【財務影響】**：供電可能增加售電營收；$8 billion 屬資本支出，金額龐大，可能需舉債或增發股份籌資，標題未提條款與時程。",
+   "source_name": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5"
+  },
   {
    "id": "news-b559a2cb7cbc2830",
    "kind": "news",

@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-31|||2026-10-21T13:41:10+00:00
-2026-12-17T12:33:07+00:00|||PASS|||bd8107d1dcb8bacbe96f669b32f59f5c|||ORCL|||At a 10 Multiple, Oracle’s “$20 of Earnings Power” Means $200 a Share, per Brent Thill. Time to Buy?
-2026-12-17T12:33:50+00:00|||PASS|||5aa41af17f6409132be8c57e142f5aa1|||SPCX|||Gwynne Shotwell Reveals When SpaceX Could Launch Rockets From $100 Billion Louisiana Site — and How Many
-2026-12-17T12:34:33+00:00|||SENT|||c62986c0e94ebc82255b6e1cc70a485f|||TE|||T1 Energy prices $80.25M public offering at $1.08 per share|||T1 Energy 以每股 $1.08 公開發行定價，募資 $80.25M
 2026-12-17T13:30:49+00:00|||PASS|||66e8f02f641870c5f64cd58e01c254c9|||WULF|||WULF vs IREN: comparing dilution risk, growth estimates, and valuation
 2026-12-17T13:31:20+00:00|||SENT|||c7fdc2298f3e20b9933a39f78c53dc0f|||MKSI|||MKS Targets $9.5 Billion in Revenue by 2031 as AI Fuels Chip Equipment Demand|||MKS 目標 2031 年營收達 $9.5 Billion，AI 帶動晶片設備需求
 2026-12-17T13:32:21+00:00|||PASS|||331097f06f1c92e6b9d7069555cad7d0|||AMZN|||The best last-minute gifts to buy during Amazon's Super Saturday sale, according to a gifting expert
@@ -1018,3 +1015,7 @@
 2026-12-31T11:31:10+00:00|||PASS|||4499e7765088f64f6ce273141e8cd418|||NVDA|||Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm
 2026-12-31T11:31:41+00:00|||PASS|||cc265b0790304b52ea11dfb75c1efe3a|||MU|||Micron Stock Set for Longest Losing Streak Since 2015. The Buyback Buzz Is Long Gone.
 2026-12-31T11:33:35+00:00|||PASS|||f21a98b8ab7cf1f4230a09a58ecd4958|||SPCX|||In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
+2026-12-31T12:33:47+00:00|||PASS|||892358fce652b4731a642e595157a9e2|||SPCX|||Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds
+2026-12-31T12:34:09+00:00|||PASS|||1b5f453917184d02c418ae549d368df2|||TE|||T1 Energy names David Seigler COO; director Todd Kantor steps down to advisory role
+2026-12-31T12:34:43+00:00|||SENT|||50446b9ab5246411e2a121185776afde|||XEL|||Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion|||Xcel Energy 與 hyperscaler 簽署 AI 資料中心供電協議，將投資 $8 billion
+2026-12-31T12:34:59+00:00|||PASS|||c8c0ba695f024b524b4680d3100085bd|||LLY|||This New Year, Lilly introduces new Zepbound (tirzepatide) savings offer to support healthy weight resolutions
