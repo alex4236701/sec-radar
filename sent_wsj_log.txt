@@ -1914,7 +1914,6 @@
 2026-12-24T11:45:46+00:00|||PASS|||f858dd96d4f7510a5bad3b3acd5df977|||3|||NVDA|||Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore|||輝達前合作夥伴 Megaspeed 在新加坡面臨刑事指控
 2026-12-24T11:45:46+00:00|||PASS|||c2a94d4aebbcfa516f3671d905c5859d|||1-2||||||Four Charts That Defined Investing This Year|||
 2026-12-24T11:45:46+00:00|||PASS|||92db623b15cf0ec5c2129b74f6eab177|||1-2||||||Ukraine, Russia Begin Fragile Christmas Truce|||
-2026-12-24T12:45:35+00:00|||JUNK|||3b049ba81a74f1c203459f4a030b7484|||||||||U.S. Treasury Yields Decline Following Mixed Wholesale Price Data|||
 2026-12-24T12:45:35+00:00|||PASS|||174a64a24252905e40c67b47e2a191e9|||1-2||||||Is Trump Going to Invade Cuba?|||
 2026-12-24T12:45:35+00:00|||DUP|||e591e7484deeb83f2b42161c98dba8c2|||4||||||U.S., China Extend Trade Truce to July|||美中貿易休戰延長至七月
 2026-12-24T12:45:35+00:00|||PASS|||43f223614a3a088bab68fb936bf83093|||1-2||||||What We Learned About How CFOs Work With CEOs|||
@@ -2398,3 +2397,4 @@
 2026-12-31T11:45:33+00:00|||PASS|||e1bf2f7902ccaba749e6b727cac81766|||1-2||||||The New Starter Home in Westchester County Costs $560,000—and It's a Condo|||
 2026-12-31T11:45:33+00:00|||PASS|||4ab5d7871ca4acc3da0594656c25fa7a|||1-2||||||Democrats Taking Control of Congress to Put Critical Focus on Wall Street|||
 2026-12-31T11:45:33+00:00|||SENT|||e736f334ccf094fbff2875d803dd4a6d|||5||||||Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes|||川普考慮對伊朗發動新一波打擊，油價大漲逾 6%
+2026-12-31T12:45:32+00:00|||PASS|||f63ae6443bc789c9ff5b4abe285108c3|||1-2||||||Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027|||
