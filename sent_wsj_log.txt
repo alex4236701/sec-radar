@@ -1903,9 +1903,6 @@
 2026-12-24T08:45:36+00:00|||DUP|||6f651fb7af1fbd1da5564ab34bedea47|||3||||||Anglo American Extends Chile Copper Mine Suspension as Work on Spills Continues|||英美資源因清理洩漏，延長智利銅礦停工
 2026-12-24T08:45:36+00:00|||PASS|||1905455473127133b62dd94ca4ab5cd1|||3||||||Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues|||英美資源延長智利銅礦停工，持續處理洩漏問題
 2026-12-24T09:45:36+00:00|||PASS|||50bc02ef80d704f25ae9995bd759b30d|||1-2||||||Euro Stays Weak Against Dollar on Expectations of January Fed Rate Hike|||
-2026-12-24T10:45:34+00:00|||JUNK|||fa30cc84c282b3c2789e8d3d7d29456b|||||||||Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce|||
-2026-12-24T10:45:34+00:00|||JUNK|||4ac78f77f5900bcea5091d9946a438ab|||||||||Stock Futures Edge Higher After U.S., China Extend Trade Truce|||
-2026-12-24T10:45:34+00:00|||JUNK|||5c8af7d38fa64075d4548e54556b3aae|||||||||Dollar Holds Near 21-Month High on January Fed Hike Bets|||
 2026-12-24T10:45:34+00:00|||DUP|||2b75b19095988f938922a8f9f8b5924e|||4||||||Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears|||Altria 與日本菸草收購案逼近，帝國品牌股價領漲富時100
 2026-12-24T10:45:34+00:00|||PASS|||374581360071ea2e5500a1f307508d7b|||1-2||||||Why This Year's Blockbuster IPOs Weren't a Win for Public Markets|||
 2026-12-24T10:45:34+00:00|||PASS|||b0934140b5a0a0d09c1d924fddf9df0b|||3||||||Your $1,000-a-Night Hotel Bill Is the Stock Market's New Winning Trade|||千美元一晚的房價，讓美國飯店業主股成為股市新贏家交易
@@ -2387,3 +2384,12 @@
 2026-12-31T08:45:36+00:00|||PASS|||d95b024d9c00f147e63af5f91f02b37d|||1-2||||||Oil Prices Rise Over 4% as Trump Weighs Iran Strikes|||
 2026-12-31T09:45:35+00:00|||PASS|||38485d15897af4f993a39c8ad9ef95f3|||1-2||||||AI a Key Factor in Dollar Outlook For 2027|||
 2026-12-31T09:45:35+00:00|||PASS|||5fa5a9137131f141b0ed6744ac40a5e4|||1-2||||||North Korean Accused of Scamming Americans Is Arrested|||
+2026-12-31T10:45:32+00:00|||JUNK|||7dbffb24e5a95c9e5446548845f34041|||||||||Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026|||
+2026-12-31T10:45:32+00:00|||JUNK|||8b95942852b737f892355f916f9c6b47|||||||||Stock Market Today: Trump Drives Markets With Oil and Copper Jump|||
+2026-12-31T10:45:32+00:00|||JUNK|||6b0aa360b4d4b62f574d8c7c4356d163|||||||||This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes|||
+2026-12-31T10:45:32+00:00|||DUP|||48d0a7b5ad2096a65cbe3bdca6262827|||5||||||Oil Prices Rise Over 5% as Trump Weighs Iran Strikes|||川普考慮再度打擊伊朗，油價大漲逾5%
+2026-12-31T10:45:32+00:00|||PASS|||d2b5a6a3ab088a1bc7fd9963cbc2af63|||1-2||||||The Legal Roadblocks Looming Over Democrats' Plans to Investigate Trump|||
+2026-12-31T10:45:32+00:00|||PASS|||7b385f884554d0351d562830c5d5614c|||1-2||||||Euro's Scope to Recover Against Dollar Could Prove Limited|||
+2026-12-31T10:45:32+00:00|||PASS|||015431bf3e04cb07330c234e63780041|||1-2||||||Bitcoin Has Flunked Every Test|||
+2026-12-31T10:45:32+00:00|||PASS|||c5cb1f07086240ecdc674aae8f22e8b2|||1-2||||||The U.S. economy grew briskly in 2026, despite obstacles such as halted labor-force growth and increased interest rates, and is heading into the new year looking resilient, writes @greg.ip|||
+2026-12-31T10:45:32+00:00|||PASS|||c43354d6eda9d0c61d8c2486d1e110b2|||1-2||||||Why a Remarkably Good Economy Has Only More Room to Run|||
