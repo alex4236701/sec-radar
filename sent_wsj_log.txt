@@ -1900,8 +1900,6 @@
 2026-12-24T04:45:34+00:00|||PASS|||b0f53bbf1971eab41668a2e9b23ede89|||1-2||||||Ex-Wife of Korean Tycoon Gets $700 Million in Latest Tech Billionaire Divorce|||
 2026-12-24T05:45:36+00:00|||PASS|||a1704be1ba0dd885c27729ec2a35caa7|||1-2||||||BOJ Governor Sees AI as Key Factor in Policymaking|||
 2026-12-24T07:45:31+00:00|||SENT|||931e1fc57ec49c3402ea48bdc81d1e6f|||5||||||Imperial Brands Signals Support for Altria, Japan Tobacco's $38.5 Billion Bid Proposal|||Imperial Brands 表態支持 Altria 與日本菸草 385 億美元收購提案
-2026-12-24T08:45:36+00:00|||JUNK|||ab2a05dea2ff7a9903fc253d3b082b34|||||||||Oil Extends Losses as Middle East Supply Concerns Ease|||
-2026-12-24T08:45:36+00:00|||JUNK|||aac61dc7a3b315f9a0bebe7de675644f|||||||||European Stock Indexes Rise as Stoxx 600 Extends Winning Streak|||
 2026-12-24T08:45:36+00:00|||DUP|||6f651fb7af1fbd1da5564ab34bedea47|||3||||||Anglo American Extends Chile Copper Mine Suspension as Work on Spills Continues|||英美資源因清理洩漏，延長智利銅礦停工
 2026-12-24T08:45:36+00:00|||PASS|||1905455473127133b62dd94ca4ab5cd1|||3||||||Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues|||英美資源延長智利銅礦停工，持續處理洩漏問題
 2026-12-24T09:45:36+00:00|||PASS|||50bc02ef80d704f25ae9995bd759b30d|||1-2||||||Euro Stays Weak Against Dollar on Expectations of January Fed Rate Hike|||
@@ -2383,3 +2381,7 @@
 2026-12-31T07:19:37+00:00|||JUNK|||f9186f2abf630a8343886e3eb81ccdba|||||||||Bitcoin Stages Year-End Rally on Quantum Consensus Hopes|||
 2026-12-31T07:19:37+00:00|||PASS|||a0b8a3531f47b0fc569afb98110045c8|||1-2||||||Hong Kong Stocks End 2026 11% Lower, Breaking Two-Year Winning Streak|||
 2026-12-31T07:45:34+00:00|||SENT|||459f42a26474f6a375b086065d4311f4|||4||||||Copper Jumps After U.S. Imposes New Tariff|||美國對進口精煉銅課徵15%關稅，銅價跳漲
+2026-12-31T08:45:36+00:00|||JUNK|||5b676094c64b007e18ace3026bb01020|||||||||European Stock Indexes Mixed at Open|||
+2026-12-31T08:45:36+00:00|||JUNK|||d7e5d94e5eede35a28b77b5ae10526ae|||||||||Treasury, Gilt Yields Jump in Shortened Trading Day|||
+2026-12-31T08:45:36+00:00|||PASS|||c9f746b8cb924791ec6a8a6304322c7d|||1-2||||||Dollar Stays Firm After Fed Minutes Point to Further Rate Hikes|||
+2026-12-31T08:45:36+00:00|||PASS|||d95b024d9c00f147e63af5f91f02b37d|||1-2||||||Oil Prices Rise Over 4% as Trump Weighs Iran Strikes|||
