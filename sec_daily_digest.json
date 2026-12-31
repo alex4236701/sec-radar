@@ -14,5 +14,21 @@
   "text": "Form 144 內部人預告賣股：Dhanasekaran Satish（高階主管、董事），6,000 股（佔總股數 0.004%），約 $1.78M",
   "ticker": "KEYS",
   "url": "https://www.sec.gov/Archives/edgar/data/1601046/000195917326009029/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-31",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：KRISTEN MCVEETY（高階主管），4 股（佔總股數 0.000%），約 $211",
+  "ticker": "CRWV",
+  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726012770/xsl144X01/primary_doc.xml"
+ },
+ {
+  "date": "2026-12-31",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：BRIAN VENTURO（高階主管、董事），66,209 股（佔總股數 0.014%），約 $3.49M",
+  "ticker": "CRWV",
+  "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726012768/xsl144X01/primary_doc.xml"
  }
 ]

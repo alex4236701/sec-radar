@@ -1510,3 +1510,9 @@
 0001213900-26-134216|||2026-12-31|||SKIP|||TE|||8-K
 0001959173-26-009027|||2026-12-31|||DIGEST|||FCEL|||144 Form 144 內部人預告賣股：Bishop Michael S.（Former Officer），5,642 股（佔總股數 0.007%），約 $30,693|||https://www.sec.gov/Archives/edgar/data/886128/000195917326009027/xsl144X01/primary_doc.xml
 0001959173-26-009029|||2026-12-31|||DIGEST|||KEYS|||144 Form 144 內部人預告賣股：Dhanasekaran Satish（高階主管、董事），6,000 股（佔總股數 0.004%），約 $1.78M|||https://www.sec.gov/Archives/edgar/data/1601046/000195917326009029/xsl144X01/primary_doc.xml
+0001950047-26-012770|||2026-12-31|||DIGEST|||CRWV|||144 Form 144 內部人預告賣股：KRISTEN MCVEETY（高階主管），4 股（佔總股數 0.000%），約 $211|||https://www.sec.gov/Archives/edgar/data/1769628/000195004726012770/xsl144X01/primary_doc.xml
+0001950047-26-012768|||2026-12-31|||DIGEST|||CRWV|||144 Form 144 內部人預告賣股：BRIAN VENTURO（高階主管、董事），66,209 股（佔總股數 0.014%），約 $3.49M|||https://www.sec.gov/Archives/edgar/data/1769628/000195004726012768/xsl144X01/primary_doc.xml
+0001070235-26-000186|||2026-12-31|||SKIP|||BB|||4
+0001070235-26-000185|||2026-12-31|||SKIP|||BB|||4
+0001070235-26-000184|||2026-12-31|||SKIP|||BB|||4
+0000921895-26-003417|||2026-12-31|||SENT|||TE|||留意｜【主動型大股東 13D】|||https://www.sec.gov/Archives/edgar/data/1992243/000092189526003417/xslSCHEDULE_13D_X02/primary_doc.xml

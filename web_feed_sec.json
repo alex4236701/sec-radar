@@ -2,6 +2,51 @@
  "items": [
   {
    "direction": "留意",
+   "id": "sec-0000921895-26-003417",
+   "kind": "sec",
+   "source_name": "SEC SCHEDULE 13D/A",
+   "summary": "• **【申報人】**：Encompass Capital Advisors LLC\n• **【持股比例】**：19.99%（修正申報）\n• **【解讀】**：13D 代表持股超過 5% 且可能介入經營（例如要求董事席次、推動併購或改組），屬主動型大股東，值得細看原文的「交易目的」段落。",
+   "tag": "SCHEDULE 13D/A (持股 5% 以上・主動)",
+   "ticker": "TE",
+   "tier": "alert",
+   "time": "2026-12-31 05:06",
+   "title_en": "",
+   "title_zh": "【主動型大股東 13D】",
+   "ts": "2027-01-01T05:06:16+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1992243/000092189526003417/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1769628/000195004726012768/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CRWV",
+   "tier": "digest",
+   "time": "2026-12-31 05:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：BRIAN VENTURO（高階主管、董事），66,209 股（佔總股數 0.014%），約 $3.49M",
+   "ts": "2027-01-01T05:06:04+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726012768/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
+   "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1769628/000195004726012770/xsl144X01/primary_doc.xml",
+   "kind": "sec",
+   "source_name": "SEC 144",
+   "summary": "",
+   "tag": "Form 144 例行申報",
+   "ticker": "CRWV",
+   "tier": "digest",
+   "time": "2026-12-31 05:06",
+   "title_en": "",
+   "title_zh": "Form 144 內部人預告賣股：KRISTEN MCVEETY（高階主管），4 股（佔總股數 0.000%），約 $211",
+   "ts": "2027-01-01T05:06:04+08:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000195004726012770/xsl144X01/primary_doc.xml"
+  },
+  {
+   "direction": "留意",
    "id": "sec-digest-https://www.sec.gov/Archives/edgar/data/1601046/000195917326009029/xsl144X01/primary_doc.xml",
    "kind": "sec",
    "source_name": "SEC 144",
@@ -6242,5 +6287,5 @@
   }
  ],
  "source": "sec",
- "updated_at": "2027-01-01T03:05:40+08:00"
+ "updated_at": "2027-01-01T05:06:17+08:00"
 }
