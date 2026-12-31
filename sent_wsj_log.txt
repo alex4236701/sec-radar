@@ -2369,3 +2369,9 @@
 2026-12-31T00:45:38+00:00|||PASS|||a2d4d11a0fe3c38d695b3dcd94e7a2be|||1-2||||||America's Fight With Canada Has a Surprise Winner: China|||
 2026-12-31T00:45:38+00:00|||PASS|||200d0864fbbddb38f4de52e2c2fb5753|||1-2||||||Tech That Will Change Your Life in 2027|||
 2026-12-31T00:45:38+00:00|||PASS|||332787a1351ee507e1dd95bff7914a73|||1-2||||||Tech That Will Change Your Life in 2027 From AI Agents to Humanoid Robots|||
+2026-12-31T01:45:35+00:00|||PASS|||e2bb9359db11e2ecbb0210d7137f557a|||3||||||America's Nuclear Sites Are Testing Lasers to Combat Drone Threats|||美國核設施測試雷射武器，因應無人機威脅
+2026-12-31T01:45:35+00:00|||PASS|||c1e11072248ed6d14c7e9c500dd815e9|||1-2||||||How Ukrainian Special Forces Ended Up Aiding Sudanese Rebels Accused of Massacre|||
+2026-12-31T01:45:35+00:00|||PASS|||6dcc90e395afefa734096c8b92a61503|||1-2||||||Oil Prices Bounce Back on Worries About Fresh U.S. Strikes|||
+2026-12-31T01:45:35+00:00|||PASS|||7cdabb0351c9772d4ef82fc31b315591|||1-2||||||What Happens When Executives Say What They Really Think About Their Customers|||
+2026-12-31T01:45:35+00:00|||SENT|||444b3087c33ab6144dad61b36a870fe8|||4||||||U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws|||AI 發現加密技術潛在弱點，美國敦促加快淘汰舊式加密
+2026-12-31T01:45:35+00:00|||SENT|||eb71bdb9619dae73ad5f30bb13a6fd8a|||4||||||Trump Considers New Strikes on Iran|||川普考慮對伊朗發動新一波打擊
