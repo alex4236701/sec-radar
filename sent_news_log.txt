@@ -1,16 +1,4 @@
 @@HEARTBEAT|||2026-12-31|||2026-10-21T13:41:10+00:00
-2026-12-17T15:57:26+00:00|||SENT|||530d9619879d1a918f480e49865091cc|||WULF|||Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus|||Anthropic 將為 TeraWulf 肯塔基 AI 園區 $5.25bn 貸款補貼利息
-2026-12-17T15:57:55+00:00|||SENT|||b7a7875e08bf3866e2a634d29ce25375|||FCEL|||FuelCell Energy (FCEL) Reports Q4 Loss, Beats Revenue Estimates|||FuelCell Energy (FCEL) 公布第四季虧損，營收優於預期
-2026-12-17T15:59:55+00:00|||PASS|||86dd524f75fb57d6bacb5100b83009ce|||SPCX|||Is Space Exploration Technologies (SPCX) Fully Priced After Its $51.3 Billion AI Lease?
-2026-12-17T16:00:04+00:00|||SENT|||40c8604ab0378337091f995f3c10b85e|||BKSY|||BlackSky’s Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch|||BlackSky 最新 Gen-3 衛星於發射後 36 小時內傳回首批影像
-2026-12-17T16:00:43+00:00|||PASS|||c8ec46951f9eff85b2943c5627df72b6|||IONQ|||IonQ Is Down 35% in a Year. “Q-Day Is Coming Much Faster Than Predicted,” Says Its CEO. Time to Buy?
-2026-12-17T16:00:54+00:00|||PASS|||204179bfc591dee47e79afe74ea76414|||LLY|||Edison Scientific Announces Collaboration with Lilly to Accelerate Discovery and Development of New Medicines
-2026-12-17T16:31:31+00:00|||PASS|||953b757429684994aef1dd9ac19fab43|||AVGO|||Broadcom cuts 122 jobs at Palo Alto headquarters, state filing shows
-2026-12-17T16:32:21+00:00|||PASS|||56c32f636d5e8e4d12b236c0816d1226|||AMZN|||Amazon CEO thinks AI will help AWS clear $1 trillion in annual revenue
-2026-12-17T16:32:27+00:00|||PASS|||1c41c3451eb0d50c01b7fc832438cfbc|||NVDA|||Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear
-2026-12-17T16:32:36+00:00|||PASS|||e66301deb323b985861d2c8b1f3be249|||TSM|||TSMC acquires land, starts off-site prep for Texas fab
-2026-12-17T16:33:29+00:00|||PASS|||2a479745cfaeedf3016d8483c21d66a0|||ORCL|||Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval
-2026-12-17T16:34:36+00:00|||SENT|||dcb69461dfcfd64a67fd3ae563ad6572|||ETN|||Eaton launches NeoCore medium-voltage solid state transformer system|||Eaton 推出 NeoCore 中壓固態變壓器系統
 2026-12-17T17:31:03+00:00|||PASS|||a38df9876f88e646ff5646d56e6e8f2a|||AVGO|||Broadcom cuts 122 jobs at Palo Alto headquarters, state filing shows By Investing.com
 2026-12-17T17:32:25+00:00|||PASS|||1718cc908cf367e2e0a144ef682896cf|||AMZN|||New York City due to pass safety bill regulating Amazon package deliveries
 2026-12-17T17:32:31+00:00|||PASS|||e7c3f730b80e14d57ed82314e58b3bdb|||META|||Meta’s $50 Billion Hyperion Data Center Gets 7 More Gas Plants
@@ -1003,3 +991,10 @@
 2026-12-31T15:35:10+00:00|||PASS|||8c1b549bbeaac6f56b4edfd5460cbfb7|||V|||‘You may qualify’: Who can claim part of Visa and Mastercard’s $167.5 million ATM fee settlement
 2026-12-31T15:35:11+00:00|||PASS|||cc5f8646b28d6f8c33164c70337c48ed|||V|||Monument Mining Limited (TSX-V:MMY) Submits Non-Binding Proposal to Acquire Full Ownership of Tuckanarra Gold Project
 2026-12-31T15:35:14+00:00|||PASS|||1ed080226fa673178911aed2f4b90d10|||MA|||‘You may qualify’: Who can claim part of Visa and Mastercard’s $167.5 million ATM fee settlement
+2026-12-31T16:30:48+00:00|||PASS|||2da2b28514ef61859df8dc55d4ca6f04|||CAT|||Caterpillar Buyers Are “Getting Data Centers for Free Now.” Its $78 Billion Backlog Makes the Case
+2026-12-31T16:30:53+00:00|||PASS|||3551c60e38e95ed796c2a0645fee4df7|||GOOGL|||Stock Market Falls To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Price Leap: Weekly Review
+2026-12-31T16:30:54+00:00|||PASS|||552ff5fac39f7afe4cf51d04c6f21851|||GOOGL|||Anthropic confirms failed cyberattacks amid Google AI breach
+2026-12-31T16:33:08+00:00|||PASS|||c356ddd49f537a64068cb37a902c1b6e|||WULF|||SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win
+2026-12-31T16:33:53+00:00|||PASS|||a603a0e81a4d023f6b3632b8dc866490|||SPCX|||SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win
+2026-12-31T16:34:51+00:00|||PASS|||7805fd857acad7eaca0b2e8a79a3682b|||COIN|||Coinbase, Kalshi Stock Perps Face Legal Reckoning After Judge Strikes Down CFTC Approval
+2026-12-31T16:34:57+00:00|||PASS|||eb6d61c17f5f35c32ba46fdce7822efa|||LLY|||Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?
