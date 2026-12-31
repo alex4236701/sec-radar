@@ -1892,7 +1892,6 @@
 2026-12-24T02:45:35+00:00|||PASS|||6928f17456891518ffbf25c3e6f8befa|||1-2||||||The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren't|||
 2026-12-24T02:45:35+00:00|||PASS|||5233836e84efb96c224f2fb4bc82a6c8|||3||||||Trump Is Weighing Military Strikes in Cuba as Top Advisers Debate Risks|||川普考慮對古巴動武，高層幕僚爭論風險
 2026-12-24T02:45:35+00:00|||PASS|||359b5643be6c7790c379c61d02a0ab1b|||1-2||||||How One Man Turned a Chance Santa Gig Into a Six-Figure Career|||
-2026-12-24T03:42:11+00:00|||JUNK|||c45bd96e072e03d69e15594d18b9291e|||||||||U.S. Stocks Rise as Tech Bounces Back|||
 2026-12-24T03:42:11+00:00|||PASS|||9d2b8caeae5c4d604fd4339ba71a0f45|||1-2||||||I Hit the Town for a Night Out With Gen Z. It Was Quiet, Sober—and Kind of Fun.|||
 2026-12-24T03:42:11+00:00|||PASS|||45572894c924446d997ef2bb8e6799b6|||3||||||Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution|||川普考慮對古巴動武，高層幕僚呼籲謹慎
 2026-12-24T03:42:11+00:00|||PASS|||ff42601f8a162ed510c8474f9a938498|||1-2||||||How Online Scams Grew Into the World's Most Profitable Crime|||
@@ -2375,3 +2374,5 @@
 2026-12-31T02:45:32+00:00|||PASS|||1cf7704944ad68ef4af9d9b5207e3618|||1-2||||||Turbulence in the AI Trade Has Barely Dented Wall Street's Optimistic Outlook|||
 2026-12-31T02:45:32+00:00|||PASS|||fde2bf188aecd12f8578edff290194d9|||1-2||||||Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.|||
 2026-12-31T02:45:32+00:00|||PASS|||d66d17d1268de1149f39cdca5e6bfcf4|||1-2||||||Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba|||
+2026-12-31T03:45:33+00:00|||DUP|||bd091b2a2c26b1bc7bb491da74af7240|||3||||||Trump Is Considering New Strikes on Iran|||川普考慮對伊朗發動新一波打擊
+2026-12-31T03:45:33+00:00|||PASS|||c3ded9c5b1f6c918d0c680671b97cf58|||1-2||||||Hawkish Fed, Haven Demand Lift Dollar Into Year-End|||
