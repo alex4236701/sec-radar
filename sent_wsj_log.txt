@@ -1943,7 +1943,6 @@
 2026-12-24T21:45:32+00:00|||PASS|||a8dad91edaee018366bda9a224102021|||1-2||||||Winds and Rain Throw a Wrench in Holiday Travel|||
 2026-12-24T21:45:32+00:00|||PASS|||376d1f24167d1818a19d3393dce15561|||1-2||||||'Artificial' Offers Real Drama|||
 2026-12-24T21:45:32+00:00|||SENT|||4d09cfbb94a8b3aa67c00ca7441948c6|||4||||||Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up|||商務部長盧特尼克在警訊不斷下仍擱置對中晶片管制
-2026-12-24T22:45:39+00:00|||JUNK|||a4d0b4ecc5b281f7283ec863c0abe220|||||||||Opinion | America's Quiet Capitalist Boom|||
 2026-12-24T22:45:39+00:00|||PASS|||9a6456a3a5cc9df30d04f0e0029de9e6|||1-2||||||Gold Futures Bounce Back As U.S. Dollar Relents|||
 2026-12-24T22:45:39+00:00|||PASS|||653f04e3831a9f734258863b459fdb6c|||1-2||||||Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah|||
 2026-12-24T22:45:39+00:00|||PASS|||8bd94f1e193b243944de676f9d27d440|||1-2||||||The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work|||
@@ -2422,3 +2421,7 @@
 2026-12-31T21:33:11+00:00|||DUP|||e0aa59fa86f0957df32a10a9ccfb8a91|||3||||||Oil Futures Bounce as Trump Said Mulling New Strikes on Iran|||傳川普考慮再度打擊伊朗，油價期貨收盤大漲
 2026-12-31T21:33:11+00:00|||PASS|||947c17807584f95c05f9ac6ce474a2ab|||1-2||||||Markets Cap a Tumultuous Year With a New Bout of Uncertainty|||
 2026-12-31T21:33:11+00:00|||DUP|||6f29d40a921437c107c9c57fb19efc29|||3||||||U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note|||伊朗緊張升溫推高油價與升息疑慮，美股年末收跌
+2026-12-31T22:45:29+00:00|||JUNK|||7e804ecc1212b30514634d42c5ce3182|||||||||Opinion | How Jihadists Understand the Quran|||
+2026-12-31T22:45:29+00:00|||PASS|||636d3baf8b573466c85b4177379e7259|||1-2||||||Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.|||
+2026-12-31T22:45:29+00:00|||PASS|||da223b6cfcd4c12395a1c0dbb30495f5|||1-2||||||Former Reformation CEO's West Village Townhouse Fetches $60 Million|||
+2026-12-31T22:45:29+00:00|||PASS|||fe9ced30b8c5ebb78c60d6527530bb21|||1-2||||||Trump Appoints Lee Zeldin as Acting U.N. Ambassador|||
