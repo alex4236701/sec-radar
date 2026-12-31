@@ -1917,7 +1917,6 @@
 2026-12-24T12:45:35+00:00|||PASS|||174a64a24252905e40c67b47e2a191e9|||1-2||||||Is Trump Going to Invade Cuba?|||
 2026-12-24T12:45:35+00:00|||DUP|||e591e7484deeb83f2b42161c98dba8c2|||4||||||U.S., China Extend Trade Truce to July|||美中貿易休戰延長至七月
 2026-12-24T12:45:35+00:00|||PASS|||43f223614a3a088bab68fb936bf83093|||1-2||||||What We Learned About How CFOs Work With CEOs|||
-2026-12-24T13:45:34+00:00|||JUNK|||e2f8ec12ae7ff6198bb276fcb4f38b27|||||||||Treasury Yields Fall After U.S.-China Trade Truce|||
 2026-12-24T13:45:34+00:00|||DUP|||5eb235a52a28d3aaa35a4bd0ced27204|||4||||||The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months|||美中貿易休戰再延長六個月
 2026-12-24T13:45:34+00:00|||PASS|||11102e3d61644af4458d7323eda43075|||1-2||||||Nike's Grasp on Elite Youth Basketball Is Starting to Slip|||
 2026-12-24T13:45:34+00:00|||PASS|||39ed0205b4642ecd09f026fe862c6ec5|||1-2||||||This Coming Year in AI, Cash Will Be King|||
@@ -2398,3 +2397,6 @@
 2026-12-31T11:45:33+00:00|||PASS|||4ab5d7871ca4acc3da0594656c25fa7a|||1-2||||||Democrats Taking Control of Congress to Put Critical Focus on Wall Street|||
 2026-12-31T11:45:33+00:00|||SENT|||e736f334ccf094fbff2875d803dd4a6d|||5||||||Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes|||川普考慮對伊朗發動新一波打擊，油價大漲逾 6%
 2026-12-31T12:45:32+00:00|||PASS|||f63ae6443bc789c9ff5b4abe285108c3|||1-2||||||Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027|||
+2026-12-31T13:45:30+00:00|||PASS|||32b626fc9a90375893d1a332a34542c3|||1-2||||||Gilt, U.S. Treasury Yields Climb on High Rate-Rise Expectations|||
+2026-12-31T13:45:30+00:00|||PASS|||c455c847f92eb88bf5a9557738195a06|||1-2||||||Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive|||
+2026-12-31T13:45:30+00:00|||PASS|||123840341fb69a41c1208ff217b1ddd0|||1-2||||||Our Relationship Columnist on the Best Reader Advice for Healing Family Rifts|||
