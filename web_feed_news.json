@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-31T22:34:05+08:00",
+ "updated_at": "2027-01-01T01:26:39+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-63e7783f5ae2ce12",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "AAPL",
+   "time": "2026-12-31 23:48",
+   "ts": "2027-01-01T01:26:38+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "報導：黑客競相開發 Apple iPhone 漏洞利用工具，可能影響數百萬部裝置",
+   "title_en": "Hackers race to develop Apple iPhone exploit that could affect millions of devices: report (AAPL)",
+   "summary": "• **【核心要點】**：據報導，黑客正競相開發針對 Apple iPhone 的漏洞利用工具，可能波及數百萬部裝置，目前屬媒體報導階段。\n• **【財務影響】**：標題未提及金額、實際受害情況或修補進度；若漏洞遭大規模利用，可能損及 iPhone 安全信譽，財務影響仍待觀察。",
+   "source_name": "Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXlyWjJZSnV1SGhnNmdUNV8wR0xvQUgzak5NRWd2bHFXMjllelpJbmdzY2VuMFZaZkRrbW9lb0JZZUt6Q0lza1FNa3o1X0xja254MGQ3OE5ZZHF3SGsyM29MYVZPclc0cTdnbWNwbno2eENfbktkaEZMQ3UwQVdqUElHcm9fRzA2SklUOFgtWTV1cVpOdV9UZnFwODlKOEc4NzJtR2hBdHlMUklRdnptcEU5SkNnemhMVTFCb0NR?oc=5"
+  },
   {
    "id": "news-af2890d9c911eae4",
    "kind": "news",

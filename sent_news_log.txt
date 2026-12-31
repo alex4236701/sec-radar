@@ -998,3 +998,7 @@
 2026-12-31T16:33:53+00:00|||PASS|||a603a0e81a4d023f6b3632b8dc866490|||SPCX|||SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win
 2026-12-31T16:34:51+00:00|||PASS|||7805fd857acad7eaca0b2e8a79a3682b|||COIN|||Coinbase, Kalshi Stock Perps Face Legal Reckoning After Judge Strikes Down CFTC Approval
 2026-12-31T16:34:57+00:00|||PASS|||eb6d61c17f5f35c32ba46fdce7822efa|||LLY|||Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?
+2026-12-31T17:26:29+00:00|||PASS|||aa6711ad16a6de622db8d8e708815f4e|||GOOGL|||Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review
+2026-12-31T17:26:38+00:00|||SENT|||2b572d1ef11b46c74180aa4b619978f4|||AAPL|||Hackers race to develop Apple iPhone exploit that could affect millions of devices: report (AAPL)|||報導：黑客競相開發 Apple iPhone 漏洞利用工具，可能影響數百萬部裝置
+2026-12-31T17:30:01+00:00|||PASS|||bfe16d995bd741a7ee0ef239ae16fbe2|||COST|||Costco Recalled Popular Frozen Food in 12 States Due to Contamination Risk
+2026-12-31T17:30:02+00:00|||PASS|||39a2c6ff411b981114785a3e367c0dd8|||COST|||Costco Announces Recall on Popular Product for Potential Hard Plastic Contamination
