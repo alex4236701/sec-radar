@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "date": "2026-12-31",
+  "form": "144",
+  "holding": false,
+  "text": "Form 144 內部人預告賣股：Bishop Michael S.（Former Officer），5,642 股（佔總股數 0.007%），約 $30,693",
+  "ticker": "FCEL",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000195917326009027/xsl144X01/primary_doc.xml"
+ }
+]
