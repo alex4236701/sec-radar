@@ -1907,7 +1907,6 @@
 2026-12-24T10:45:34+00:00|||PASS|||374581360071ea2e5500a1f307508d7b|||1-2||||||Why This Year's Blockbuster IPOs Weren't a Win for Public Markets|||
 2026-12-24T10:45:34+00:00|||PASS|||b0934140b5a0a0d09c1d924fddf9df0b|||3||||||Your $1,000-a-Night Hotel Bill Is the Stock Market's New Winning Trade|||千美元一晚的房價，讓美國飯店業主股成為股市新贏家交易
 2026-12-24T10:45:34+00:00|||PASS|||23f7a152fd337ab55cc203217bd5110e|||1-2||||||Luxury Retreats and $1,000 Therapists: The Big Business of Family Estrangement|||
-2026-12-24T11:45:46+00:00|||JUNK|||a3472bcea829f492647934bbcfcac1c9|||||||||Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ|||
 2026-12-24T11:45:46+00:00|||PASS|||33ff9be7452279e22c8106033c17cb7c|||3||||||Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks|||川普考慮對古巴動用武力，高層顧問警告風險
 2026-12-24T11:45:46+00:00|||PASS|||b216eb1f8ce3faa6aad708827c004180|||1-2||||||Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue|||
 2026-12-24T11:45:46+00:00|||PASS|||617fdd5711c69b08fd9da5dce6a9edbb|||1-2||||||The CEO Trying to Change an Industry He Seems to Despise|||
@@ -2393,3 +2392,9 @@
 2026-12-31T10:45:32+00:00|||PASS|||015431bf3e04cb07330c234e63780041|||1-2||||||Bitcoin Has Flunked Every Test|||
 2026-12-31T10:45:32+00:00|||PASS|||c5cb1f07086240ecdc674aae8f22e8b2|||1-2||||||The U.S. economy grew briskly in 2026, despite obstacles such as halted labor-force growth and increased interest rates, and is heading into the new year looking resilient, writes @greg.ip|||
 2026-12-31T10:45:32+00:00|||PASS|||c43354d6eda9d0c61d8c2486d1e110b2|||1-2||||||Why a Remarkably Good Economy Has Only More Room to Run|||
+2026-12-31T11:45:33+00:00|||JUNK|||4cc3f91e79d152d3b70e6e6d870f3a8a|||||||||These Are the Stories WSJ Readers Loved Most in 2026|||
+2026-12-31T11:45:33+00:00|||JUNK|||a7dd928c3779cc46bf1cf2efb05966cf|||||||||How Trump Landed on a Warning Shot for Cuba | The 10-Point for Dec. 29|||
+2026-12-31T11:45:33+00:00|||JUNK|||890446074ccb95cc3d55abc5626c0ce7|||||||||U.S. Treasury Yields Rise Due to High Expectations of Fed Rate Rises|||
+2026-12-31T11:45:33+00:00|||PASS|||e1bf2f7902ccaba749e6b727cac81766|||1-2||||||The New Starter Home in Westchester County Costs $560,000—and It's a Condo|||
+2026-12-31T11:45:33+00:00|||PASS|||4ab5d7871ca4acc3da0594656c25fa7a|||1-2||||||Democrats Taking Control of Congress to Put Critical Focus on Wall Street|||
+2026-12-31T11:45:33+00:00|||SENT|||e736f334ccf094fbff2875d803dd4a6d|||5||||||Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes|||川普考慮對伊朗發動新一波打擊，油價大漲逾 6%
