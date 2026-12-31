@@ -1934,9 +1934,6 @@
 2026-12-24T18:45:33+00:00|||PASS|||ac3f4cf682e71fe379f79edbc4dd8416|||1-2||||||Canada Producer Prices Drop 2.9% in November|||
 2026-12-24T18:45:33+00:00|||PASS|||98a8d85448f9f129ee06078305101edb|||1-2||||||New Zealand Economy Weaker Than Expected in Third Quarter|||
 2026-12-24T18:45:33+00:00|||PASS|||b795bec761b45242da498b52a5b84989|||1-2||||||Trade Truce Helps Extend Stock Rally|||
-2026-12-24T19:45:49+00:00|||JUNK|||d646ee33bc8c94abfec6d434236f58d8|||||||||U.S. Natural Gas Futures Settle Lower on Weather Outlook|||
-2026-12-24T19:45:49+00:00|||JUNK|||9961f1b5200486dc05fb7c72f17e2013|||||||||Oil Ends Week a Little Higher Amid Simmering Middle-East Risks|||
-2026-12-24T19:45:49+00:00|||JUNK|||4798c7ea4245b53ef76a71cb566f861f|||||||||Oil Futures End Mixed Ahead of Holiday Weekend|||
 2026-12-24T19:45:49+00:00|||PASS|||22988afe0c52dce8f66fdd2fb25baa61|||1-2||||||New York City Mansion Sells for a Record-Breaking $136.25 Million|||
 2026-12-24T19:45:49+00:00|||SENT|||4e01956d54f2b95a547265dbb3a6b9e7|||5||||||Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns|||川普將簽署限制晶片出口中國的法案，儘管仍有疑慮
 2026-12-24T20:45:30+00:00|||PASS|||c74f70ed3789e447751485831d342c4c|||1-2||||||U.S. Dollar Little Changed|||
@@ -2412,3 +2409,9 @@
 2026-12-31T18:45:31+00:00|||PASS|||a2f0494ddf56d234421d2b64052d9850|||1-2||||||Oil, Treasury Yields Jump on Prospect of Attack on Iran|||
 2026-12-31T18:45:31+00:00|||PASS|||56d69b1a3dc14693b6eb96877a848347|||3||||||Getty Images Expects to Emerge From Bankruptcy Soon|||Getty Images 預期不久後脫離破產程序
 2026-12-31T18:45:31+00:00|||PASS|||8caa65cefe84ca9498e3f739dbe6ea29|||1-2||||||How Betting Apps Have Hooked a New Generation of Teenage Gamblers|||
+2026-12-31T19:45:32+00:00|||JUNK|||ecf67523740f82943b05ff3e78d7e77f|||||||||Bitcoin Pares Gains From Year-End Quantum Rally|||
+2026-12-31T19:45:32+00:00|||DUP|||534767a3c82aca3e3001344e24fd86fd|||3||||||Oil Prices Rebound As Trump Weighs Renewed Iran Strikes|||川普考慮再度打擊伊朗，油價反彈
+2026-12-31T19:45:32+00:00|||PASS|||6cd505c8d2421d1c60dd6410e9e96cfb|||3||||||FAA Inks Deal for Stake in AI Technology Contractor|||美國聯邦航空總署簽署協議，政府可持有AI技術承包商股權
+2026-12-31T19:45:32+00:00|||PASS|||29c6bbede50e75ef1d0fe7d29c452926|||1-2||||||Gold and Silver Suffer Worst Years on Record|||
+2026-12-31T19:45:32+00:00|||PASS|||c3a68add32f8af15ee130785bdaaa80e|||1-2||||||Afghanistan's Opium Business Is Back and Spreading Beyond Its Borders|||
+2026-12-31T19:45:32+00:00|||SENT|||57bb34c8dcf5306d647a375e1ae585aa|||4|||GOOGL,META|||Meta, Google, TikTok Lose Bid to Block California's Child Social-Media Law|||Meta、Google、TikTok敗訴，法官拒絕阻擋加州兒童社群媒體法部分條款
