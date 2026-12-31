@@ -2425,3 +2425,8 @@
 2026-12-31T22:45:29+00:00|||PASS|||636d3baf8b573466c85b4177379e7259|||1-2||||||Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.|||
 2026-12-31T22:45:29+00:00|||PASS|||da223b6cfcd4c12395a1c0dbb30495f5|||1-2||||||Former Reformation CEO's West Village Townhouse Fetches $60 Million|||
 2026-12-31T22:45:29+00:00|||PASS|||fe9ced30b8c5ebb78c60d6527530bb21|||1-2||||||Trump Appoints Lee Zeldin as Acting U.N. Ambassador|||
+2026-12-31T23:45:28+00:00|||JUNK|||d34a1eb20df65616be1d1766fd6f0680|||||||||Opinion | Why Colombia Sees Cuba Clearly|||
+2026-12-31T23:45:28+00:00|||JUNK|||98d2c427b6fc735c0de5722b7f3361e0|||||||||Opinion | Trump Plays With Fire on Taiwan|||
+2026-12-31T23:45:28+00:00|||DUP|||f9b1fde8ed57701dd485f7802fd9551d|||5||||||Trump Raises Tariffs on Canadian Autos to 35%|||川普將加拿大汽車關稅調高至35%
+2026-12-31T23:45:28+00:00|||PASS|||646bfb326b15414575d7ee4176b3d967|||1-2||||||Report Finds Rep. Nancy Mace Misused Housing-Reimbursement Program|||
+2026-12-31T23:45:28+00:00|||SENT|||5bb8cd755257aeef869521c70bd56324|||5||||||President Trump moved to increase U.S. tariffs on Canadian automobiles to 35%—a step back from previous tariff threats that nevertheless risks major disruption to the highly integrated North American automotive sector|||川普出手將加拿大汽車關稅調高至35%，較先前威脅退讓
