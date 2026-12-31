@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2026-12-31|||2026-10-21T13:41:10+00:00
-2026-12-17T11:31:43+00:00|||PASS|||2c60ed462a0a4fed066ff978cb8fab6c|||MSFT|||Microsoft And Amazon Join Trump's AI Pact Amid Cyberattack Warnings
-2026-12-17T11:31:49+00:00|||PASS|||cc5c522c5cf3357cb03a8e735afc4875|||AMZN|||Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first
-2026-12-17T11:32:15+00:00|||SENT|||c909782ef6252432ad7805cdb6871dab|||TSM|||TSMC announces a $22.6 billion 2nm-capable fab in Texas — third TSMC US facility is around 30 miles from Elon Musk's Terafab|||TSMC 宣布在德州興建 $22.6 billion 可生產 2nm 的晶圓廠，為其第三座美國廠，距馬斯克 Terafab 約 30 英里
 2026-12-17T12:33:07+00:00|||PASS|||bd8107d1dcb8bacbe96f669b32f59f5c|||ORCL|||At a 10 Multiple, Oracle’s “$20 of Earnings Power” Means $200 a Share, per Brent Thill. Time to Buy?
 2026-12-17T12:33:50+00:00|||PASS|||5aa41af17f6409132be8c57e142f5aa1|||SPCX|||Gwynne Shotwell Reveals When SpaceX Could Launch Rockets From $100 Billion Louisiana Site — and How Many
 2026-12-17T12:34:33+00:00|||SENT|||c62986c0e94ebc82255b6e1cc70a485f|||TE|||T1 Energy prices $80.25M public offering at $1.08 per share|||T1 Energy 以每股 $1.08 公開發行定價，募資 $80.25M
@@ -1018,3 +1015,6 @@
 2026-12-31T09:31:00+00:00|||PASS|||5922d88a0e815dcd429a35556ef71935|||META|||iPhone Duo To Ray-Ban Meta: 5 Key Tech Trends Of 2026 — And What’s Next
 2026-12-31T09:32:15+00:00|||PASS|||db5bdf1bbca8054d0a04871126aae0ff|||AMAT|||Is Record Revenue Altering The Investment Case For Applied Materials Stock?
 2026-12-31T10:31:07+00:00|||PASS|||90e5e9640a66c52ecb430349a7a61e3e|||NVDA|||Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme
+2026-12-31T11:31:10+00:00|||PASS|||4499e7765088f64f6ce273141e8cd418|||NVDA|||Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm
+2026-12-31T11:31:41+00:00|||PASS|||cc265b0790304b52ea11dfb75c1efe3a|||MU|||Micron Stock Set for Longest Losing Streak Since 2015. The Buyback Buzz Is Long Gone.
+2026-12-31T11:33:35+00:00|||PASS|||f21a98b8ab7cf1f4230a09a58ecd4958|||SPCX|||In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
