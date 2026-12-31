@@ -1888,9 +1888,6 @@
 2026-12-24T01:45:32+00:00|||PASS|||5efbca8f31b4c2b504e02fede705bd25|||1-2||||||JGBs Edge Lower, Tracking Declines in U.S. Treasurys|||
 2026-12-24T01:45:32+00:00|||PASS|||74fd0e197ab41f2125c66ff74d56f631|||1-2||||||Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh|||
 2026-12-24T01:45:32+00:00|||DUP|||404b4dac0d533985cf4242a0e6535ef6|||3|||SKHY|||SK Hynix to Begin Next Year With $10 Billion AI Bet|||SK海力士明年將投入100億美元布局AI與半導體基金
-2026-12-24T02:45:35+00:00|||JUNK|||8a7d7ba288ca0f0ea1ecf975b026e8e1|||||||||China|||
-2026-12-24T02:45:35+00:00|||JUNK|||b0edfea3a5826367640ef3b69c832142|||||||||Oil Mixed as U.S. Signals No Immediate Action on Iran|||
-2026-12-24T02:45:35+00:00|||JUNK|||96db97bdb3b268c5ff88d417f64662e1|||||||||Gold Falls; Prices May Remain Weighed by Elevated Yields|||
 2026-12-24T02:45:35+00:00|||PASS|||f9071fa4e0d1a304f898259e4a44f10e|||3||||||Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill|||市場期待川普否決美國晶片出口法案，亞股上漲
 2026-12-24T02:45:35+00:00|||PASS|||6928f17456891518ffbf25c3e6f8befa|||1-2||||||The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren't|||
 2026-12-24T02:45:35+00:00|||PASS|||5233836e84efb96c224f2fb4bc82a6c8|||3||||||Trump Is Weighing Military Strikes in Cuba as Top Advisers Debate Risks|||川普考慮對古巴動武，高層幕僚爭論風險
@@ -2375,3 +2372,6 @@
 2026-12-31T01:45:35+00:00|||PASS|||7cdabb0351c9772d4ef82fc31b315591|||1-2||||||What Happens When Executives Say What They Really Think About Their Customers|||
 2026-12-31T01:45:35+00:00|||SENT|||444b3087c33ab6144dad61b36a870fe8|||4||||||U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws|||AI 發現加密技術潛在弱點，美國敦促加快淘汰舊式加密
 2026-12-31T01:45:35+00:00|||SENT|||eb71bdb9619dae73ad5f30bb13a6fd8a|||4||||||Trump Considers New Strikes on Iran|||川普考慮對伊朗發動新一波打擊
+2026-12-31T02:45:32+00:00|||PASS|||1cf7704944ad68ef4af9d9b5207e3618|||1-2||||||Turbulence in the AI Trade Has Barely Dented Wall Street's Optimistic Outlook|||
+2026-12-31T02:45:32+00:00|||PASS|||fde2bf188aecd12f8578edff290194d9|||1-2||||||Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.|||
+2026-12-31T02:45:32+00:00|||PASS|||d66d17d1268de1149f39cdca5e6bfcf4|||1-2||||||Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba|||
