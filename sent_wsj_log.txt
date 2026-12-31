@@ -1931,9 +1931,6 @@
 2026-12-24T17:45:34+00:00|||PASS|||d3696eb461dca280463e70a3686899e5|||1-2||||||Europe Races to Guard Its Energy Grid From Attack|||
 2026-12-24T17:45:34+00:00|||PASS|||680483eebd61c7c99ba4ff77cbf33e9b|||1-2||||||How 2026 Became the Year of AI Discomfort|||
 2026-12-24T17:45:34+00:00|||PASS|||f22b434d07a7b3e37643da78844aa8fa|||3||||||Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint|||福特提醒召回休旅車車主：若感到頭暈請就醫
-2026-12-24T18:45:33+00:00|||JUNK|||a86d410a1217df4b6a533eb807c4cd8a|||||||||Stocks Rise After U.S., China Extend Trade Truce|||
-2026-12-24T18:45:33+00:00|||JUNK|||e2d37cf75f95bd05630cedbd6ab62043|||||||||Gold Settles Higher as Oil Prices, Dollar Slip|||
-2026-12-24T18:45:33+00:00|||JUNK|||827344087368fe6dd8e222c75d685609|||||||||U.S. Stocks Climb as Santa Rally Window Opens|||
 2026-12-24T18:45:33+00:00|||PASS|||ac3f4cf682e71fe379f79edbc4dd8416|||1-2||||||Canada Producer Prices Drop 2.9% in November|||
 2026-12-24T18:45:33+00:00|||PASS|||98a8d85448f9f129ee06078305101edb|||1-2||||||New Zealand Economy Weaker Than Expected in Third Quarter|||
 2026-12-24T18:45:33+00:00|||PASS|||b795bec761b45242da498b52a5b84989|||1-2||||||Trade Truce Helps Extend Stock Rally|||
@@ -2407,3 +2404,11 @@
 2026-12-31T16:45:33+00:00|||JUNK|||5b107a72b3200581dfc9cde7d0b28f80|||||||||U.S. Natural Gas Inventories Fall Less Than Expected|||
 2026-12-31T16:45:33+00:00|||JUNK|||0b212d1fe76cb0b5f0b1f75774a2aec4|||||||||Best High-Yield Savings Accounts of December 2026: Up to 5.00%|||
 2026-12-31T16:45:33+00:00|||PASS|||f9921eec79e42c00bbda7e0c29e655cb|||1-2||||||Peloton Used to Mock the Gym. Now It's Central to the Company's Revival.|||
+2026-12-31T18:45:31+00:00|||JUNK|||25d0679bff76c274df57e3aeafc46056|||||||||Opinion | Cubans Volunteer to Handle the Nation-Building|||
+2026-12-31T18:45:31+00:00|||JUNK|||f34839efaaf53b9bc957e82c61b8becb|||||||||Opinion | The Richest Friend I Have|||
+2026-12-31T18:45:31+00:00|||JUNK|||216d9ec8601638ce61aa0c20e86700ea|||||||||Opinion | What to Watch Out for in 2027|||
+2026-12-31T18:45:31+00:00|||JUNK|||4f5e61574f098a381ba499a8e5f13129|||||||||Opinion | How Jihadists Misuse the Quran to Justify Killing|||
+2026-12-31T18:45:31+00:00|||PASS|||b579c43dd55a101305f047f77918b5d8|||1-2||||||Kering Scrapped 157,000 Unsold Luxury Products in 2025|||
+2026-12-31T18:45:31+00:00|||PASS|||a2f0494ddf56d234421d2b64052d9850|||1-2||||||Oil, Treasury Yields Jump on Prospect of Attack on Iran|||
+2026-12-31T18:45:31+00:00|||PASS|||56d69b1a3dc14693b6eb96877a848347|||3||||||Getty Images Expects to Emerge From Bankruptcy Soon|||Getty Images 預期不久後脫離破產程序
+2026-12-31T18:45:31+00:00|||PASS|||8caa65cefe84ca9498e3f739dbe6ea29|||1-2||||||How Betting Apps Have Hooked a New Generation of Teenage Gamblers|||
