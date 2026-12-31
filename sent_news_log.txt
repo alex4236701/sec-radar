@@ -1,12 +1,4 @@
-@@HEARTBEAT|||2026-12-31|||2026-10-21T13:41:10+00:00
-2026-12-17T22:18:45+00:00|||PASS|||3508ca5e54de4a6929c9efce4a360e5f|||MU|||Micron announces $25 billion HBM packaging facility in New York state — site expected to begin production in 2031, create 18,000 jobs
-2026-12-17T22:19:16+00:00|||PASS|||fa06ebc7bb5642a26c0df924fcc5a59d|||AMZN|||New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries
-2026-12-17T22:19:21+00:00|||PASS|||c49bf9e06b70d5ce64b9eb0eac54f1b5|||TSLA|||Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders
-2026-12-17T22:19:23+00:00|||PASS|||7e29fb9d026396b073c372ae20a2ff62|||NVDA|||Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel
-2026-12-17T22:20:35+00:00|||PASS|||4ececccf7782a33ab5c9cca595f8c602|||NBIS|||Nebius Soars 10% as Anthropic’s $17 Billion Chip Loan Talks Lift Neoclouds
-2026-12-17T22:22:32+00:00|||PASS|||4383ed1c0846cfdfe284b2bbf017a1d2|||APP|||AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo
-2026-12-17T22:32:10+00:00|||PASS|||f8bbf70ea7132ee0d869206878ddbbf3|||AMZN|||New York City approves safety bill regulating Amazon package deliveries By Reuters
-2026-12-17T22:33:52+00:00|||SENT|||a93ed96333a17d94afb1d41a2b311d4e|||BB|||BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue|||BlackBerry 上調財測，需求推動獲利與營收躍升
+@@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
 2026-12-17T23:33:13+00:00|||PASS|||a76c2a66b2e21c40849a5e1007ccb6af|||NET|||Cloudflare: New $8.6 Billion AI Deal Adds Additional Backing To My Door Fee Thesis
 2026-12-17T23:34:24+00:00|||PASS|||00b20bd4f3392dc52b2e33d53dd0f7f2|||CRCL|||As Saddletowne Circle bus crash investigation continues, council approves $7 million to expedite safety upgrades
 2026-12-17T23:34:32+00:00|||PASS|||ef2e07792eb442598d9992f705d7a9a2|||LLY|||Novo gets US approval for next-gen obesity drug in race with Lilly
@@ -996,3 +988,9 @@
 2026-12-31T21:31:53+00:00|||PASS|||8db9a86f29370d88dee2a8213d9982c2|||NVDA|||Nvidia closes 2026 down 28%, erases $1.3 trillion in value
 2026-12-31T21:34:32+00:00|||PASS|||d3ee03bbf2dc4086d74c097e8510a1a3|||COIN|||Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval
 2026-12-31T21:35:07+00:00|||PASS|||114863a3546906d286f391179f7df2ab|||BRK.B|||Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks
+2026-12-31T22:30:55+00:00|||PASS|||1086c67fa36da7a430ab23d653c48191|||AMZN|||Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%
+2026-12-31T22:31:00+00:00|||PASS|||68b4d54eefc8ab4933a274d6957d0fe4|||TSLA|||Cathie Wood’s ARK sells Tesla stock amid ongoing divestment
+2026-12-31T22:32:53+00:00|||PASS|||44531da228b5387e0985e2b670a5791b|||DELL|||Dell & 3 More Stocks With Strong Interest Coverage to Buy for 2027
+2026-12-31T22:33:15+00:00|||PASS|||49bb3990f8077b5d9a9d0cd6c5672f45|||CRWD|||Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’
+2026-12-31T22:33:25+00:00|||PASS|||622da875aeffa1b133856c44b13eef5b|||ZS|||Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’
+2026-12-31T22:34:40+00:00|||PASS|||f2641f6330762cf80777839d470c69af|||IONQ|||Prediction: IonQ’s $1.2 Billion Backlog Could Change Its Growth Story
