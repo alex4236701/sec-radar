@@ -1,7 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-17T23:33:13+00:00|||PASS|||a76c2a66b2e21c40849a5e1007ccb6af|||NET|||Cloudflare: New $8.6 Billion AI Deal Adds Additional Backing To My Door Fee Thesis
-2026-12-17T23:34:24+00:00|||PASS|||00b20bd4f3392dc52b2e33d53dd0f7f2|||CRCL|||As Saddletowne Circle bus crash investigation continues, council approves $7 million to expedite safety upgrades
-2026-12-17T23:34:32+00:00|||PASS|||ef2e07792eb442598d9992f705d7a9a2|||LLY|||Novo gets US approval for next-gen obesity drug in race with Lilly
 2026-12-18T00:30:53+00:00|||PASS|||dcf63330aef3952c3b2c923273fd79fd|||MU|||Micron: Management Just Made A $19 Billion Bet On Its Own Stock (NASDAQ:MU)
 2026-12-18T00:31:00+00:00|||SENT|||baee68d77e3fd4ef9a2ce1c7a43b7caa|||MU|||Micron flags pressure on chip demand from export controls, China weakness|||Micron 示警出口管制與中國疲弱對晶片需求形成壓力
 2026-12-18T00:31:05+00:00|||PASS|||07ab243cdeb0bf131767225dcd0d5120|||MU|||Sembcorp signs power supply deal with Micron, announces $1.9 billion project
@@ -994,3 +991,6 @@
 2026-12-31T22:33:15+00:00|||PASS|||49bb3990f8077b5d9a9d0cd6c5672f45|||CRWD|||Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’
 2026-12-31T22:33:25+00:00|||PASS|||622da875aeffa1b133856c44b13eef5b|||ZS|||Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’
 2026-12-31T22:34:40+00:00|||PASS|||f2641f6330762cf80777839d470c69af|||IONQ|||Prediction: IonQ’s $1.2 Billion Backlog Could Change Its Growth Story
+2026-12-31T23:31:06+00:00|||PASS|||67b40bdd51749592a6df1a28dc053502|||INTC|||Jensen Huang’s Intel Bet Is Up Nearly 150%. Investors in Intel’s August Stock Sale Are Down 40%. Why Nvidia Got the Better Deal.
+2026-12-31T23:33:06+00:00|||SENT|||f81d77ccc815c7e6aae4f28718dc628b|||DDOG|||Datadog confirms leaked employee credentials gave hackers access to partner accounts|||Datadog 證實外洩的員工登入憑證讓駭客得以存取合作夥伴帳戶
+2026-12-31T23:33:24+00:00|||SENT|||ef6b79c32d671a2399b655c1eced500e|||NET|||Cloudflare Doubled in 2026. Now Comes a $2.3 Billion Bill for Its Biggest AI Deal|||Cloudflare 在 2026 年翻倍，如今其最大 AI 交易帶來 $2.3 Billion 的帳單
