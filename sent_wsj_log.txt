@@ -2417,3 +2417,8 @@
 2026-12-31T19:45:32+00:00|||SENT|||57bb34c8dcf5306d647a375e1ae585aa|||4|||GOOGL,META|||Meta, Google, TikTok Lose Bid to Block California's Child Social-Media Law|||Meta、Google、TikTok敗訴，法官拒絕阻擋加州兒童社群媒體法部分條款
 2026-12-31T20:45:46+00:00|||DUP|||5f0ec51433fd9e133cfe17c417340a07|||3||||||Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran|||伊朗可能遇襲，油價與美債殖利率跳升、美股下跌
 2026-12-31T20:45:46+00:00|||SENT|||05a12d5b061b2bff448011cf9fea4440|||4||||||U.S. 10-Year Treasury Yield Ends Year Above 5%|||美國10年期公債殖利率年底收在5%以上，為2001年來首見
+2026-12-31T21:33:11+00:00|||JUNK|||eb79b31fc40b6057fa6913ccdb42b049|||||||||U.S. Natural Gas Ends Year Lower as Mild Winter Crimps Demand|||
+2026-12-31T21:33:11+00:00|||JUNK|||5e348582c64d63b6b97ad7ef029ac0c1|||||||||When It Comes to the Economy, 2026 Wasn't as Bad as You Think|||
+2026-12-31T21:33:11+00:00|||DUP|||e0aa59fa86f0957df32a10a9ccfb8a91|||3||||||Oil Futures Bounce as Trump Said Mulling New Strikes on Iran|||傳川普考慮再度打擊伊朗，油價期貨收盤大漲
+2026-12-31T21:33:11+00:00|||PASS|||947c17807584f95c05f9ac6ce474a2ab|||1-2||||||Markets Cap a Tumultuous Year With a New Bout of Uncertainty|||
+2026-12-31T21:33:11+00:00|||DUP|||6f29d40a921437c107c9c57fb19efc29|||3||||||U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note|||伊朗緊張升溫推高油價與升息疑慮，美股年末收跌
