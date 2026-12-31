@@ -1920,9 +1920,6 @@
 2026-12-24T13:45:34+00:00|||DUP|||5eb235a52a28d3aaa35a4bd0ced27204|||4||||||The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months|||美中貿易休戰再延長六個月
 2026-12-24T13:45:34+00:00|||PASS|||11102e3d61644af4458d7323eda43075|||1-2||||||Nike's Grasp on Elite Youth Basketball Is Starting to Slip|||
 2026-12-24T13:45:34+00:00|||PASS|||39ed0205b4642ecd09f026fe862c6ec5|||1-2||||||This Coming Year in AI, Cash Will Be King|||
-2026-12-24T14:45:35+00:00|||JUNK|||6af35bde21f6b44a058a0480d6f63a85|||||||||Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks | The 10-Point for Dec. 24|||
-2026-12-24T14:45:35+00:00|||JUNK|||b2d99b7355cab82d2eacd73699903633|||||||||Gold Futures Gain in Thin Pre-Christmas Trade|||
-2026-12-24T14:45:35+00:00|||JUNK|||6929a43239fcf80c04fcb634eb6af138|||||||||U.S. Natural Gas Futures Lower on Weather Outlook|||
 2026-12-24T14:45:35+00:00|||PASS|||8a2d4ecb3cbb6cdc49a6339d527a8e8d|||1-2||||||A Bathroom Confession Sparks a Debate Over His-and-Hers Toilets|||
 2026-12-24T14:45:35+00:00|||PASS|||300061c1e5127328783fce2773dea59e|||1-2||||||Canada Wholesale Sales Estimated to Have Risen in November|||
 2026-12-24T15:45:31+00:00|||JUNK|||cbf344d8ffb943c6092c2c145873d3eb|||||||||Oil Futures Extend Decline in Light Pre-Holiday Trade|||
@@ -2400,3 +2397,9 @@
 2026-12-31T13:45:30+00:00|||PASS|||32b626fc9a90375893d1a332a34542c3|||1-2||||||Gilt, U.S. Treasury Yields Climb on High Rate-Rise Expectations|||
 2026-12-31T13:45:30+00:00|||PASS|||c455c847f92eb88bf5a9557738195a06|||1-2||||||Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive|||
 2026-12-31T13:45:30+00:00|||PASS|||123840341fb69a41c1208ff217b1ddd0|||1-2||||||Our Relationship Columnist on the Best Reader Advice for Healing Family Rifts|||
+2026-12-31T14:45:38+00:00|||JUNK|||dce643251270848bcf8ab42b2bb90dda|||||||||U.S. Treasury Yields Rise as Oil Climbs|||
+2026-12-31T14:45:38+00:00|||JUNK|||a993426db671e66529dbf8f3145016fb|||||||||U.S. Natural Gas Futures Fall Ahead of Storage Data|||
+2026-12-31T14:45:38+00:00|||PASS|||24e4de577ac056ff434953005db82410|||1-2||||||Three Trends That Defined Tech in 2026|||
+2026-12-31T14:45:38+00:00|||PASS|||b1eee0b83db14a9295efdd8aec791829|||3||||||U.S. Jobless Claims Rose Last Week|||美國上週初領失業救濟金人數升至18.8萬人
+2026-12-31T14:45:38+00:00|||PASS|||0eeae07ba9d9a61ed73b85e34efeb13e|||1-2||||||Xi's New Year Speech Projects Image of a Resilient, Innovative China|||
+2026-12-31T14:45:38+00:00|||DUP|||7a1f2b334c5e9b563d81285cf432ff68|||3||||||Oil Bounces Back as Trump Said Considering Iran Strikes|||傳川普考慮再度打擊伊朗，油價反彈
