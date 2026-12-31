@@ -995,3 +995,8 @@
 2026-12-31T19:31:06+00:00|||PASS|||1843ae3607896c3e5f9472b3d64931eb|||NVDA|||Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers
 2026-12-31T19:33:05+00:00|||PASS|||37670df01b04a5981b0059604cf865fa|||DDOG|||Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs
 2026-12-31T19:33:07+00:00|||SENT|||8f8f09533e144a1cc7abc53d3d609a36|||DDOG|||Hackers breached Datadog system and accessed sensitive data, The Information reports By Reuters|||The Information 報導：駭客入侵 Datadog 系統並存取敏感資料（Reuters）
+2026-12-31T20:01:50+00:00|||PASS|||ed70027b7967df8331ab5843986e8f14|||META|||Alexandr Wang becomes Meta’s AI chief in $14.3 billion Scale AI deal, then leaked audio catches him using ableist slur and calling humans ‘so stupid’
+2026-12-31T20:01:55+00:00|||PASS|||f8c06374a7680d77081306700102a527|||NVDA|||Starcloud, backed by Nvidia, gets FCC approval for orbital data centers (NVDA)
+2026-12-31T20:04:09+00:00|||SENT|||9ebb9e86e6d5f51bae38cd1f75113528|||SPCX|||SpaceX Awarded $2 Billion Contract from DoD a Week Before Elon Musk Was Made Director of Military Project|||SpaceX 在 Elon Musk 獲任軍事專案主管前一週，獲得 DoD 的 $2 Billion 合約
+2026-12-31T20:04:44+00:00|||PASS|||32089686faee4518e4f5165caa008d14|||CEG|||FCC Gives Approval for Second Space Data Center Constellation
+2026-12-31T20:05:31+00:00|||PASS|||9eead4e6edb5803ebb374d24403c8627|||COST|||Costco meatballs sold in 12 states recalled over contamination worries

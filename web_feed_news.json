@@ -1,7 +1,22 @@
 {
- "updated_at": "2027-01-01T03:33:08+08:00",
+ "updated_at": "2027-01-01T04:04:09+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-057ba7e589cd86eb",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "SPCX",
+   "time": "2027-01-01 03:43",
+   "ts": "2027-01-01T04:04:09+08:00",
+   "direction": "利多",
+   "tag": "訂單/合作/授權",
+   "title_zh": "SpaceX 在 Elon Musk 獲任軍事專案主管前一週，獲得 DoD 的 $2 Billion 合約",
+   "title_en": "SpaceX Awarded $2 Billion Contract from DoD a Week Before Elon Musk Was Made Director of Military Project",
+   "summary": "• **【核心要點】**：標題指出，SpaceX 拿到美國國防部 $2 Billion 合約，一週後 Elon Musk 獲任某軍事專案主管。\n• **【財務影響】**：SpaceX 是收款方，$2 Billion 合約可能增加營收，但認列時程未提及；授予時點可能引發利益衝突疑慮。",
+   "source_name": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazVFOTFtUHA1ZXNCbmFzbTQ3Rndtd1ByOG9rZ3FZRHRfMVR6X01YY2pmS1VHYXpHRkoyRkJCckxWQ3k0dFFReEFvOEF6Mm4yNWw4TE9WX1hwMUpNN3kxRXhWWDZ5Vm0xVUVnRVVlLTNIRDE4TEZHRXl6cjhPSDY4M2pBOXFfd1RZVmh6enNwZjhyY09yNVREWg?oc=5"
+  },
   {
    "id": "news-d61f1c63ccb594a3",
    "kind": "news",
