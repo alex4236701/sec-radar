@@ -1,7 +1,22 @@
 {
- "updated_at": "2026-12-31T05:31:01+08:00",
+ "updated_at": "2026-12-31T08:33:53+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-b559a2cb7cbc2830",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "ORCL",
+   "time": "2026-12-31 06:07",
+   "ts": "2026-12-31T08:33:52+08:00",
+   "direction": "留意",
+   "tag": "訂單/合作/授權",
+   "title_zh": "Oracle 可能為 OpenAI 的晶片以 5.5% 利率借款 $15.7 Billion",
+   "title_en": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips",
+   "summary": "• **【核心要點】**：延續先前的借款消息，最新標題指出 Oracle 可能借 157 億美元用於 OpenAI 的晶片，利率 5.5%。\n• **【財務影響】**：若全額以 5.5% 借入，推算年利息約 8.6 億美元，負債與利息支出可能增加；標題未提及期限與回收方式。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkFCTHFuNks0OVY4XzU1YWJOOF92SklhN0gxY180UUV0ZFVXa1U2Nk1CTHBTUFgtckQ2Ti1uUFFaR3NEaDcxczBsWXhuRUQwcWVwaWxzaVlaaUZha2V4d2VFc0t4OEtIUFhOeXV6d00wbTlrbzBNUW9qZlpnQXhvSkxueXFpSS1wN2JpUGs0VWdZdw?oc=5"
+  },
   {
    "id": "news-49ae479c57ee04b9",
    "kind": "news",

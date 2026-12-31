@@ -1,10 +1,4 @@
 @@HEARTBEAT|||2026-12-31|||2026-10-21T13:41:10+00:00
-2026-12-17T00:30:49+00:00|||PASS|||ed9049623bb90dcb1c3f4b68b443ed1f|||MU|||Apple commits US$8.5 billion to Micron's Virginia fab for first US-made LPDDR5X
-2026-12-17T00:30:50+00:00|||PASS|||fef81f1a5cb4e7def53ab5deea3db16e|||MU|||Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?
-2026-12-17T00:30:59+00:00|||PASS|||179695fcfa3e1bc650e94e8511bc564d|||OUST|||Ex-Proskauer Partner Sues to Avoid Arbitration Over Ouster (1)
-2026-12-17T00:32:47+00:00|||PASS|||af09bdcd6e1d8103849319152d145f56|||TSM|||Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan
-2026-12-17T00:32:50+00:00|||PASS|||9ab7b864b9f78355452236e8e0d05ab0|||TSM|||Texas offers TSMC $261M in grants for $23B Aggieland chip plant
-2026-12-17T00:34:24+00:00|||PASS|||3ba97a47bf93d8af4243eb3fd86c9260|||ORCL|||Oracle: 146% Cloud Growth Can't Mask A $24.4 Billion Free Cash Flow Hole (NYSE:ORCL)
 2026-12-17T01:31:48+00:00|||PASS|||3f96075c611d5fe1dd9f838d732d88d3|||ECL|||Erste Group upgrades Ecolab stock rating on positive medium-term outlook By Investing.com
 2026-12-17T01:51:22+00:00|||PASS|||bb8cc73789e7e9c56c177a1bc015e2e4|||META|||Meta's Muse Video 2 and Image 2 reach its apps and Ray-Ban glasses
 2026-12-17T02:31:52+00:00|||PASS|||2306e8d5ec38141169abe216141fba35|||QCOM|||Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration
@@ -1035,3 +1029,8 @@
 2026-12-30T22:34:17+00:00|||PASS|||59f4e24f4aced373ddce812e3312dcba|||COIN|||Coinbase stock perpetuals CFTC approval halted
 2026-12-30T22:34:45+00:00|||PASS|||644635653206df2a211926f23e6c5e5e|||COST|||Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts
 2026-12-30T23:30:59+00:00|||PASS|||eef19ae70a4b05600c6be0709a8f0e79|||META|||Ex-Meta Workers Fail to Win Jobs Back in AI Layoff Bias Case
+2026-12-31T00:33:52+00:00|||SENT|||303fcfae1a5371c0ace9220e7317b283|||ORCL|||Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips|||Oracle 可能為 OpenAI 的晶片以 5.5% 利率借款 $15.7 Billion
+2026-12-31T00:34:04+00:00|||PASS|||9326ffc8c2dcc7d8316ef4077f426253|||CRWV|||Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason
+2026-12-31T00:34:06+00:00|||PASS|||752197e393227cecf93a643c17f639c9|||CRWV|||Forget CoreWeave: Galaxy Digital Has More to Gain From the Takeover Case
+2026-12-31T00:34:11+00:00|||PASS|||fe0be1011408a74ab737498ede50f233|||CIFR|||Cipher Digital Has $16.6 Billion Of Rent Already Signed
+2026-12-31T00:36:00+00:00|||PASS|||3cd0b8b93647f8036e06b3d30ee7027e|||GLXY|||Forget CoreWeave: Galaxy Digital Has More to Gain From the Takeover Case
