@@ -10,6 +10,8 @@ from urllib.parse import urljoin
 
 import requests
 
+import radar_cost
+
 # ==================== 環境變數與路徑設定 ====================
 DISCORD_SEC_WEBHOOK = os.environ.get("DISCORD_SEC_WEBHOOK") or os.environ.get("DISCORD_NEWS_WEBHOOK")
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
@@ -25,6 +27,7 @@ WEB_FEED_KEEP_DAYS = 30
 WEB_FEED_MAX_ITEMS = 500
 CIK_CACHE_FILE = "cik_cache.json"          # 代號對 CIK 的存檔，SEC 名單下載失敗時使用
 TICKERS_FILE = "tickers.txt"
+USAGE_FILE = "usage_sec.json"     # 每天用了多少 Claude、花多少錢（健康回報用）
 HOLDINGS_FILE = "holdings.txt"
 
 TW_TZ = timezone(timedelta(hours=8))
@@ -385,6 +388,7 @@ def claude_text(prompt, attempts=2):
             except Exception:
                 data = {}
             if res.status_code == 200 and data.get("type") != "error":
+                radar_cost.add(CLAUDE_MODEL, data.get("usage"))
                 text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text").strip()
                 if text:
                     return text
@@ -1329,6 +1333,7 @@ def send_report(stats, total, is_alert, digest_items):
         color = 0x7F8C8D
 
     if digest_items is not None:
+        lines.append(radar_cost.file_line(USAGE_FILE))
         lines.append("")
         if digest_items:
             lines.append(f"**📋 例行申報合併通知（共 {len(digest_items)} 則）**")
@@ -1729,6 +1734,7 @@ def new_stats():
 
 def finish_with_report(state, stats, total):
     """決定要不要送每日回報或警報，並存回紀錄檔"""
+    radar_cost.save(USAGE_FILE)
     now_tw = datetime.now(TW_TZ)
     today_tw = now_tw.strftime("%Y-%m-%d")
     fail_ratio = len(stats["fetch_failed"]) / total if total else 0

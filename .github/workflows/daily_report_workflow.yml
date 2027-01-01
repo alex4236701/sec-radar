@@ -74,6 +74,8 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           if [ -f daily_report_state.json ]; then git add daily_report_state.json; fi
           if [ -f web_daily_reports.json ]; then git add web_daily_reports.json; fi
+          # 每天的 Claude 花費（顯示在新聞雷達的健康回報）
+          if [ -f usage_report.json ]; then git add usage_report.json; fi
           if git diff --cached --quiet; then
             echo "無新紀錄需更新。"
             exit 0

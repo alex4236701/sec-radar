@@ -33,6 +33,7 @@ from datetime import datetime, timedelta
 import requests
 
 import monitor_news as mn
+import radar_cost
 
 TW_TZ = mn.TW_TZ
 UTC_TZ = mn.UTC_TZ
@@ -470,50 +471,6 @@ WSJ_CLAUDE_TIMEOUT = 90         # 等 Claude 回覆最多幾秒
 WSJ_THINKING_TIMEOUT = 180      # 模型會思考時多等一點
 
 
-# 每百萬 token 的美元單價（輸入, 輸出），用來算健康回報裡的花費；官方調價時改這裡
-MODEL_PRICES = {"claude-sonnet-5": (2.0, 10.0), "claude-haiku-5-5": (0.1, 0.5), "claude-opus-5-": (4.0, 20.0)}
-RUN_USAGE = {"calls": 0, "in": 0, "out": 0}     # 這一輪實際用了多少 Claude
-
-
-def add_usage(usage):
-    RUN_USAGE["calls"] += 1
-    RUN_USAGE["in"] += int(usage.get("input_tokens") or 0)
-    RUN_USAGE["out"] += int(usage.get("output_tokens") or 0)     # 「思考」也算在輸出裡
-
-
-def usage_cost(u):
-    """換算成美元；不認得的模型回傳 None"""
-    for name, (pin, pout) in MODEL_PRICES.items():
-        if mn.CLAUDE_MODEL.startswith(name):
-            return (u["in"] * pin + u["out"] * pout) / 1_000_000
-    return None
-
-
-def save_usage(state, now):
-    """把這一輪的用量累加到當天（台灣時間），保留 31 天"""
-    if not RUN_USAGE["calls"]:
-        return
-    days = state.setdefault("usage", {})
-    d = days.setdefault(now.astimezone(TW_TZ).strftime("%Y-%m-%d"), {"calls": 0, "in": 0, "out": 0, "usd": 0.0})
-    for k in ("calls", "in", "out"):
-        d[k] += RUN_USAGE[k]
-    d["usd"] = round(d.get("usd", 0.0) + (usage_cost(RUN_USAGE) or 0.0), 5)
-    for k in sorted(days)[:-31]:
-        del days[k]
-
-
-def usage_line(state, now):
-    """健康回報用：昨天實際花費，和照最近幾個完整日換算的每月花費"""
-    today = now.astimezone(TW_TZ).strftime("%Y-%m-%d")
-    full = {k: v for k, v in state.get("usage", {}).items() if k < today}
-    if not full:
-        return "Claude 花費：剛開始記錄，明天起顯示"
-    last = max(full)
-    recent = [full[k]["usd"] for k in sorted(full)[-7:]]
-    return (f"Claude 花費：{last[5:]} 判讀 {full[last]['calls']} 次、約 {full[last]['usd']:.2f} 美元；"
-            f"照最近 {len(recent)} 天平均，一個月約 {sum(recent) / len(recent) * 30:.1f} 美元")
-
-
 def wsj_claude_json(system_text, user_text):
     """
     這支自己的 Claude 呼叫（2026-12-01 加）。
@@ -571,7 +528,7 @@ def wsj_claude_json(system_text, user_text):
                 print(f"      ⚠️ [Claude] {reason}，稍後重試", flush=True)
                 time.sleep(3 * tries)
                 continue
-            add_usage(data.get("usage") or {})
+            radar_cost.add(mn.CLAUDE_MODEL, data.get("usage"))
             text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text").strip()
             m = re.search(r"\{[\s\S]*\}", text)
             if m:
@@ -787,7 +744,7 @@ def send_health(state, log_rows, failed, total_sources, alert_reason=""):
         f"本輪來源：{total_sources - len(failed)}/{total_sources} 個正常" + (f"（失敗：{'、'.join(failed)}）" if failed else ""),
         f"AI 判讀由誰完成（本輪）：Claude（{mn.CLAUDE_MODEL}）{mn.AI_USAGE['claude']} 次，"
         f"備援 OpenAI（{mn.OPENAI_MODEL}）{mn.AI_USAGE['openai']} 次",
-        usage_line(state, datetime.now(UTC_TZ)),
+        radar_cost.line(state.get("usage") or {}),
     ]
     if alert_reason:
         title, color = "🚨 華爾街日報雷達異常", 0xC0392B
@@ -932,7 +889,7 @@ def main():
         print(f"   📋 另 {len(rest)} 則併成清單卡", flush=True)
 
     # 5. 健康回報與警報
-    save_usage(state, now)
+    radar_cost.merge_run(state.setdefault("usage", {}))     # 花費存在 wsj_state.json 的 usage
     alert = ""
     if len(failed) == total_sources:
         alert = "所有來源都抓不到（華爾街日報 RSS 和 Google News 都失敗）"
@@ -995,10 +952,10 @@ def replay(windows):
                                         "推" if push else ("重複" if dup else "不推"), str(score or "1-2"),
                                         str(r.get("direction") or ""), safe_field(it["title"])[:140], safe_field(r.get("zh")),
                                         safe_field(r.get("why")), safe_field(r.get("impact"))]), flush=True)
-    cost = usage_cost(RUN_USAGE)
+    used = radar_cost.run_total()
     print(f"🧪 試跑結果：{len(rows)} 則裡會推 {total} 則，平均一天 {total / max(days, 1):.1f} 則；"
-          f"Claude {RUN_USAGE['calls']} 次、輸入 {RUN_USAGE['in']}、輸出 {RUN_USAGE['out']}"
-          + (f"、約 {cost:.3f} 美元" if cost is not None else ""), flush=True)
+          f"Claude {used['calls']} 次、輸入 {used['in']}、輸出 {used['out']}"
+          + (f"、約 {used['usd']:.3f} 美元" if used['usd'] is not None else ""), flush=True)
 
 
 if __name__ == "__main__":
