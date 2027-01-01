@@ -48,16 +48,19 @@ CLAUDE_MAX_TOKENS = 4096        # 單次回覆最多幾個 token（思考也算�
 CLAUDE_THINKING_EFFORT = "medium"
 CLAUDE_STATE = {"fatal": "", "last_error": "", "no_temperature": False}   # fatal 有值 = 這輪不再呼叫 Claude（額度用完、金鑰錯誤等）；no_temperature = 這個模型不收 temperature
 ENGINE_USAGE = {"Claude": 0, "OpenAI": 0, "Gemini": 0}   # 本輪實際由誰完成解讀，放進健康回報
-# 【第一備援】OpenAI。和新聞雷達用同一個模型（價格為每一百萬 token 的美元價格）：
-#   "gpt-6-luna"   目前使用。新一代最便宜的模型（輸入 0.05、輸出 0.25 美元）
-#   "gpt-6.1-sol"  判斷力更好，費用約 luna 的二十倍（輸入 1 美元、輸出 5 美元）
+# 【第一備援】OpenAI。和新聞雷達用同一個模型（價格為 2027-01-01 查的官網，每一百萬 token 的美元價格）：
+#   "gpt-6.2-sol"  目前使用（2027-01-01 使用者指定）。單價和 Claude Sonnet 5.6 一樣（輸入 2、輸出 10 美元）
+#   "gpt-6-luna"   最便宜，單價是 Sol 的二十分之一（輸入 0.1、輸出 0.5 美元），判斷力比較差
 #   "gpt-4o-mini"  舊模型（輸入 0.15、輸出 0.6 美元）
 # 想換模型時，在 GitHub Secrets 設定 SEC_OPENAI_MODEL（只影響 SEC 雷達；新聞雷達看的是 OPENAI_MODEL，兩者互不影響）
-OPENAI_MODEL = (os.environ.get("SEC_OPENAI_MODEL") or "").strip() or "gpt-6-luna"
+OPENAI_MODEL = (os.environ.get("SEC_OPENAI_MODEL") or "").strip() or "gpt-6.2-sol"
 # 推理型模型（gpt-5、gpt-6 系列）的思考深度：SEC 申報內文長、又要判斷值不值得推，用 "medium"（中）
 # 想更省可改成 "low"；若模型不支援，程式會自動拿掉這個參數重試
 OPENAI_REASONING_EFFORT = (os.environ.get("SEC_OPENAI_REASONING_EFFORT") or "").strip() or "medium"
-GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "").strip() or "gemini-3.6-flash"
+# 【第二備援】Gemini，Claude 和 OpenAI 都失敗才用：gemini-helium（2027-01-01 使用者指定，輸入 1.5、輸出 7.5 美元，另有免費額度）
+GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "").strip() or "gemini-helium"
+GEMINI_THINKING_LEVEL = "MEDIUM"   # 思考深度：MINIMAL 幾乎不想、LOW、MEDIUM 中（目前使用）、HIGH
+GEMINI_MAX_TOKENS = 4096           # 思考也算在裡面，太小會只思考、沒有答案；只是上限，用多少算多少
 
 # ==================== 可調整參數 ====================
 MAX_LOOKBACK_DAYS = 4            # 只看最近幾天的申報（週一早上也能涵蓋上週五）
@@ -335,7 +338,7 @@ def openai_text(prompt, attempts=2):
         tries += 1
         try:
             res = requests.post("https://api.openai.com/v1/chat/completions",
-                                headers=headers, json=payload, timeout=60 if reasoning else 25)
+                                headers=headers, json=payload, timeout=120 if reasoning else 25)
             if res.status_code == 429 or res.status_code >= 500:
                 time.sleep(3 * tries)
                 continue
@@ -431,11 +434,11 @@ def gemini_text(prompt):
     headers = {"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY}
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"maxOutputTokens": 800, "thinkingConfig": {"thinkingLevel": "MINIMAL"}},
+        "generationConfig": {"maxOutputTokens": GEMINI_MAX_TOKENS, "thinkingConfig": {"thinkingLevel": GEMINI_THINKING_LEVEL}},
     }
     for attempt in range(2):
         try:
-            res = requests.post(url, headers=headers, json=payload, timeout=25)
+            res = requests.post(url, headers=headers, json=payload, timeout=90)
             if res.status_code == 429:
                 time.sleep(8)
                 continue
