@@ -2443,3 +2443,5 @@
 2027-01-01T02:07:03+00:00|||PASS|||e7766a54e3e05acd234639c20029211a|||1-2||||||Why Miami Is the Epicenter of Medicaid's Autism Spending Explosion|||
 2027-01-01T03:45:43+00:00|||JUNK|||fea0cfc58c7ada2f9d611ad434c906ae|||||||||Markets & Finance|||
 2027-01-01T03:45:43+00:00|||PASS|||e98268ace1c4276213932a50086c8983|||1-2||||||The Toll of China's Real-Estate Crisis, Told by Homeowners on the Ground|||
+2027-01-01T05:45:49+00:00|||PASS|||4702a48bbb852b6f1b5bce8377717b88|||1-2||||||Before the U.S. Strike, Cuba's Tourism Industry Was Already in Free Fall|||
+2027-01-01T05:45:49+00:00|||PASS|||ee579aa684350712e3fe8e55409363b7|||1-2||||||In Ukraine's Kill Zone, a Soldier's Medic Is Whoever Happens to Be Next to Him|||
