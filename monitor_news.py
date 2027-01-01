@@ -10,6 +10,8 @@ from email.utils import parsedate_to_datetime
 
 import requests
 
+import radar_cost
+
 # ==================== 環境變數與路徑設定 ====================
 DISCORD_NEWS_WEBHOOK = os.environ.get("DISCORD_NEWS_WEBHOOK")
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
@@ -18,6 +20,7 @@ ANTHROPIC_API_KEY = (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
 SEC_USER_AGENT = (os.environ.get("SEC_USER_AGENT") or "").strip()
 
 HISTORY_FILE = "sent_news_log.txt"
+USAGE_FILE = "usage_news.json"         # 每天用了多少 Claude、花多少錢（健康回報用）
 WEEKEND_RUN_LOG = "weekend_last_run.txt"
 WEB_FEED_FILE = "web_feed_news.json"
 WEB_FEED_KEEP_DAYS = 30
@@ -1499,7 +1502,7 @@ def send_news_embed(ticker, title, event_type, summary, news_url, pub_date_str, 
     return ok
 
 
-def send_run_summary(stats, total, is_alert, ai_alert=False):
+def send_run_summary(stats, total, is_alert, ai_alert=False, cost_lines=()):
     now_tw_str = datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M")
     failed = stats["fetch_failed"]
     failed_text = "、".join(failed[:15]) + ("…" if len(failed) > 15 else "") if failed else "無"
@@ -1518,6 +1521,7 @@ def send_run_summary(stats, total, is_alert, ai_alert=False):
         f"超過單檔上限、留到下次判讀：{stats['ai_deferred']} 則",
         f"已達單檔每日推播上限而略過：{stats['daily_capped']} 則",
         f"推播失敗（下次重試）：{stats['push_failed']} 則",
+        *cost_lines,
     ]
     if stats["timed_out"]:
         lines.append(f"因執行超時未掃描：{len(stats['timed_out'])} 檔")
@@ -1751,6 +1755,7 @@ def claude_chat_json(messages, temperature=0.1, attempts=3):
                 print(f"      ⚠️ [Claude] {reason}，稍後重試", flush=True)
                 time.sleep(3 * tries)
                 continue
+            radar_cost.add(CLAUDE_MODEL, data.get("usage"))
             text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text").strip()
             # 去掉可能出現的 ```json 程式碼框，只留 JSON 本體
             m = re.search(r"\{[\s\S]*\}", text)
@@ -2143,8 +2148,14 @@ def main():
         except Exception:
             pass
         ai_alert = last is None or datetime.now(UTC_TZ) - last >= timedelta(hours=AI_ALERT_GAP_HOURS)
+    radar_cost.save(USAGE_FILE)
     if is_alert or need_heartbeat or ai_alert:
-        sent_ok = send_run_summary(stats, total, is_alert, ai_alert=ai_broken)
+        # 花費只放在每天第一則回報；單價滿 7 天才去官網看一次
+        cost_lines = []
+        if need_heartbeat:
+            price_notes = radar_cost.refresh_prices([CLAUDE_MODEL])
+            cost_lines = [radar_cost.file_line(USAGE_FILE), radar_cost.total_line(), *price_notes]
+        sent_ok = send_run_summary(stats, total, is_alert, ai_alert=ai_broken, cost_lines=cost_lines)
         if sent_ok and need_heartbeat:
             heartbeat_date = today_tw
         if sent_ok and ai_broken:

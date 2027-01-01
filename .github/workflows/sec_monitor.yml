@@ -75,6 +75,8 @@ jobs:
           if [ -f sec_daily_digest.json ]; then git add sec_daily_digest.json; fi
           if [ -f cik_cache.json ]; then git add cik_cache.json; fi
           if [ -f web_feed_sec.json ]; then git add web_feed_sec.json; fi
+          # 每天的 Claude 花費
+          if [ -f usage_sec.json ]; then git add usage_sec.json; fi
           if git diff --cached --quiet; then
             echo "無新 SEC 申報紀錄需更新。"
             exit 0

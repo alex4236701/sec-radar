@@ -70,6 +70,9 @@ jobs:
           # 新代號自動產生的公司新聞名稱（有新增代號時才會出現這個檔案）
           if [ -f auto_aliases.json ]; then git add auto_aliases.json; fi
           if [ -f web_feed_news.json ]; then git add web_feed_news.json; fi
+          # 每天的 Claude 花費，和每週從官網讀到的單價
+          if [ -f usage_news.json ]; then git add usage_news.json; fi
+          if [ -f model_prices.json ]; then git add model_prices.json; fi
           if git diff --cached --quiet; then
             echo "無新紀錄或時間戳需更新。"
             exit 0

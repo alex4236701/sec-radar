@@ -35,6 +35,7 @@ from urllib.parse import quote_plus
 import requests
 
 import monitor_news as mn
+import radar_cost
 
 TW_TZ = mn.TW_TZ
 UTC_TZ = mn.UTC_TZ
@@ -59,6 +60,7 @@ SEC_LOG = "sent_sec_log.txt"
 NEWS_LOG = "sent_news_log.txt"
 WSJ_LOG = "sent_wsj_log.txt"
 STATE_FILE = "daily_report_state.json"     # 兩份日報各自的上次時間、已經寫進日報的項目（避免早晚重複）
+USAGE_FILE = "usage_report.json"           # 每天用了多少 Claude、花多少錢（顯示在新聞雷達的健康回報）
 WEB_REPORTS_FILE = "web_daily_reports.json"  # 供網頁儀表板閱讀的早晚整理報告（保留近 14 天）
 WEB_REPORTS_KEEP_DAYS = 14
 WEB_REPORTS_MAX_ITEMS = 30
@@ -558,7 +560,8 @@ def claude_report(user_text, system_prompt, searches):
                     return None
                 time.sleep(5 * tries)
                 continue
-            usage = data.get("usage", {})
+            usage = data.get("usage") or {}
+            radar_cost.add(REPORT_MODEL, usage)
             used = (usage.get("server_tool_use") or {}).get("web_search_requests", 0)
             print(f"   🤖 Claude {REPORT_MODEL}：輸入 {usage.get('input_tokens')}、輸出 {usage.get('output_tokens')} token，"
                   f"上網搜尋 {used} 次，結束原因 {data.get('stop_reason')}", flush=True)
@@ -853,7 +856,10 @@ def main():
     print(f"🕒 台灣時間 {now.astimezone(TW_TZ).strftime('%Y-%m-%d %H:%M')}", flush=True)
     holdings = set(mn.read_code_list(mn.HOLDINGS_FILE)) if os.path.exists(mn.HOLDINGS_FILE) else set()
     state = load_state()
-    results = [run_one(kind, state, holdings, now) for kind in ONLY_KINDS]
+    try:
+        results = [run_one(kind, state, holdings, now) for kind in ONLY_KINDS]
+    finally:
+        radar_cost.save(USAGE_FILE)     # 就算中途出錯，已經花掉的也要記
     save_state(state)
     if not all(results):
         raise SystemExit(1)
