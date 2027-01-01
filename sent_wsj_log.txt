@@ -2453,3 +2453,4 @@
 2027-01-01T21:45:50+00:00|||DUP|||acd262e66902b3f71781088a20bcd6c0|||3||||||The Canadian government and North American automakers expressed hope that the U.S. and Canada could agree to avert higher tariffs on vehicles after President Trump moved to increase the levies|||川普調高汽車關稅後，加拿大政府與北美車廠盼美加達成協議避免加稅
 2027-01-01T22:45:31+00:00|||DUP|||e900ea38796bb093b5a1b00508a085db|||3||||||Trump Meets National-Security Team on Iran as Potential Strikes Loom|||川普就伊朗問題會見國安團隊，可能的打擊行動迫近
 2027-01-01T22:45:31+00:00|||SENT|||6c8539d3f11f06cae17737201d2ec353|||4||||||Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands|||美國準備可能對古巴發動第二波打擊，並重申全面性要求
+2027-01-01T23:45:38+00:00|||SENT|||313be2d7f4c6eb4ba6b7e09347546cf7|||5||||||U.S. and Israel Launch Airstrikes Against Iran|||美國與以色列對伊朗發動空襲
