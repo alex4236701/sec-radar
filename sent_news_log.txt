@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T06:32:34+00:00|||PASS|||45a0d5b8ce4aa23b7b22d6410c0c6455|||NVDA|||Foxconn cooperating with probe after report of Nvidia chip theft
-2026-12-18T06:32:39+00:00|||PASS|||cb5cd1879167ed874746426576e9e295|||MRVL|||Marvell fiscal third quarter earnings report
-2026-12-18T06:33:43+00:00|||PASS|||3dc8447233afb34d4352d1b485392e47|||ORCL|||Oracle Promises “$30 Billion Plus” in Free Cash Flow by 2029. Can It Get There?
-2026-12-18T06:34:24+00:00|||PASS|||02de09e985906628e34d5ec0f658c9a5|||RKLB|||Rocket Lab Has a $3.6 Billion Backlog. Neutron Could Make Its Growth Story Even Bigger
 2026-12-18T06:35:39+00:00|||PASS|||3beeb960d0fbcc59eb75b59ce22ba1c7|||MA|||Mastercard Is 22% of Bilionaire Chuck Akre’s $4.4 Billion Portfolio After a 12% Trim
 2026-12-18T08:32:37+00:00|||PASS|||d6e1acdcad104f7a8dc4c8cad29cc872|||QCOM|||Qualcomm confirms job cuts amid smartphone chip slump
 2026-12-18T08:33:15+00:00|||PASS|||d3a6156e93cd8cf2fd6205dd85ea1b20|||AXTI|||AXT (AXTI) Stock May Trade At A Premium Despite Export Control Risks
@@ -981,3 +977,8 @@
 2027-01-01T03:34:31+00:00|||PASS|||3cf2f0d6d5e02c72a2a7de3a00a9814a|||COIN|||Security Breach Could Be A Game Changer For Coinbase Stock (COIN)
 2027-01-01T05:31:23+00:00|||PASS|||c418fdb74ad511e62f89efcbb8aa7f87|||TSLA|||TSLA Stock Alert: What Investors Need to Know Amid a Probe That Could Force Tesla to Recall Millions of Vehicles
 2027-01-01T05:31:47+00:00|||PASS|||109054d8f3fce90bbcabba37b2afa90c|||MU|||Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative?
+2027-01-01T06:30:59+00:00|||PASS|||50e7e2f9d63b50eb30da134389c26658|||TSLA|||What Does Tesla (TSLA) Face From The 15 Year China Car Ban?
+2027-01-01T06:31:01+00:00|||PASS|||043e200f24a65015984682edc137c659|||NVDA|||Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout
+2027-01-01T06:31:13+00:00|||PASS|||f4e944209e9ab102d914d9611b9bfb26|||AVGO|||Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout
+2027-01-01T06:33:45+00:00|||PASS|||cf734493ecb382bd5d396a81e8a5838e|||SPCX|||Elon Musk Says SpaceX Will Contribute Even More Stock to Trump Accounts. For Investors, Dilution Is the Decision That Matters.
+2027-01-01T06:34:51+00:00|||PASS|||ef75ae29e57d9332c07f5800a02529cc|||ELV|||Anthem makes new offer to Sentara as Dec. 31 contract deadline approaches
