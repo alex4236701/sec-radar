@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T15:30:52+00:00|||PASS|||72c42b20c2fc63d7c59fbf531b95a359|||WULF|||‘In This Stressed Market, We’d Defend $7.50,’ Says Freedom Capital’s Paul Meeks. TeraWulf Has Tumbled 14% in a Month as It Lands a $5.25 Billion Bond Deal
-2026-12-18T15:30:58+00:00|||PASS|||de1c98a0d47431ec81790bcd25a3f472|||GOOGL|||In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft
-2026-12-18T15:32:31+00:00|||PASS|||6c07cafecf9ae970065bf9787aa6bd28|||TSM|||Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments
-2026-12-18T15:33:34+00:00|||PASS|||d2db445bc50e5ca68e537e1bd3fd33b4|||IBM|||Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)
-2026-12-18T15:33:38+00:00|||PASS|||8c35da5975ed7ed65114bfbba53101c7|||PANW|||Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks
 2026-12-18T15:53:45+00:00|||PASS|||da2599ba1d3b7af0f485e682f6f52d38|||WULF|||TeraWulf Jumps 9% After Anthropic Agreed to Help Pay the Interest on Its $5.3 Billion Data Center Bond. Here’s Why That Matters
 2026-12-18T15:54:32+00:00|||PASS|||0f2e70e9e08b460b8efbbe44a9d15902|||TSM|||TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?
 2026-12-18T16:31:18+00:00|||PASS|||aa8a168a628e42428f73ab731eeb9555|||GEV|||GE Vernova, GE Aerospace, and GE HealthCare: One Spinoff Left the Others Behind
@@ -964,3 +959,5 @@
 2027-01-01T11:36:02+00:00|||PASS|||855e9e55e1b8dd2bf23c01a1099a4ab4|||COST|||Costco recalls Italian-style beef meatballs that may contain hard plastic pieces
 2027-01-01T14:30:55+00:00|||PASS|||45801c08457b68cc50760ddb8e9b5109|||GOOGL|||Alphabet Is the Real Loser in Trump’s Chinese Car Ban. Waymo’s New Robotaxi Is Chinese-Built
 2027-01-01T14:32:58+00:00|||PASS|||be28e1f9e30f8ecae86978a8ea3fdcbe|||PLTR|||Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch?
+2027-01-01T15:31:43+00:00|||PASS|||1f33d8a2624e977c89b63e02e5e0c446|||TSLA|||China EV Makers BYD, XPeng, Nio Report Record Sales With Tesla Deliveries Due
+2027-01-01T15:35:42+00:00|||PASS|||c1f7f51db1f418fe2f5e4e30b25ca68a|||COST|||Costco recalls meatballs in 12 states over hard blue plastic inside
