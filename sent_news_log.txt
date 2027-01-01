@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T01:36:50+00:00|||SENT|||66dd7091d87bd575d806033562eaefdf|||ONTO|||Onto Innovation Backlog Hits $1.5 Billion as Chip Tool Demand Fuels Growth Plans|||Onto Innovation 在手訂單達 $1.5 Billion，晶片設備需求推動成長計畫
-2026-12-18T01:38:06+00:00|||PASS|||7fcf04a4898e74aeae34d821a6269b10|||SPCX|||Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.
-2026-12-18T01:38:54+00:00|||PASS|||44d270d2b85f11a2493687cf8ea377ba|||LLY|||Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly
-2026-12-18T02:32:32+00:00|||PASS|||04af9d04e2e858daf7ae285f52bd201e|||INTC|||Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.
-2026-12-18T02:33:27+00:00|||PASS|||988fc3f128938e11b6d79b3a09e80d15|||ORCL|||OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line
 2026-12-18T03:31:42+00:00|||PASS|||d7c0c4a27495b3c650a4b7eef82846e6|||WOLF|||Wolfspeed (WOLF) Scores Big as Partner Launches $25 Billion Program
 2026-12-18T03:33:22+00:00|||PASS|||1dc93b469f5356595a9e026db2f1cf65|||ORCL|||Michael Burry Bet Against Oracle. Larry Ellison Just Delivered a $1 Billion Revenue Beat, but 2 Red Flags Remain.
 2026-12-18T04:31:13+00:00|||PASS|||6a34ee93333b7f5f13cc18b5a251dc70|||WOLF|||Wolfspeed and Micron announce US$600M collaboration on silicon carbide and US packaging
@@ -987,3 +982,5 @@
 2027-01-01T00:35:48+00:00|||PASS|||4e4e41a713a00f91ab159c060baa38cc|||BRK.B|||Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta
 2027-01-01T01:33:00+00:00|||PASS|||f8c6da5100d760afc1b7240fac463216|||AAPL|||Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory
 2027-01-01T01:34:58+00:00|||PASS|||127fb5296377349867b983a40fa48a5f|||SPCX|||Shots Fired: “There Is No Satellite Competitor,” Says Verizon’s CEO. Is He Underestimating Starlink?
+2027-01-01T02:30:57+00:00|||PASS|||e3ead4c618ef62164e25689afa787429|||GOOGL|||Cybersecurity Stocks Rally as Google and Anthropic Face AI Hacking Threats
+2027-01-01T02:35:00+00:00|||PASS|||6e9beb319193e4f5f6d15a56ca713ebf|||COST|||Costco recalls meatballs sold in Kansas, Missouri, due to hard plastic inside
