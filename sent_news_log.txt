@@ -942,3 +942,6 @@
 2027-01-01T19:32:30+00:00|||PASS|||c6120f94fc395214df4f2d585a8b03b0|||MU|||Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027
 2027-01-01T19:34:02+00:00|||PASS|||0f678954d3472427b9ac72bdf005982e|||SPCX|||SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days
 2027-01-01T19:35:41+00:00|||SENT|||07507fc4d27ede78f802951fc61e7738|||APP|||AppLovin Is Down 20% in 2026 Despite 55% Growth. Its $1.5 Billion Criteo Bid Targets Europe|||AppLovin 儘管成長 55%，2026 年仍下跌 20%；其 $1.5 Billion 的 Criteo 收購出價瞄準歐洲
+2027-01-01T20:10:39+00:00|||PASS|||bcc0a8a0d4086b7095cb6e889475f70e|||MSFT|||Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First
+2027-01-01T20:10:41+00:00|||PASS|||83b1d0af677c56ab9c18b72787074b9a|||AMZN|||Ray-Ban Meta Wayfarer AI Smart Glasses Drop 25% To $284 On Amazon, Saving Buyers $95 While Offering Them UHD Video Recording, 8-Hour Battery & More
+2027-01-01T20:10:44+00:00|||PASS|||250d96673b44045b02c5821afa5e3a6a|||META|||Ray-Ban Meta Wayfarer AI Smart Glasses Drop 25% To $284 On Amazon, Saving Buyers $95 While Offering Them UHD Video Recording, 8-Hour Battery & More
