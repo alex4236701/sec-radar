@@ -1962,8 +1962,6 @@
 2026-12-25T03:22:25+00:00|||PASS|||87fb1661f1e8849805d9a3dde6c70f25|||1-2||||||The Long Battle to Dismantle an Alleged Training Network for China's Fighter Pilots|||
 2026-12-25T04:45:35+00:00|||PASS|||6a1a6037bd6f2861e890a7642cbdd9dd|||1-2||||||Some left-leaning cities are easing affordable-housing mandates for developers as high interest rates and rising construction costs stall projects|||
 2026-12-25T08:45:46+00:00|||PASS|||e3f89a1e292e615b9cbe4c3c0f5d34ac|||1-2||||||Travel and Vacations - Latest News, Reviews and Recommendation|||
-2026-12-25T09:45:36+00:00|||JUNK|||62933a2951ef01f4eafd9bdf4d3cd2f0|||||||||Media|||
-2026-12-25T09:45:36+00:00|||JUNK|||b0879c144fde36bb14a0184d22cddf24|||||||||Opinion | The Left's Christmas List|||
 2026-12-25T10:45:32+00:00|||PASS|||30749fec4e6a37ee8485efdf59dd1cf9|||1-2||||||How a Prison Bible Study Shaped My Christian Faith|||
 2026-12-25T10:45:32+00:00|||PASS|||183b7495add776c46928645bda06d18d|||1-2||||||Essay | How a Prison Bible Study Shaped My Christian Faith|||
 2026-12-25T10:45:32+00:00|||PASS|||7c6358e49219b8b883509a76bc21c672|||3||||||This Year's Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit|||今年市場震盪劇烈，連主打抗風浪的對沖基金也受創
