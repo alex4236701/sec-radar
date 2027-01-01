@@ -1,11 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T20:32:29+00:00|||PASS|||f7c32babd52ccca2aa048184f9442ce6|||AMZN|||Amazon signs deal with rival Zipline to boost drone deliveries
-2026-12-18T20:32:32+00:00|||PASS|||e8af7a31e25cb37998d088e48e061717|||AAPL|||Frank Cappelleri on whether it's time to buy into Apple
-2026-12-18T20:32:52+00:00|||PASS|||ec89f236321bdb3b64d917f9f513a0bb|||TSM|||America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion
-2026-12-18T20:34:13+00:00|||PASS|||38d451af6883c4cf4196529c866537ef|||BB|||BlackBerry CEO: QNX is on fire thanks to transition to high-performance compute architecture
-2026-12-18T20:34:53+00:00|||PASS|||4e071175757cb177766095c847c1b229|||CEG|||Broad Arrow's 15-Car Constellation Collection Shows Why Pre-Merger AMG Is Priced on Paperwork
-2026-12-18T20:35:12+00:00|||PASS|||fadb321e2a9a9fb424d8e6daf3ebb40e|||COIN|||Coinbase Drops Identity Verification Provider After Customer Data Breach
-2026-12-18T20:35:15+00:00|||PASS|||d63726ef773d2276bed1a2145670e9e9|||HOOD|||Robinhood lets Elon Musk's Grok trade for customers with human approval switched off
 2026-12-18T21:30:54+00:00|||PASS|||f7ae01cdbbd275bb6244dd633d20c0b9|||GOOGL|||SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy? (GOOG)
 2026-12-18T21:30:56+00:00|||PASS|||fdf464871e96b4593183c606eb57b008|||MU|||Micron's 10-Q offers interesting insight into buyback, margins, more: Wells Fargo (MU)
 2026-12-18T21:32:19+00:00|||PASS|||15f5a400864eacd63aae1f05fd1a8490|||TSM|||Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants
@@ -945,3 +938,6 @@
 2027-01-01T20:10:39+00:00|||PASS|||bcc0a8a0d4086b7095cb6e889475f70e|||MSFT|||Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First
 2027-01-01T20:10:41+00:00|||PASS|||83b1d0af677c56ab9c18b72787074b9a|||AMZN|||Ray-Ban Meta Wayfarer AI Smart Glasses Drop 25% To $284 On Amazon, Saving Buyers $95 While Offering Them UHD Video Recording, 8-Hour Battery & More
 2027-01-01T20:10:44+00:00|||PASS|||250d96673b44045b02c5821afa5e3a6a|||META|||Ray-Ban Meta Wayfarer AI Smart Glasses Drop 25% To $284 On Amazon, Saving Buyers $95 While Offering Them UHD Video Recording, 8-Hour Battery & More
+2027-01-01T20:31:08+00:00|||PASS|||dbc4cfe92d06716dbd4c15b5306aa8c9|||META|||What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?
+2027-01-01T20:32:13+00:00|||PASS|||609d85f70e3d57255cafbac973bd7289|||MU|||Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins
+2027-01-01T20:34:32+00:00|||PASS|||e07bfc15351cb749b638c16a042a946d|||FCX|||Trump’s Accounts Bought Freeport 4 Times Before the Copper Tariff
