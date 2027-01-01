@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T11:32:25+00:00|||PASS|||0a12760c1c6a8c7bcd6d40140cb01e98|||NVDA|||Nvidia Has Lost $2.8 Trillion in Value Since October. Here's What $10,000 Invested Now Could Be Worth by 2029.
-2026-12-18T11:32:32+00:00|||PASS|||ad993ec94d2e5b91947bcbf16bc884a9|||QCOM|||Qualcomm Confirms Global Job Cuts
-2026-12-18T11:32:34+00:00|||PASS|||c2de31598502594edc88819ead34d110|||QCOM|||Qualcomm confirms job cuts amid smartphone chip slump By Reuters
-2026-12-18T11:34:58+00:00|||PASS|||4036262cb639f2ba8ae5c68921fcb2ae|||CRCL|||Binance Debuts USDC-Settled Contracts for Its TradFi Perpetuals
 2026-12-18T12:30:55+00:00|||PASS|||33dc71cac28f4e5b042797051b6bb17d|||MU|||David Katz on Nike's turnaround, Micron earnings and buying the tech dip
 2026-12-18T12:31:40+00:00|||PASS|||13676573b7a803362731d3c962188238|||NVDA|||US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say
 2026-12-18T13:30:56+00:00|||PASS|||891a4972deddd584b740ce5f4da0099a|||MU|||Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys
@@ -977,3 +973,13 @@
 2027-01-01T06:34:51+00:00|||PASS|||ef75ae29e57d9332c07f5800a02529cc|||ELV|||Anthem makes new offer to Sentara as Dec. 31 contract deadline approaches
 2027-01-01T08:31:15+00:00|||PASS|||745c5d4696e07b8c33d908559a21f1ad|||AMD|||AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes
 2027-01-01T08:34:53+00:00|||PASS|||35bafee76ffa8f94d19a8df7ce1db39e|||BRK.B|||Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year
+2027-01-01T11:34:56+00:00|||PASS|||d8fba02ff73f187d470505913eb7d199|||FCX|||Copper Tariffs Just Changed The Case For Freeport McMoRan Stock
+2027-01-01T11:34:58+00:00|||PASS|||c8e415299ee31df20fbd7065d9ca2bd3|||FCX|||Freeport-McMoRan stock backed by Goldman Sachs on copper tariff gains
+2027-01-01T11:34:58+00:00|||PASS|||d5772ae56d3181547b1d65b8a4641a31|||FCX|||Jefferies on Copper Tariffs: ’Bottom line: buy FCX’
+2027-01-01T11:35:09+00:00|||SENT|||66ebb9cc8446e25df4861dfaa003dc7b|||FCX|||Trump’s Copper Tariff Sends Freeport Stock Soaring 10%: 7 Copper Miners on the Move Thursday|||Trump 的銅關稅推動 Freeport 股價飆升 10%：週四 7 檔銅礦股異動
+2027-01-01T11:35:11+00:00|||PASS|||eab44a788b0f412f44578407afe11468|||FCX|||Freeport, Copper Miners Surge on Trump Copper Tariff - Freeport-McMoRan (NYSE:FCX)
+2027-01-01T11:35:12+00:00|||PASS|||64d78c2dfe6a80685e1bc071b9e43b7c|||FCX|||Freeport-McMoran Soars — What Makes It a Potential Winner From Trump’s Tariffs?
+2027-01-01T11:35:17+00:00|||PASS|||9499bb7afc9295204bda027886c98e9a|||FCX|||Freeport-McMoRan, Southern Copper Rally in Pre-Market as Trump Imposes 15% Tariff on Refined Copper Impor
+2027-01-01T11:35:18+00:00|||PASS|||7f6e0953dcc4f89ea8dbafbf6797d709|||FCX|||Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM
+2027-01-01T11:35:20+00:00|||PASS|||3710bec9f782160b38cb322c51b017e9|||TGB|||Trekor Metals leaps 26% amid refined-copper tariff attention (TGB)
+2027-01-01T11:36:02+00:00|||PASS|||855e9e55e1b8dd2bf23c01a1099a4ab4|||COST|||Costco recalls Italian-style beef meatballs that may contain hard plastic pieces

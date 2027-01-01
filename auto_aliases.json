@@ -19,6 +19,16 @@
     "official_name": "ANALOG DEVICES",
     "strict": true
   },
+  "ANET": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Arista",
+      "Arista Networks"
+    ],
+    "official_name": "Arista Networks",
+    "strict": false
+  },
   "APD": {
     "created": "2026-11-03",
     "cs_names": [],
@@ -60,6 +70,17 @@
       "Buffett"
     ],
     "official_name": "",
+    "strict": false
+  },
+  "BWXT": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "BWX Technologies",
+      "BWXT",
+      "BWX Tech"
+    ],
+    "official_name": "BWX Technologies",
     "strict": false
   },
   "CEG": {
@@ -114,6 +135,16 @@
     "official_name": "CrowdStrike",
     "strict": false
   },
+  "CVLT": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Commvault",
+      "CommVault Systems"
+    ],
+    "official_name": "COMMVAULT SYSTEMS",
+    "strict": false
+  },
   "CVS": {
     "created": "2026-11-18",
     "cs_names": [
@@ -124,6 +155,16 @@
       "CVS"
     ],
     "official_name": "CVS HEALTH",
+    "strict": false
+  },
+  "DASH": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "DoorDash",
+      "Door Dash"
+    ],
+    "official_name": "DoorDash",
     "strict": false
   },
   "DHR": {
@@ -188,6 +229,18 @@
     "official_name": "Evergy",
     "strict": false
   },
+  "FCX": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Freeport-McMoRan",
+      "Freeport",
+      "Freeport McMoRan",
+      "Freeport-McMoRan Copper & Gold"
+    ],
+    "official_name": "FREEPORT-MCMORAN",
+    "strict": false
+  },
   "FFIV": {
     "created": "2026-12-22",
     "cs_names": [],
@@ -206,6 +259,15 @@
     ],
     "official_name": "JFrog",
     "strict": true
+  },
+  "FSLY": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Fastly"
+    ],
+    "official_name": "Fastly",
+    "strict": false
   },
   "HCA": {
     "created": "2026-11-18",
@@ -248,6 +310,18 @@
     "official_name": "INTUITIVE SURGICAL",
     "strict": false
   },
+  "KRMN": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Karman",
+      "Karman Space & Defense",
+      "Karman Holdings",
+      "Karman Space and Defense"
+    ],
+    "official_name": "Karman",
+    "strict": false
+  },
   "KTOS": {
     "created": "2026-12-22",
     "cs_names": [],
@@ -270,6 +344,17 @@
     "official_name": "SEALSQ",
     "strict": false
   },
+  "LHX": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "L3Harris",
+      "L3 Harris",
+      "L3Harris Technologies"
+    ],
+    "official_name": "L3HARRIS TECHNOLOGIES",
+    "strict": false
+  },
   "LLY": {
     "created": "2026-11-01",
     "cs_names": [],
@@ -278,6 +363,16 @@
       "Lilly"
     ],
     "official_name": "ELI LILLY &",
+    "strict": false
+  },
+  "LMT": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Lockheed",
+      "Lockheed Martin"
+    ],
+    "official_name": "LOCKHEED MARTIN",
     "strict": false
   },
   "MA": {
@@ -289,6 +384,16 @@
     "official_name": "Mastercard",
     "strict": false
   },
+  "MDB": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "MongoDB",
+      "Mongo DB"
+    ],
+    "official_name": "MongoDB",
+    "strict": true
+  },
   "MOH": {
     "created": "2026-11-01",
     "cs_names": [],
@@ -298,6 +403,15 @@
     ],
     "official_name": "MOLINA HEALTHCARE",
     "strict": true
+  },
+  "MRCY": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Mercury Systems"
+    ],
+    "official_name": "MERCURY SYSTEMS",
+    "strict": false
   },
   "MSI": {
     "created": "2026-12-28",
@@ -317,6 +431,16 @@
       "NextEra"
     ],
     "official_name": "NEXTERA ENERGY",
+    "strict": false
+  },
+  "NOC": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Northrop",
+      "Northrop Grumman"
+    ],
+    "official_name": "NORTHROP GRUMMAN",
     "strict": false
   },
   "NRG": {
@@ -382,6 +506,27 @@
     "official_name": "PUBLIC SERVICE ENTERPRISE",
     "strict": true
   },
+  "PG": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Procter & Gamble",
+      "P&G",
+      "Procter and Gamble",
+      "Procter"
+    ],
+    "official_name": "PROCTER & GAMBLE",
+    "strict": true
+  },
+  "RMBS": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Rambus"
+    ],
+    "official_name": "RAMBUS",
+    "strict": false
+  },
   "RSG": {
     "created": "2026-11-03",
     "cs_names": [
@@ -401,6 +546,18 @@
     ],
     "official_name": "RISKIFIED",
     "strict": false
+  },
+  "RTX": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "RTX",
+      "Raytheon",
+      "Raytheon Technologies",
+      "RTX Corp"
+    ],
+    "official_name": "RTX",
+    "strict": true
   },
   "SAIL": {
     "created": "2026-12-22",
@@ -441,6 +598,28 @@
     "official_name": "TELEDYNE TECHNOLOGIES",
     "strict": false
   },
+  "TEM": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Tempus AI",
+      "Tempus"
+    ],
+    "official_name": "Tempus AI",
+    "strict": true
+  },
+  "TGB": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Taseko",
+      "Taseko Mines",
+      "Trekor Metals",
+      "Trekor"
+    ],
+    "official_name": "Trekor Metals",
+    "strict": false
+  },
   "TLN": {
     "created": "2026-11-09",
     "cs_names": [],
@@ -469,6 +648,16 @@
       "TI"
     ],
     "official_name": "TEXAS INSTRUMENTS",
+    "strict": false
+  },
+  "UBER": {
+    "created": "2027-01-01",
+    "cs_names": [],
+    "names": [
+      "Uber",
+      "Uber Technologies"
+    ],
+    "official_name": "Uber Technologies",
     "strict": false
   },
   "UNH": {
