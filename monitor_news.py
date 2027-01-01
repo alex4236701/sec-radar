@@ -43,15 +43,15 @@ CLAUDE_MAX_TOKENS = 4096        # 單次回覆最多幾個 token（思考也算�
 # Sonnet 5.6 不能關「思考」，用哪一檔：low 最省、medium 中（2026-12-22 使用者指定）、high 想最多也最貴；其他模型不帶這個設定
 CLAUDE_THINKING_EFFORT = "medium"
 
-# 常見選擇（都用同一把 OPENAI_API_KEY，價格為 2026 年 10 月 OpenAI 官網，每一百萬 token 的美元價格）：
-#   "gpt-6-luna"   目前使用。新一代最便宜的模型，比 gpt-4o-mini 還便宜（輸入 0.05、輸出 0.25 美元）
-#   "gpt-6.1-sol"  新一代主力模型，判斷力更好，費用約 luna 的二十倍（輸入 1 美元、輸出 5 美元）
+# 常見選擇（都用同一把 OPENAI_API_KEY，價格為 2027-01-01 查的 OpenAI 官網，每一百萬 token 的美元價格）：
+#   "gpt-6.2-sol"  目前使用（2027-01-01 使用者指定）。單價和 Claude Sonnet 5.6 一樣（輸入 2、輸出 10 美元）
+#   "gpt-6-luna"   最便宜，單價是 Sol 的二十分之一（輸入 0.1、輸出 0.5 美元），判斷力比較差
 #   "gpt-4o-mini"  舊模型，規則一多就容易漏看（輸入 0.15、輸出 0.6 美元）
 # 也可以在 GitHub Secrets 設定 OPENAI_MODEL 來覆蓋這裡的設定，不必改檔案
-OPENAI_MODEL = (os.environ.get("OPENAI_MODEL") or "").strip() or "gpt-6-luna"
-# 推理型模型（gpt-5、gpt-6 系列）的思考深度。新聞判讀只看標題，"low" 就夠用，也最省錢
-# 想讓它想得更仔細可改成 "medium"（費用會增加）；若模型不支援，程式會自動拿掉這個參數重試
-OPENAI_REASONING_EFFORT = (os.environ.get("OPENAI_REASONING_EFFORT") or "").strip() or "low"
+OPENAI_MODEL = (os.environ.get("OPENAI_MODEL") or "").strip() or "gpt-6.2-sol"
+# 推理型模型（gpt-5、gpt-6 系列）的思考深度：medium 中（2027-01-01 使用者指定，和 Claude 主力同一檔）
+# 想更省可改成 "low"；若模型不支援，程式會自動拿掉這個參數重試
+OPENAI_REASONING_EFFORT = (os.environ.get("OPENAI_REASONING_EFFORT") or "").strip() or "medium"
 
 # ==================== 可調整參數 ====================
 NEWS_WINDOW_HOURS = 36          # 只看最近幾小時內發布的新聞
@@ -1595,7 +1595,7 @@ def explain_openai_error(status_code, data, raw_text):
     return f"OpenAI 錯誤（HTTP {status_code}）：{msg[:120]}", False
 
 
-def openai_chat_json(messages, temperature=0.1, attempts=3):
+def openai_chat_json(messages, temperature=0.1, attempts=3, timeout=None):
     """
     呼叫 OpenAI，要求回傳 JSON 文字；失敗回傳 None。
     不同模型支援的參數不同（推理型模型不接受 temperature），這裡會自動調整：
@@ -1617,7 +1617,7 @@ def openai_chat_json(messages, temperature=0.1, attempts=3):
     if OPENAI_REASONING_EFFORT and reasoning:
         payload["reasoning_effort"] = OPENAI_REASONING_EFFORT
     headers = {"Authorization": f"Bearer {OPENAI_API_KEY}", "Content-Type": "application/json"}
-    timeout = 60 if reasoning else 25
+    timeout = timeout or (90 if reasoning else 25)   # 最多等幾秒；早晚報告比較長，由它自己指定更久
 
     tries = 0
     while tries < attempts:
@@ -1773,7 +1773,7 @@ def claude_chat_json(messages, temperature=0.1, attempts=3):
 
 
 def ai_chat_json(messages, temperature=0.1, attempts=3):
-    """先用 Claude；Claude 沒設定、額度用完或失敗時，自動改用 OpenAI（gpt-6-luna）備援"""
+    """先用 Claude；Claude 沒設定、額度用完或失敗時，自動改用 OpenAI（OPENAI_MODEL）備援"""
     if ANTHROPIC_API_KEY and not CLAUDE_STATE["fatal"]:
         content = claude_chat_json(messages, temperature=temperature, attempts=attempts)
         if content is not None:

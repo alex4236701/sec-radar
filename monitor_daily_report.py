@@ -603,7 +603,7 @@ def openai_report(user_text, system_prompt):
     """Claude 失敗時的備援：OpenAI 只能回 JSON，所以請它把報告放在 report 欄位"""
     content = mn.openai_chat_json([
         {"role": "system", "content": system_prompt + "\n\n請輸出 JSON：{\"report\": \"整份 Markdown 報告\"}"},
-        {"role": "user", "content": user_text}], temperature=0.2)
+        {"role": "user", "content": user_text}], temperature=0.2, attempts=2, timeout=180)   # 整份報告要寫比較久
     if not content:
         return None
     try:
