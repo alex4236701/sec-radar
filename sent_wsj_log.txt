@@ -1965,7 +1965,6 @@
 2026-12-25T10:45:32+00:00|||PASS|||30749fec4e6a37ee8485efdf59dd1cf9|||1-2||||||How a Prison Bible Study Shaped My Christian Faith|||
 2026-12-25T10:45:32+00:00|||PASS|||183b7495add776c46928645bda06d18d|||1-2||||||Essay | How a Prison Bible Study Shaped My Christian Faith|||
 2026-12-25T10:45:32+00:00|||PASS|||7c6358e49219b8b883509a76bc21c672|||3||||||This Year's Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit|||今年市場震盪劇烈，連主打抗風浪的對沖基金也受創
-2026-12-25T11:04:34+00:00|||JUNK|||c50fea805b2f38cc12b96d8b84beeccb|||||||||The Holiday Scandal on Fifth Avenue: People Who Don't Tip the Doormen|||
 2026-12-25T12:45:36+00:00|||PASS|||f526bd75d4f5e6e9a9e3692066f48643|||1-2||||||Ukrainians Celebrate Christmas Despite Blackouts and Missiles|||
 2026-12-25T13:45:33+00:00|||PASS|||5d867ab01e39e467c94b0d8ef71329f7|||1-2||||||A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.|||
 2026-12-25T15:45:33+00:00|||PASS|||94385c8b49f642e3f6fbfa330ba97c94|||3||||||The Premium Card War Is Coming With a Steep Price Tag for American Express|||高端信用卡大戰升溫，美國運通恐付出高昂代價
@@ -2445,3 +2444,5 @@
 2027-01-01T05:45:49+00:00|||PASS|||ee579aa684350712e3fe8e55409363b7|||1-2||||||In Ukraine's Kill Zone, a Soldier's Medic Is Whoever Happens to Be Next to Him|||
 2027-01-01T10:45:28+00:00|||PASS|||73d2e87c45e4942cc024beb0c915c1b2|||1-2||||||Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO|||
 2027-01-01T10:45:28+00:00|||PASS|||a80dfa0b6be6a18b4d039bb05446b6ec|||1-2||||||Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.|||
+2027-01-01T11:45:30+00:00|||PASS|||44395ff0ade2d330e8bce7b05a3d9150|||1-2||||||This Economist Has a Way to Make Resolutions Stick. It Involves Rolling the Dice.|||
+2027-01-01T11:45:30+00:00|||PASS|||43a8f16d8e796776b1977c519d86412f|||1-2||||||Essay | This Economist Has a Way to Make Resolutions Stick. It Involves Rolling the Dice.|||
