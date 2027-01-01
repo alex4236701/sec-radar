@@ -1,7 +1,22 @@
 {
- "updated_at": "2027-01-02T01:35:57+08:00",
+ "updated_at": "2027-01-02T02:31:02+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-1ef4a417e3b931e9",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "META",
+   "time": "2027-01-02 02:14",
+   "ts": "2027-01-02T02:31:02+08:00",
+   "direction": "利空",
+   "tag": "重大利空警報",
+   "title_zh": "Meta 同意就 Cambridge Analytica 案向 Texas 支付 $150 Million，New Mexico 則要求 $25 Billion",
+   "title_en": "Meta Agrees to Pay Texas $150 Million Over Cambridge Analytica, While New Mexico Demands $25 Billion",
+   "summary": "• **【核心要點】**：Meta 同意為 Cambridge Analytica 案付給 Texas $150 Million，另一邊 New Mexico 開口要 $25 Billion。\n• **【財務影響】**：$150 Million 對 Meta 規模影響有限；$25 Billion 是 New Mexico 的要求金額、並非已確定賠付，若成真負擔相當重。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTJ1YU5rTHRiYUF3TE0xbl9LQWZ6enpTQnY2d3ZSNGE4VE9fNEFCZktSbktSS2ZuMk9vV2swQ0JiNE5xdGEyVEtGbTJXZnUyLXNmVTZKaFd6YnhWMnJaRXFZQnlwN3d2bmtPQ2d6TmJkbjdTQlZXSF9VVnNNbDFjMXpieVg2S29FOVZxczlGSjRRTEpsVE1QcA?oc=5"
+  },
   {
    "id": "news-c00655553737b686",
    "kind": "news",
