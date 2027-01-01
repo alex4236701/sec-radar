@@ -1,5 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T06:35:39+00:00|||PASS|||3beeb960d0fbcc59eb75b59ce22ba1c7|||MA|||Mastercard Is 22% of Bilionaire Chuck Akre’s $4.4 Billion Portfolio After a 12% Trim
 2026-12-18T08:32:37+00:00|||PASS|||d6e1acdcad104f7a8dc4c8cad29cc872|||QCOM|||Qualcomm confirms job cuts amid smartphone chip slump
 2026-12-18T08:33:15+00:00|||PASS|||d3a6156e93cd8cf2fd6205dd85ea1b20|||AXTI|||AXT (AXTI) Stock May Trade At A Premium Despite Export Control Risks
 2026-12-18T09:31:46+00:00|||PASS|||ff891d49de122fed0a6d26f1b0fd2bdd|||VSH|||Vishay launches compact IP67-sealed panel potentiometer P9A By Investing.com
