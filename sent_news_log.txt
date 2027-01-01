@@ -1,8 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T04:31:13+00:00|||PASS|||6a34ee93333b7f5f13cc18b5a251dc70|||WOLF|||Wolfspeed and Micron announce US$600M collaboration on silicon carbide and US packaging
-2026-12-18T04:32:39+00:00|||PASS|||03d1c04f055bb021c9f99a8bc6ffe7bd|||AEHR|||Aehr Test Systems Stock Is Up 13.1% What's Changed After Revenue Outlook Raise
-2026-12-18T04:33:09+00:00|||PASS|||af48541dd57c87eb6423330b5a09487a|||ORCL|||Oracle Promises Free Cash Flow of “$30 Billion Plus” in Fiscal 2029. Can It Get There?
-2026-12-18T04:33:21+00:00|||PASS|||f8e132e7bd70c148a0c790cb09038004|||IBM|||IBM Layoffs Alert: What to Know as IBM Slashes Hundreds of Jobs
 2026-12-18T04:35:23+00:00|||SENT|||132b7cb822a9dd96635bb3a3854bd94e|||UNH|||UnitedHealth wins dismissal of $2.1 billion Medicare Advantage case|||UnitedHealth 贏得 $2.1 billion Medicare Advantage 案件駁回
 2026-12-18T06:32:34+00:00|||PASS|||45a0d5b8ce4aa23b7b22d6410c0c6455|||NVDA|||Foxconn cooperating with probe after report of Nvidia chip theft
 2026-12-18T06:32:39+00:00|||PASS|||cb5cd1879167ed874746426576e9e295|||MRVL|||Marvell fiscal third quarter earnings report
