@@ -2433,3 +2433,11 @@
 2027-01-01T00:45:34+00:00|||PASS|||2b6814127ab084f8dae1738d6cc5df13|||1-2||||||Essay | The Unexpected Pleasures of a Terrible Hangover|||
 2027-01-01T00:45:34+00:00|||PASS|||5e699ad1c9ab26a5b14e5ec0456dad1c|||1-2||||||WSJ Dollar Index Rises 5.50% This Year to 101.20|||
 2027-01-01T01:45:29+00:00|||PASS|||bc6f333b8d84b684b2c2de9f3a37170d|||1-2|||BRK.B|||How Warren Buffett Learned to Face Death in His Final Years|||
+2027-01-01T02:07:03+00:00|||JUNK|||78deed9ea67da096d5916e5349b0ca2a|||||||||Financial Services Roundup: Market Talk|||
+2027-01-01T02:07:03+00:00|||PASS|||96e3e89fd673eed77cb26a071f1fba08|||3||||||South Korea's Exports Hit Record in 2026 on Chip Boom|||晶片熱潮帶動，南韓2026年出口創新高
+2027-01-01T02:07:03+00:00|||PASS|||e9b87625333d06346a42b766ba36d8cb|||1-2||||||How the Global Economy Powered Right Through a Historic Oil Shock|||
+2027-01-01T02:07:03+00:00|||PASS|||0b15ade4e0be9801aa1bd4e812897621|||1-2||||||They Got Hooked on Farming in Videogames. Now They're Trying to Do It for Real.|||
+2027-01-01T02:07:03+00:00|||PASS|||de28f9a522ecf101e7a2131951cb0e84|||1-2||||||The Biggest U.S. Public Companies Have Become Job Destroyers|||
+2027-01-01T02:07:03+00:00|||PASS|||0f682111acbf64b7aad98b27e45c6110|||1-2||||||2026 was the year America's biggest public companies were job destroyers|||
+2027-01-01T02:07:03+00:00|||PASS|||4f1823c57a95a1b20afbc034964f461f|||1-2||||||The Bar for American Military Intervention Has Been Slipping for Decades|||
+2027-01-01T02:07:03+00:00|||PASS|||e7766a54e3e05acd234639c20029211a|||1-2||||||Why Miami Is the Epicenter of Medicaid's Autism Spending Explosion|||
