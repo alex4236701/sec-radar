@@ -1,14 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T13:30:56+00:00|||PASS|||891a4972deddd584b740ce5f4da0099a|||MU|||Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys
-2026-12-18T13:30:57+00:00|||PASS|||88224ddae1fe473d98912cc35edb9b18|||MU|||Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
-2026-12-18T13:31:01+00:00|||PASS|||e70e46ddf5a17bb2c4bb813161e4ccf4|||MU|||Micron’s $100 billion plan to turn New York into an AI chip hub
-2026-12-18T13:31:48+00:00|||PASS|||8737ffd41aaf3be8da0e6daf055dd6d5|||MSFT|||Microsoft Security Scan Triggered Major Azure Outage
-2026-12-18T13:32:08+00:00|||PASS|||9181abb4dab1a86fff3159d0beff2c39|||QCOM|||Qualcomm Layoffs Are the Least of the Stock’s Worries
-2026-12-18T13:32:11+00:00|||PASS|||f994157a4bc85f30b806c3f6707206c5|||INTC|||Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
-2026-12-18T13:32:19+00:00|||SENT|||efb127c4893fa305675baef9e53aaa14|||SKHY|||SK Hynix (KOSE:A000660) Lawsuit Moves Ahead After US Court Denies Dismissal|||SK Hynix (KOSE:A000660) 訴訟在美國法院駁回撤案聲請後繼續進行
-2026-12-18T13:33:13+00:00|||PASS|||a656c4bbe60322cf180d50b3130184c8|||PLTR|||Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys
-2026-12-18T13:33:29+00:00|||SENT|||94683eb39695c58f6964505e7ba67741|||PANW|||Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks|||Palo Alto Networks 在傳出 $500M 洽談後確認 Clutch Security 交易
-2026-12-18T13:34:50+00:00|||PASS|||dca3814c935c07912f953e9f915571cf|||HOOD|||Reddit, Robinhood Stock, and More Tax-Loss Selling Victims to Buy Now
 2026-12-18T14:31:00+00:00|||PASS|||2e6b70f2ff786756af09a6d98edad178|||AVGO|||Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.
 2026-12-18T14:31:32+00:00|||SENT|||453fdc477cbfe775a9f5f32e234cfe85|||MSFT|||Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety|||Microsoft (MSFT) 因 AI 安全問題面臨四個州提起的訴訟
 2026-12-18T14:31:35+00:00|||PASS|||6e5de0e55cc1edd5513acbf9680a6e78|||AMZN|||Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers
