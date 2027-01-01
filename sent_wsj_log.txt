@@ -2449,3 +2449,6 @@
 2027-01-01T17:45:54+00:00|||JUNK|||724f7e8713ea4405084264b33ee26cf6|||||||||Opinion | The Debate Over Medical Assistance in Dying|||
 2027-01-01T17:45:54+00:00|||PASS|||854b8d30d08e79f32fca6142e59cf153|||1-2||||||Wikipedia Edits and Prada Photos Follow Millennial Governors to Their New Gigs|||
 2027-01-01T18:45:30+00:00|||JUNK|||affbce439d1a18408ad58173ed927ed5|||||||||Opinion | 2027 Is the Year of the Drone and AI|||
+2027-01-01T19:45:33+00:00|||JUNK|||29a76a7cb87b55a04e3f4974a4e16642|||||||||Opinion | Notable & Quotable: Mencken Looks Ahead in 1927|||
+2027-01-01T19:45:33+00:00|||JUNK|||8c78bb85053d4762ee06da5817923691|||||||||Opinion | Israel Can't Afford to Withdraw From Syria|||
+2027-01-01T19:45:33+00:00|||PASS|||566fc64e0d0ae9c05fdb8ab56db44c3b|||1-2||||||A New Congress Starts on Sunday. See How It's Different.|||
