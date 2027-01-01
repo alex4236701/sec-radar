@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T12:30:55+00:00|||PASS|||33dc71cac28f4e5b042797051b6bb17d|||MU|||David Katz on Nike's turnaround, Micron earnings and buying the tech dip
-2026-12-18T12:31:40+00:00|||PASS|||13676573b7a803362731d3c962188238|||NVDA|||US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say
 2026-12-18T13:30:56+00:00|||PASS|||891a4972deddd584b740ce5f4da0099a|||MU|||Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys
 2026-12-18T13:30:57+00:00|||PASS|||88224ddae1fe473d98912cc35edb9b18|||MU|||Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
 2026-12-18T13:31:01+00:00|||PASS|||e70e46ddf5a17bb2c4bb813161e4ccf4|||MU|||Micron’s $100 billion plan to turn New York into an AI chip hub
