@@ -1949,8 +1949,6 @@
 2026-12-24T22:45:39+00:00|||PASS|||49c6b73d7ca17a6bb86355c1196a447a|||1-2||||||The Perils of Pressuring the Fed|||
 2026-12-24T22:45:39+00:00|||DUP|||62576af5dfa8b276b15c823e78d36d1c|||4||||||Trump Will Reluctantly Sign Chip-Export Bill|||川普將勉強簽署晶片出口管制法案
 2026-12-24T23:14:31+00:00|||PASS|||69d5db740bb776cba38d2d5f97e64467|||1-2||||||Exclusive | Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals|||
-2026-12-25T00:45:31+00:00|||JUNK|||214325a86dc5cdb5003a4167f5ddaa4a|||||||||Oil Futures Extend Losses on Supply Outlook|||
-2026-12-25T00:45:31+00:00|||JUNK|||78deed9ea67da096d5916e5349b0ca2a|||||||||Financial Services Roundup: Market Talk|||
 2026-12-25T00:45:31+00:00|||PASS|||ef2749a6b31c03ef910ceb3398d9eb61|||1-2||||||The Princeton Ph.D. Who Spent Two Years Searching for a Job Has Finally Got One|||
 2026-12-25T00:45:31+00:00|||PASS|||0b450111aba2b9941875a4a7f721a38a|||3||||||Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market|||房市疲弱，Lennar 第四季獲利與營收下滑
 2026-12-25T00:45:31+00:00|||PASS|||928c722301a45ad286d9d17efb218a17|||3||||||Japan's Record Budget Could Deepen Fiscal Concerns|||日本創紀錄預算案恐加深財政疑慮
@@ -2430,3 +2428,7 @@
 2026-12-31T23:45:28+00:00|||DUP|||f9b1fde8ed57701dd485f7802fd9551d|||5||||||Trump Raises Tariffs on Canadian Autos to 35%|||川普將加拿大汽車關稅調高至35%
 2026-12-31T23:45:28+00:00|||PASS|||646bfb326b15414575d7ee4176b3d967|||1-2||||||Report Finds Rep. Nancy Mace Misused Housing-Reimbursement Program|||
 2026-12-31T23:45:28+00:00|||SENT|||5bb8cd755257aeef869521c70bd56324|||5||||||President Trump moved to increase U.S. tariffs on Canadian automobiles to 35%—a step back from previous tariff threats that nevertheless risks major disruption to the highly integrated North American automotive sector|||川普出手將加拿大汽車關稅調高至35%，較先前威脅退讓
+2027-01-01T00:45:34+00:00|||JUNK|||1b9f7d66904b15538cfcc5fc1b87c1f3|||||||||Opinion | Another Wild Week in AI|||
+2027-01-01T00:45:34+00:00|||PASS|||931fb8b0291b12ee31f808869ca0d9cd|||1-2||||||The Unexpected Pleasures of a Terrible Hangover|||
+2027-01-01T00:45:34+00:00|||PASS|||2b6814127ab084f8dae1738d6cc5df13|||1-2||||||Essay | The Unexpected Pleasures of a Terrible Hangover|||
+2027-01-01T00:45:34+00:00|||PASS|||5e699ad1c9ab26a5b14e5ec0456dad1c|||1-2||||||WSJ Dollar Index Rises 5.50% This Year to 101.20|||
