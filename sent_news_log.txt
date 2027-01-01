@@ -1,13 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T14:31:00+00:00|||PASS|||2e6b70f2ff786756af09a6d98edad178|||AVGO|||Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.
-2026-12-18T14:31:32+00:00|||SENT|||453fdc477cbfe775a9f5f32e234cfe85|||MSFT|||Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety|||Microsoft (MSFT) 因 AI 安全問題面臨四個州提起的訴訟
-2026-12-18T14:31:35+00:00|||PASS|||6e5de0e55cc1edd5513acbf9680a6e78|||AMZN|||Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers
-2026-12-18T14:31:36+00:00|||PASS|||9dd259f8c71f5f454d620b8b8904ba9b|||AMZN|||Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
-2026-12-18T14:31:38+00:00|||PASS|||5148d35d1a51abcfe96ebb0395c2c667|||META|||Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others
-2026-12-18T14:32:21+00:00|||PASS|||e54701d2949697c649908d5fdf491f00|||QCOM|||Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover
-2026-12-18T14:33:04+00:00|||PASS|||afa6c8c9124610ef6e365a74a271ebca|||ALAB|||What Would A Short Seller Say About Astera Labs Stock?
-2026-12-18T14:34:11+00:00|||PASS|||a85305d0afd55bced4c3c20c004541cd|||SPCX|||SpaceX’s $400 Billion Debt Mountain Would Rival GE at Its Peak
-2026-12-18T14:35:17+00:00|||PASS|||2607b5938e0f612317db2d864f376d52|||SHOP|||LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment
 2026-12-18T15:30:52+00:00|||PASS|||72c42b20c2fc63d7c59fbf531b95a359|||WULF|||‘In This Stressed Market, We’d Defend $7.50,’ Says Freedom Capital’s Paul Meeks. TeraWulf Has Tumbled 14% in a Month as It Lands a $5.25 Billion Bond Deal
 2026-12-18T15:30:58+00:00|||PASS|||de1c98a0d47431ec81790bcd25a3f472|||GOOGL|||In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft
 2026-12-18T15:32:31+00:00|||PASS|||6c07cafecf9ae970065bf9787aa6bd28|||TSM|||Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments
@@ -971,3 +962,5 @@
 2027-01-01T11:35:18+00:00|||PASS|||7f6e0953dcc4f89ea8dbafbf6797d709|||FCX|||Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM
 2027-01-01T11:35:20+00:00|||PASS|||3710bec9f782160b38cb322c51b017e9|||TGB|||Trekor Metals leaps 26% amid refined-copper tariff attention (TGB)
 2027-01-01T11:36:02+00:00|||PASS|||855e9e55e1b8dd2bf23c01a1099a4ab4|||COST|||Costco recalls Italian-style beef meatballs that may contain hard plastic pieces
+2027-01-01T14:30:55+00:00|||PASS|||45801c08457b68cc50760ddb8e9b5109|||GOOGL|||Alphabet Is the Real Loser in Trump’s Chinese Car Ban. Waymo’s New Robotaxi Is Chinese-Built
+2027-01-01T14:32:58+00:00|||PASS|||be28e1f9e30f8ecae86978a8ea3fdcbe|||PLTR|||Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch?
