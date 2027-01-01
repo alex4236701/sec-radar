@@ -2449,3 +2449,5 @@
 2027-01-01T19:45:33+00:00|||PASS|||566fc64e0d0ae9c05fdb8ab56db44c3b|||1-2||||||A New Congress Starts on Sunday. See How It's Different.|||
 2027-01-01T20:45:50+00:00|||JUNK|||007e5fe698e193e446a674bcd3cd9e09|||||||||Opinion | Democrats, Trump and War Powers|||
 2027-01-01T20:45:50+00:00|||PASS|||3f7d28c4803528b18a150fe15eb64c51|||1-2||||||Law Firms Feared an AI Bust. Instead They Got a Boom.|||
+2027-01-01T21:45:50+00:00|||DUP|||c026fd608ad8f8957b811b8aafa1e03c|||3||||||Trump Auto-Tariff Increase Tees Up More Talks With Canada|||川普調高汽車關稅後，美加將進一步談判
+2027-01-01T21:45:50+00:00|||DUP|||acd262e66902b3f71781088a20bcd6c0|||3||||||The Canadian government and North American automakers expressed hope that the U.S. and Canada could agree to avert higher tariffs on vehicles after President Trump moved to increase the levies|||川普調高汽車關稅後，加拿大政府與北美車廠盼美加達成協議避免加稅
