@@ -1973,11 +1973,6 @@
 2026-12-25T17:45:45+00:00|||PASS|||e037d4c8c61acc2a646ff9aad0160416|||1-2||||||Every Business in America Wants to Know: Are You a Superuser?|||
 2026-12-25T17:45:45+00:00|||PASS|||5e51723e201abdf9462c3ad7c42312e6|||1-2||||||What Tucker Carlson's Absence From This Event Says About MAGA's Problems|||
 2026-12-25T17:45:45+00:00|||SENT|||e53a95f6ac27c3ed405a89be4ccb6de8|||4||||||Finland Says It Shot Down a Russian Missile Violating NATO Airspace|||芬蘭稱擊落侵犯北約領空的俄羅斯飛彈
-2026-12-25T20:45:35+00:00|||JUNK|||637e5dbad9f72ea6faa2cf5f9792c62d|||||||||Opinion | I Miss Freshman English, Before ChatGPT|||
-2026-12-25T20:45:35+00:00|||JUNK|||53708c7de80cf7e478d3caa4f41b65bf|||||||||Opinion | The Benefit of High Credit-Card Interest|||
-2026-12-25T20:45:35+00:00|||JUNK|||7c30b7bbd9f191f19a77b947064d6e05|||||||||Opinion | Intelligence Bungles From Oswald to Comey and Brennan|||
-2026-12-25T20:45:35+00:00|||JUNK|||41281fd6233d948912a24b8e7f10ba8e|||||||||Opinion | The Cost of Auto Tariffs: $103 Billion|||
-2026-12-25T20:45:35+00:00|||JUNK|||59db02a6da215f1d0edbed4dd61ee72c|||||||||Opinion | My Brief Flicker of Architectural Talent|||
 2026-12-25T20:45:35+00:00|||PASS|||9a54fd72a0dba854484c3ad733942ee2|||3||||||These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.|||押注農業法案漏洞的公司，如今漏洞消失了
 2026-12-25T20:45:35+00:00|||PASS|||df36450f2e14b65ab1b9065338ef5030|||1-2||||||Vote for WSJ's House of the Month|||
 2026-12-25T23:12:25+00:00|||PASS|||8c4948d26310c75174423ac10ac95fe4|||3||||||Finland Says Russia Has Violated Its Airspace a Second Time This Week|||芬蘭稱俄羅斯本週二度侵犯其領空
@@ -2452,3 +2447,5 @@
 2027-01-01T19:45:33+00:00|||JUNK|||29a76a7cb87b55a04e3f4974a4e16642|||||||||Opinion | Notable & Quotable: Mencken Looks Ahead in 1927|||
 2027-01-01T19:45:33+00:00|||JUNK|||8c78bb85053d4762ee06da5817923691|||||||||Opinion | Israel Can't Afford to Withdraw From Syria|||
 2027-01-01T19:45:33+00:00|||PASS|||566fc64e0d0ae9c05fdb8ab56db44c3b|||1-2||||||A New Congress Starts on Sunday. See How It's Different.|||
+2027-01-01T20:45:50+00:00|||JUNK|||007e5fe698e193e446a674bcd3cd9e09|||||||||Opinion | Democrats, Trump and War Powers|||
+2027-01-01T20:45:50+00:00|||PASS|||3f7d28c4803528b18a150fe15eb64c51|||1-2||||||Law Firms Feared an AI Bust. Instead They Got a Boom.|||
