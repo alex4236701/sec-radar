@@ -1,12 +1,15 @@
 # ==================================================
-# 觀察清單（GitHub 新聞與 SEC 巡檢共用）
+# 觀察清單（GitHub 新聞與 SEC 巡檢、電腦上的現貨／盤前盤後／期權雷達共用）
 # 規則：一行一個代號；# 開頭的行是註解，程式會略過
 # 注意：註解要單獨一行，不能寫在代號後面
 # 新增代號直接加在這裡即可，程式會自動查出公司的新聞常用名稱，不用另外設定
+# 還沒想好分類的，先放最下面「尚未分類」
+# 分類名稱會影響推播：雷達用它算「同類股平均」、合併「類股連動」卡片
+# 分類行的寫法要固定：# ---------- 分類名稱 ----------（前後都要有橫線）
 # 持股請寫在 holdings.txt，程式會自動優先掃描，這裡不用另外排序
 # ==================================================
 
-# ---------- 科技巨頭與雲端平台 ----------
+# ---------- 科技巨頭 ----------
 GOOGL
 MSFT
 AMZN
@@ -18,10 +21,37 @@ TSLA
 NVDA
 AMD
 AVGO
-MRVL
-QCOM
 ARM
 INTC
+RMBS
+
+# ---------- 高速連接與網路晶片 ----------
+ALAB
+CRDO
+MTSI
+SMTC
+MRVL
+
+# ---------- 手機、顯示與邊緣裝置晶片 ----------
+QCOM
+CRUS
+SWKS
+HIMX
+AMBA
+LTRX
+VUZI
+
+# ---------- 類比與功率半導體 ----------
+TXN
+ADI
+MPWR
+VICR
+POWI
+VSH
+IFNNY
+ALGM
+WOLF
+NVTS
 
 # ---------- 晶圓代工與封裝測試 ----------
 TSM
@@ -36,7 +66,6 @@ SKHY
 SNDK
 WDC
 STX
-PENG
 
 # ---------- 半導體設備：前段製程大廠 ----------
 ASML
@@ -53,6 +82,7 @@ KLIC
 FORM
 COHU
 TER
+KEYS
 AEHR
 
 # ---------- 半導體設備零組件與材料 ----------
@@ -61,41 +91,28 @@ AEIS
 UCTT
 ICHR
 ENTG
+MTRN
+SOLS
 
-# ---------- AI 網路連接與光通訊 ----------
-ALAB
-CRDO
-MTSI
-SMTC
+# ---------- 光通訊 ----------
 LITE
 COHR
 AAOI
 AXTI
 CIEN
 GLW
+NOK
+VIAV
+
+# ---------- 企業網路設備 ----------
 CSCO
 ANET
-NOK
-MSI
+FFIV
 
-# ---------- 類比、射頻與功率半導體 ----------
-CRUS
-SWKS
-MPWR
-VICR
-POWI
-VSH
-IFNNY
-ALGM
-WOLF
-NVTS
-TXN
-ADI
-
-# ---------- 伺服器與資料中心硬體 ----------
+# ---------- 伺服器與電路板 ----------
 DELL
 HPE
-VRT
+PENG
 TTMI
 
 # ---------- 新興雲端算力與礦企轉型 ----------
@@ -104,154 +121,181 @@ CRWV
 NBIS
 WULF
 CIFR
+GLXY
 
-# ---------- 企業軟體與 AI 資料平台 ----------
+# ---------- 企業應用軟體 ----------
 PLTR
 NOW
 CRM
-SNOW
-DDOG
 IBM
 ZETA
+IOT
+TWLO
+BAND
+
+# ---------- 資料庫與開發平台 ----------
+SNOW
+MDB
+DDOG
 FROG
 
-# ---------- 資安 ----------
+# ---------- 資安與資料備份 ----------
 CRWD
 PANW
 FTNT
 ZS
 OKTA
+RBRK
+SAIL
+CVLT
+OSPN
+BB
+
+# ---------- 網站加速與網路基礎服務 ----------
 NET
 AKAM
-RBRK
-FFIV
-SAIL
+FSLY
+VRSN
 
-# ---------- 通訊軟體、物聯網與邊緣運算 ----------
-TWLO
-BAND
-IOT
-LTRX
-BB
-AMBA
-HIMX
-VUZI
-KEYS
-VIAV
+# ---------- 國防軍工 ----------
+LMT
+NOC
+RTX
+LHX
+KRMN
+MRCY
 
-# ---------- 機器人、無人機與國防科技 ----------
-CGNX
-RRX
-OUST
-PDYN
+# ---------- 無人機與機器人 ----------
 AVAV
+KTOS
 ONDS
 UMAC
 AMPX
-FEIM
+PDYN
+OUST
 VELO
-KTOS
 
-# ---------- 太空 ----------
+# ---------- 太空與衛星 ----------
 SPCX
 RKLB
 RDW
 PL
 BKSY
 VSAT
+FEIM
 
-# ---------- 關鍵礦物與特殊材料 ----------
-MP
-USAR
-UUUU
-PPTA
-UAMY
-MTRN
-ELMT
+# ---------- 公共安全設備 ----------
+AXON
+MSI
 
-# ---------- 能源與電力 ----------
-LEU
-SOLS
-BE
-FCEL
-EOSE
-TE
+# ---------- 工業自動化與感測儀器 ----------
+HON
+ROK
+RRX
+CGNX
+TDY
+
+# ---------- 電力設備與發電機組 ----------
 GEV
 ETN
+VRT
 PWR
 CAT
 CMI
 GNRC
-HON
-ROK
-LIN
-ECL
-APD
-WCN
+
+# ---------- 燃料電池、儲能與太陽能 ----------
+BE
+FCEL
+EOSE
+TE
+
+# ---------- 核能與鈾 ----------
+LEU
+UUUU
+BWXT
+
+# ---------- 民營發電廠 ----------
 CEG
 VST
 TLN
-PEG
 NRG
+
+# ---------- 公用事業電力公司 ----------
 DUK
-EVRG
-ED
 NEE
 XEL
+EVRG
+ED
+PEG
 
-# ---------- 量子運算與數位資產 ----------
+# ---------- 關鍵礦物與稀土 ----------
+MP
+USAR
+PPTA
+UAMY
+ELMT
+
+# ---------- 銅礦 ----------
+FCX
+TGB
+
+# ---------- 工業氣體與化學材料 ----------
+LIN
+APD
+ECL
+
+# ---------- 廢棄物處理與回收 ----------
+WM
+RSG
+WCN
+
+# ---------- 量子運算 ----------
 IONQ
 QNT
 LAES
-CRCL
-GLXY
+
+# ---------- 數位資產與線上券商 ----------
 COIN
+CRCL
 HOOD
 
-#-------醫療/生技醫藥/醫療保險相關--------------------
-DHR
-TMO
-LLY
-ABBV
-MOH
-ISRG
-HUM
+# ---------- 醫療保險 ----------
 UNH
-OSCR
-CNC
-HCA
 ELV
+HUM
+CNC
+MOH
+OSCR
 CVS
 
-#-------廢物相關回收--------------------
-WM
-RSG
+# ---------- 製藥、醫材與醫院 ----------
+LLY
+ABBV
+ISRG
+HCA
 
-#-------電商AI代理/廣告相關--------------------
-SHOP
+# ---------- 生命科學儀器與精準醫療 ----------
+TMO
+DHR
+TEM
+
+# ---------- 支付 ----------
 V
 MA
+PAYS
+
+# ---------- 電商、外送叫車與廣告平台 ----------
+SHOP
+DASH
+UBER
 RSKD
 APP
+
+# ---------- 大型零售、民生消費與控股 ----------
 WMT
 COST
-VRSN
-AXON
-
-#-------尚未分類--------------------
-TDY
-OSPN
-PAYS
-BB
-BRK.B
-BWXT
-CVLT
-DASH
-FCX
-FSLY
-MDB
 PG
-RMBS
-TEM
-TGB
-UBER
+BRK.B
+
+# ---------- 尚未分類 ----------
