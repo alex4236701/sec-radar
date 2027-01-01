@@ -1,6 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T08:32:37+00:00|||PASS|||d6e1acdcad104f7a8dc4c8cad29cc872|||QCOM|||Qualcomm confirms job cuts amid smartphone chip slump
-2026-12-18T08:33:15+00:00|||PASS|||d3a6156e93cd8cf2fd6205dd85ea1b20|||AXTI|||AXT (AXTI) Stock May Trade At A Premium Despite Export Control Risks
 2026-12-18T09:31:46+00:00|||PASS|||ff891d49de122fed0a6d26f1b0fd2bdd|||VSH|||Vishay launches compact IP67-sealed panel potentiometer P9A By Investing.com
 2026-12-18T09:31:48+00:00|||PASS|||b3f445f895716e0d6d5fb3ae197266fe|||VSH|||Vishay launches compact IP67-sealed panel potentiometer P9A
 2026-12-18T09:33:55+00:00|||SENT|||e2afee47bd3b6dff7da54b7b6ffdaa6d|||SPCX|||‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Fin|||「我們非常看好」：Elon Musk 的 SpaceX 獲 Apollo 重大信心背書，$44 Billion AI Fin（標題截斷）
@@ -981,3 +979,5 @@
 2027-01-01T06:31:13+00:00|||PASS|||f4e944209e9ab102d914d9611b9bfb26|||AVGO|||Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout
 2027-01-01T06:33:45+00:00|||PASS|||cf734493ecb382bd5d396a81e8a5838e|||SPCX|||Elon Musk Says SpaceX Will Contribute Even More Stock to Trump Accounts. For Investors, Dilution Is the Decision That Matters.
 2027-01-01T06:34:51+00:00|||PASS|||ef75ae29e57d9332c07f5800a02529cc|||ELV|||Anthem makes new offer to Sentara as Dec. 31 contract deadline approaches
+2027-01-01T08:31:15+00:00|||PASS|||745c5d4696e07b8c33d908559a21f1ad|||AMD|||AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes
+2027-01-01T08:34:53+00:00|||PASS|||35bafee76ffa8f94d19a8df7ce1db39e|||BRK.B|||Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year
