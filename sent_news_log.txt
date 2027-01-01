@@ -1,13 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T19:31:04+00:00|||PASS|||7bf0c565f17e9d6abac4710d18ea0c39|||MU|||Watch Micron Outlook Derails Wall Street Rally
-2026-12-18T19:31:05+00:00|||PASS|||a3ee446934e6b95a27e74ac0adfdf59a|||MU|||Micron’s $800 Billion Fantasy: Apple Deal And Q1 Earnings Won't Stop The Plunge (MU)
-2026-12-18T19:31:05+00:00|||PASS|||aff8a2a34aa6ec4f69c12d46a0b6cb7f|||MU|||Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI
-2026-12-18T19:31:07+00:00|||PASS|||f72d7e9d8682a25b64b3091f1f75f6c5|||MU|||Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade
-2026-12-18T19:31:12+00:00|||SENT|||cd5ecdafeb971d78e5b18fd36ce33084|||MU|||Micron falls after solid results, buyback amid peak worries; files for mixed shelf (MU)|||Micron 財報穩健並宣布庫藏股，但因景氣見頂疑慮下跌；提交混合擱置註冊 (MU)
-2026-12-18T19:32:25+00:00|||PASS|||11cacd116be5f55eb902720a6b15396f|||AMZN|||Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027
-2026-12-18T19:32:26+00:00|||PASS|||6cdedd69a3033a0a73633d416d8cbd23|||AMZN|||Amazon plans to work with Zipline on ultra-fast drone deliveries (AMZN)
-2026-12-18T19:32:35+00:00|||SENT|||ad0864a9a0d5f683fe08274da20255f9|||TSLA|||SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030.|||SpaceX 與 Tesla 剛剛取消合併。投資 $10,000 的 SpaceX 股票到 2030 年可能價值多少
-2026-12-18T19:33:27+00:00|||SENT|||e32bf50f422d7c95c95a75d75846790b|||CSCO|||Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack|||Cisco、Barracuda 邊緣設備的最高嚴重等級漏洞正遭攻擊
 2026-12-18T20:32:29+00:00|||PASS|||f7c32babd52ccca2aa048184f9442ce6|||AMZN|||Amazon signs deal with rival Zipline to boost drone deliveries
 2026-12-18T20:32:32+00:00|||PASS|||e8af7a31e25cb37998d088e48e061717|||AAPL|||Frank Cappelleri on whether it's time to buy into Apple
 2026-12-18T20:32:52+00:00|||PASS|||ec89f236321bdb3b64d917f9f513a0bb|||TSM|||America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion
@@ -947,3 +938,7 @@
 2027-01-01T17:35:57+00:00|||SENT|||4f73e7d5740a181db523abcbda26feb7|||UBER|||Uber Technologies (UBER) Sets Up $2.3 Billion Deal To Expand Business Food Delivery|||Uber Technologies (UBER) 敲定 $2.3 Billion 交易，擴展企業餐飲外送業務
 2027-01-01T17:36:02+00:00|||PASS|||c29ab5ab384eb7831bb44d743522c682|||WMT|||Suspect arrested in Greenville Walmart parking lot shooting investigation
 2027-01-01T18:31:02+00:00|||SENT|||7a600135b7b94a8ecaecf902bf35726a|||META|||Meta Agrees to Pay Texas $150 Million Over Cambridge Analytica, While New Mexico Demands $25 Billion|||Meta 同意就 Cambridge Analytica 案向 Texas 支付 $150 Million，New Mexico 則要求 $25 Billion
+2027-01-01T19:31:48+00:00|||PASS|||523ecef93454867617463e329d6dbb66|||GOOGL|||Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models
+2027-01-01T19:32:30+00:00|||PASS|||c6120f94fc395214df4f2d585a8b03b0|||MU|||Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027
+2027-01-01T19:34:02+00:00|||PASS|||0f678954d3472427b9ac72bdf005982e|||SPCX|||SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days
+2027-01-01T19:35:41+00:00|||SENT|||07507fc4d27ede78f802951fc61e7738|||APP|||AppLovin Is Down 20% in 2026 Despite 55% Growth. Its $1.5 Billion Criteo Bid Targets Europe|||AppLovin 儘管成長 55%，2026 年仍下跌 20%；其 $1.5 Billion 的 Criteo 收購出價瞄準歐洲

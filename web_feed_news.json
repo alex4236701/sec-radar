@@ -1,7 +1,22 @@
 {
- "updated_at": "2027-01-02T02:31:02+08:00",
+ "updated_at": "2027-01-02T03:35:42+08:00",
  "source": "news",
  "items": [
+  {
+   "id": "news-873daf198ec104f6",
+   "kind": "news",
+   "tier": "alert",
+   "ticker": "APP",
+   "time": "2027-01-01 00:50",
+   "ts": "2027-01-02T03:35:41+08:00",
+   "direction": "留意",
+   "tag": "併購/重大投資",
+   "title_zh": "AppLovin 儘管成長 55%，2026 年仍下跌 20%；其 $1.5 Billion 的 Criteo 收購出價瞄準歐洲",
+   "title_en": "AppLovin Is Down 20% in 2026 Despite 55% Growth. Its $1.5 Billion Criteo Bid Targets Europe",
+   "summary": "• **【核心要點】**：AppLovin 出價 $1.5 Billion 想收購 Criteo，標題指出這筆交易瞄準的是歐洲市場。\n• **【財務影響】**：AppLovin 是付錢的買方，若成交，可能動用現金或發股支付；標題未提及付款方式、條款與交易進度。",
+   "source_name": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTk2ZnVxTURtc253NWtJVjRPVUFydmRXY0lRVFpJb2hfa1ZLRHo2WENYWWZSWmYySkVHU2VlR01uRWVBalJNR0lFWFhYMi1FU2JCUVFqT29BOEVFSFJiZWtjWFdGTEdhZWNfWUEtc0U1VENZYlU4VEUtdTdDRm92X05VeThaR3BXV1VPMzl1dWtDNW1PZEkyODlR?oc=5"
+  },
   {
    "id": "news-1ef4a417e3b931e9",
    "kind": "news",
