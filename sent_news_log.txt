@@ -1,9 +1,4 @@
 @@HEARTBEAT|||2027-01-01|||2026-10-21T13:41:10+00:00
-2026-12-18T17:30:56+00:00|||PASS|||d579e50a941816f12049094b8e0b05fb|||MU|||Micron’s Big Stock Buyback Plan Comes With a Catch
-2026-12-18T17:32:04+00:00|||PASS|||38eadbca49e1d70941f33bac6f65efad|||MSFT|||Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking
-2026-12-18T17:33:54+00:00|||PASS|||17bed681b0b40f26310f894fa9e40776|||SPCX|||Elon Musk Is Playing Santa Claus This Christmas. SpaceX’s $20 Billion Stock Gift Has a Catch
-2026-12-18T17:33:58+00:00|||PASS|||7b286944924e2a30c1d0f04be56ae3ce|||RKLB|||Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force
-2026-12-18T17:34:46+00:00|||SENT|||d286f186edb1ecaa2b1ae757b80c7586|||COIN|||Coinbase says third-party vendor breach exposed some customer data|||Coinbase 表示第三方供應商遭駭，導致部分客戶資料外洩
 2026-12-18T18:31:02+00:00|||PASS|||f4d901b3e481cec327f0ec517eb58e17|||GOOGL|||Minnesota Parent Sues Google After Historic $1 Billion FTC Fine
 2026-12-18T18:32:34+00:00|||PASS|||9436f630d66395461dd7cc6398e297e4|||NVDA|||“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay
 2026-12-18T18:33:25+00:00|||SENT|||b7c7633635148957390563111d1b38e5|||NOK|||Four Nokia execs to depart amid disagreements with CEO - report|||報導：四名 Nokia 高階主管因與執行長意見不合將離職
@@ -952,3 +947,6 @@
 2027-01-01T14:32:58+00:00|||PASS|||be28e1f9e30f8ecae86978a8ea3fdcbe|||PLTR|||Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch?
 2027-01-01T15:31:43+00:00|||PASS|||1f33d8a2624e977c89b63e02e5e0c446|||TSLA|||China EV Makers BYD, XPeng, Nio Report Record Sales With Tesla Deliveries Due
 2027-01-01T15:35:42+00:00|||PASS|||c1f7f51db1f418fe2f5e4e30b25ca68a|||COST|||Costco recalls meatballs in 12 states over hard blue plastic inside
+2027-01-01T17:33:35+00:00|||PASS|||117a8b7d79d46d77d933e8003c540ff7|||CRWV|||CoreWeave Starts 2027 Down 28% With $11 Billion of Debt Falling Due
+2027-01-01T17:35:57+00:00|||SENT|||4f73e7d5740a181db523abcbda26feb7|||UBER|||Uber Technologies (UBER) Sets Up $2.3 Billion Deal To Expand Business Food Delivery|||Uber Technologies (UBER) 敲定 $2.3 Billion 交易，擴展企業餐飲外送業務
+2027-01-01T17:36:02+00:00|||PASS|||c29ab5ab384eb7831bb44d743522c682|||WMT|||Suspect arrested in Greenville Walmart parking lot shooting investigation
