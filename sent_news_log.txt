@@ -1,15 +1,4 @@
 @@HEARTBEAT|||2027-01-02|||2026-10-21T13:41:10+00:00
-2026-12-19T16:32:11+00:00|||PASS|||4ec0cd1ac38c755f67028954feef16fd|||HON|||Catalysts in Petroleum Refining Market Forecast to Grow from $6.35 Billion (2026) to $8.29 Billion by 2030, Profiling BASF, Honeywell UOP, Johnson Matthey & 18 Other Key Players
-2026-12-19T16:32:16+00:00|||SENT|||b48bcad242b9d2bb0ecde4d892a7e115|||MSFT|||The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line|||據報五角大廈想要 $50 Billion 運算能力投入，Amazon、Microsoft 與 Oracle 排在最前面
-2026-12-19T16:32:21+00:00|||PASS|||271e17c70cf8f82c2d7970aa70c12ee2|||AAPL|||Apple cofounder Ronald Wayne—whose stake would be worth up to $500 billion—says he has no regrets
-2026-12-19T16:32:24+00:00|||PASS|||3b128fac6bfa8587f3b1d804ce68ae7d|||NVDA|||Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat
-2026-12-19T16:32:30+00:00|||SENT|||0d2c96b3707a93cd1b0fe5addf2c2719|||NVDA|||Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List|||Nvidia 股票：其投資的一家雲端公司剛被列入實體清單
-2026-12-19T16:33:44+00:00|||PASS|||386b7756d1e1cd8b370111a8a5088b28|||IBM|||ibm z mainframe revenue drop 20%
-2026-12-19T16:33:54+00:00|||PASS|||afa643a731b5fd16133663f2d094e982|||FTNT|||Fortinet (FTNT) Stock Could Be Fully Priced After Firewall Breach News
-2026-12-19T16:34:59+00:00|||PASS|||123377d43ec69cf533a07612bc66c74d|||CRCL|||Cathie Wood and 2 Other Big Funds Bought Circle Internet Last Quarter. It’s Down 44% Since. Time to Buy?
-2026-12-19T16:35:14+00:00|||PASS|||abeb49e64f4c39a971e6861b9bfb9533|||OSCR|||Gary Busey's Rise and Fall: From Oscar Nominee to $1 Million Bankruptcy
-2026-12-19T16:35:18+00:00|||PASS|||a853175503b2fd9ae0b4f1cedf484f58|||HCA|||Newly uninsured patients cost HCA about $400 million last quarter. Next quarter, you pay America’s late-care tax
-2026-12-19T16:35:36+00:00|||SENT|||606ff61225e6edf100b4cb069c2e0eb0|||APP|||AppLovin's $1.5 Billion Bet on Criteo Could Reshape Its Advertising Business|||AppLovin 對 Criteo 的 $1.5 Billion 押注可能重塑其廣告業務
 2026-12-19T23:30:56+00:00|||SENT|||4fe0bd992de7c0bd3ae8ab8e8a7e9402|||ONDS|||Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week|||Ondas 拿下 $500M 交易，RTX 獲 NATO 合約，但本週國防股面臨賣壓
 2026-12-19T23:31:55+00:00|||SENT|||f6a2ff39520cf0f9f9d4fafefc49bc8f|||META|||What Does Meta (META) Face From A New UK WhatsApp AI Probe?|||Meta (META) 面臨英國針對 WhatsApp AI 的新調查，會有什麼影響？
 2026-12-19T23:32:00+00:00|||PASS|||46babc11af973b673148d6a7dc77f66d|||TSLA|||Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That
@@ -923,3 +912,14 @@
 2027-01-02T01:24:22+00:00|||PASS|||bb6e200ce544bcf6b320f1cfb075bc52|||SPCX|||Starlink AI Acquisition Corporation (OTAI) Seasonal Returns Chart - Yahoo Finance
 2027-01-02T02:35:39+00:00|||PASS|||0394416c84ba4ad9320c085b8a8f9d6c|||COST|||Costco recalls some frozen meatballs
 2027-01-02T10:33:17+00:00|||PASS|||12c5016fd44c79bf08e370a71be6d3e7|||DDOG|||Datadog (DDOG) Discloses Partner Network Breach Through Stolen API Keys
+2027-01-02T17:30:47+00:00|||PASS|||a406b9972579b9fb11c007c0dd25e4e0|||CAT|||Caterpillar Stock And Other U.S. Manufacturers That Could Gain From Higher Tariffs
+2027-01-02T17:30:51+00:00|||PASS|||4083172a69b358d00989e376d94cf90e|||NOW|||NOW Securities Alert: ServiceNow cRPO Growth Issues and
+2027-01-02T17:31:21+00:00|||PASS|||8ab82664fb7dee7e2d6246a81d025d99|||AMZN|||Goldman Sees Amazon’s AWS AI Sales Nearly Quintupling to $137 Billion by 2028
+2027-01-02T17:31:36+00:00|||SENT|||4fd1d1dae5de7756a08e7a0b9663d2e9|||TSLA|||Tesla Reports Record Quarterly, Annual Deliveries, Easily Beating Views|||Tesla 公布創紀錄的季度與年度交車量，輕鬆超越市場預期
+2027-01-02T17:31:39+00:00|||PASS|||ee3925753fb7d2a5ca41ca97dc5980e7|||TSLA|||Tesla posts record sales but fails to reclaim EV crown from BYD
+2027-01-02T17:31:43+00:00|||PASS|||1e0c166dbfd17dc5042a023fc768a986|||NVDA|||Groq says its $20 billion Nvidia deal wasn’t a sale, asks court to toss former engineers’ lawsuit — case could help decide whether ‘acquihires’ need shareholder approval
+2027-01-02T17:32:31+00:00|||SENT|||b95f1f353e313f034aa3062e3a276628|||SKHY|||SK hynix to Buy 9.3 Trillion Won of ASML DUV Equipment|||SK hynix 將採購 9.3兆韓元的 ASML DUV 設備
+2027-01-02T17:33:16+00:00|||PASS|||3b594baea19634f776cb3df3d1de8726|||GLXY|||Galaxy Digital Falls 14% as Crypto and AI Data-Center Stocks Slide; Freeport Jumps 10% on Copper Tariff
+2027-01-02T17:34:46+00:00|||PASS|||7530590f1ec5c597444beb2b7b5c1396|||FCX|||Freeport-McMoRan: Copper Tariffs Aren't The Driving Force (NYSE:FCX)
+2027-01-02T17:35:01+00:00|||SENT|||6b3a35e78dc0b9507f8b7ddb932242e9|||COIN|||Crypto hacks took $206 million in December, and Coinbase was hit hardest|||加密貨幣駭客攻擊在 December 奪走 $206 million，Coinbase 受創最重
+2027-01-02T17:35:08+00:00|||PASS|||114dc20b97e70b5eac9c307a9726cab9|||HOOD|||Robinhood Is the Broker Behind Trump Accounts, Now at $13 Billion After Musk’s SpaceX Gift
