@@ -2467,3 +2467,6 @@
 2027-01-02T08:45:50+00:00|||JUNK|||460ef2ae86404134da5b30c815363936|||||||||World News|||
 2027-01-02T10:45:30+00:00|||PASS|||1e7f9c3e367b8de74fc4b14c64956bf2|||1-2||||||A Farmer, an Admiral and an NFL Doctor: Meet 8 of the Newest House Lawmakers|||
 2027-01-02T10:45:30+00:00|||PASS|||2a0522c4bdb920f133f59483c9f8df95|||1-2||||||See How Hollywood's Box Office Came Roaring Back|||
+2027-01-02T11:45:28+00:00|||PASS|||dcacd9e3f71ba2146ef633b8c872c5c0|||1-2||||||News Quiz for January 2, 2027|||
+2027-01-02T11:45:28+00:00|||PASS|||081c10e4f3a067eddb37a95ce932694e|||1-2||||||Booms, Busts and Bidding Wars: The Year in Trophy Homes|||
+2027-01-02T11:45:28+00:00|||PASS|||c18b0b430d06e02190dcfcc78db03b6b|||1-2||||||It's Known as 'Cognitive Shuffling'—and It Could Be Key to a Good Night's Sleep|||
