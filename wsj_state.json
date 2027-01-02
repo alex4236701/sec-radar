@@ -1,33 +1,6 @@
 {
  "heartbeat": "2027-01-02",
- "pending": [
-  {
-   "fp": "f089093336a2bb53e92b0fcbe3246c78",
-   "title": "Tesla Reports Annual Sales Record, Reversing Years of Declines",
-   "url": "https://www.wsj.com/business/autos/tesla-reports-annual-sales-record-reversing-years-of-declines-1f32f16d?mod=pls_whats_news_us_business_f",
-   "time": "2027-01-02T14:27:00+00:00",
-   "summary": "The automaker is still finding new ways to grow its customer base, even as its EV lineup shrinks.",
-   "section": "商業",
-   "exclusive": false,
-   "tracked": [
-    "TSLA"
-   ],
-   "ai": {
-    "id": 1,
-    "src": "Tesla Reports Annual Sales Record, Reversing",
-    "score": 4,
-    "dup": false,
-    "category": "公司",
-    "direction": "利多",
-    "zh": "特斯拉公布年度銷量創紀錄，扭轉連年下滑",
-    "why": "電動車款減少下銷量仍創高，扭轉多年衰退趨勢",
-    "impact": "受惠：TSLA",
-    "tickers": [
-     "TSLA"
-    ]
-   }
-  }
- ],
+ "pending": [],
  "usage": {
   "2026-12-31": {
    "calls": 21,
@@ -42,13 +15,13 @@
    "usd": 0.14217
   },
   "2027-01-02": {
-   "calls": 13,
-   "in": 41045,
-   "out": 2404,
+   "calls": 14,
+   "in": 44142,
+   "out": 2522,
    "write": 0,
    "read": 0,
    "search": 0,
-   "usd": 0.10613
+   "usd": 0.1135
   }
  }
 }
