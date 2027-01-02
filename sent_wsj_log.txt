@@ -2460,3 +2460,6 @@
 2027-01-02T02:45:28+00:00|||JUNK|||d37bddf5da9c3024b0e45be890348e51|||||||||Treasury Yields Mixed Following Underlying Strength In Retail Sales|||
 2027-01-02T02:45:28+00:00|||PASS|||0892286e571259416f63b51f45d95f8e|||1-2||||||Cuba's Drone Program Reflects Its Rulers' Evolving Guerrilla Mindset|||
 2027-01-02T02:45:28+00:00|||PASS|||431755f0090e0c1e98abcc8b8ca8ada6|||1-2||||||Why Trump's Latest Show of Force Won't Rebuild America's Global Dominance|||
+2027-01-02T03:45:32+00:00|||JUNK|||5a1862df1428c41407b15d341b2a2818|||||||||Opinion | This Time, Win the Iran War|||
+2027-01-02T03:45:32+00:00|||PASS|||dcba45375337e94911626d597ff9000c|||1-2||||||Russia Wants to Crush Ukraine's Economy. Businesses Are Putting Up a Fight.|||
+2027-01-02T03:45:32+00:00|||PASS|||fb7b07933913b70eeaf6c2aac90441c9|||1-2||||||The Game of Chicken at the Center of France's Election|||
