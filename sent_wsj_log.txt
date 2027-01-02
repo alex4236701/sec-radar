@@ -2455,3 +2455,5 @@
 2027-01-01T22:45:31+00:00|||SENT|||6c8539d3f11f06cae17737201d2ec353|||4||||||Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands|||美國準備可能對古巴發動第二波打擊，並重申全面性要求
 2027-01-01T23:45:38+00:00|||SENT|||313be2d7f4c6eb4ba6b7e09347546cf7|||5||||||U.S. and Israel Launch Airstrikes Against Iran|||美國與以色列對伊朗發動空襲
 2027-01-02T00:08:44+00:00|||JUNK|||da81926da5f9f73bd4a202288691bc2e|||||||||The 10 Best Places to Visit in 2027|||
+2027-01-02T01:45:27+00:00|||PASS|||bc3495de1731c7d517f083aa8a5247c8|||1-2||||||Thinking AI Is a Person Isn't Just Weird—It's Risky|||
+2027-01-02T01:45:27+00:00|||PASS|||40333aa8bc2f2df20a454f2c252df5ea|||3||||||JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale|||JetBlue 班機起落架故障，在羅德岱堡緊急降落，據報五人受傷
